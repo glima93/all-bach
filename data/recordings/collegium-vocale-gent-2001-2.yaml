@@ -1,0 +1,36 @@
+id: collegium-vocale-gent-2001-2
+performers:
+- name: Collegium Vocale Gent
+  role: orchestra
+- name: Philippe Herreweghe
+  role: conductor
+- name: Dorothee Mields
+  role: performer
+- name: Mark Padmore
+  role: performer
+- name: Peter Kooij
+  role: performer
+- name: Ingeborg Danz
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2001]
+  place: Conservatoire royal de Liège
+released: 2001
+original_label: null
+works:
+- {bwv: '91', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1b675454-7bfc-4b65-b43a-baa2a58fdf97
+  title: Leipzig Cantatas
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 95790653-fbba-495b-8701-c857a815880d
+  recordings: [985d6e91-8da0-4034-84ad-133d34f0f064]

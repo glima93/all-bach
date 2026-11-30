@@ -1,0 +1,34 @@
+id: the-queensland-orchestra-undated
+performers:
+- name: The Queensland Orchestra
+  role: orchestra
+- name: Shu-Cheen Yu
+  role: soprano
+- name: Brett Kelly
+  role: conductor
+- name: Queensland Symphony Orchestra
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2004
+original_label: null
+works:
+- {bwv: '51', complete: false, movements: [I. Aria "Jauchzet Gott in allen Landen"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c6bdb2f1-2ade-49f5-9493-c103424ea258
+  title: Serenade
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4494b15d-2c36-438d-854a-1ac411efcb2d
+  recordings: [c999d658-a7af-45c7-a564-a34265c67a5e]

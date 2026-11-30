@@ -1,0 +1,39 @@
+id: thomanerchor-leipzig-1952-2
+performers:
+- name: Thomanerchor Leipzig
+  role: choir
+- name: Gewandhausorchester Leipzig
+  role: orchestra
+- name: Gert Lutze
+  role: tenor
+- name: Günther Ramin
+  role: conductor
+- name: Hans Hauptmann
+  role: bass
+- name: Hannes Kästner
+  role: organ
+- name: Johannes Oettel
+  role: bass
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1952]
+  place: Thomaskirche
+released: 1972
+original_label: null
+works:
+- {bwv: '65', complete: true}
+- {bwv: '95', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2484a36f-054a-4bd7-9d38-61fb42c36af7
+  title: Les Cantates de Bach Vol. 2
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 995a8150-123b-4f04-8c2c-904a262dd607
+  recordings: [77be6d51-6710-4d3c-9dc8-bd0517efab55, dc1b7b84-695a-4725-9759-587c1ba9fcbe]

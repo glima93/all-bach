@@ -1,0 +1,41 @@
+id: american-bach-soloists-1990
+performers:
+- name: American Bach Soloists
+  role: orchestra
+- name: Jeffrey Thomas
+  role: conductor
+- name: John Butt
+  role: harpsichord
+- name: Drew Minter
+  role: countertenor
+- name: Julianne Baird
+  role: soprano
+- name: William Sharp
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1990]
+  place: St. Stephen’s Church
+released: 2007
+original_label: null
+works:
+- {bwv: '51', complete: false, movements: [I. Aria "Jauchzet Gott in allen Landen", II. Recitativo "Wir beten zu
+      dem Tempel an", 'III. Aria "Höchster, mache deine Güte"', IV. Chorale "Sei Lob und Preis mit Ehren"]}
+- {bwv: '54', complete: true}
+- {bwv: '55', complete: true}
+- {bwv: '82', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/548596b3-1077-4ca2-9978-2496efbeb6bc
+  title: 'Cantatas, Volume I: Solo Cantatas'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: cfc35bbe-7855-4674-a8f9-9d5e2cb31ff9
+  recordings: [60ea8f4d-6929-462d-902f-6ef0589aee13, 6698e64a-a9c0-4489-ab54-25ebbc494af0, a8a06a11-fcd6-477e-a85f-8fc5d8e4d3cc,
+    e4d9193d-85b2-4885-92b6-a1d5026dfa7a]

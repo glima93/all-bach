@@ -1,0 +1,34 @@
+id: collegium-vocale-gent-2013-2
+performers:
+- name: Collegium Vocale Gent
+  role: orchestra
+- name: Philippe Herreweghe
+  role: conductor
+- name: Thomas Hobbs
+  role: tenor
+- name: Peter Kooij
+  role: bass
+- name: Dorothee Mields
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2013]
+  place: Jesus‐Christus‐Kirche
+released: null
+original_label: null
+works:
+- {bwv: '73', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d54ed445-b524-42f9-bf7a-7d2029a21769
+  title: Ich elender Mensch & Leipzig Cantatas (BWV 44, 48, 73, 109)
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 95790653-fbba-495b-8701-c857a815880d
+  recordings: [12c0f40a-03a0-4c5d-a48e-e981dfadf7d3]

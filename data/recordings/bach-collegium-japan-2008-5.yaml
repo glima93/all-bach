@@ -1,0 +1,32 @@
+id: bach-collegium-japan-2008-5
+performers:
+- name: Bach Collegium Japan
+  role: ensemble
+- name: 鈴木雅明
+  role: conductor
+- name: Hana Blažíková
+  role: performer
+- name: Peter Kooij
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2008]
+  place: 神戸松蔭女子学院大学チャペル
+released: 2009
+original_label: null
+works:
+- {bwv: '57', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5d7114a4-69b9-4e1e-973f-2ca818c7df61
+  title: Cantatas, Volume 43
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e64ad5ad-9bdf-4ef1-a943-e1121aca8eef
+  recordings: [12b228ed-274d-441d-b7db-aecedb798f7e]

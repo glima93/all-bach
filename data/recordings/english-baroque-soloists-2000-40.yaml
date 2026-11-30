@@ -1,0 +1,34 @@
+id: english-baroque-soloists-2000-40
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Monteverdi Choir
+  role: choir
+- name: Peter Harvey
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Blasiuskirche
+released: 2005
+original_label: null
+works:
+- {bwv: '71', complete: true}
+- {bwv: '88', complete: true}
+- {bwv: '93', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6d0c5392-a434-4d5b-ac1f-ef1b8f2b0afb
+  title: 'Cantatas, Volume 3: Tewkesbury/Mühlhausen'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [3942241e-f763-42d2-b776-2b649bc7f1ed, 4949cce7-3531-41ee-84ad-4e050edc07a5, 869db7ac-309e-4416-8ce9-3fa0b49b48d9]

@@ -1,0 +1,37 @@
+id: sudwestdeutsches-kammerorchester-pforzheim-1961-2
+performers:
+- name: Südwestdeutsches Kammerorchester Pforzheim
+  role: orchestra
+- name: Heinrich-Schütz-Chor Heilbronn
+  role: choir
+- name: Fritz Werner
+  role: conductor
+- name: Helmut Krebs
+  role: tenor
+- name: Jakob Stämpfli
+  role: performer
+- name: Friederike Sailer
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1961]
+  place: null
+released: 1994
+original_label: null
+works:
+- {bwv: '61', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/14f017e8-3fb7-4828-9b68-19ae1a582894
+  title: 'Kantaten: BWV 8, 26, 43, 61, 81, 130, 132'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7728bbd6-1fd8-4027-9203-1e480fb56dbe
+  recordings: [80cbfa0f-b0c5-498e-8cb3-16c5a251bbb9, d8c782b3-adba-4169-83dc-44305518bb3e]

@@ -1,0 +1,30 @@
+id: english-baroque-soloists-2000-49
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Monteverdi Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Duomo di San Nicolò
+released: 2000
+original_label: null
+works:
+- {bwv: '94', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/155cf03b-ae0b-45cf-a144-ef5e45380b64
+  title: Cantatas for the 9th Sunday after Trinity
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [f5baad33-0641-48ff-bd4e-aec4db76decc]

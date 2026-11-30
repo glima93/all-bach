@@ -1,0 +1,47 @@
+id: das-neue-orchester-undated-4
+performers:
+- name: Das Neue Orchester
+  role: orchestra
+- name: Chorus Musicus Köln
+  role: choir
+- name: Christoph Spering
+  role: conductor
+- name: Marion Eckstein
+  role: alto
+- name: Hannah Morrison
+  role: soprano
+- name: Georg Poplutz
+  role: performer
+- name: Tobias Berndt
+  role: performer
+- name: Daniel Behle
+  role: performer
+- name: Daniel Ochoa
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2022
+original_label: null
+works:
+- {bwv: '78', complete: true}
+- {bwv: '96', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e2440123-54ed-4705-95d9-4b920703ff0f
+  title: Cantatas
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a133824f-840d-478c-90b8-6b445e621c25
+  recordings: [3900a611-52b2-4e35-b1c7-13a6c736b978, 40ccaa93-2ca3-46e5-b90a-25fb7f7a6dcb, 4397f3f8-30ac-4b2f-a0ec-a9fa3a544b0e,
+    b5fae1a5-0ea5-4f5b-99a0-600be757bc1a]

@@ -1,0 +1,38 @@
+id: vox-luminis-undated
+performers:
+- name: Vox Luminis
+  role: choir
+- name: Zsuzsi Tóth
+  role: soprano
+- name: Jean-Luc Thellin
+  role: organ
+- name: Lionel Meunier
+  role: conductor
+- name: Jan Kullmann
+  role: countertenor
+- name: Satoshi Mizukoshi
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2010
+original_label: null
+works:
+- {bwv: '73', complete: false, movements: [V. Choral "Das ist des Vaters Wille"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c996779f-6eb6-4fa1-85c3-05ad8c16e3db
+  title: A Baroque Christmas
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b00bc079-7c5f-4a1b-a65f-e86bba64b751
+  recordings: [0448351b-96c7-4181-8d26-9764eb9d63dd, 8a7edb36-c5a3-4db8-a324-93b484f21857]

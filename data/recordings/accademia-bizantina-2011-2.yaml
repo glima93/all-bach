@@ -1,0 +1,29 @@
+id: accademia-bizantina-2011-2
+performers:
+- name: Accademia Bizantina
+  role: orchestra
+- name: Ottavio Dantone
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2011]
+  place: San Girolamo
+released: 2011
+original_label: null
+works:
+- {bwv: '52', complete: false, movements: [I. Sinfonia]}
+- {bwv: '75', complete: false, movements: [VIII. Sinfonia]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/47e6046e-d5af-4d50-a5ac-d4ce614f4107
+  title: Sinfonia
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 2c422cb3-2c82-483d-8815-d38b388d1ee5
+  recordings: [829ab60e-d7dc-4eef-a5ec-201876e2fe8d, d7d2d2a3-bbbe-4ada-9801-ed6d991d8baf]

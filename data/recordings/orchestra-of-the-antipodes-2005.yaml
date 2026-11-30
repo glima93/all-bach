@@ -1,0 +1,32 @@
+id: orchestra-of-the-antipodes-2005
+performers:
+- name: Orchestra of the Antipodes
+  role: orchestra
+- name: Emma Kirkby
+  role: soprano
+- name: Antony Walker
+  role: conductor
+- name: Leanne Sullivan
+  role: baroque trumpet
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2005]
+  place: Eugene Goossens Hall, ABC Centre
+released: 2006
+original_label: null
+works:
+- {bwv: '51', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0a126623-bda8-4197-99bd-ba565005e4fb
+  title: Magnificat
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: bb991732-f9ac-4396-bc66-e13793250056
+  recordings: [c75cbf36-3ef3-4265-9649-86e47d509b44]

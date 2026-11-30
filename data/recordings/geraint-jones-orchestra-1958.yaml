@@ -1,0 +1,30 @@
+id: geraint-jones-orchestra-1958
+performers:
+- name: Geraint Jones Orchestra
+  role: orchestra
+- name: Gérard Souzay
+  role: bass
+- name: Geraint Jones
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1958]
+  place: Abbey Road Studios
+released: 1995
+original_label: null
+works:
+- {bwv: '82', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/88721286-e35b-43cd-b56a-2d7f342ed0bd
+  title: 'Les Grandes Cantates: BWV 51, 80, 82, 106, 140, 147'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3ec955b2-54cc-4920-be7b-fc805dc30c73
+  recordings: [569b33de-35b2-410c-ab2c-dfacc49d19ea]

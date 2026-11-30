@@ -1,0 +1,36 @@
+id: pulcinella-2012-5
+performers:
+- name: Pulcinella
+  role: orchestra
+- name: Ophélie Gaillard
+  role: violoncello piccolo
+- name: Christophe Dumaux
+  role: alto
+- name: Sandrine Piau
+  role: soprano
+- name: Pulcinella Orchestra
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2012]
+  place: Hôtel de l’Industrie
+released: 2012
+original_label: null
+works:
+- {bwv: '53', complete: true}
+- {bwv: '68', complete: false, movements: [II. Aria (Sopran) + Ritornello "Mein gläubiges Herze"]}
+- {bwv: '85', complete: false, movements: [II. Aria (Alt) "Jesus ist ein guter Hirt"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a5d4251a-7950-465c-9555-fdddf9685a33
+  title: Bach Arias
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b47800cd-8e9b-4476-959b-a62c12588672
+  recordings: [22701bf0-b3e8-46ad-80af-c4ab423acf41, 2e4ec3c6-b90a-4882-af4d-c480afd924bb, fd73fa4a-76f6-4cb8-a689-179c88427019]

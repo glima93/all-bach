@@ -1,0 +1,36 @@
+id: munchner-konzertchor-undated
+performers:
+- name: Münchner Konzertchor
+  role: choir
+- name: Münchner Philharmoniker
+  role: orchestra
+- name: Roderich Kreile
+  role: performer
+- name: Norbert Schneider
+  role: performer
+- name: Enjott Schneider
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 1995
+original_label: null
+works:
+- {bwv: '56', complete: false, movements: ['V. Chorale "Komm, o Tod, du Schlafes Bruder"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ea10ac52-b3df-4d89-9cf7-6b6f100ca4e7
+  title: Schlafes Bruder
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4d0b341b-e79b-443b-9eaf-24a9f6200b4f
+  recordings: [9859784a-6491-4faa-bd28-50ba8e61c21e]

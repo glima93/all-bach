@@ -1,0 +1,37 @@
+id: rca-victor-chorus-1958
+performers:
+- name: RCA Victor Chorus
+  role: choir
+- name: RCA Victor Orchestra
+  role: orchestra
+- name: Robert Shaw
+  role: conductor
+- name: Mack Harrell
+  role: baritone
+- name: Marc Lifschey
+  role: performer
+- name: RCA Victor Symphony Orchestra
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1958]
+  place: St. Paul's Episcopal Church
+released: 1960
+original_label: null
+works:
+- {bwv: '56', complete: true}
+- {bwv: '82', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e723bc67-a999-49b0-9e60-bfd786d67e86
+  title: Cantatas no. 56 & no. 82
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7fd90e35-fad4-4187-9ab4-c51c4825505d
+  recordings: [59dc0525-a1e0-4e9d-979f-bee237e96e08, cdd40d80-d8a5-468d-8d56-09e265c04469]

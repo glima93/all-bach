@@ -1,0 +1,30 @@
+id: les-voix-baroques-undated
+performers:
+- name: Les Voix Baroques
+  role: voice
+- name: Matthew White
+  role: countertenor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2005
+original_label: null
+works:
+- {bwv: '82', complete: false, movements: ['I. Aria (Bass) “Ich habe genung, ich habe den Heiland”']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1e752cf2-8a17-4e3f-822c-d00e744d6a3b
+  title: Romantic Pieces
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 38bb1c5c-ee56-4c97-8597-22056abe6a27
+  recordings: [2b2dfd08-705b-401c-ad1a-67612ce86a65]

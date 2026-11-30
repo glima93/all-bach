@@ -1,0 +1,31 @@
+id: isobel-baillie-undated
+performers:
+- name: Isobel Baillie
+  role: soprano
+- name: Basil Cameron
+  role: conductor
+- name: City of Birmingham Symphony Orchestra
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Wolverhampton Civic Hall
+released: 1995
+original_label: null
+works:
+- {bwv: '68', complete: false, movements: [II. Aria (Sopran) + Ritornello "Mein gläubiges Herze"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2d796d77-83e8-4332-8ccf-3431d68be25e
+  title: The Unforgettable Isobel Baillie
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 1a5b89d3-2db6-4dfb-af81-fe0a4ddf3bee
+  recordings: [1682d8aa-008d-4784-89b2-ce4914cbed43]

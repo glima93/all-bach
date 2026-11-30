@@ -1,0 +1,28 @@
+id: de-nederlandse-bachvereniging-2017-5
+performers:
+- name: De Nederlandse Bachvereniging
+  role: ensemble
+- name: Shunske Sato
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2017]
+  place: Waalse Kerk
+released: null
+original_label: null
+works:
+- {bwv: '81', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/f2ecb28a-541e-4645-9987-17bc4955a69f
+  title: null
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: d7b94f52-d41b-4a01-9679-ceb4f23dba8e
+  recordings: [f2ecb28a-541e-4645-9987-17bc4955a69f]

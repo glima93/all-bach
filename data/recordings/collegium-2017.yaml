@@ -1,0 +1,33 @@
+id: collegium-2017
+performers:
+- name: Collegium 1704
+  role: orchestra
+- name: Anna Prohaska
+  role: soprano
+- name: Václav Luks
+  role: conductor
+- name: Xenia Löffler
+  role: oboe
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2017]
+  place: Church of St Anne Prague Crossroads
+released: 2018
+original_label: null
+works:
+- {bwv: '52', complete: true}
+- {bwv: '84', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b503e114-6bc8-458e-911c-a1af15eb0123
+  title: Oboe concertos et cantatas
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5c42d3fc-0a30-4fd0-9617-0ea14b165c4c
+  recordings: [9c697ddd-0f65-4246-ae3c-4b1031d9f1b5, f9d45c47-d9c9-4f8a-bc09-26f03660a142]

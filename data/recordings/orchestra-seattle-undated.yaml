@@ -1,0 +1,35 @@
+id: orchestra-seattle-undated
+performers:
+- name: Orchestra Seattle
+  role: orchestra
+- name: Jennifer Driscoll-Holmes
+  role: soprano
+- name: Carolyn Maia
+  role: mezzo-soprano
+- name: George Shangrow
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '78', complete: false, movements: ['II. Aria (Duetto Sopran, Alt) "Wir eilen mit schwachen, doch emsigen
+      Schritten"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/86d222bf-050a-428a-8f23-833b0347a18d
+  title: Stabat Mater
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 55b98a01-2c2d-4aee-8e91-aa918e6095ee
+  recordings: [261df10b-93e8-4668-afd5-1733033ccab1]

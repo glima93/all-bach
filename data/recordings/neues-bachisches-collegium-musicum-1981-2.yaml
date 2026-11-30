@@ -1,0 +1,40 @@
+id: neues-bachisches-collegium-musicum-1981-2
+performers:
+- name: Neues Bachisches Collegium Musicum
+  role: orchestra
+- name: Thomanerchor Leipzig
+  role: choir
+- name: Hans-Joachim Rotzsch
+  role: conductor
+- name: Theo Adam
+  role: bass
+- name: Arleen Augér
+  role: soprano
+- name: Peter Schreier
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1981, 1982]
+  place: Paul-Gerhardt-Kirche
+released: 1996
+original_label: null
+works:
+- {bwv: '80', complete: false, movements: [I. Coro "Ein feste Burg ist unser Gott", 'II. Aria (Bass) con Choral
+      (Sopran) "Alles, was von Gott geboren"', 'III. Recitativo (Bass) "Erwäge doch, Kind Gottes"', IV. Aria (Sopran)
+      "Komm in mein Herzenshaus", V. Choral "Und wenn die Welt voll Teufel wär", VI. Recitativo (Tenor) "So stehe
+      dann bei Christi blutgefärbten Fahne"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8bff3dc3-e4d1-426c-b4c9-1c1732212e50
+  title: 'Kantaten: Ein feste Burg ist unser Gott, BWV 80; Lobe den Herren, den mächtigen König der Ehren, BWV 137;
+    Ach, wie flüchtig, ach wie nichtig, BWV 26'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9140cc7a-66d1-4375-9846-d0e5d1f80ca9
+  recordings: [2e8895cc-c1c1-47a6-9d33-de5a81e17dc3, c2c6c6a9-42c5-445f-b923-ddacbd8045b0, d335e4e9-2247-492a-97aa-e803d0046f11]

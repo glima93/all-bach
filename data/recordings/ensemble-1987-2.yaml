@@ -1,0 +1,31 @@
+id: ensemble-1987-2
+performers:
+- name: Ensemble 415
+  role: orchestra
+- name: Chiara Banchini
+  role: conductor
+- name: René Jacobs
+  role: alto
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1987]
+  place: Église Saint-Martin d'Arles
+released: 1991
+original_label: null
+works:
+- {bwv: '53', complete: true}
+- {bwv: '82', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/06ae0445-9f91-4e39-b397-558e732f405c
+  title: Cantates Pour Alto Bwv 35, 53 & 82
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c0be6440-597e-4a17-9133-cb4fdba1be78
+  recordings: [047d78f3-f9c3-4320-bcbd-71e5dcb75d6d, 0b9adb18-7f72-4597-bd12-95b6c7b14dfa]

@@ -1,0 +1,42 @@
+id: saxon-baroque-orchestra-undated-2
+performers:
+- name: Saxon Baroque Orchestra
+  role: orchestra
+- name: Thomanerchor Leipzig
+  role: voice
+- name: Gotthold Schwarz
+  role: conductor
+- name: Tobias Berndt
+  role: bass
+- name: Wolfram Lattke
+  role: performer
+- name: Stefan Kahle
+  role: performer
+- name: Julia Sophie Wagner
+  role: performer
+- name: Sächsisches Barockorchester
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2019
+original_label: null
+works:
+- {bwv: '99', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0c092d21-f354-4e0f-bc83-62fe12c44fed
+  title: 'J.S. Bach: Cantatas, BWV 33, 17 & 99'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 0babb1da-eafc-4803-b3e1-7a22cba43433
+  recordings: [4281c199-5734-4b06-a5d7-f93e84066693, ad2ce648-aaf2-478e-acae-01d8a6ebbb03]

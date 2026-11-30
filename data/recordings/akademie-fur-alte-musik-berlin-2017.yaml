@@ -1,0 +1,28 @@
+id: akademie-fur-alte-musik-berlin-2017
+performers:
+- name: Akademie für Alte Musik Berlin
+  role: orchestra
+- name: Bejun Mehta
+  role: countertenor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2017]
+  place: Nikodemus-Kirche
+released: 2018
+original_label: null
+works:
+- {bwv: '53', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d972ae42-9a7f-4dfb-a9b6-467d93ddd018
+  title: 'Cantata: Yet Can I Hear…'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: ad1b876d-1f4a-4126-8965-7e35076b9962
+  recordings: [0161e03c-46b9-4baa-bc44-fbad33c3bde7]

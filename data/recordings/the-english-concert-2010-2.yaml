@@ -1,0 +1,34 @@
+id: the-english-concert-2010-2
+performers:
+- name: The English Concert
+  role: orchestra
+- name: Elizabeth Watts
+  role: soprano
+- name: Harry Bicket
+  role: conductor
+- name: Mark Bennett
+  role: trumpet
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2010]
+  place: All Hallows’ Church
+released: 2011
+original_label: null
+works:
+- {bwv: '51', complete: true}
+- {bwv: '57', complete: false, movements: ['III. Aria (Soprano). "Ich wünschte mir den Tod, den Tod"']}
+- {bwv: '84', complete: false, movements: [I. Aria (Sopran) "Ich bin vergnügt mit meinem Glücke"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7aa7b510-eab6-472f-be47-7d8bbd4030a6
+  title: Cantatas and Arias
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8af55e27-c6ad-44f3-a6d2-53df5462798c
+  recordings: [74d48a8f-829a-4218-ac1a-d59a852e2fc6, cee2cb42-0d68-4412-85d9-3b89736ba8c9, e2590812-3476-473d-b521-fbbeed4cd1d5]

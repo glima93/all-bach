@@ -1,0 +1,35 @@
+id: bach-collegium-berlin-undated-2
+performers:
+- name: Bach-Collegium Berlin
+  role: orchestra
+- name: Regina Schudel
+  role: soprano
+- name: Christian Schlicke
+  role: organ
+- name: Karl Hochreither
+  role: conductor
+- name: Joachim Pliquett
+  role: trumpet
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Kaiser-Wilhelm-Gedächtniskirche
+released: null
+original_label: null
+works:
+- {bwv: '51', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/442d9fd2-7912-4257-8e02-bd33d2886e78
+  title: Bach-Kantaten in Berlin
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 3d15dde6-747c-46f3-abe0-284d2d3e512e
+  recordings: [4d2a43f5-b4a5-4934-a817-e3e353ade87e]

@@ -1,0 +1,38 @@
+id: bach-collegium-stuttgart-1972-3
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Württembergisches Kammerorchester Heilbronn
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+- name: Helen Donath
+  role: soprano
+- name: Frankfurter Kantorei
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1972]
+  place: Gedächtniskirche Stuttgart
+released: 1992
+original_label: null
+works:
+- {bwv: '91', complete: false, movements: [II. Recitativo (Sopran) e Choral "Der Glanz der höchsten Herrlichkeit",
+    'III. Aria (Tenor) "Gott, dem der Erden Kreis zu klein"', IV. Recitativo (Bass) "O Christenheit!", 'V. Aria
+      (Duetto Sopran, Alt) "Die Armut, so Gott auf sich nimmt"', VI. Choral "Das hat er alles uns getan"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c7735623-07cf-4a61-abb1-f35321f794e3
+  title: Kantaten zum Weihnachtsfestkreis
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [716a7898-d15a-4a21-aef6-0b2be5b773f2, 7aad4e0c-d2f0-4ec9-9bbf-b64940c415a5]

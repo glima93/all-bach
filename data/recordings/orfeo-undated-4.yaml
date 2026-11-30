@@ -1,0 +1,31 @@
+id: orfeo-undated-4
+performers:
+- name: Orfeo 55
+  role: orchestra
+- name: Nathalie Stutzmann
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2012
+original_label: null
+works:
+- {bwv: '74', complete: false, movements: [VII. Aria (Alt) "Nichts kann mich erretten"]}
+- {bwv: '85', complete: false, movements: [II. Aria (Alt) "Jesus ist ein guter Hirt"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b86a562e-d20a-4aed-a8d7-c609d8c1cfa5
+  title: Une cantate imaginaire
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 59b09f23-02cd-4ed1-8aa3-65ac810ce142
+  recordings: [1cae1bd4-61e4-44db-8391-e2fb07b52078, 75611764-1bef-4579-9e6e-1a1d8dfee853]

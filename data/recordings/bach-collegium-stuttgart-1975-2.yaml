@@ -1,0 +1,35 @@
+id: bach-collegium-stuttgart-1975-2
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1975]
+  place: Gedächtniskirche Stuttgart
+released: 2000
+original_label: null
+works:
+- {bwv: '71', complete: false, movements: ['Kantate, BWV 71 "Gott ist mein König von altersher": I. Coro (Sopran,
+      Alt, Tenor, Bass) "Gott ist mein König von altersher"', 'Kantate, BWV 71 "Gott ist mein König von altersher":
+      II. Aria (Sopran, Tenor) "Ich bin nun achtzig Jahr"', 'Kantate, BWV 71 "Gott ist mein König von altersher":
+      IV. Arioso (Bass) "Tag und Nacht ist dein"', 'Kantate, BWV 71 "Gott ist mein König von altersher": V. Aria
+      (Alt) "Durch mächtige Kraft"', 'Kantate, BWV 71 "Gott ist mein König von altersher": VI. Coro "Du wollest
+      dem Feinde"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d012af9f-6ecd-49cf-b63d-bcf0506fa601
+  title: Cantatas, BWV 71–74
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [14ca7aca-bb00-4fcf-9977-6056f8d148cb]

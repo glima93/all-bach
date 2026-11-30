@@ -1608,7 +1608,7 @@ PERIOD_ENSEMBLE = re.compile(
     r"freiburger barock|netherlands bach society|nederlandse bachvereniging|pratum integrum|la stravaganza|collegium musicum 90|"
     r"orchestra of the antipodes|australian brandenburg|concerto k.ln|kammerakademie|cantus c.lln|il pomo d.oro|"
     r"les arts florissants|le concert d.astr.e|ensemble 415|harmonie universelle|sonnerie|la serenissima|"
-    r"academy of ancient|monteverdi|english baroque|holland baroque|il complesso barocco|modo antiquo|ensemble 1700|"
+    r"academy of ancient|monteverdi(?![- ]?chor\b)|concerto amsterdam|english baroque|holland baroque|il complesso barocco|modo antiquo|ensemble 1700|"
     r"incogniti|florilegium|freitagsakademie|hanover band|musica florea|simphonie du marais|ensemble caprice|"
     r"wiener akademie(?! ?kammerchor|chor)|eighteenth century|new london consort|linde consort|schola cantorum basiliensis|musica amphion|"
     r"combattimento|harmony of nations|nova stravaganza|muses galantes|new dutch academy|magnifica comm?unit|"
@@ -1850,6 +1850,105 @@ OVERRIDE_BY_SNAPSHOT["church-cantatas-1"].update({
     "a1088ff7-3fd1-4dc5-80cb-636df0bd2058": ({'performers': [{'name': 'Gaechinger Cantorey', 'role': 'choir'}, {'name': 'Hans-Christoph Rademann', 'role': 'conductor'}, {'name': 'Tobias Berndt', 'role': 'performer'}, {'name': 'Benedikt Kristjánsson', 'role': 'performer'}, {'name': 'Miriam Feuersinger', 'role': 'performer'}]}, "Gächinger Kantorei Stuttgart is the Gaechinger Cantorey's old name, not a second group (checker, run 27)"),
 })
 
+
+
+# Run 28: the second part of the Church Cantatas (BWV 51–99; BWV 100 was not found by the collector).
+EXCLUDE_BY_SNAPSHOT["church-cantatas-2"] = {
+    "013afdde-90ed-43d0-b99b-266c9fbdf3af": "Koopman's Organ Works Vol. 2: the choir sings the plain chorale between organ settings, not a movement of BWV 59, 62 or 93 (as run 27)",
+    "31a3b8ec-b506-4f23-85f6-b2524a538fef": "Koopman's Organ Works Vol. 2: the choir sings the plain chorale between organ settings, not a movement of BWV 59, 62 or 93 (as run 27)",
+    "9aea019a-5f42-4803-9541-a3697163ad2c": "Koopman's Organ Works Vol. 2: the choir sings the plain chorale between organ settings, not a movement of BWV 59, 62 or 93 (as run 27)",
+    "774b7a98-189a-425f-b78e-9763b56b5cbc": "Orgelbüchlein album: an organ chorale, not the closing chorale of BWV 62 or 93 (as run 27)",
+    "e3ff8349-d290-42e4-bd86-a7bd9bd53023": "Orgelbüchlein album: an organ chorale, not the closing chorale of BWV 62 or 93 (as run 27)",
+    "df506913-d681-43b7-8aa8-97d22e6b41b6": "Spányi's organ disc (Dorian Toccata, Trio Sonata No. 4): an organ chorale on Nun komm, der Heiden Heiland, not the cantata BWV 62 (run 28)",
+    "6bdc234f-f7e7-4606-89f1-7ff7ef929c83": "Żmijewski's Singing Lesson: the soundtrack of a video artwork, and its work links are doubtful (checker, run 28)",
+    "e327f26a-b630-490e-882d-a9fce9df2a2c": "Żmijewski's Singing Lesson: the soundtrack of a video artwork, and its work links are doubtful (checker, run 28)",
+    "c1e30c3f-d981-43a3-82b0-ccfa587f14e0": "Fischer-Dieskau and Ristenpart's 1951 BWV 82 recitative again in a DG box whose credits (piano, Fricsay) come from other tracks; the performance is filed from its own release (run 28, decided with Gonçalo)",
+    "7334273a-0a74-4ea4-9acd-387ee1e2fd90": "The King's Singers sing Bach's four-part chorale on Ein feste Burg a cappella, not the opening chorus of BWV 80 (run 28, decided with Gonçalo)",
+    "d605183b-7048-44e3-ab96-6d9f3961aa74": "Ultimate Piano: a lone author credit on a piano compilation, not a performance of BWV 97 (run 28, decided with Gonçalo)",
+    "8ef03fc5-63f7-4786-86b2-d664593a4068": "Le Concert Français's Sinfonia on a trio-sonata album: the organ trio sonata BWV 528, not BWV 76 (run 28, decided with Gonçalo)",
+    "f6ffdc4d-b176-4722-ba87-13335b695ccf": "Ein feste Burg compilation: a reissue of Rilling's Hänssler cantatas with credits mixed from other tracks (run 28, decided with Gonçalo)",
+    "b899ca01-84b2-4867-8160-a0f9e35074e0": "Ein feste Burg compilation: a reissue of Rilling's Hänssler cantatas with credits mixed from other tracks (run 28, decided with Gonçalo)",
+    "f427431c-9814-45c3-97cf-17a8b425ea83": "Ein feste Burg compilation: a reissue of Rilling's Hänssler cantatas with credits mixed from other tracks (run 28, decided with Gonçalo)",
+}
+
+
+OVERRIDE_BY_SNAPSHOT["church-cantatas-2"] = {
+    "f0aad5bf-ef9e-48ae-8482-6fa30e34c6a8": ({"performance_practice": "historical"}, "Rifkin's Bach Ensemble plays period instruments (as runs 26 and 27)"),
+    "1007e436-774a-43c8-8d72-e6299c60ef3f": ({"performance_practice": "historical", "performers": [{"name": "The Bach Ensemble", "role": "orchestra"}, {"name": "Jan Opalach", "role": "bass"}, {"name": "Joshua Rifkin", "role": "conductor"}]}, "Rifkin's Bach Ensemble plays period instruments (as runs 26 and 27); Helmuth Rilling is credited by mistake (run 28, decided with Gonçalo)"),
+    "535af0ba-2bb7-45e9-9bed-3ae654b29fa0": ({"arrangement": True}, "Tord Gustavsen Trio: a jazz piano trio plays the chorale of BWV 56 (run 28)"),
+    "91b9f092-b488-41c4-97cd-3deee28a6251": ({"arrangement": True}, "The Plymouth Trio: a trio cannot play the soprano aria of BWV 72 in Bach's scoring (as run 27)"),
+    "f0f0db20-80e4-4aa0-b5ec-0058a3873233": ({"arrangement": True}, "The Royal Wind Music: a recorder consort plays the chorale of BWV 90 (run 28)"),
+    "7578d849-a582-4833-8488-09234342d724": ({'performance_practice': 'historical'}, "Rifkin's Bach Ensemble plays period instruments (checker, run 28)"),
+    "6846f049-2028-4fa6-8c2b-2c4e74270dfc": ({"performance_practice": "historical", "performers": [{"name": "The Bach Ensemble", "role": "orchestra"}, {"name": "Julianne Baird", "role": "soprano"}, {"name": "Joshua Rifkin", "role": "conductor"}]}, "Rifkin's Bach Ensemble plays period instruments; Helmuth Rilling is credited by mistake (run 28, decided with Gonçalo)"),
+    "8c84c777-9110-41cb-996a-50274e117bc2": ({'performance_practice': 'historical'}, "Rifkin's Bach Ensemble plays period instruments (checker, run 28)"),
+    "55dfb427-be89-41d2-8316-1ac4aa882cd5": ({'performance_practice': 'historical'}, "Rifkin's Bach Ensemble plays period instruments (checker, run 28)"),
+    "9d459736-f2e4-4d7a-9eee-62be5cda3e83": ({'performance_practice': 'historical'}, "The Sixteen's orchestra played period instruments on its Lutheran Masses recordings (as run 27) (checker, run 28)"),
+    "5b6445b1-f18a-472a-bec5-b56c25b11db5": ({'performance_practice': 'historical'}, "La Nuova Musica is a period-instrument ensemble (checker, run 28)"),
+    "cace0b90-ae7c-44ad-ac2c-b12c0d3571e8": ({'performance_practice': 'historical'}, "The Bach Players are a period-instrument ensemble (checker, run 28)"),
+    "8a1adefc-986f-4c3b-ba64-c0fc363b2bc0": ({'performance_practice': 'historical'}, "The Bach Players are a period-instrument ensemble (checker, run 28)"),
+    "946a05e8-8acd-49a1-9510-5b44515d47cc": ({'performance_practice': 'historical'}, "Magdalena Consort is a period-instrument ensemble (checker, run 28)"),
+    "552b5f04-22b8-4aaf-bb6c-595955ba40dc": ({'performance_practice': 'historical'}, "Tragicomedia is a period-instrument ensemble (checker, run 28)"),
+    "ba5eaa1b-982e-4553-ace4-6fe289434ac6": ({'performance_practice': 'historical'}, "Young Bach Fellows of the Netherlands Bach Society play period instruments (checker, run 28)"),
+    "98d62171-df0d-42d6-a55d-8993c29a56f1": ({"arrangement": True}, "Hamilton de Holanda: a bandolim duo (checker, run 28)"),
+    "d6a5ddcc-67d2-47b4-8275-299e23ab6f15": ({"arrangement": True}, "Mönkemeyer's Broken Hearts: viola and strings in place of the singer (checker, run 28)"),
+    "cde050af-6896-467f-84bb-7c3206322bf5": ({"performers": [{"name": "Thomanerchor Leipzig", "role": "choir"}, {"name": "Hans-Joachim Rotzsch", "role": "conductor"}, {"name": "Arleen Augér", "role": "voice"}, {"name": "Siegfried Lorenz", "role": "voice"}, {"name": "Peter Schreier", "role": "voice"}, {"name": "Ortrun Wenkel", "role": "voice"}]}, "the Thomanerchor is credited as an orchestra (as run 27) (checker, run 28)"),
+    "25dbd801-5dc3-4890-9952-6b8983f0f36d": ({"arrangement": True}, "King's College's Ein feste Burg on Best Loved Hymns, with brass: a hymn arrangement (run 28, decided with Gonçalo)"),
+    "39fc1816-a2c7-4a43-bcf4-ce638f01cb9e": ({"arrangement": True}, "Mormon Tabernacle Choir and Ormandy's Ein feste Burg: a hymn arrangement (run 28, decided with Gonçalo)"),
+    "ff65d66d-bef0-4f81-af7e-afe36d242fc7": ({"arrangement": True}, "Wiener Sängerknaben and Domingo's Ein feste Burg on a pops album: a hymn arrangement (run 28, decided with Gonçalo)"),
+    "9859784a-6491-4faa-bd28-50ba8e61c21e": ({"arrangement": True}, "Soundtrack of the film Schlafes Bruder, conducted by its composer (run 28, decided with Gonçalo)"),
+    "37d4e58f-3263-421e-8dfd-7bd494b663ae": ({"arrangement": True}, "Lautten Compagney's Bacharkaden: Katschner's arrangements (as run 27's Calmus collage) (run 28, decided with Gonçalo)"),
+    "d309cfac-6cc6-4c97-87b1-4063025463ed": ({"arrangement": True}, "Three instrumentalists play the soprano aria of BWV 68 without a singer (run 28, decided with Gonçalo)"),
+    "4622becd-b73e-4369-ae44-fe1c9f3df353": ({"arrangement": True}, "Kathleen Battle's Grace: Sadin's arrangements (run 28, decided with Gonçalo)"),
+    "09f05db4-6e1c-4637-a3da-8d73e2202d26": ({"performance_practice": "historical"}, "Brüggen's 1977 Seon recording is on period instruments (run 28, decided with Gonçalo)"),
+    "24ef0f26-6f43-41db-b4ac-b9b0778e4320": ({"performance_practice": "historical"}, "Brüggen's 1977 Seon recording is on period instruments (run 28, decided with Gonçalo)"),
+    "9fe5be8a-b88b-43cd-864d-d14771761e3f": ({"performance_practice": "historical"}, "Brüggen's 1977 Seon recording is on period instruments (run 28, decided with Gonçalo)"),
+    "279aef4c-5d8f-40de-b4ea-662c59cddb23": ({"performance_practice": "historical"}, "Fiori Musicali Bremen (Thomas Albert) is a period-instrument ensemble (run 28, decided with Gonçalo)"),
+    "c4928d00-b86a-46eb-a88d-f050aa7437ab": ({"performance_practice": "historical"}, "Armonico Consort plays period instruments (run 28, decided with Gonçalo)"),
+    "1609a635-cfa6-4c63-8f60-eb33a2c248bc": ({"performance_practice": "historical"}, "Huelgas Ensemble sings with period instruments (run 28, decided with Gonçalo)"),
+    "b9edca08-53cd-4624-9372-68eb08767e73": ({"performance_practice": "historical"}, "Huelgas Ensemble sings with period instruments (run 28, decided with Gonçalo)"),
+    "17eb1964-72d2-42ba-aca5-bb82cce19f44": ({"performance_practice": "historical"}, "Van Mechelen's a nocte temporis plays period instruments (Besson, traverso) (run 28, decided with Gonçalo)"),
+    "24ce4803-c598-430f-81f4-087d8c9952ee": ({"performance_practice": "historical"}, "Van Mechelen's a nocte temporis plays period instruments (Besson, traverso) (run 28, decided with Gonçalo)"),
+    "3c7fd5e9-2cea-4b7f-951a-d40978a1c638": ({"performance_practice": "historical"}, "Van Mechelen's a nocte temporis plays period instruments (Besson, traverso) (run 28, decided with Gonçalo)"),
+    "d40d5f67-3112-4d50-b2f5-0a2b9a3ce38a": ({"performance_practice": "historical"}, "Van Mechelen's a nocte temporis plays period instruments (Besson, traverso) (run 28, decided with Gonçalo)"),
+    "379d916b-d8bb-419d-9f2f-bc5b48140cec": ({"performance_practice": "historical"}, "Lorraine Hunt with McGegan's period players (run 28, decided with Gonçalo)"),
+    "5f3e99ab-47a3-4f5c-9ff2-e71c03b9516d": ({"notes": "Linked to the whole work on a narrated programme, so probably a selection. The artist credit names Günter Kehr and the Mainz Chamber Orchestra, the track relationships Helmuth Rilling and the Bach-Collegium Stuttgart: which performance this is has not been checked."}, "The Story of Bach in Words and Music: conflicting credits, as run 26 (run 28, decided with Gonçalo)"),
+}
+
+
+JOIN_BY_SNAPSHOT["church-cantatas-2"] = {
+    "f0aad5bf-ef9e-48ae-8482-6fa30e34c6a8": ("8c84c777-9110-41cb-996a-50274e117bc2", "Rifkin's BWV 78: movement V on a compilation (checker, run 28)"),
+    "b4178be1-4d4d-4800-812f-950ebfd5e5e1": ("2b8a1101-58f8-42b9-ae93-ea4f091bceb7", "Koopman's BWV 88: the closing chorale (checker, run 28)"),
+    "56a5678b-a897-4b1d-b874-eae89e6311fb": ("2e2d8588-5198-480c-809c-5cdcc994d2b5", "Koopman's BWV 72: the choruses (checker, run 28)"),
+    "9198e119-6b0b-4fef-9450-31b53621d05c": ("02fa9f59-e99a-4b09-a0b9-e4cfbdf8a9d1", "Koopman's BWV 52: the closing chorale (checker, run 28)"),
+    "ead201c1-29e9-4d04-8cb4-b2fd3e427f99": ("9345c466-0146-42c3-a4f8-98eba93ead04", "Koopman's BWV 80: the choruses (checker, run 28)"),
+    "f767c6ad-0e83-40d5-b318-6a97ac547081": ("4381a087-3f9c-49ea-9c98-50f71481a863", "Koopman's BWV 98: the opening chorus (checker, run 28)"),
+    "0aa3c92c-0a42-45bc-9268-ee0682e17d8f": ("2130cc1d-0b5f-4340-95f0-1932cdef01db", "Koopman's BWV 71 again on Bach und ich (checker, run 28)"),
+    "eb768df3-c3df-4760-a531-a3c294ceb3f3": ("fb399a4b-2df9-4c6f-b491-bfccc5b46fbe", "Harnoncourt's BWV 57 again on Christmas Cantatas (checker, run 28)"),
+    "210ff22a-43c1-4f79-af69-bf48ddd67d39": ("33e2f656-a95a-474b-b157-35548b475dc5", "Harnoncourt's BWV 63 again on Christmas Cantatas (checker, run 28)"),
+    "6dc5f78c-fded-45a9-97b8-a98ed9157c74": ("6fc12cc7-b825-445b-b673-c21ae0cefbf8", "Harnoncourt's BWV 64 again on Christmas Cantatas (checker, run 28)"),
+    "e727d422-2fc6-497b-bbf8-08458715246f": ("d49e4d2d-4bc5-40f6-ad58-08b18d81297a", "Harnoncourt's BWV 80: the choruses credited to the Tölzer Knabenchor (checker, run 28)"),
+    "e3d946b5-562a-45f3-80ab-3ee76576bb59": ("100f41ab-fb6b-43ba-8aad-6cf034e99f0b", "Gönnenwein's BWV 80 again (checker, run 28)"),
+    "fee72167-763f-496c-94f3-0755b7cc83c9": ("a5e94c39-ea56-4448-8823-fe1f995d7439", "Kurt Thomas's BWV 71 again (checker, run 28)"),
+    "6ecf16c3-ed62-45b2-a938-6b11093adfdd": ("d172a8a1-0330-4e17-90a1-44242cfa9e4a", "Rotzsch's BWV 61 again (Kantaten BWV 140, 61, 36, as run 27) (checker, run 28)"),
+    "c2c6c6a9-42c5-445f-b923-ddacbd8045b0": ("2e8895cc-c1c1-47a6-9d33-de5a81e17dc3", "Rotzsch's BWV 80 again (checker, run 28)"),
+    "d335e4e9-2247-492a-97aa-e803d0046f11": ("2e8895cc-c1c1-47a6-9d33-de5a81e17dc3", "Rotzsch's BWV 80 again (checker, run 28)"),
+    "b9245bb9-cb40-4447-8d00-c9f4c8ba9987": ("556d0f6d-5f71-47bf-97e3-ae74a6d2ab22", "Somary's BWV 80 again (checker, run 28)"),
+    "080f4b9b-7cfe-4fce-9c13-73745ef05e64": ("a07ee280-a995-430c-8ee4-7e7ed34874ff", "Deller and Leonhardt's BWV 54 again on Vanguard (checker, run 28)"),
+    "8a7edb36-c5a3-4db8-a324-93b484f21857": ("0448351b-96c7-4181-8d26-9764eb9d63dd", "Vox Luminis's BWV 73: movement V credited to a soloist (checker, run 28)"),
+    "290375f8-e84a-4d11-9a69-f66cf8234072": ("6d1c56f9-f69e-41e4-99ed-45c9393c7d33", "Gardiner and Kirkby's BWV 51 again (checker, run 28)"),
+    "280bb119-13e8-4bc9-87c6-a073b0c1f4ab": ("9ff58b6d-f29b-4e2a-ba8c-4c46dca12bcb", "Rilling's BWV 80: same release and year (checker, run 28)"),
+    "786ed252-83b1-49d9-9e34-0431c35b8a40": ("28593c0a-b2e1-4d5f-a94b-dfd0fe27123b", "Rilling's BWV 80: same release and year (checker, run 28)"),
+    "d2fb6f35-059e-4f6c-aad3-a5dce7073595": ("16b01c8e-bc57-48a1-8154-1618eaa81afd", "Werner's BWV 98 again (checker, run 28)"),
+    "79876b40-62d0-4b43-9037-977b4c6f960f": ("55e46479-c546-4365-b752-e40f0fa71864", "Gould and Oberlin's BWV 54 again on the Complete Bach Collection (run 28, decided with Gonçalo)"),
+    "46990a44-28c5-4272-88ec-32d6043865d4": ("516e50b6-435a-4948-b170-d08cda58ba66", "Marian Anderson's 1946 recording with Robert Shaw again (run 28, decided with Gonçalo)"),
+    "31eb2df4-fba6-4156-b143-5ed2148a8166": ("b68e69e9-3b03-442c-83ec-9498b8b06eb2", "Forster and Fischer-Dieskau's 1958 BWV 73 again (run 28, decided with Gonçalo)"),
+    "09a74326-9ce6-42e7-bd73-e47df3631858": ("b4ef663f-4de6-4829-bd69-53d889d6778f", "Pommer and Frimmer's BWV 51 again (run 28, decided with Gonçalo)"),
+    "277a7864-1114-4de7-8ba2-3413b9950fa6": ("ded88467-6208-4ebf-b317-6348462df65e", "Jürgens's 1967 recording again in the Teldec box (run 28, decided with Gonçalo)"),
+    "b5058804-502c-40db-a77c-a8a7068aaa00": ("032aa678-a3de-4cf2-b2a5-24115039d65f", "Jürgens's 1969 recording again in the Teldec box (run 28, decided with Gonçalo)"),
+    "63a88bf0-5957-4c95-afe1-fe7dae04ce13": ("89451643-a5c8-4a32-a53c-5aa3b8b0461d", "Werner's 1959 BWV 80: the choruses on another release (run 28, decided with Gonçalo)"),
+    "d479706c-ca3d-48f1-abd9-d44230ac5ad4": ("10ad61de-3670-4d56-aca6-83bbf8f1cc2c", "Hotter's 1950 BWV 82 again (run 28, decided with Gonçalo)"),
+    "28e8f63b-c60a-46b2-b185-0608f0f5adc2": ("6c39778d-464e-4552-853f-1565b942b032", "Richter's 1964 BWV 60 again (run 28, decided with Gonçalo)"),
+}
 
 def _dumper():
     class D(yaml.SafeDumper):
@@ -2570,11 +2669,14 @@ def main(snapshot: str) -> int:
         perfs = join_by_release(perfs)
     if Path(snapshot).stem.removeprefix("musicbrainz-") in JOIN_BY_RELEASE | JOIN_BY_PLAYER_RELEASE.keys():
         for p in perfs:  # players credited only with their instrument (the album credits, not the track's)
-            named = set(p["names"]) | {n.lower() for n in p["names"]}
-            unmatched = [n for i, n in enumerate(p["names"]) if n not in p["roles"] and n.lower() not in p["roles"]
+            # Names compared with name_key (run 28): "Sir John Eliot Gardiner" in the credit is the roles'
+            # "John Eliot Gardiner", so Gardiner's soloists are no longer dropped.
+            named = {name_key(n) for n in p["names"]}
+            role_keys = {name_key(k) for k in p["roles"]}
+            unmatched = [n for i, n in enumerate(p["names"]) if name_key(n) not in role_keys
                          and not (i < len(p["types"]) and p["types"][i] in GROUP_TYPES)]
             if not unmatched:
-                p["names"] = p["names"] + [k for k in p["roles"] if k not in named and k.lower() not in named
+                p["names"] = p["names"] + [k for k in p["roles"] if name_key(k) not in named
                                            and p["roles"][k].lower() not in ("conductor", "orchestra")]
     # Two versions of one work in a snapshot (the Magnificat BWV 243 and its E-flat original 243a): MusicBrainz
     # links some tracks of a recording to the other version (a D major set's "Vom Himmel hoch" to 243a's). A

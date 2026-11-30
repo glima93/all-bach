@@ -1,0 +1,36 @@
+id: bambini-di-praga-1997-2
+performers:
+- name: Bambini di Praga
+  role: choir
+- name: Jan Kalfus
+  role: organ
+- name: Kühnův smíšený sbor
+  role: choir
+- name: Bohumil Kulínský
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1997]
+  place: St. Claire Church
+released: 1997
+original_label: null
+works:
+- {bwv: '57', complete: false, movements: ['VIII. Choral. "Richte dich, Liebste, nach meinem Gefallen und glaube"']}
+- {bwv: '65', complete: false, movements: [II. Choral "Die Kön'ge aus Saba kamen dar"]}
+- {bwv: '85', complete: false, movements: [III. Choral (Sop) "Der Herr ist mein getreuer Hirt"]}
+- {bwv: '87', complete: false, movements: [VII. Choral "Muß ich sein betrübet"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3646e2b1-553b-4378-bd80-dfc573fe5473
+  title: Jesus bleibet meine Freude
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 403d0055-8939-40f3-8fd5-8f7c47440fa6
+  recordings: [30500163-a190-4aea-8780-5d2d819dcbb9, 32030ca3-5b6a-4dec-9b81-81b7b7077b7e, b5b70128-650b-4768-aa15-e5937b2e76c5,
+    e471bf8f-333f-434f-82cf-cc3480fa5de2]

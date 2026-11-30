@@ -1,0 +1,31 @@
+id: bach-collegium-stuttgart-1972-5
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Wolfgang Schöne
+  role: bass
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1972]
+  place: Gedächtniskirche Stuttgart
+released: 2000
+original_label: null
+works:
+- {bwv: '77', complete: false, movements: [II. Recitativo (Bass) "So muß es sein!", 'III. Aria (Sopran) "Mein Gott,
+      ich liebe dich von Herzen"', 'IV. Recitativo (Tenor) "Gib mir dabei, mein Gott! ein Samariterherz"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fe6098ff-41c8-4819-82dc-65717968a289
+  title: Cantatas, BWV 77–79
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [6032fc6a-f4dc-4c9b-87d5-41c7be4273fa]

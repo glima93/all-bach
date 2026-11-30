@@ -1,0 +1,30 @@
+id: le-banquet-celeste-2018
+performers:
+- name: Le Banquet Céleste
+  role: ensemble
+- name: Damien Guillon
+  role: countertenor
+- name: Maude Gratton
+  role: organ
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2018]
+  place: Église réformée du Bouclier
+released: 2019
+original_label: null
+works:
+- {bwv: '82', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/78701c2e-f2c1-446c-88ea-9b4baa8f37a0
+  title: Cantatas, BWV 169 & 82
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c2f7a882-83dc-47bc-a97b-591971885611
+  recordings: [3ec3760d-d58c-4842-8b2a-5f532e3615f7]

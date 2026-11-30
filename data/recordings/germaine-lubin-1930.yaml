@@ -1,0 +1,27 @@
+id: germaine-lubin-1930
+performers:
+- name: Germaine Lubin
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1930]
+  place: null
+released: 2000
+original_label: null
+works:
+- {bwv: '68', complete: false, movements: [II. Aria (Sopran) + Ritornello "Mein gläubiges Herze"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/20016e82-bb35-4bd6-a6e9-23da7098802c
+  title: Soli Deo Gloria - Meisterwerke in bedeutenden Aufnahmen
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a12acece-1e40-44c1-8feb-34ab9607debb
+  recordings: [a75c4724-1984-4d65-be55-54824c4ccfa4]

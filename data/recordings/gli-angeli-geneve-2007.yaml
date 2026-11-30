@@ -1,0 +1,30 @@
+id: gli-angeli-geneve-2007
+performers:
+- name: Gli Angeli Geneve
+  role: orchestra
+- name: Stephan MacLeod
+  role: conductor
+- name: Gli Angeli Genève
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2007]
+  place: 'Maison de la radio: Studio Ernest Ansermet'
+released: 2008
+original_label: null
+works:
+- {bwv: '82', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/db0b806e-dcce-4edb-8996-dda3b4245123
+  title: German Baroque Cantatas
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b13e3667-91b4-47d6-b871-0986865aa4c1
+  recordings: [36ddc5d9-de75-4ade-b71c-a0c372e4b66a]

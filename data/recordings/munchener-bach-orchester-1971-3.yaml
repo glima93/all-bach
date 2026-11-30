@@ -1,0 +1,44 @@
+id: munchener-bach-orchester-1971-3
+performers:
+- name: Münchener Bach‐Orchester
+  role: orchestra
+- name: Edith Mathis
+  role: soprano
+- name: Karl Richter
+  role: conductor
+- name: Hedwig Bilgram
+  role: organ
+- name: Herbert Duft
+  role: double bass
+- name: Johannes Fink
+  role: cello
+- name: Kurt Guntner
+  role: violin
+- name: Karl Kolbinger
+  role: bassoon
+- name: Pierre Thibaud
+  role: trumpet
+- name: Christa Zecherle
+  role: violin
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1971]
+  place: Herkulessaal
+released: 1984
+original_label: null
+works:
+- {bwv: '51', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/06df4eee-17ff-46ac-879d-8e3e8e136cab
+  title: Kantaten = Cantatas = Cantates
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 0b03ac9e-6647-4fe7-9924-d18f7b2643ee
+  recordings: [77f2b103-fcd0-4a26-a82e-a11cc2e28429]

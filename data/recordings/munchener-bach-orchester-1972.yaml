@@ -1,0 +1,58 @@
+id: munchener-bach-orchester-1972
+performers:
+- name: Münchener Bach‐Orchester
+  role: orchestra
+- name: Münchener Bach‐Chor
+  role: choir
+- name: Karl Kolbinger
+  role: bassoon
+- name: Herbert Duft
+  role: double bass
+- name: Johannes Fink
+  role: cello
+- name: Kurt Hausmann
+  role: oboe d'amore
+- name: Günther Höller
+  role: recorder
+- name: Fritz Kiskalt
+  role: cello
+- name: Manfred Clement
+  role: oboe d'amore
+- name: Detlef Kühl
+  role: performer
+- name: Hans-Martin Linde
+  role: recorder
+- name: Elmar Schloter
+  role: organ
+- name: Hedwig Bilgram
+  role: organ
+- name: Karl Richter
+  role: conductor
+- name: Dietrich Fischer‐Dieskau
+  role: performer
+- name: Anna Reynolds
+  role: alto
+- name: Peter Schreier
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1972]
+  place: Herkulessaal
+released: 1993
+original_label: null
+works:
+- {bwv: '81', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1746c566-3b05-4acb-a9e3-0b85dfbb81aa
+  title: 'Kantaten, Vol. 1: Advent und Weihnachten'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 0b03ac9e-6647-4fe7-9924-d18f7b2643ee
+  recordings: [1dedc86c-fa4f-4cf7-aede-b4773494b467, 4aa75c3e-727e-47a6-8728-00c12d6c339c]

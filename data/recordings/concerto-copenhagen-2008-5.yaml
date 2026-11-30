@@ -1,0 +1,39 @@
+id: concerto-copenhagen-2008-5
+performers:
+- name: Concerto Copenhagen
+  role: orchestra
+- name: Anne Sofie von Otter
+  role: mezzo-soprano
+- name: Lars Ulrik Mortensen
+  role: conductor
+- name: Anders J. Dahlin
+  role: tenor
+- name: Karin Roman
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2008]
+  place: null
+released: 2009
+original_label: null
+works:
+- {bwv: '54', complete: false, movements: [I. Aria (Alto) "Widerstehe doch der Sünde"]}
+- {bwv: '60', complete: false, movements: ['I. Aria (Coro Alto, Tenore) "O Ewigkeit, du Donnerwort"']}
+- {bwv: '74', complete: false, movements: [VII. Aria (Alt) "Nichts kann mich erretten"]}
+- {bwv: '99', complete: false, movements: ['V. Aria (Duetto Sopran, Alt) "Wenn des Kreuzes Bitterkeiten"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/40e619a9-9834-4530-b582-96dea82c370e
+  title: Bach
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7dfcbf3a-84c1-4fcd-8428-03589244b125
+  recordings: [16da9ef4-0e2a-4011-bbfa-bba381f4e273, 2b559b1d-c0d5-4607-8f1c-98a06c97f429, 2b736340-af3c-481e-9dc6-134990e57e21,
+    dcc37a67-3e4a-47a5-8cb4-e8a510f60216]

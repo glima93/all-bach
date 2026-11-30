@@ -1,0 +1,47 @@
+id: concentus-musicus-wien-1976
+performers:
+- name: Concentus Musicus Wien
+  role: orchestra
+- name: Tölzer Knabenchor
+  role: choir
+- name: Nikolaus Harnoncourt
+  role: conductor
+- name: Paul Esswood
+  role: alto
+- name: Kurt Equiluz
+  role: tenor
+- name: Wilhelm Wiedl
+  role: treble
+- name: Ruud van der Meer
+  role: bass
+- name: Lieuwe Visser
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1976]
+  place: Casino Zögernitz
+released: 1994
+original_label: null
+works:
+- {bwv: '69', complete: true}
+- {bwv: '70', complete: true}
+- {bwv: '71', complete: true}
+- {bwv: '72', complete: true}
+- {bwv: '76', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/50a2f1ea-d3be-3ca8-8260-76052e32b911
+  title: 'Bach 2000: The Complete Bach Edition'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9b891046-35af-4eb0-a058-eba4c9b8d01f
+  recordings: [1501dced-6a53-4999-9dc5-880231c934c8, 1fb37a14-d0d4-4cc5-9bd6-1c481a06fcee, 2331f8f5-a3ea-48ca-93a3-5ffbb27ac99c,
+    2876d5ba-e6a9-4a28-b868-f3d302733271, 43163d2a-96dc-4e90-b2dc-95bb5760e969, 672249de-4244-44d1-9176-626408134d6e,
+    ca522e76-6a9b-4362-98e5-0549bb78a35d, d1eb09ee-4ae2-4195-ba35-b28ed59d2d89, d254053e-778e-4347-a8b6-a6bd8c70a1bb,
+    e2250512-e42c-4ada-a317-bea9fe80e917]

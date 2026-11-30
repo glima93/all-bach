@@ -1,0 +1,39 @@
+id: goteborg-baroque-undated-2
+performers:
+- name: Göteborg Baroque
+  role: orchestra
+- name: Leif Aruhn-Solén
+  role: tenor
+- name: Magnus Kjellson
+  role: conductor
+- name: Per Bengtsson
+  role: oboe
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2020
+original_label: null
+works:
+- {bwv: '62', complete: false, movements: ['II. Aria (Tenore) "Bewundert, o Menschen"']}
+- {bwv: '65', complete: false, movements: [VI. Aria (Tenor) "Nimm mich dir zu eigen hin"]}
+- {bwv: '73', complete: false, movements: [II. Aria (Tenor) "Ach senke doch den Geist der Freuden"]}
+- {bwv: '90', complete: false, movements: [I. Aria (Tenor) "Es reißet euch ein schrecklich Ende"]}
+- {bwv: '95', complete: false, movements: ['V. Aria (Tenor) "Ach, schlage doch bald, selge Stunde"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/29315c34-36ef-4c3a-8535-6dfafd70fb81
+  title: Tenor Arias
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 45105c8e-1ee1-4385-8a3b-16264bce89ea
+  recordings: [065355e3-c47e-4374-a21a-6e61962efd1e, 4c6c8413-c47f-484a-bdae-a7ff203c996e, 74c8e9a6-729b-4261-84da-7e0744030e14,
+    a319d673-a014-4d02-bdc5-85390886213e, b240a678-cab0-4ca2-a7bc-6ca9bfd0956f]

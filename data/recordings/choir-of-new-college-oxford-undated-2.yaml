@@ -1,0 +1,33 @@
+id: choir-of-new-college-oxford-undated-2
+performers:
+- name: Choir of New College Oxford
+  role: choir
+- name: Collegium Novum Baroque Strings
+  role: ensemble
+- name: Edward Higginbottom
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2010
+original_label: null
+works:
+- {bwv: '82', complete: false, movements: ['Kantate, BWV 82 "Ich habe genung": III. Aria (Bass) "Schlummert ein,
+      ihr matten Augen"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/25751e7a-6055-4fe4-9e9e-4146bc80f5b0
+  title: The Art of the Chorister
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 430770c6-7720-4086-b5b6-045a6edad385
+  recordings: [77ee4fa8-e0fd-4bd3-b267-6ebd03682eed]

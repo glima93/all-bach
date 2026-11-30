@@ -1,0 +1,30 @@
+id: bach-collegium-stuttgart-1982-7
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1982, 1983]
+  place: Gedächtniskirche Stuttgart
+released: 1997
+original_label: null
+works:
+- {bwv: '52', complete: false, movements: [I. Sinfonia, 'II. Recitativo (Soprano) "Falsche Welt, dir trau ich nicht!"',
+    'III. Aria (Soprano) "Immerhin, immerhin, wenn ich gleich verstoßen bin!"', V. Aria (Soprano) "Ich halt es mit
+      dem lieben Gott", 'VI. Choral "In dich hab ich gehoffet, Herr"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b106d76e-be12-46ac-ae90-d5ae1ea542b7
+  title: 'Die Bach-Kantate, Volume 59: BWV 52, 60, 26, 90'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [6f9ebf79-78c5-465f-98bb-0cf94ea478ff]

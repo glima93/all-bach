@@ -1,0 +1,36 @@
+id: netherlands-bach-collegium-1999-15
+performers:
+- name: Netherlands Bach Collegium
+  role: orchestra
+- name: Pieter Jan Leusink
+  role: conductor
+- name: Knut Schoch
+  role: tenor
+- name: Holland Boys Choir
+  role: choir
+- name: Bas Ramselaar
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: Sint-Nicolaaskerk
+released: 2000
+original_label: null
+works:
+- {bwv: '87', complete: true}
+- {bwv: '90', complete: true}
+- {bwv: '99', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e7689295-94ac-417d-8bd4-c582fb8f7bb4
+  title: 'Bach Edition, Volume 8: Cantatas/Kantaten, Volume III'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
+  recordings: [18a06f6a-1ee5-4fa1-92cc-1911d26adc6d, 3a8e1a2b-3a4f-4fe5-9c20-3c503d12ca9a, 63118053-9166-4d19-8ef0-a081f77e3005]

@@ -1,0 +1,36 @@
+id: netherlands-bach-collegium-2000-12
+performers:
+- name: Netherlands Bach Collegium
+  role: orchestra
+- name: Pieter Jan Leusink
+  role: conductor
+- name: Bas Ramselaar
+  role: bass-baritone
+- name: Holland Boys Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Sint-Nicolaaskerk
+released: 2000
+original_label: null
+works:
+- {bwv: '79', complete: true}
+- {bwv: '84', complete: true}
+- {bwv: '88', complete: true}
+- {bwv: '89', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/25d97939-6b34-46fd-94be-59e6b32cfeab
+  title: 'Bach Edition, Volume 15: Cantatas/Kantaten, Volume VIII'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
+  recordings: [5d613be5-9a6f-40bb-b63a-9252b1268515, 95fe56c1-3b15-4ed5-bd8d-8c0c686210b0, a0096c6b-e7ed-4844-ba66-9e8a63730065,
+    acdcb8ba-b7b0-44c6-a7bf-64b06906a82c]

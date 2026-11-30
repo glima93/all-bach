@@ -1,0 +1,32 @@
+id: bach-collegium-japan-2015-2
+performers:
+- name: Bach Collegium Japan
+  role: orchestra
+- name: Robin Blaze
+  role: alto
+- name: Masaaki Suzuki
+  role: conductor
+- name: 鈴木雅明
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2015]
+  place: 神戸松蔭女子学院大学チャペル
+released: 2016
+original_label: null
+works:
+- {bwv: '53', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d3ec5e8e-7e7f-4eaf-8087-ef35afc00118
+  title: 'Secular Cantatas, Volume 6: Trauerode'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e64ad5ad-9bdf-4ef1-a943-e1121aca8eef
+  recordings: [f8ac8729-2d6f-475a-933c-33bcb9439c93]

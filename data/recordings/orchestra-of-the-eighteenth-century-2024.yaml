@@ -1,0 +1,30 @@
+id: orchestra-of-the-eighteenth-century-2024
+performers:
+- name: Orchestra of the Eighteenth Century
+  role: orchestra
+- name: Nardus Williams
+  role: soprano
+- name: Sophie Wedell
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2024]
+  place: Concertgebouw
+released: null
+original_label: null
+works:
+- {bwv: '51', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/dac12ecb-5e59-4f3d-af67-6d700ea33357
+  title: null
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 818b4526-69e0-4ce8-96ff-4586af1ef1f4
+  recordings: [dac12ecb-5e59-4f3d-af67-6d700ea33357]

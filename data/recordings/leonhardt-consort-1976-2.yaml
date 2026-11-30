@@ -1,0 +1,38 @@
+id: leonhardt-consort-1976-2
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Collegium Vocale Gent
+  role: choir
+- name: Knabenchor Hannover
+  role: choir
+- name: Gustav Leonhardt
+  role: conductor
+- name: Paul Esswood
+  role: performer
+- name: Kurt Equiluz
+  role: tenor
+- name: Max van Egmond
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1976]
+  place: Doopsgezinde kerk
+released: 1988
+original_label: null
+works:
+- {bwv: '67', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/57b79cdb-0d15-4669-a24e-dffc5c5907ec
+  title: Das Kantatenwerk, Volume 17
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [1d15305b-19ec-411c-9c87-b11afad446c8, 5fc1a236-d57c-4bb9-a932-d0f00be49180, e91bdfc7-bf2c-4c1f-9170-acc5c2384b37]

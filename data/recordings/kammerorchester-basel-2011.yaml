@@ -1,0 +1,28 @@
+id: kammerorchester-basel-2011
+performers:
+- name: Kammerorchester Basel
+  role: orchestra
+- name: Andreas Scholl
+  role: countertenor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2011]
+  place: Les Dominicains de Haute-Alsace
+released: 2011
+original_label: null
+works:
+- {bwv: '53', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0f30646d-60d5-4672-a8de-b1e9246493b1
+  title: Bach Cantatas
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 717795bb-cd5e-417f-b4c9-27181ad1e8a4
+  recordings: [ac21f6af-ab22-4a08-a650-95e202e018fb]

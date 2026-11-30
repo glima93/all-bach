@@ -1,0 +1,19 @@
+bwv: "85"
+title: "Ich bin ein guter Hirt"
+key: "C minor"
+collection: "Church Cantatas"
+genre: cantata
+scoring: "Soloists (SATB), four-part choir (closing chorale only), 2 oboes, bassoon, 2 violins, viola, violoncello piccolo and continuo"
+composed: "Leipzig; first performed on 15 April 1725 (Misericordias Domini, second Sunday after Easter)"
+movements:
+  - "I. Aria (Bass) \"Ich bin ein guter Hirt\""
+  - "II. Aria (Alt) \"Jesus ist ein guter Hirt\""
+  - "III. Choral (Sop) \"Der Herr ist mein getreuer Hirt\""
+  - "IV. Recitativo (Tenor) \"Wann die Mietlinge schlafen\""
+  - "V. Aria (Tenor) \"Seht, was die Liebe tut\""
+  - "VI. Choral \"Ist Gott mein Schutz und treuer Hirt\""
+notes: "The librettist is unknown. The third movement sets the first stanza of Cornelius Becker's \"Der Herr ist mein getreuer Hirt\", and the cantata closes with the fourth stanza of Ernst Christoph Homberg's \"Ist Gott mein Schild und Helfersmann\"."
+links:
+  wikipedia: "https://en.wikipedia.org/wiki/Ich_bin_ein_guter_Hirt,_BWV_85"
+  bach_digital: null
+# MusicBrainz work: https://musicbrainz.org/work/55aff653-04cf-413f-87da-7ad449971979

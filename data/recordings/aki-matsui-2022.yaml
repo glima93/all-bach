@@ -1,0 +1,29 @@
+id: aki-matsui-2022
+performers:
+- name: Aki Matsui
+  role: soprano
+- name: Masaaki Suzuki
+  role: harpsichord
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2022]
+  place: 神戸松蔭女子学院大学チャペル
+released: 2024
+original_label: null
+works:
+- {bwv: '82', complete: false, movements: ['Kantate, BWV 82 "Ich habe genung": III. Aria (Bass) "Schlummert ein,
+      ihr matten Augen"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b47b8ea1-1233-46ee-96e6-9481e7620bfa
+  title: 'The Vocal Works: Cantatas / Passions / Oratorios / Masses / Motets'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 739e4974-7b17-48bf-8e0e-47b13cc88d2a
+  recordings: [e15e7bac-5f68-4a7b-80d8-4501fc84ec17]

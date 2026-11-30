@@ -1,0 +1,31 @@
+id: columbia-symphony-orchestra-1951-2
+performers:
+- name: Columbia Symphony Orchestra
+  role: orchestra
+- name: Eleanor Steber
+  role: soprano
+- name: Max Rudolf
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1951]
+  place: null
+released: 1996
+original_label: null
+works:
+- {bwv: '68', complete: false, movements: [II. Aria (Sopran) + Ritornello "Mein gläubiges Herze"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/46eff3bc-605c-45b7-8bee-9adc2a3264da
+  title: Eleanor Steber
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4443207a-5293-44bc-9af0-1fdcca83fee4
+  recordings: [c22a8eb0-ddda-45b2-bdb7-b8a149f4ab87]

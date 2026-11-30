@@ -1,0 +1,43 @@
+id: pforzheim-chamber-orchestra-undated
+performers:
+- name: Pforzheim Chamber Orchestra
+  role: orchestra
+- name: Heinrich-Schütz-Chor Heilbronn
+  role: choir
+- name: Fritz Werner
+  role: conductor
+- name: Jakob Stämpfli
+  role: bass
+- name: Kurt Huber
+  role: performer
+- name: Barbara Scherler
+  role: performer
+- name: Hedy Graf
+  role: performer
+- name: Südwestdeutsches Kammerorchester Pforzheim
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1995
+original_label: null
+works:
+- {bwv: '70', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7ec2182c-7394-4aaa-bfe5-f2b5f8882733
+  title: 'Kantaten: BWV 19, 40, 70, 140, 149, 180'
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7728bbd6-1fd8-4027-9203-1e480fb56dbe
+  recordings: [b4cdd9a3-7f06-4948-aef7-3e2717c0c03f, eebe09e4-9c15-4520-a4b8-fb551192076f]

@@ -1,0 +1,33 @@
+id: orchester-der-wiener-staatsoper-1952-2
+performers:
+- name: Orchester der Wiener Staatsoper
+  role: orchestra
+- name: Anton Heiller
+  role: conductor
+- name: Teresa Stich‐Randall
+  role: soprano
+- name: The Bach Guild
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1952]
+  place: Volksoper
+released: 2013
+original_label: null
+works:
+- {bwv: '51', complete: false, movements: [I. Aria "Jauchzet Gott in allen Landen", II. Recitativo "Wir beten zu
+      dem Tempel an", 'III. Aria "Höchster, mache deine Güte"', IV. Chorale "Sei Lob und Preis mit Ehren"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0824ea87-fd5d-431b-9ce0-9d9e9be33fe1
+  title: Bigger Bach Set
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 60cc7738-673d-45e3-8cdb-5412e09cb1c5
+  recordings: [5fea012a-8a1f-40db-bf42-f675460a500c]

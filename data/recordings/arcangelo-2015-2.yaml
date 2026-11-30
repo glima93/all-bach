@@ -1,0 +1,32 @@
+id: arcangelo-2015-2
+performers:
+- name: Arcangelo
+  role: orchestra
+- name: Jonathan Cohen
+  role: conductor
+- name: Iestyn Davies
+  role: alto
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2015]
+  place: St Jude‐on‐the‐Hill
+released: 2016
+original_label: null
+works:
+- {bwv: '52', complete: false, movements: [I. Sinfonia]}
+- {bwv: '54', complete: true}
+- {bwv: '82', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/838cddc2-f557-490a-93e1-a1ab5a7adc90
+  title: Cantatas 54, 82 & 170
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 93f71f5a-9fad-48de-bd4a-25ffd625b3d6
+  recordings: [4fb31de9-3915-4af2-a388-a3af28887442, 56c1f36b-4fe1-4595-a7fa-5bf4ff2b7bb4, f2dab816-741b-4825-bfa5-7e3c4641492d]

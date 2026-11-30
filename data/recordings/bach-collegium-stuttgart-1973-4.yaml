@@ -1,0 +1,32 @@
+id: bach-collegium-stuttgart-1973-4
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Helen Donath
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1973]
+  place: Gedächtniskirche Stuttgart
+released: 1999
+original_label: null
+works:
+- {bwv: '69', complete: false, movements: [II. Recitativo (Sopran) "Wie groß ist Gottes Güte doch!", IV. Recitativo
+      (Tenor) "Der Herr hat große Ding an uns getan", V. Aria (Bass) "Mein Erlöser und Erhalter", 'VI. Choral "Es
+      danke, Gott, und lobe dich"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b17c0f3d-6335-49f7-bf3d-d47563e49907
+  title: Cantatas, BWV 68–70
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [fd05119a-5fe6-4da7-81a0-ebff777ef7b8]

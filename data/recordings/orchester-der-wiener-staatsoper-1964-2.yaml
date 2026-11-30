@@ -1,0 +1,37 @@
+id: orchester-der-wiener-staatsoper-1964-2
+performers:
+- name: Orchester der Wiener Staatsoper
+  role: orchestra
+- name: Chor der Wiener Staatsoper
+  role: choir
+- name: Jean-Marie Auberson
+  role: conductor
+- name: Heinz Rehfuss
+  role: bass
+- name: Maria Stader
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1964]
+  place: Bayrischer Hof
+released: 1996
+original_label: null
+works:
+- {bwv: '57', complete: false, movements: [I. Aria (Bass). "Selig ist der Mann", II. Recitativo (Soprano) "Ach!
+      dieser süße Trost", 'V. Aria (Basso) "Ja, ja, ich kann die Feinde schlagen"', 'VI. Recitativo (Soprano, Bass).
+      "In meinem Schoß liegt Ruh'' und Leben"', 'VIII. Choral. "Richte dich, Liebste, nach meinem Gefallen und glaube"']}
+- {bwv: '68', complete: false, movements: ['V. Coro "Wer an ihn gläubet, der wird nicht gerichtet"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/67ae8843-a3f4-401d-8194-0be871ed2277
+  title: 'Eblouissante Musique Sacrée: Magnificat / Cantate Nº 57'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 60cc7738-673d-45e3-8cdb-5412e09cb1c5
+  recordings: [4ff07d13-b0c9-4c2f-b24f-9b1d3cd4323d, 96d5a240-3df3-4137-af59-58be5dc49f58, aebddca4-c5ed-4e8e-bc62-1154527c92e6]

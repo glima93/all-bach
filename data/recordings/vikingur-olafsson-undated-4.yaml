@@ -1,0 +1,29 @@
+id: vikingur-olafsson-undated-4
+performers:
+- name: Víkingur Ólafsson
+  role: piano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2026
+original_label: null
+works:
+- {bwv: '60', complete: false, movements: ['V. Choral "Es ist genug; Herr, wenn es dir gefällt"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/35e044c0-c234-442f-ad21-720605d6829e
+  title: Continuum II
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With piano, piano.
+musicbrainz:
+  recordings: [9acdec4b-3c58-428b-acb8-465018680bc4]

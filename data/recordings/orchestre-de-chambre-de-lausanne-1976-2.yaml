@@ -1,0 +1,62 @@
+id: orchestre-de-chambre-de-lausanne-1976-2
+performers:
+- name: Orchestre de Chambre de Lausanne
+  role: orchestra
+- name: Ensemble Vocal de Lausanne
+  role: choir
+- name: Michel Corboz
+  role: conductor
+- name: Philippe Huttenlocher
+  role: bass
+- name: Marianne Clement
+  role: flute
+- name: Philippe Corboz
+  role: organ
+- name: François Delor
+  role: harpsichord
+- name: Maria José Falção
+  role: cello
+- name: Jean-Paul Goy
+  role: oboe d'amore
+- name: Philippe Mermoud
+  role: viola da gamba
+- name: Jean Piguet
+  role: violin
+- name: Matthias Spaeter
+  role: lute
+- name: Jean-Paul Visard
+  role: lute
+- name: Pierre Wavre
+  role: flute
+- name: Françoise Winzap
+  role: viola da gamba
+- name: Christiane Baumann
+  role: soprano
+- name: Vincent Girod
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1976]
+  place: Salle de spectacles de Chisaz
+released: 2022
+original_label: null
+works:
+- {bwv: '58', complete: true}
+- {bwv: '78', complete: false, movements: ['I. Coro "Jesu, der du meine Seele"', III. Recitativo (Tenor) "Ach! ich
+      bin ein Kind der Sünden", 'IV. Aria (Tenor) "Das Blut, so meine Schuld durchstreicht"', 'V. Recitativo (Bass)
+      "Die Wunden, Nägel, Kron und Grab"', VI. Aria (Bass) "Nun du wirst mein Gewissen stillen", 'VII. Choral "Herr,
+      ich glaube, hilf mir Schwachen"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/52fbba97-bbaf-4e5e-be21-20abd43aa2b9
+  title: 'The Complete Erato Recordings: Baroque & Renaissance Eras'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d9cf920f-3b1d-4577-a104-5a3d462cefa6
+  recordings: [1766a03a-609f-4230-81e7-1e18c7346a34, 531c0a93-bd2e-403f-beed-f0764f40bc9f, cd68d900-4c71-44b5-813c-96a8dfd24bb1]

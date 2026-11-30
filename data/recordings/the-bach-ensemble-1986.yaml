@@ -1,0 +1,30 @@
+id: the-bach-ensemble-1986
+performers:
+- name: The Bach Ensemble
+  role: orchestra
+- name: Julianne Baird
+  role: soprano
+- name: Joshua Rifkin
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1986]
+  place: Performing Arts Center
+released: null
+original_label: null
+works:
+- {bwv: '51', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/18ff585a-ecf6-45b6-8807-a0ec360871eb
+  title: Cantatas BWV 140 "Wachet auf, ruft uns die Stimme", 51 "Jauchzet Gott in allen Landen"
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8eea2dff-8c06-4a9b-b3f9-4acd0365522a
+  recordings: [6846f049-2028-4fa6-8c2b-2c4e74270dfc]

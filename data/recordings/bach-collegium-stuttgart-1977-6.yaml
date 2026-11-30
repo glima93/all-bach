@@ -1,0 +1,38 @@
+id: bach-collegium-stuttgart-1977-6
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Arleen Augér
+  role: soprano
+- name: Adalbert Kraus
+  role: tenor
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+- name: Helen Watts
+  role: alto
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1977, 1978]
+  place: Gedächtniskirche Stuttgart
+released: 1996
+original_label: null
+works:
+- {bwv: '52', complete: false, movements: [IV. Recitativo (Soprano) "Gott ist getreu!"]}
+- {bwv: '60', complete: true}
+- {bwv: '90', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b106d76e-be12-46ac-ae90-d5ae1ea542b7
+  title: 'Die Bach-Kantate, Volume 59: BWV 52, 60, 26, 90'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [61c5b15a-26fd-4d51-8953-58d98f2b005f, 6f9f6e34-0058-419d-a58a-83ad56b78886, a44d6298-55b8-45c6-a392-4fdf813fb96c]

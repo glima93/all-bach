@@ -1,0 +1,40 @@
+id: gewandhausorchester-leipzig-1959
+performers:
+- name: Gewandhausorchester Leipzig
+  role: orchestra
+- name: Thomanerchor
+  role: choir
+- name: Kurt Thomas
+  role: conductor
+- name: Agnes Giebel
+  role: soprano
+- name: Hans-Joachim Rotzsch
+  role: tenor
+- name: Theo Adam
+  role: performer
+- name: Marga Höffgen
+  role: performer
+- name: Thomanerchor Leipzig
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1959]
+  place: Thomaskirche
+released: 1999
+original_label: null
+works:
+- {bwv: '71', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/02e403d1-bbb4-46ef-b403-d8488317005b
+  title: 'Cantatas IV: BWV 111, 140, 71'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c51f9557-009f-420b-a933-47889780aad3
+  recordings: [25894e0c-d366-4b80-ba0d-f732a9afaa51, a5e94c39-ea56-4448-8823-fe1f995d7439, fee72167-763f-496c-94f3-0755b7cc83c9]

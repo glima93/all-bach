@@ -1,0 +1,32 @@
+id: armonico-consort-2011
+performers:
+- name: Armonico Consort
+  role: orchestra
+- name: Elin Manahan Thomas
+  role: soprano
+- name: Crispian Steele‐Perkins
+  role: trumpet
+- name: Christopher Monks
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2011]
+  place: St. Paul's Church
+released: 2012
+original_label: null
+works:
+- {bwv: '51', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fc07cfbc-3ffd-4e98-a0fd-649ffb9f6b73
+  title: Let the Bright Seraphim
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 7b26d366-b57d-434a-a32d-085aa579fc2f
+  recordings: [c4928d00-b86a-46eb-a88d-f050aa7437ab]

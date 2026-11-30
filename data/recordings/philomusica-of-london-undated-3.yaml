@@ -1,0 +1,30 @@
+id: philomusica-of-london-undated-3
+performers:
+- name: Philomusica of London
+  role: orchestra
+- name: Helen Watts
+  role: alto
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2018
+original_label: null
+works:
+- {bwv: '54', complete: false, movements: ['III. Aria (Alto) Wer Sünde tut, der ist vom Teufel']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d996abaa-ce14-45c7-944a-9c62adee19fe
+  title: Bach 333 - J.S. Bach The New Complete Edition
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e36486b6-2dc8-406c-bed2-4e5081b4ddf6
+  recordings: [b528ff90-93a7-40da-a201-3d6e0ab6fe11]

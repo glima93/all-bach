@@ -1,0 +1,42 @@
+id: clare-baroque-undated
+performers:
+- name: Clare Baroque
+  role: ensemble
+- name: Choir of Clare College, Cambridge
+  role: choir
+- name: Graham Ross
+  role: conductor
+- name: Neal Davies
+  role: bass
+- name: Mary Bevan
+  role: performer
+- name: Robin Blaze
+  role: alto
+- name: Nicholas Mulroy
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2017
+original_label: null
+works:
+- {bwv: '79', complete: true}
+- {bwv: '80', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9d1794b5-adf0-40a6-a8d0-392a2d484e09
+  title: Reformation, 1517-2017
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 6f591f37-0bbf-4109-a877-884c4cde3d89
+  recordings: [05fa9077-d4b6-4a15-b8c8-8f19b0e49ad6, 1b9d5706-e6d5-4802-a22f-4c662d35a41f, 95bdb6df-86a5-44bd-8d77-56b38b461cce,
+    9c9e9843-478b-4878-8e08-15733f7d60bf]

@@ -1,0 +1,34 @@
+id: thomanerchor-leipzig-undated-9
+performers:
+- name: Thomanerchor Leipzig
+  role: choir
+- name: Neues Bachisches Collegium Musicum
+  role: orchestra
+- name: Hans-Joachim Rotzsch
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2012
+original_label: null
+works:
+- {bwv: '79', complete: false, movements: [I. Coro "Gott der Herr ist Sonn und Schild", III. Choral "Nun danket
+      alle gott'"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/168992d0-13d0-441d-8ee4-3230d366b57d
+  title: Die Grössten Chorwerke (The Greatest Choral Works)
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 995a8150-123b-4f04-8c2c-904a262dd607
+  recordings: [f772a467-144c-4f1f-8f74-38fd0da78321]

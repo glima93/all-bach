@@ -1,0 +1,32 @@
+id: sonnerie-1993-2
+performers:
+- name: Sonnerie
+  role: orchestra
+- name: Nancy Argenta
+  role: soprano
+- name: Monica Huggett
+  role: conductor
+- name: Crispian Steele‐Perkins
+  role: trumpet
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1993]
+  place: 'Abbey Road Studios: Studio 1'
+released: 1994
+original_label: null
+works:
+- {bwv: '51', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d1d13fc6-b7b2-4c76-bbde-64afd6ef23e8
+  title: Cantatas
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 11554576-309b-45a5-b055-22d68fb4de65
+  recordings: [269b1f0a-2636-459d-8cff-f4357d3c0fa4]

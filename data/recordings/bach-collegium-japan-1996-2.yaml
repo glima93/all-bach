@@ -1,0 +1,32 @@
+id: bach-collegium-japan-1996-2
+performers:
+- name: Bach Collegium Japan
+  role: orchestra
+- name: Yoshikazu Mera
+  role: performer
+- name: Masaaki Suzuki
+  role: performer
+- name: 鈴木雅明
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1996]
+  place: 神戸松蔭女子学院大学チャペル
+released: null
+original_label: null
+works:
+- {bwv: '54', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fa91e43f-ca51-42e7-b0c2-7a7a45655836
+  title: Cantatas, Volume 3
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e64ad5ad-9bdf-4ef1-a943-e1121aca8eef
+  recordings: [217daea2-1c3a-438f-b7c5-e384594a0ff5]

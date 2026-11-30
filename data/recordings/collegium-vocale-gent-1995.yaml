@@ -1,0 +1,33 @@
+id: collegium-vocale-gent-1995
+performers:
+- name: Collegium Vocale Gent
+  role: orchestra
+- name: Philippe Herreweghe
+  role: conductor
+- name: Vasiljka Jezovšek
+  role: performer
+- name: Peter Kooij
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1995]
+  place: null
+released: 1996
+original_label: null
+works:
+- {bwv: '57', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fd854030-d18c-4327-8ad9-a1e23a5a4bf3
+  title: Weihnachtskantaten, BWV 122, 110, 57
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 95790653-fbba-495b-8701-c857a815880d
+  recordings: [251df637-efe1-4684-b253-1eb0401e189e]

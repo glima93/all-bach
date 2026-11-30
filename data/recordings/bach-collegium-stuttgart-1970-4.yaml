@@ -1,0 +1,34 @@
+id: bach-collegium-stuttgart-1970-4
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1970]
+  place: Gedächtniskirche Stuttgart
+released: 2000
+original_label: null
+works:
+- {bwv: '75', complete: false, movements: [I. Coro "Die Elenden sollen essen", II. Recitativo (Bass) "Was hilft
+      des Purpurs Majestät", V. Aria (Sopran) "Ich nehme mein Leiden mit Freuden auf mich", VI. Recitativo (Sopran)
+      "Indes schenkt Gott ein gut Gewissen", 'VII. Choral "Was Gott tut, das ist wohlgetan"', XI. Recitativo (Bass)
+      "Wer nur in Jesu bleibt", XII. Aria (Bass) "Mein Herze glaubt und liebt", 'XIV. Choral "Was Gott tut, das
+      ist wohlgetan"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/df048d17-2970-4b00-a7f1-80f41bfe1a7d
+  title: Cantatas, BWV 75–76
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [ebe520bf-f1f6-4a9d-8b47-7a5db83baad5]

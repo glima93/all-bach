@@ -1,0 +1,32 @@
+id: collegium-2012-2
+performers:
+- name: Collegium 1704
+  role: orchestra
+- name: Martina Janková
+  role: soprano
+- name: Vaclav Luks
+  role: conductor
+- name: Václav Luks
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2012]
+  place: Kostel svatého Vojtěcha
+released: 2013
+original_label: null
+works:
+- {bwv: '51', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5760e2af-1693-45f0-9d4b-cbe990d563b4
+  title: Cantatas
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 5c42d3fc-0a30-4fd0-9617-0ea14b165c4c
+  recordings: [78872362-1be6-4064-8f93-4409f937b353]

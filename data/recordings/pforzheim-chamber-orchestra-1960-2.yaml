@@ -1,0 +1,39 @@
+id: pforzheim-chamber-orchestra-1960-2
+performers:
+- name: Pforzheim Chamber Orchestra
+  role: orchestra
+- name: Heinrich-Schütz-Chor Heilbronn
+  role: choir
+- name: Fritz Werner
+  role: conductor
+- name: Helmut Krebs
+  role: tenor
+- name: Franz Kelch
+  role: performer
+- name: Südwestdeutsches Kammerorchester Pforzheim
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1960]
+  place: Bartholomäuskirche
+released: 2004
+original_label: null
+works:
+- {bwv: '78', complete: false, movements: ['I. Coro "Jesu, der du meine Seele"', III. Recitativo (Tenor) "Ach! ich
+      bin ein Kind der Sünden", 'IV. Aria (Tenor) "Das Blut, so meine Schuld durchstreicht"', 'V. Recitativo (Bass)
+      "Die Wunden, Nägel, Kron und Grab"', VI. Aria (Bass) "Nun du wirst mein Gewissen stillen", 'VII. Choral "Herr,
+      ich glaube, hilf mir Schwachen"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/cc4df1f8-81fe-42d6-94a9-29e8f9b80f02
+  title: Cantatas, Vol. 2
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7728bbd6-1fd8-4027-9203-1e480fb56dbe
+  recordings: [b2835461-ba33-45d0-9d34-9bc2941eb782, c51f2fe2-94e0-436f-a89c-fdd9a4c1d867]

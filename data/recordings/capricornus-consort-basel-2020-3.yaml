@@ -1,0 +1,28 @@
+id: capricornus-consort-basel-2020-3
+performers:
+- name: Capricornus Consort Basel
+  role: ensemble
+- name: Jan Börner
+  role: countertenor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2020]
+  place: Heilig-Kreuz-Kirche
+released: 2023
+original_label: null
+works:
+- {bwv: '54', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8172c026-bcd8-471b-8a22-065ba476b297
+  title: 'Vergnügte Ruh: Kantaten 54, 35, 170'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: af883649-c8f6-4628-99cb-730338f5b662
+  recordings: [47ae2e37-c673-428b-95dc-4a5f5c611dd0]

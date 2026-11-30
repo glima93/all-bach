@@ -1,0 +1,30 @@
+id: the-king-s-consort-1986
+performers:
+- name: The King’s Consort
+  role: orchestra
+- name: James Bowman
+  role: countertenor
+- name: Robert King
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1986]
+  place: St. Edward the Confessor's Church
+released: 1987
+original_label: null
+works:
+- {bwv: '54', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b9dad741-7688-4398-b361-8c6328c78d05
+  title: 'Vivaldi: Salve Regina, Telemann, Bach, Pergolesi'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: a5bc84d6-e1d2-4780-9d30-ad04a3e61c87
+  recordings: [4be058d1-ecf3-4467-aee0-8f0a4e6164e6]

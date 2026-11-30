@@ -1,0 +1,28 @@
+id: seoul-motet-choir-undated
+performers:
+- name: Seoul Motet Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1998
+original_label: null
+works:
+- {bwv: '67', complete: false, movements: ['VI. Aria (Bass, Coro) "Friede sei mit euch!"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/78bbf560-a7cd-45f7-b2c7-df40758c8356
+  title: Korean Choir's Festival
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e19d05e7-c84b-4ec2-b00a-1084345acb19
+  recordings: [f0220e8d-77c9-4f4d-956e-6256641c4ca1]

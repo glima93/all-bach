@@ -1,0 +1,34 @@
+id: latvijas-radio-koris-undated-3
+performers:
+- name: Latvijas Radio koris
+  role: choir
+- name: Latvijas Valsts filharmonijas kamerorķestris
+  role: orchestra
+- name: Ilmar Lapinsch
+  role: conductor
+- name: Ilmārs Lapiņš
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2011
+original_label: null
+works:
+- {bwv: '80', complete: false, movements: [I. Coro "Ein feste Burg ist unser Gott"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/cacf3188-af65-4a29-95e3-fd4afbef5342
+  title: 'Klenoty Klasické Hudby: Johann Sebastian Bach'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5f906627-4601-4d07-8311-27521225cb63
+  recordings: [d88d4ea9-5227-4954-9e9c-9e8d8d8301ed]

@@ -1,0 +1,40 @@
+id: leonhardt-consort-1975-2
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Collegium Vocale Gent
+  role: choir
+- name: Knabenchor Hannover
+  role: choir
+- name: Gustav Leonhardt
+  role: conductor
+- name: Max van Egmond
+  role: bass
+- name: Adalbert Kraus
+  role: performer
+- name: Marcus Klein
+  role: performer
+- name: Paul Esswood
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1975]
+  place: Doopsgezinde kerk
+released: 1989
+original_label: null
+works:
+- {bwv: '75', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/672bc354-c643-4c5b-b230-7eecd4bbef40
+  title: Das Kantatenwerk, Volume 19
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [18222bc6-c028-4e84-9f57-741875a666ca, 98bbbf33-cbbe-4967-b899-36b1ad366a28]

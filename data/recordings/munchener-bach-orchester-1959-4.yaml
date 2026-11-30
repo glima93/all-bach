@@ -1,0 +1,36 @@
+id: munchener-bach-orchester-1959-4
+performers:
+- name: Münchener Bach‐Orchester
+  role: orchestra
+- name: Münchener Bach‐Chor
+  role: choir
+- name: Karl Richter
+  role: conductor
+- name: Ernst Haefliger
+  role: tenor
+- name: Aurèle Nicolet
+  role: flute
+- name: Edgar Shann
+  role: oboe
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1959]
+  place: Herkulessaal
+released: 1994
+original_label: null
+works:
+- {bwv: '55', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0e14db34-175e-48f7-811f-29a0a28df0c5
+  title: 'Kantaten, Vol. 5: Sonntage nach Trinitatis II'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 0b03ac9e-6647-4fe7-9924-d18f7b2643ee
+  recordings: [21949e0f-7315-4356-9594-6c70ec651d90, 6cfb73e1-f435-40c2-a749-06794811a40d]

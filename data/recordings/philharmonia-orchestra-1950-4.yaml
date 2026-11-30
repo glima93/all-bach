@@ -1,0 +1,34 @@
+id: philharmonia-orchestra-1950-4
+performers:
+- name: Philharmonia Orchestra
+  role: orchestra
+- name: Hans Hotter
+  role: baritone
+- name: Anthony Bernard
+  role: conductor
+- name: Geraint Jones
+  role: organ
+- name: Sidney Sutcliffe
+  role: oboe
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1950]
+  place: Kingsway Hall
+released: 1985
+original_label: null
+works:
+- {bwv: '82', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d9b323bd-7b99-4ec4-8f0d-a92529fedece
+  title: Cantate "Ich habe genug" / Quatre Chants Sérieux / Trois Lieder
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5610302e-bfd9-421c-80e2-03d790a0f5e5
+  recordings: [10ad61de-3670-4d56-aca6-83bbf8f1cc2c, d479706c-ca3d-48f1-abd9-d44230ac5ad4]

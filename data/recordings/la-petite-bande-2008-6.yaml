@@ -1,0 +1,37 @@
+id: la-petite-bande-2008-6
+performers:
+- name: La Petite Bande
+  role: orchestra
+- name: Sigiswald Kuijken
+  role: conductor
+- name: Siri Karoline Thornhill
+  role: soprano
+- name: Christoph Genz
+  role: performer
+- name: Jan Van der Crabben
+  role: bass
+- name: Petra Noskaiová
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2008]
+  place: Predikherenkerk
+released: 2017
+original_label: null
+works:
+- {bwv: '58', complete: false, movements: [IV. Recitativo (Soprano) "Kann es die Welt nicht lassen"]}
+- {bwv: '86', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3f5ee870-221f-48f7-bc3e-289a5c5e9e7a
+  title: 'Cantatas: The Complete Liturgical Year in 64 Cantatas'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 1ce79c93-e3c5-42c7-b09e-6b43a2d1fdd2
+  recordings: [62ae25e5-d416-402e-98e8-f2423ba47410, 96ef26db-6c66-46db-9cce-85cafb2ede79]

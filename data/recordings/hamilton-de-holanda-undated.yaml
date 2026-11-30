@@ -1,0 +1,30 @@
+id: hamilton-de-holanda-undated
+performers:
+- name: Hamilton de Holanda
+  role: performer
+- name: Joel Nascimento
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2005
+original_label: null
+works:
+- {bwv: '61', complete: false, movements: ['I. Coro “Nun komm, der Heiden Heiland”']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/90e5781e-6649-4b13-a7b3-9fb10bbd1a36
+  title: De Bandolim a Bandolim
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: cf1dfa40-db94-4bcc-bddc-96bdc7fe5163
+  recordings: [98d62171-df0d-42d6-a55d-8993c29a56f1]

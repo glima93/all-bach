@@ -1,0 +1,33 @@
+id: rca-symphony-orchestra-1946
+performers:
+- name: RCA Symphony Orchestra
+  role: orchestra
+- name: Marian Anderson
+  role: contralto
+- name: Robert Shaw
+  role: conductor
+- name: RCA Victor Symphony Orchestra
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1946]
+  place: null
+released: 1996
+original_label: null
+works:
+- {bwv: '81', complete: false, movements: ['I. Aria (Alt) "Jesus schläft, was soll ich hoffen?"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/74f09251-00e1-4a64-8b96-06e4cfffe07b
+  title: 'Prima Voce: Marian Anderson'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3b3ad270-1e27-4086-9d15-a9fba99009d7
+  recordings: [46990a44-28c5-4272-88ec-32d6043865d4, 516e50b6-435a-4948-b170-d08cda58ba66]

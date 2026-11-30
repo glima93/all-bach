@@ -1,0 +1,32 @@
+id: sudwestfunk-orchestra-1957
+performers:
+- name: Südwestfunk Orchestra, Baden-Baden
+  role: orchestra
+- name: Ingeborg Reichelt
+  role: soprano
+- name: Fritz Werner
+  role: conductor
+- name: SWR Sinfonieorchester Baden‐Baden und Freiburg
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1957]
+  place: Johanneskirche
+released: 2004
+original_label: null
+works:
+- {bwv: '51', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/cc4df1f8-81fe-42d6-94a9-29e8f9b80f02
+  title: Cantatas, Vol. 2
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: abba0820-a20e-407f-84ff-2c53dacb3cea
+  recordings: [7479e4a3-56b7-4913-8ab7-2043ddc091b1]

@@ -1,0 +1,40 @@
+id: bach-collegium-stuttgart-1983-5
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Württembergisches Kammerorchester Heilbronn
+  role: orchestra
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+- name: Helmuth Rilling
+  role: conductor
+- name: Dietrich Fischer‐Dieskau
+  role: bass
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1983]
+  place: Südwest‐Tonstudio; Gedächtniskirche Stuttgart
+released: 1992
+original_label: null
+works:
+- {bwv: '80', complete: false, movements: [I. Coro "Ein feste Burg ist unser Gott", 'II. Aria (Bass) con Choral
+      (Sopran) "Alles, was von Gott geboren"', 'III. Recitativo (Bass) "Erwäge doch, Kind Gottes"', V. Choral "Und
+      wenn die Welt voll Teufel wär", VI. Recitativo (Tenor) "So stehe dann bei Christi blutgefärbten Fahne", 'VII.
+      Duetto (Alt, Tenor) "Wie selig sind doch die, die Gott im Munde tragen"', VIII. Choral "Das Wort sie sollen
+      lassen stahn"]}
+- {bwv: '82', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/64062c44-2c90-4bc9-a2a7-a17e183caf98
+  title: Cantatas, BWV 80–82
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [14d326ec-ab18-4e32-b5be-0f06716cdb92, 28593c0a-b2e1-4d5f-a94b-dfd0fe27123b, 786ed252-83b1-49d9-9e34-0431c35b8a40,
+    f32c80b9-27c8-4902-bceb-77ee6d3252e6]
