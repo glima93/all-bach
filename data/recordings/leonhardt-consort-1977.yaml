@@ -1,0 +1,42 @@
+id: leonhardt-consort-1977
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Collegium Vocale Gent
+  role: choir
+- name: Knabenchor Hannover
+  role: choir
+- name: Gustav Leonhardt
+  role: conductor
+- name: Max van Egmond
+  role: bass
+- name: Paul Esswood
+  role: alto
+- name: Detlef Bratschke
+  role: performer
+- name: Adalbert Kraus
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1977]
+  place: Doopsgezinde kerk
+released: 1994
+original_label: null
+works:
+- {bwv: '77', complete: true}
+- {bwv: '79', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/50a2f1ea-d3be-3ca8-8260-76052e32b911
+  title: 'Bach 2000: The Complete Bach Edition'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [2fc60819-061c-42d6-bdd2-00284728327c, 464bfc51-2574-4e0b-977c-ec890eca78e9, 4710d190-af2c-4c2b-bbe6-c2ac28240b46,
+    4fa5f163-d00b-449d-8683-9a98aea836d8]

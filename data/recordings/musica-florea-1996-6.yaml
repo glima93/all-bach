@@ -1,0 +1,33 @@
+id: musica-florea-1996-6
+performers:
+- name: Musica Florea
+  role: orchestra
+- name: Magdalena Kožená
+  role: mezzo-soprano
+- name: Marek Štryncl
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1996]
+  place: Concert Hall, Kromeriz
+released: 1997
+original_label: null
+works:
+- {bwv: '70', complete: false, movements: ['Kantate, BWV 70 "Wachet! betet! betet! wachet!": III. Aria (Alt) "Wenn
+      kömmt der Tag"']}
+- {bwv: '74', complete: false, movements: ['II. Aria (Sopran) "Komm, komm, mein Herze steht dir offen"']}
+- {bwv: '84', complete: false, movements: [III. Aria (Sopran) "Ich esse mit Freuden mein weniges Brot"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5e40a543-fc04-4278-96a4-9a2e8cb1c5be
+  title: Bach Arias
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b8812130-8da9-4b13-a64e-a46f02ed2778
+  recordings: [4d987248-179c-49a9-bf44-0c5230de7faf, 6389ca67-e921-40ab-9970-4df37eb842d2, 91f7cd9a-1c0f-4ca7-a027-f40a0b82cb00]

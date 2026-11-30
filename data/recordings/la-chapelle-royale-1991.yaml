@@ -1,0 +1,33 @@
+id: la-chapelle-royale-1991
+performers:
+- name: La Chapelle Royale
+  role: orchestra
+- name: Ensemble vocal européen de la Chapelle royale
+  role: voice
+- name: Philippe Herreweghe
+  role: conductor
+- name: Peter Kooij
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1991]
+  place: Église Notre‐Dame du Liban
+released: 1991
+original_label: null
+works:
+- {bwv: '56', complete: true}
+- {bwv: '82', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e807def8-5d69-4e72-a616-df18481484ff
+  title: Cantates pour basse
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 30b7cd73-6e32-4a78-bf1f-bb0129b44184
+  recordings: [36e1c844-9549-4e4d-b435-b17cda8a6842, 731c86b0-9efe-441a-a0d7-397c7a0d76fd, b25d1877-b986-484c-a0ca-0fc5e7e5bc06]

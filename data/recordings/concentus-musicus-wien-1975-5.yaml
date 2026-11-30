@@ -1,0 +1,38 @@
+id: concentus-musicus-wien-1975-5
+performers:
+- name: Concentus Musicus Wien
+  role: orchestra
+- name: Tölzer Knabenchor
+  role: choir
+- name: Nikolaus Harnoncourt
+  role: conductor
+- name: Ruud van der Meer
+  role: bass
+- name: Kurt Equiluz
+  role: performer
+- name: Peter Jelosits
+  role: treble
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1975]
+  place: Casino Zögernitz
+released: 1988
+original_label: null
+works:
+- {bwv: '65', complete: true}
+- {bwv: '68', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/57b79cdb-0d15-4669-a24e-dffc5c5907ec
+  title: Das Kantatenwerk, Volume 17
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9b891046-35af-4eb0-a058-eba4c9b8d01f
+  recordings: [0de7ad82-5e12-4e1e-ad8b-943b50c69eaa, 150a455e-cd08-40ed-bfcf-9e7716c02c12, 45d7a719-b753-47af-872c-849834b8cc19,
+    a46ed6cf-8ec8-41d7-bcb5-a570c3cb455c]

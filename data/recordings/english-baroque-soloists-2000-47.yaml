@@ -1,0 +1,32 @@
+id: english-baroque-soloists-2000-47
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Monteverdi Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Annenkirche
+released: 2008
+original_label: null
+works:
+- {bwv: '86', complete: true}
+- {bwv: '87', complete: true}
+- {bwv: '97', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/939e3ef9-001c-433a-9b08-0a55070c4a39
+  title: 'Cantatas, Volume 25: Dresden/Sherborne'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [a0ca90b6-9f4b-4349-90d9-410396c5037f, ab45849a-aa38-452e-a345-728d1da9485e, adac7c88-8235-4731-a5c8-10966730c2e4]

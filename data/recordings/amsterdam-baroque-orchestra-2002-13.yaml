@@ -1,0 +1,38 @@
+id: amsterdam-baroque-orchestra-2002-13
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Ton Koopman
+  role: conductor
+- name: Klaus Mertens
+  role: bass
+- name: Sandrine Piau
+  role: soprano
+- name: James Gilchrist
+  role: performer
+- name: Nathalie Stutzmann
+  role: performer
+- name: Amsterdam Baroque Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2002, 2003]
+  place: Waalse Kerk
+released: null
+original_label: null
+works:
+- {bwv: '80', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/82a42fcb-a567-43c5-a305-88a0f07333e6
+  title: Cantatas, Volume 22
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [9345c466-0146-42c3-a4f8-98eba93ead04, ead201c1-29e9-4d04-8cb4-b2fd3e427f99]

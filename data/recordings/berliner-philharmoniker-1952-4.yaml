@@ -1,0 +1,37 @@
+id: berliner-philharmoniker-1952-4
+performers:
+- name: Berliner Philharmoniker
+  role: orchestra
+- name: Berliner Motettenchor
+  role: choir
+- name: Fritz Lehmann
+  role: conductor
+- name: Hermann Schey
+  role: performer
+- name: Lore Fischer
+  role: alto
+- name: Gunthild Weber
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1952]
+  place: Jesus‐Christus‐Kirche
+released: 1956
+original_label: null
+works:
+- {bwv: '79', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8949401c-131a-49f6-93ae-bdaeee1674b9
+  title: '"Es Erhub Sich Ein Streit" Cantata for Michaelmas Day, BWV 19 / "Gott, der Herr, ist Sonn'' und Schild"
+    Reformation Cantata, BWV 79'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: dea28aa9-1086-4ffa-8739-0ccc759de1ce
+  recordings: [1b364e18-6a21-4494-8161-3efccdd864f3, 2b8d39ec-26fa-4178-bc24-0a89b473565f]

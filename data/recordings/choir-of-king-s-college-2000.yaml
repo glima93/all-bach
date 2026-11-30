@@ -1,0 +1,32 @@
+id: choir-of-king-s-college-2000
+performers:
+- name: Choir of King’s College, Cambridge
+  role: choir
+- name: The Wallace Collection
+  role: brass
+- name: Tom Williamson
+  role: organ
+- name: Stephen Cleobury
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2000]
+  place: King’s College Chapel
+released: 2001
+original_label: null
+works:
+- {bwv: '80', complete: false, movements: [VIII. Choral "Das Wort sie sollen lassen stahn"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/edc449a5-365b-4041-b0fb-d7f51297e4ed
+  title: Best Loved Hymns
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 67af7195-bcc0-413e-969b-b26f8a41d5ff
+  recordings: [25dbd801-5dc3-4890-9952-6b8983f0f36d]

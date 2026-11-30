@@ -1,0 +1,37 @@
+id: orchestra-of-the-antipodes-undated-6
+performers:
+- name: Orchestra of the Antipodes
+  role: orchestra
+- name: Teddy Tahu Rhodes
+  role: bass-baritone
+- name: Antony Walker
+  role: conductor
+- name: Kirsten Barry
+  role: oboe
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2010
+original_label: null
+works:
+- {bwv: '82', complete: false, movements: ['I. Aria (Bass) “Ich habe genung, ich habe den Heiland”', 'Kantate, BWV
+      82 "Ich habe genung": III. Aria (Bass) "Schlummert ein, ihr matten Augen"', 'Kantate, BWV 82 "Ich habe genung":
+      V. Aria (Bass) "Ich freue mich auf meinen Tod"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/134648ac-0d71-41a7-bbd2-c6d4dfdbc2d2
+  title: 'The Classic 100: Baroque & Before'
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: bb991732-f9ac-4396-bc66-e13793250056
+  recordings: [5ad56085-a5de-4739-876c-34174921c00b]

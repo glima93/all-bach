@@ -1,0 +1,44 @@
+id: netherlands-bach-collegium-2000-7
+performers:
+- name: Netherlands Bach Collegium
+  role: orchestra
+- name: Pieter Jan Leusink
+  role: conductor
+- name: Sytse Buwalda
+  role: alto
+- name: Holland Boys Choir
+  role: choir
+- name: Bas Ramselaar
+  role: bass
+- name: Ruth Holton
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Sint-Nicolaaskerk
+released: 2000
+original_label: null
+works:
+- {bwv: '51', complete: true}
+- {bwv: '58', complete: true}
+- {bwv: '63', complete: false, movements: ['I. Coro "Christen, ätzet diesen Tag"', II. Recitativo (Alto) "O selger
+      Tag! o ungemeines Heute", 'III. Aria (Duetto: Soprano, Basso) "Gott, du hast es wohl gefüget"', IV. Recitativo
+      (Tenore) "So kehret sich nun heut das bange Leid", 'V. Aria (Duetto: Alto, Tenore) "Ruft und fleht den Himmel
+      an"', 'VI. Recitativo (Basso) "Verdoppelt euch demnach, ihr heißen Andachtsflammen"', 'VII. Coro "Höchster,
+      schau in Gnaden an diese Glut gebückter Seelen!"']}
+- {bwv: '83', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a5d3a435-5cd8-4a8d-a356-ff628b7a77a2
+  title: 'Bach Edition, Volume 18: Cantatas/Kantaten, Volume IX'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
+  recordings: [85f714cc-5421-40da-b03d-0f896a8dcf91, ab3644fb-7786-4397-a973-f324f6754a4a, bf72447c-d64c-402e-89f5-24d44f0133c6,
+    ffb7de25-0e40-4d79-a750-8df29ee50ba7]

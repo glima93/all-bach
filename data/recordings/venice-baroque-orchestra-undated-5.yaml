@@ -1,0 +1,37 @@
+id: venice-baroque-orchestra-undated-5
+performers:
+- name: Venice Baroque Orchestra
+  role: orchestra
+- name: Angelika Kirchschlager
+  role: voice
+- name: Giuliano Carmignola
+  role: violin
+- name: Andrea Marcon
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2002
+original_label: null
+works:
+- {bwv: '54', complete: false, movements: [I. Aria (Alto) "Widerstehe doch der Sünde"]}
+- {bwv: '74', complete: false, movements: [VII. Aria (Alt) "Nichts kann mich erretten"]}
+- {bwv: '83', complete: false, movements: [I. Aria (Alto) "Erfreute Zeit im neuen Bunde"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fa81ff6b-9135-4800-9da2-08ab10bf3247
+  title: Arias
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 457ef80d-96a3-4b22-903e-70e2ef45a1f9
+  recordings: [7b3f1086-5ecd-444d-b74b-b3ddabb2ac90, 7c64ae41-3289-4524-a543-3f9a6cc478bc, d32cf79e-307f-43c4-b82f-4da5aed738ab]

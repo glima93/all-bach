@@ -1,0 +1,28 @@
+id: english-baroque-soloists-2000-45
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Christchurch Priory
+released: 2000
+original_label: null
+works:
+- {bwv: '83', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ec7b5ea4-5125-43e3-9df6-4d03cf88fc79
+  title: Cantatas, BWV 82, 83, 125, 200
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [76cf938d-55cb-4fc9-9dbf-d49ce49f7297]

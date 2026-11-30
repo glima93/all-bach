@@ -1,0 +1,28 @@
+id: hans-hotter-undated
+performers:
+- name: Hans Hotter
+  role: voices and instruments
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2004
+original_label: null
+works:
+- {bwv: '82', complete: false, movements: ['I. Aria (Bass) “Ich habe genung, ich habe den Heiland”']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7e73755d-07df-4122-958f-cd44f65ce495
+  title: 'Great Artists of the Century: 25 Launch Releases'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 20a505cf-e49c-426d-8544-28c8ed052046
+  recordings: [d479706c-ca3d-48f1-abd9-d44230ac5ad4]

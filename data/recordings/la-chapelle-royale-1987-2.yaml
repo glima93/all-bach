@@ -1,0 +1,37 @@
+id: la-chapelle-royale-1987-2
+performers:
+- name: La Chapelle Royale
+  role: orchestra
+- name: Philippe Herreweghe
+  role: conductor
+- name: Charles Brett
+  role: performer
+- name: Ingrid Schmithüsen
+  role: performer
+- name: Chiara Banchini
+  role: performer
+- name: Ensemble vocal européen de la Chapelle royale
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1987]
+  place: null
+released: 1988
+original_label: null
+works:
+- {bwv: '78', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/54d6edbb-c58d-4b01-871f-5bc4ae7fddcf
+  title: Trauerode BWV 198 / Cantate BWV 78
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 30b7cd73-6e32-4a78-bf1f-bb0129b44184
+  recordings: [5fe3a4ae-749e-4479-a249-922bbc590ca0]

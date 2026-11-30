@@ -1,0 +1,34 @@
+id: netherlands-bach-collegium-1999-11
+performers:
+- name: Netherlands Bach Collegium
+  role: orchestra
+- name: Pieter Jan Leusink
+  role: conductor
+- name: Knut Schoch
+  role: tenor
+- name: Holland Boys Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: Sint-Nicolaaskerk
+released: 2000
+original_label: null
+works:
+- {bwv: '55', complete: true}
+- {bwv: '94', complete: true}
+- {bwv: '96', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ee0a8ef5-ec2c-424a-a105-bd23c47814e0
+  title: 'Bach Edition, Volume 11: Cantatas/Kantaten, Volume V'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
+  recordings: [0fd04444-c6e5-426a-832b-ce5010cde585, 1126eb7d-3184-42fe-890f-b019af0d3dc9, 2cc5846d-e981-45ea-95f4-b31469646f38]

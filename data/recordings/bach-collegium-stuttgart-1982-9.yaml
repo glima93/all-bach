@@ -1,0 +1,37 @@
+id: bach-collegium-stuttgart-1982-9
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+- name: Arleen Augér
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1982]
+  place: Gedächtniskirche Stuttgart
+released: 1999
+original_label: null
+works:
+- {bwv: '69', complete: false, movements: [I. Coro "Lobe den Herrn meine Seele", 'III. Aria (Alt) "Meine Seele,
+      auf! erzähle"']}
+- {bwv: '70', complete: false, movements: ['Kantate, BWV 70 "Wachet! betet! betet! wachet!": V. Aria (Sopran) "Laßt
+      der Spötter Zungen schmähen"', 'Kantate, BWV 70 "Wachet! betet! betet! wachet!": VI. Recitativo (Tenor) "Jedoch
+      bei dem unartigen Geschlechte"', 'Kantate, BWV 70 "Wachet! betet! betet! wachet!": VIII. Aria (Tenor) "Hebt
+      euer haupt empor"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b17c0f3d-6335-49f7-bf3d-d47563e49907
+  title: Cantatas, BWV 68–70
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [42dc1a7a-8a7f-49fa-ae17-4703d9210361, 8fd2080e-bb93-4696-9f40-a047543c508f]

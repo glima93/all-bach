@@ -1,0 +1,32 @@
+id: bach-collegium-stuttgart-1977-11
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+- name: Adalbert Kraus
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1977, 1978]
+  place: Gedächtniskirche Stuttgart
+released: 2000
+original_label: null
+works:
+- {bwv: '95', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/27a971fb-8447-4464-9124-f5e47efc3af2
+  title: Cantatas, BWV 94–96
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [d0a3fab4-db3b-4e4d-90fb-3dfbdfe1b3a2]

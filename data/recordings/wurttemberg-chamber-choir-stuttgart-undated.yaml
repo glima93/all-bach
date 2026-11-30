@@ -1,0 +1,48 @@
+id: wurttemberg-chamber-choir-stuttgart-undated
+performers:
+- name: Wurttemberg Chamber Choir Stuttgart
+  role: ensemble
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+- name: Frankfurter Kantorei
+  role: choir
+- name: Indiana University Chamber Singers
+  role: choir
+- name: Helmuth Rilling
+  role: conductor
+- name: Dieter Kurz
+  role: conductor
+- name: Inga Nielsen
+  role: soprano
+- name: Helen Watts
+  role: alto
+- name: Württembergischer Kammerchor
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2008
+original_label: null
+works:
+- {bwv: '62', complete: false, movements: ['I. Coro "Nun komm, der Heiden Heiland"', 'V. Recitativo (Duetto: Soprano,
+      Alto) "Wir ehren diese Herrlichkeit"', 'VI. Choral "Lob sei Gott, dem Vater, g''ton"']}
+- {bwv: '80', complete: false, movements: [VIII. Choral "Das Wort sie sollen lassen stahn"]}
+- {bwv: '91', complete: false, movements: ['I. Coro "Gelobet seist du, Jesu Christ"', VI. Choral "Das hat er alles
+      uns getan"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/744b8b89-709e-4aa3-9ab8-ec736ea816eb
+  title: Ein feste Burg ist unser Gott
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a59b5970-1e73-4c27-bf60-e4ce15006f71
+  recordings: [b899ca01-84b2-4867-8160-a0f9e35074e0, f427431c-9814-45c3-97cf-17a8b425ea83, f6ffdc4d-b176-4722-ba87-13335b695ccf]

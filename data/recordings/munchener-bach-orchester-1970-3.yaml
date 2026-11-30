@@ -1,0 +1,50 @@
+id: munchener-bach-orchester-1970-3
+performers:
+- name: Münchener Bach‐Orchester
+  role: orchestra
+- name: Münchener Bach‐Chor
+  role: choir
+- name: Hedwig Bilgram
+  role: organ
+- name: Herbert Duft
+  role: double bass
+- name: Johannes Fink
+  role: cello
+- name: Fritz Kiskalt
+  role: cello
+- name: Karl Kolbinger
+  role: bassoon
+- name: Detlef Kühl
+  role: performer
+- name: Elmar Schloter
+  role: organ
+- name: Karl Richter
+  role: conductor
+- name: Peter Schreier
+  role: tenor
+- name: Dietrich Fischer‐Dieskau
+  role: performer
+- name: Edith Mathis
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1970]
+  place: Herkulessaal
+released: 1984
+original_label: null
+works:
+- {bwv: '61', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/06df4eee-17ff-46ac-879d-8e3e8e136cab
+  title: Kantaten = Cantatas = Cantates
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 0b03ac9e-6647-4fe7-9924-d18f7b2643ee
+  recordings: [16b3a5a2-36bc-427e-be34-ca38f706efd1, beeb07f4-0fe7-43c7-a723-0646efea5f53]

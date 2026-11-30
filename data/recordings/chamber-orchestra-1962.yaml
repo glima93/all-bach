@@ -1,0 +1,32 @@
+id: chamber-orchestra-1962
+performers:
+- name: Chamber Orchestra
+  role: orchestra
+- name: Russell Oberlin
+  role: countertenor
+- name: Glenn Gould
+  role: piano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: [1962]
+  place: null
+released: 1990
+original_label: null
+works:
+- {bwv: '54', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/939e0859-91c1-4b59-a6ba-393578e37af6
+  title: Previously unreleased performances of works by J. S. Bach 1957-1969
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'With piano, piano. Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 4a9417e7-dc45-4018-9e92-c4290f988891
+  recordings: [55e46479-c546-4365-b752-e40f0fa71864]

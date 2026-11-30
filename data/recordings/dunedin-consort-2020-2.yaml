@@ -1,0 +1,30 @@
+id: dunedin-consort-2020-2
+performers:
+- name: Dunedin Consort
+  role: ensemble
+- name: Matthew Brook
+  role: bass
+- name: John Butt
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2020]
+  place: St Jude‐on‐the‐Hill
+released: 2021
+original_label: null
+works:
+- {bwv: '82', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/dbb27c2e-7e0f-4699-a384-4ffed967f6fe
+  title: 'Ich habe genug: Cantatas, BWV 32, 82 & 106'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 1cca9a39-48c5-48f8-9710-969f81c4d319
+  recordings: [42ea4a9e-f402-4700-b8da-083d5385a633]

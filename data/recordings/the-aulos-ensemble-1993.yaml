@@ -1,0 +1,29 @@
+id: the-aulos-ensemble-1993
+performers:
+- name: The Aulos Ensemble
+  role: orchestra
+- name: Julianne Baird
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1993]
+  place: Metropolitan Museum of Art
+released: 1994
+original_label: null
+works:
+- {bwv: '68', complete: false, movements: [II. Aria (Sopran) + Ritornello "Mein gläubiges Herze"]}
+- {bwv: '84', complete: false, movements: [III. Aria (Sopran) "Ich esse mit Freuden mein weniges Brot"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/45f47752-435a-4dfa-b971-714c5b4a1c50
+  title: A Baroque Christmas
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 5b31561f-f24d-4099-b561-8d52a063a69e
+  recordings: [e6e5406a-34cd-4180-a6e3-5306d2473e27, f0de63cd-ab42-4e2b-bf09-0c801e5e8b00]

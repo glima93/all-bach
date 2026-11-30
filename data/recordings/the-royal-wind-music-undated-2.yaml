@@ -1,0 +1,28 @@
+id: the-royal-wind-music-undated-2
+performers:
+- name: The Royal Wind Music
+  role: ensemble
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2009
+original_label: null
+works:
+- {bwv: '90', complete: false, movements: [V. Choral "Leit uns mit deiner rechten Hand"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/25b0beda-4862-4b5b-80d6-00da162ebdad
+  title: The Flute-Heaven of the Gods
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 41462104-8446-47a8-b5ca-62a8aa15cf7b
+  recordings: [f0f0db20-80e4-4aa0-b5ec-0058a3873233]

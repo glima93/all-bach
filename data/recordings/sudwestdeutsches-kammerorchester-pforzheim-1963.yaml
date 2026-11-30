@@ -1,0 +1,38 @@
+id: sudwestdeutsches-kammerorchester-pforzheim-1963
+performers:
+- name: Südwestdeutsches Kammerorchester Pforzheim
+  role: orchestra
+- name: Heinrich-Schütz-Chor Heilbronn
+  role: choir
+- name: Fritz Werner
+  role: conductor
+- name: Helmut Krebs
+  role: tenor
+- name: Erich Wenk
+  role: performer
+- name: Claudia Hellmann
+  role: performer
+- name: Maurice André
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1963]
+  place: Bartholomäuskirche
+released: 1989
+original_label: null
+works:
+- {bwv: '90', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b155a569-2825-4b17-a407-5cc6ce93b077
+  title: 'Kantaten: BWV 4 / 21 / 90 / 140 / 147'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7728bbd6-1fd8-4027-9203-1e480fb56dbe
+  recordings: [8472da33-4fc0-4ac7-9639-3d836387dd1e, 8f7e5b76-2c63-44be-988f-c5c4806e78c7]

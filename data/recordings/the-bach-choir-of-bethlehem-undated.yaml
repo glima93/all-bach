@@ -1,0 +1,39 @@
+id: the-bach-choir-of-bethlehem-undated
+performers:
+- name: The Bach Choir of Bethlehem
+  role: choir
+- name: The Bach Festival Orchestra
+  role: orchestra
+- name: Greg Funfgeld
+  role: conductor
+- name: Daniel Lichti
+  role: bass
+- name: Sylvia McNair
+  role: soprano
+- name: Bethlehem Bach Festival Orchestra
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1989
+original_label: null
+works:
+- {bwv: '63', complete: false, movements: ['III. Aria (Duetto: Soprano, Basso) "Gott, du hast es wohl gefüget"',
+    'VII. Coro "Höchster, schau in Gnaden an diese Glut gebückter Seelen!"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/627887ff-db1e-41fd-b3f9-e74e7b9b9119
+  title: Dorian Sampler, Vol. II
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c2f7b8c4-8f88-448f-bd0b-f69c4159d06e
+  recordings: [13f8cb8d-3784-4c28-8179-20023c9f5364]

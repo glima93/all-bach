@@ -1,0 +1,45 @@
+id: chamber-choir-of-europe-1999-7
+performers:
+- name: Chamber Choir of Europe
+  role: choir
+- name: Nicol Matt
+  role: conductor
+- name: Freiburger Barockorchester
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: null
+released: 2000
+original_label: null
+works:
+- {bwv: '57', complete: false, movements: ['VIII. Choral. "Richte dich, Liebste, nach meinem Gefallen und glaube"']}
+- {bwv: '72', complete: false, movements: ['VI. Choral "Was mein Gott will, das gscheh allzeit"']}
+- {bwv: '73', complete: false, movements: [V. Choral "Das ist des Vaters Wille"]}
+- {bwv: '74', complete: false, movements: [VIII. Choral "Kein Menschenkind hier auf der Erd"]}
+- {bwv: '83', complete: false, movements: [V. Choral (Coro) "Er ist das heil und selig Licht"]}
+- {bwv: '84', complete: false, movements: [V. Choral (Coro) "Ich leb indes in dir vergnüget"]}
+- {bwv: '85', complete: false, movements: [VI. Choral "Ist Gott mein Schutz und treuer Hirt"]}
+- {bwv: '88', complete: false, movements: ['VII. Choral "Sing, bet und geh auf Gottes Wegen"']}
+- {bwv: '90', complete: false, movements: [V. Choral "Leit uns mit deiner rechten Hand"]}
+- {bwv: '92', complete: false, movements: [IX. Choral "Soll ich denn auch des Todes Weg"]}
+- {bwv: '94', complete: false, movements: [VIII. Choral "Was frag ich nach der Welt!"]}
+- {bwv: '99', complete: false, movements: ['VI. Chorale "Was Gott tut, das ist wohlgetan"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c3b1d921-8855-4c7a-9154-ea5badb209fe
+  title: 'Bach Edition, Volume 17: Vocal Works / Vokalwerke Vol.II'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3550ab78-4fa4-465d-9cd1-fba1543a949d
+  recordings: [30f1790a-ecf1-451d-afc9-06f64a056e5f, 3d8d50df-82a3-4c4b-a88c-5b29dfb01df8, 51c1d458-e834-475e-8625-611f7408dc33,
+    5730fd88-f0da-44b5-b681-d4b2c1a5a6c5, 69e14f02-2f29-488e-b5a0-b2a2a88e64b3, 8ea0ea58-2ff3-4d7b-b566-aa4331cca0cf,
+    91fe98e3-336d-4723-aa73-1c192bf0b07f, 9988c307-3599-4a8b-94be-ee9deb4db169, b84f24bb-3e38-49cd-8ddc-41a87d62d68e,
+    c5f6d61f-fb97-4cf4-b0fc-0c21dcbf79de, cd6b539f-2163-428b-b698-5665971467e4, dd04ac2f-53ad-4072-bbdf-e1c79cbd3689]

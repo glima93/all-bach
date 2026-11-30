@@ -1,0 +1,36 @@
+id: wiener-sangerknaben-undated
+performers:
+- name: Wiener Sängerknaben
+  role: choir
+- name: Wiener Symphoniker
+  role: orchestra
+- name: Plácido Domingo
+  role: tenor
+- name: Johann Sonnleitner
+  role: organ
+- name: Helmuth Froschauer
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1980
+original_label: null
+works:
+- {bwv: '80', complete: false, movements: [VIII. Choral "Das Wort sie sollen lassen stahn"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6f224170-88c8-4f60-b935-be491596ce73
+  title: Ave Maria / Adeste Fidelis / Handel's Largo / Panis Angelicus and more
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7badcc14-8d16-4734-acda-40645d156602
+  recordings: [ff65d66d-bef0-4f81-af7e-afe36d242fc7]

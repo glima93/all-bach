@@ -1,0 +1,28 @@
+id: elmer-iseler-singers-1985-2
+performers:
+- name: Elmer Iseler Singers
+  role: choir
+- name: Mainly Mozart Orchestra
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1985]
+  place: Metropolitan United Church
+released: 1985
+original_label: null
+works:
+- {bwv: '80', complete: false, movements: [I. Coro "Ein feste Burg ist unser Gott"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ac60b1a6-9ff7-4f98-84c8-1817284587f8
+  title: Jesu, Joy of Man's Desiring and Other Great Bach Choruses
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 482f4035-636a-4cb5-a90e-47439f5f964b
+  recordings: [39f50f97-11de-427d-9999-7073fac1b145]

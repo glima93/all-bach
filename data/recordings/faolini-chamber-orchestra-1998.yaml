@@ -1,0 +1,35 @@
+id: faolini-chamber-orchestra-1998
+performers:
+- name: Faolini Chamber Orchestra
+  role: orchestra
+- name: Edita Gruberová
+  role: soprano
+- name: Yoshikazu Mera
+  role: performer
+- name: Friedrich Haider
+  role: conductor
+- name: Failoni Kamarazenekar
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1998]
+  place: Budapest Opera Theatre
+released: 1999
+original_label: null
+works:
+- {bwv: '78', complete: false, movements: ['II. Aria (Duetto Sopran, Alt) "Wir eilen mit schwachen, doch emsigen
+      Schritten"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ff35266d-0a60-4cad-9cd4-c85142661d16
+  title: Belcanto Duets
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 2111f157-909f-4bcd-bc8e-c2af050d4a08
+  recordings: [a7a0684e-31de-4b62-87f6-970de82ad19b]

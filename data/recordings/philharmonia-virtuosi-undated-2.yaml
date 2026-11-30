@@ -1,0 +1,34 @@
+id: philharmonia-virtuosi-undated-2
+performers:
+- name: Philharmonia Virtuosi
+  role: orchestra
+- name: Richard Kapp
+  role: conductor
+- name: New York Philharmonia Virtuosi
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1993
+original_label: null
+works:
+- {bwv: '51', complete: false, movements: [V. "Alleluja"]}
+- {bwv: '78', complete: false, movements: ['II. Aria (Duetto Sopran, Alt) "Wir eilen mit schwachen, doch emsigen
+      Schritten"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/19abc970-f713-4ef7-8926-dd51ff729001
+  title: Baroque Duets
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 24f7fdaa-f1e0-4fab-ae05-a186137a921a
+  recordings: [c001c896-b23f-4fe6-86ce-eaf2fc232557, d141ac35-80fe-4389-957b-2f793c692f35]

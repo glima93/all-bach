@@ -1,0 +1,30 @@
+id: english-baroque-soloists-1983-3
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Emma Kirkby
+  role: soprano
+- name: Sir John Eliot Gardiner
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1983]
+  place: All Saints Church
+released: 1985
+original_label: null
+works:
+- {bwv: '51', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5f7d4881-19ed-3b2a-9451-5102bffcff22
+  title: Magnificat / Jauchzet Gott in allen Landen
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [290375f8-e84a-4d11-9a69-f66cf8234072, 6d1c56f9-f69e-41e4-99ed-45c9393c7d33]

@@ -1,0 +1,37 @@
+id: van-diemen-s-band-2019-3
+performers:
+- name: Van Diemen’s Band
+  role: ensemble
+- name: David Greco
+  role: baritone
+- name: Julia Fredersdorff
+  role: conductor
+- name: Anna Fraser
+  role: performer
+- name: Stephanie Dillon
+  role: performer
+- name: Eric Peterson
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2019]
+  place: ABC Studios Ultimo
+released: 2020
+original_label: null
+works:
+- {bwv: '56', complete: true}
+- {bwv: '82', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/eea3397e-cb7e-4bd5-a80c-69d635f4602d
+  title: Bass Cantatas
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 29b39558-f0f4-426e-b38d-068b227c2d4b
+  recordings: [56667934-c8a2-4ce5-bcb0-64cf9e7fb6a1, e2391a5a-2355-48b3-8891-ba970bbeec8a]

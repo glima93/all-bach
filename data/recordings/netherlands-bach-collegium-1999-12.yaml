@@ -1,0 +1,38 @@
+id: netherlands-bach-collegium-1999-12
+performers:
+- name: Netherlands Bach Collegium
+  role: orchestra
+- name: Pieter Jan Leusink
+  role: conductor
+- name: Bas Ramselaar
+  role: bass
+- name: Holland Boys Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: Sint-Nicolaaskerk
+released: 2000
+original_label: null
+works:
+- {bwv: '56', complete: true}
+- {bwv: '61', complete: true}
+- {bwv: '72', complete: true}
+- {bwv: '80', complete: true}
+- {bwv: '82', complete: true}
+- {bwv: '97', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2c8ffd01-7ace-3ace-b3fd-97a0afa884e1
+  title: 'Bach Edition, Volume 4: Cantatas/Kantaten, Volume I'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
+  recordings: [27780783-f00e-4b14-9ebe-0f3855fb9c10, 4c3ded27-563c-4ad1-b3c1-b490e7f3007a, 84fcb0d1-402b-4b4c-a172-4907acd8bc97,
+    b436b18e-31fa-42c2-b500-19b6405eed63, c8e5d823-4be1-4d4e-8c6f-c8bdff6a2770, cd178840-99a7-46f1-98bb-36a1b6012d82]

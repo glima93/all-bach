@@ -1,0 +1,38 @@
+id: amsterdam-baroque-orchestra-1994-3
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Ton Koopman
+  role: conductor
+- name: Guy de Mey
+  role: tenor
+- name: Barbara Schlick
+  role: soprano
+- name: Klaus Mertens
+  role: performer
+- name: Kai Wessel
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1994]
+  place: Waalse Kerk
+released: 1995
+original_label: null
+works:
+- {bwv: '71', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/35921bb0-2fe6-4dbb-900e-2a44b9f928ff
+  title: Complete Cantatas, Volume 1
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [0aa3c92c-0a42-45bc-9268-ee0682e17d8f, 2130cc1d-0b5f-4340-95f0-1932cdef01db, 570f0bc2-fb9b-41dc-839a-856be4fce2d4]

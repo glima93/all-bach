@@ -1,0 +1,30 @@
+id: gewandhausorchester-leipzig-1967
+performers:
+- name: Gewandhausorchester Leipzig
+  role: orchestra
+- name: Erhard Mauersberger
+  role: conductor
+- name: Thomanerchor Leipzig
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1967]
+  place: Haus Auensee
+released: null
+original_label: null
+works:
+- {bwv: '62', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7d4fb754-b9ce-49fc-8d5e-5308070436a8
+  title: Kantaten "Ich will den Kreuzstab gerne tragen", BWV 56 / "Nun komm, der Heiden Heiland", BWV 62
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c51f9557-009f-420b-a933-47889780aad3
+  recordings: [b3dcde89-366f-434a-b1c5-9223e2278739]

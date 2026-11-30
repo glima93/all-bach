@@ -1,0 +1,31 @@
+id: amsterdam-baroque-orchestra-2001-11
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Ton Koopman
+  role: conductor
+- name: Amsterdam Baroque Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2001]
+  place: Waalse Kerk
+released: 2003
+original_label: null
+works:
+- {bwv: '68', complete: true}
+- {bwv: '74', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/bf1c77c2-a57f-4bf9-b775-d9790985f5da
+  title: Cantatas, Volume 14
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [a17030d0-ccc6-4492-9435-d574f8260c87, cf99c3db-c24c-46b2-afc7-0b38eaef8759]

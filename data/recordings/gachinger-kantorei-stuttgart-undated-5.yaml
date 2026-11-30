@@ -1,0 +1,32 @@
+id: gachinger-kantorei-stuttgart-undated-5
+performers:
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2012
+original_label: null
+works:
+- {bwv: '62', complete: false, movements: ['I. Coro "Nun komm, der Heiden Heiland"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9fa67915-5958-48bb-9aac-f98f79d60fac
+  title: 'Hörmal: Denkmale zum Klingen bringen: Festliche Weihnachtsmusik, Vol. 4'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e8e5f32c-41c6-453f-914e-08468b47f385
+  recordings: [509c949e-9ddf-44a6-a831-1d5b6076c486]

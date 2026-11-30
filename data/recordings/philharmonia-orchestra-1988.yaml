@@ -1,0 +1,32 @@
+id: philharmonia-orchestra-1988
+performers:
+- name: Philharmonia Orchestra
+  role: orchestra
+- name: Helen Field
+  role: soprano
+- name: John Wallace
+  role: trumpet
+- name: Simon Wright
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1988]
+  place: All Saints Church
+released: 1988
+original_label: null
+works:
+- {bwv: '51', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/efebf3c2-748e-4438-ba43-f48b6db4b5a8
+  title: Arias for Soprano and Trumpet
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 5610302e-bfd9-421c-80e2-03d790a0f5e5
+  recordings: [8c5f07a6-5d10-4c98-9ffb-2edd12c05f17]

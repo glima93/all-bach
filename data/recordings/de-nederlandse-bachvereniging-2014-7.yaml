@@ -1,0 +1,31 @@
+id: de-nederlandse-bachvereniging-2014-7
+performers:
+- name: De Nederlandse Bachvereniging
+  role: ensemble
+- name: Thomas Bauer
+  role: performer
+- name: Lars Ulrik Mortensen
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2014]
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '82', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/6a436ba2-f69d-4a51-8ffa-55f28025e9a5
+  title: null
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: d7b94f52-d41b-4a01-9679-ceb4f23dba8e
+  recordings: [6a436ba2-f69d-4a51-8ffa-55f28025e9a5]

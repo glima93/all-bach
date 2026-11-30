@@ -1,0 +1,32 @@
+id: bach-collegium-japan-2005-3
+performers:
+- name: Bach Collegium Japan
+  role: ensemble
+- name: Carolyn Sampson
+  role: soprano
+- name: Masaaki Suzuki
+  role: performer
+- name: 鈴木雅明
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2005]
+  place: 神戸松蔭女子学院大学チャペル
+released: 2006
+original_label: null
+works:
+- {bwv: '51', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/797b6fc1-acc7-4119-b437-efdeb99d5a96
+  title: Cantatas, Volume 30
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e64ad5ad-9bdf-4ef1-a943-e1121aca8eef
+  recordings: [3cbc3342-84c0-4d35-a6cc-09a5b474c275]

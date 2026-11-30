@@ -1,0 +1,32 @@
+id: gaechinger-cantorey-undated-3
+performers:
+- name: Gaechinger Cantorey
+  role: choir
+- name: Hans-Christoph Rademann
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2025
+original_label: null
+works:
+- {bwv: '64', complete: true}
+- {bwv: '65', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/58e949e2-5675-4572-b3a5-ccad9d3f5023
+  title: The First Cantata Year, Vol. 6
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e8e5f32c-41c6-453f-914e-08468b47f385
+  recordings: [2e15cf36-b5c8-425a-a63f-6c78a8a759eb, 888b4d06-606e-49a4-bf9b-692f18b83d51]

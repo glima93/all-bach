@@ -1,0 +1,41 @@
+id: leonhardt-consort-1975
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Knabenchor Hannover
+  role: choir
+- name: Gustav Leonhardt
+  role: conductor
+- name: Heinz Hennig
+  role: performer
+- name: Seppi Kronwitter
+  role: performer
+- name: Kurt Equiluz
+  role: tenor
+- name: Michael Schopper
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1975]
+  place: Doopsgezinde kerk
+released: 1988
+original_label: null
+works:
+- {bwv: '52', complete: true}
+- {bwv: '55', complete: true}
+- {bwv: '56', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/bc8a1462-d303-4d24-98af-faa34da3fce3
+  title: 'Das Kantatenwerk: Sacred Cantatas Vol. 3: BWV 37-52, 54-60'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [57248614-dec2-4615-b58d-61076b0a0079, 6e696b09-b4bf-4590-929e-32a985ef5c71, a7b2e84e-bd3e-41c2-a226-cf96db685147,
+    b2c46f16-ffca-4108-9668-8d0fe2ec50f6, c621cf56-094f-44d4-87c0-45982762587b, d9f1adb8-5c35-440c-b12a-e996a671e4d2]

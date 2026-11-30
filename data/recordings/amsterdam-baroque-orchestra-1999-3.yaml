@@ -1,0 +1,30 @@
+id: amsterdam-baroque-orchestra-1999-3
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Ton Koopman
+  role: conductor
+- name: Amsterdam Baroque Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: Waalse Kerk
+released: 2001
+original_label: null
+works:
+- {bwv: '94', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ef230db7-afb1-4d56-97bc-844ec72dd254
+  title: Complete Cantatas, Volume 11
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [6cbd1d6d-0403-48b9-b6dc-dda89ecd4d7e]

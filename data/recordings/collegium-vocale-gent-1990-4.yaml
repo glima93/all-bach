@@ -1,0 +1,73 @@
+id: collegium-vocale-gent-1990-4
+performers:
+- name: Collegium Vocale Gent
+  role: orchestra
+- name: La Chapelle Royale
+  role: orchestra
+- name: Philippe Herreweghe
+  role: conductor
+- name: Christine Angot
+  role: viola
+- name: Patrick Beuckels
+  role: flute
+- name: Peter Van Boxelaere
+  role: violin
+- name: Jean Chamboux
+  role: timbales
+- name: Adrian Chamorro
+  role: violin
+- name: Myriam Gevers
+  role: violin
+- name: Marc Hantaï
+  role: flute
+- name: Jonathan Impett
+  role: trumpet
+- name: Jan-Willem Jansen
+  role: organ
+- name: Stephen Keavy
+  role: trumpet
+- name: Taka Kitazato
+  role: oboe
+- name: Nicolette Moonen
+  role: violin
+- name: Martha Moore
+  role: violin
+- name: Kate Van Orden
+  role: bassoon
+- name: Léon Petré
+  role: trumpet
+- name: Marcel Ponseele
+  role: oboe
+- name: Harm Jan Schwitters
+  role: cello
+- name: 寺神戸亮
+  role: violin
+- name: Galina Zinchenko
+  role: viola
+- name: Ageet Zweistra
+  role: cello
+- name: Ensemble vocal européen de la Chapelle royale
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1990]
+  place: null
+released: 1990
+original_label: null
+works:
+- {bwv: '80', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b6540ef6-887d-3202-8165-e4755ba207be
+  title: Magnificat / Cantate BWV 80
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 95790653-fbba-495b-8701-c857a815880d
+  recordings: [d8dc76ad-e8b0-4f4e-9600-b1b292beb71e]

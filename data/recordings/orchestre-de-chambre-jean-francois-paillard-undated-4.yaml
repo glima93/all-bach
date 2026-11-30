@@ -1,0 +1,30 @@
+id: orchestre-de-chambre-jean-francois-paillard-undated-4
+performers:
+- name: Orchestre de chambre Jean‐François Paillard
+  role: orchestra
+- name: Jean‐François Paillard
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1984
+original_label: null
+works:
+- {bwv: '75', complete: false, movements: ['VII. Choral "Was Gott tut, das ist wohlgetan"', VIII. Sinfonia]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ad4e777b-7068-4d5d-b77f-1b64a7b3549d
+  title: The Best Of Bach, Vol. 2
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 736d2231-9b64-4f71-b3aa-f5936eb55938
+  recordings: [2e596bdb-793d-46e5-87c5-c6864eabb326]

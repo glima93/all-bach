@@ -1,0 +1,38 @@
+id: concerto-amsterdam-1969
+performers:
+- name: Concerto Amsterdam
+  role: orchestra
+- name: Junge Kantorei
+  role: choir
+- name: Jaap Schröder
+  role: conductor
+- name: Jürgen Jürgens
+  role: performer
+- name: Sheila Armstrong
+  role: performer
+- name: Max van Egmond
+  role: bass
+- name: Helen Watts
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1969]
+  place: Hervormde Kerk
+released: 2008
+original_label: null
+works:
+- {bwv: '89', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9f159f99-6bc9-43d7-8a67-a1e283af42fb
+  title: Cantatas BWV 18 / 59 / 89 / 90 / 106 / 118 / 152 / 161 / 182
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c512571f-512d-4acf-9e9e-d196918f901a
+  recordings: [032aa678-a3de-4cf2-b2a5-24115039d65f, d689b463-a2b1-4878-b9b8-e84a088b5fcb]

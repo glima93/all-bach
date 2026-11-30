@@ -1,0 +1,30 @@
+id: the-sixteen-undated
+performers:
+- name: The Sixteen
+  role: choir
+- name: Harry Christophers
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2014
+original_label: null
+works:
+- {bwv: '79', complete: false, movements: [I. Coro "Gott der Herr ist Sonn und Schild"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/06913a50-045e-4264-b4eb-29b25a7ea98c
+  title: J.S. Bach - Lutheran Masses - Volume 2
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c3881c54-a782-478b-a242-80cb3fa287b1
+  recordings: [9d459736-f2e4-4d7a-9eee-62be5cda3e83]

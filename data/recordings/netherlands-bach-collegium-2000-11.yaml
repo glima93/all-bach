@@ -1,0 +1,37 @@
+id: netherlands-bach-collegium-2000-11
+performers:
+- name: Netherlands Bach Collegium
+  role: orchestra
+- name: Pieter Jan Leusink
+  role: conductor
+- name: Holland Boys Choir
+  role: choir
+- name: Nico van der Meel
+  role: tenor
+- name: Bas Ramselaar
+  role: bass
+- name: Marjon Strijk
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Sint-Nicolaaskerk
+released: 2000
+original_label: null
+works:
+- {bwv: '73', complete: true}
+- {bwv: '91', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f96f95d2-645d-4c24-aefa-c70739ce713c
+  title: 'Bach Edition, Volume 14: Cantatas/Kantaten, Volume VII'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
+  recordings: [184e47be-bcb9-4eba-bb57-e098c5eb7428, fb8bb2e9-575d-4d2e-8ebc-a397aa1a0764]

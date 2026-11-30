@@ -1,0 +1,43 @@
+id: ricercar-consort-undated-2
+performers:
+- name: Ricercar Consort
+  role: orchestra
+- name: Maria Keohane
+  role: soprano
+- name: Stephan MacLeod
+  role: bass-baritone
+- name: Carlos Mena
+  role: countertenor
+- name: Julian Prégardien
+  role: tenor
+- name: Philippe Pierlot
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2013
+original_label: null
+works:
+- {bwv: '63', complete: false, movements: ['I. Coro "Christen, ätzet diesen Tag"', II. Recitativo (Alto) "O selger
+      Tag! o ungemeines Heute", 'III. Aria (Duetto: Soprano, Basso) "Gott, du hast es wohl gefüget"', IV. Recitativo
+      (Tenore) "So kehret sich nun heut das bange Leid", 'V. Aria (Duetto: Alto, Tenore) "Ruft und fleht den Himmel
+      an"', 'VI. Recitativo (Basso) "Verdoppelt euch demnach, ihr heißen Andachtsflammen"', 'VII. Coro "Höchster,
+      schau in Gnaden an diese Glut gebückter Seelen!"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9882b02c-a383-40f3-a4e6-7fa15ab790e9
+  title: In tempore Nativitatis – Christmas Cantatas BWV 110, 151, 63
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6264b98d-4ddc-4b96-a79d-18f53394a99e
+  recordings: [b8b6ab9e-8fd9-4cad-90b9-01bbcf7560c0]

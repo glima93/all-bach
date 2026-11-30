@@ -1,0 +1,34 @@
+id: gewandhausorchester-leipzig-2008
+performers:
+- name: Gewandhausorchester Leipzig
+  role: orchestra
+- name: Thomanerchor Leipzig
+  role: choir
+- name: Georg Christoph Biller
+  role: conductor
+- name: Conrad Zuber
+  role: soprano
+- name: Gotthold Schwarz
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2008]
+  place: Thomaskirche
+released: 2011
+original_label: null
+works:
+- {bwv: '79', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1d2a4958-1191-458b-aa42-767ea388cfb8
+  title: Kantaten BWV 19, 50, 79, 80
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: c51f9557-009f-420b-a933-47889780aad3
+  recordings: [14c05513-c8af-4e83-b480-74b4e767ebd1, 90e73448-177e-4e52-b997-6995389cd443]

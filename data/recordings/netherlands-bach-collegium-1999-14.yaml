@@ -1,0 +1,35 @@
+id: netherlands-bach-collegium-1999-14
+performers:
+- name: Netherlands Bach Collegium
+  role: orchestra
+- name: Pieter Jan Leusink
+  role: conductor
+- name: Ruth Holton
+  role: soprano
+- name: Sytse Buwalda
+  role: alto
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: Sint-Nicolaaskerk
+released: 2000
+original_label: null
+works:
+- {bwv: '69', complete: false, movements: [II. Recitativo (Sopran) "Wie groß ist Gottes Güte doch!", 'III. Aria
+      (Alt) "Meine Seele, auf! erzähle"', IV. Recitativo (Tenor) "Der Herr hat große Ding an uns getan", 'VI. Choral
+      "Es danke, Gott, und lobe dich"']}
+- {bwv: '81', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3954d3db-dfcd-4f31-9773-438b2bf3ed78
+  title: 'Bach Edition, Volume 9: Cantatas/Kantaten, Volume IV'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
+  recordings: [008f5a72-b165-42a3-80e2-ff53c56a8127, 94ebc2fe-af45-4321-8ba3-6e8ab184fea3]

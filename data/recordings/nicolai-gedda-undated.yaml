@@ -1,0 +1,28 @@
+id: nicolai-gedda-undated
+performers:
+- name: Nicolai Gedda
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1995
+original_label: null
+works:
+- {bwv: '55', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b67240d2-c3b9-43b3-a835-3374ae5e4ef6
+  title: Les Introuvables de Nicolai Gedda
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: d0864d04-a037-487b-bd00-c182c95faf29
+  recordings: [52f170e2-9bbe-4edd-beb6-5797a83780a9]

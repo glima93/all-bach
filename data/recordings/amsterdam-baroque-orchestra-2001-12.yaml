@@ -1,0 +1,42 @@
+id: amsterdam-baroque-orchestra-2001-12
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Ton Koopman
+  role: conductor
+- name: Klaus Mertens
+  role: bass
+- name: Bogna Bartosz
+  role: alto
+- name: Christoph Prégardien
+  role: performer
+- name: Johannette Zomer
+  role: performer
+- name: Sandrine Piau
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2001, 2002]
+  place: Waalse Kerk
+released: 2005
+original_label: null
+works:
+- {bwv: '72', complete: true}
+- {bwv: '88', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/20831f06-362c-4527-a3ce-313fbabdf94d
+  title: Cantatas, Volume 19
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [2b8a1101-58f8-42b9-ae93-ea4f091bceb7, 2e2d8588-5198-480c-809c-5cdcc994d2b5, 56a5678b-a897-4b1d-b874-eae89e6311fb,
+    b4178be1-4d4d-4800-812f-950ebfd5e5e1]

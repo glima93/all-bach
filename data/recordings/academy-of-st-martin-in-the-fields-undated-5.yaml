@@ -1,0 +1,32 @@
+id: academy-of-st-martin-in-the-fields-undated-5
+performers:
+- name: Academy of St Martin in the Fields
+  role: orchestra
+- name: Sir Neville Marriner
+  role: conductor
+- name: John Shirley‐Quirk
+  role: baritone
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: St. Paul’s Church
+released: 2011
+original_label: null
+works:
+- {bwv: '56', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c2bb4cbe-4d91-429e-bb80-9b4e1fa56783
+  title: Mass in B minor, BWV 232 / Cantata 'Ich will den Kreuzstab gerne tragen', BWV 56
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f0ac992d-edd9-4672-ac23-ba0ca93f6539
+  recordings: [f849fbf0-f641-40e3-8c5f-9ee0ac4c8768]

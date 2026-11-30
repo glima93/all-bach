@@ -1851,6 +1851,69 @@ OVERRIDE_BY_SNAPSHOT["church-cantatas-1"].update({
 })
 
 
+
+# Run 28: the second part of the Church Cantatas (BWV 51–99; BWV 100 was not found by the collector).
+EXCLUDE_BY_SNAPSHOT["church-cantatas-2"] = {
+    "013afdde-90ed-43d0-b99b-266c9fbdf3af": "Koopman's Organ Works Vol. 2: the choir sings the plain chorale between organ settings, not a movement of BWV 59, 62 or 93 (as run 27)",
+    "31a3b8ec-b506-4f23-85f6-b2524a538fef": "Koopman's Organ Works Vol. 2: the choir sings the plain chorale between organ settings, not a movement of BWV 59, 62 or 93 (as run 27)",
+    "9aea019a-5f42-4803-9541-a3697163ad2c": "Koopman's Organ Works Vol. 2: the choir sings the plain chorale between organ settings, not a movement of BWV 59, 62 or 93 (as run 27)",
+    "774b7a98-189a-425f-b78e-9763b56b5cbc": "Orgelbüchlein album: an organ chorale, not the closing chorale of BWV 62 or 93 (as run 27)",
+    "e3ff8349-d290-42e4-bd86-a7bd9bd53023": "Orgelbüchlein album: an organ chorale, not the closing chorale of BWV 62 or 93 (as run 27)",
+    "df506913-d681-43b7-8aa8-97d22e6b41b6": "Spányi's organ disc (Dorian Toccata, Trio Sonata No. 4): an organ chorale on Nun komm, der Heiden Heiland, not the cantata BWV 62 (run 28)",
+    "6bdc234f-f7e7-4606-89f1-7ff7ef929c83": "Żmijewski's Singing Lesson: the soundtrack of a video artwork, and its work links are doubtful (checker, run 28)",
+    "e327f26a-b630-490e-882d-a9fce9df2a2c": "Żmijewski's Singing Lesson: the soundtrack of a video artwork, and its work links are doubtful (checker, run 28)",
+}
+
+
+OVERRIDE_BY_SNAPSHOT["church-cantatas-2"] = {
+    "f0aad5bf-ef9e-48ae-8482-6fa30e34c6a8": ({"performance_practice": "historical"}, "Rifkin's Bach Ensemble plays period instruments (as runs 26 and 27)"),
+    "1007e436-774a-43c8-8d72-e6299c60ef3f": ({"performance_practice": "historical"}, "Rifkin's Bach Ensemble plays period instruments (as runs 26 and 27)"),
+    "535af0ba-2bb7-45e9-9bed-3ae654b29fa0": ({"arrangement": True}, "Tord Gustavsen Trio: a jazz piano trio plays the chorale of BWV 56 (run 28)"),
+    "91b9f092-b488-41c4-97cd-3deee28a6251": ({"arrangement": True}, "The Plymouth Trio: a trio cannot play the soprano aria of BWV 72 in Bach's scoring (as run 27)"),
+    "f0f0db20-80e4-4aa0-b5ec-0058a3873233": ({"arrangement": True}, "The Royal Wind Music: a recorder consort plays the chorale of BWV 90 (run 28)"),
+    "7578d849-a582-4833-8488-09234342d724": ({'performance_practice': 'historical'}, "Rifkin's Bach Ensemble plays period instruments (checker, run 28)"),
+    "6846f049-2028-4fa6-8c2b-2c4e74270dfc": ({'performance_practice': 'historical'}, "Rifkin's Bach Ensemble plays period instruments (checker, run 28)"),
+    "8c84c777-9110-41cb-996a-50274e117bc2": ({'performance_practice': 'historical'}, "Rifkin's Bach Ensemble plays period instruments (checker, run 28)"),
+    "55dfb427-be89-41d2-8316-1ac4aa882cd5": ({'performance_practice': 'historical'}, "Rifkin's Bach Ensemble plays period instruments (checker, run 28)"),
+    "9d459736-f2e4-4d7a-9eee-62be5cda3e83": ({'performance_practice': 'historical'}, "The Sixteen's orchestra played period instruments on its Lutheran Masses recordings (as run 27) (checker, run 28)"),
+    "5b6445b1-f18a-472a-bec5-b56c25b11db5": ({'performance_practice': 'historical'}, "La Nuova Musica is a period-instrument ensemble (checker, run 28)"),
+    "cace0b90-ae7c-44ad-ac2c-b12c0d3571e8": ({'performance_practice': 'historical'}, "The Bach Players are a period-instrument ensemble (checker, run 28)"),
+    "8a1adefc-986f-4c3b-ba64-c0fc363b2bc0": ({'performance_practice': 'historical'}, "The Bach Players are a period-instrument ensemble (checker, run 28)"),
+    "946a05e8-8acd-49a1-9510-5b44515d47cc": ({'performance_practice': 'historical'}, "Magdalena Consort is a period-instrument ensemble (checker, run 28)"),
+    "552b5f04-22b8-4aaf-bb6c-595955ba40dc": ({'performance_practice': 'historical'}, "Tragicomedia is a period-instrument ensemble (checker, run 28)"),
+    "ba5eaa1b-982e-4553-ace4-6fe289434ac6": ({'performance_practice': 'historical'}, "Young Bach Fellows of the Netherlands Bach Society play period instruments (checker, run 28)"),
+    "98d62171-df0d-42d6-a55d-8993c29a56f1": ({"arrangement": True}, "Hamilton de Holanda: a bandolim duo (checker, run 28)"),
+    "d6a5ddcc-67d2-47b4-8275-299e23ab6f15": ({"arrangement": True}, "Mönkemeyer's Broken Hearts: viola and strings in place of the singer (checker, run 28)"),
+    "cde050af-6896-467f-84bb-7c3206322bf5": ({"performers": [{"name": "Thomanerchor Leipzig", "role": "choir"}, {"name": "Hans-Joachim Rotzsch", "role": "conductor"}, {"name": "Arleen Augér", "role": "voice"}, {"name": "Siegfried Lorenz", "role": "voice"}, {"name": "Peter Schreier", "role": "voice"}, {"name": "Ortrun Wenkel", "role": "voice"}]}, "the Thomanerchor is credited as an orchestra (as run 27) (checker, run 28)"),
+}
+
+
+JOIN_BY_SNAPSHOT["church-cantatas-2"] = {
+    "f0aad5bf-ef9e-48ae-8482-6fa30e34c6a8": ("8c84c777-9110-41cb-996a-50274e117bc2", "Rifkin's BWV 78: movement V on a compilation (checker, run 28)"),
+    "b4178be1-4d4d-4800-812f-950ebfd5e5e1": ("2b8a1101-58f8-42b9-ae93-ea4f091bceb7", "Koopman's BWV 88: the closing chorale (checker, run 28)"),
+    "56a5678b-a897-4b1d-b874-eae89e6311fb": ("2e2d8588-5198-480c-809c-5cdcc994d2b5", "Koopman's BWV 72: the choruses (checker, run 28)"),
+    "9198e119-6b0b-4fef-9450-31b53621d05c": ("02fa9f59-e99a-4b09-a0b9-e4cfbdf8a9d1", "Koopman's BWV 52: the closing chorale (checker, run 28)"),
+    "ead201c1-29e9-4d04-8cb4-b2fd3e427f99": ("9345c466-0146-42c3-a4f8-98eba93ead04", "Koopman's BWV 80: the choruses (checker, run 28)"),
+    "f767c6ad-0e83-40d5-b318-6a97ac547081": ("4381a087-3f9c-49ea-9c98-50f71481a863", "Koopman's BWV 98: the opening chorus (checker, run 28)"),
+    "0aa3c92c-0a42-45bc-9268-ee0682e17d8f": ("2130cc1d-0b5f-4340-95f0-1932cdef01db", "Koopman's BWV 71 again on Bach und ich (checker, run 28)"),
+    "eb768df3-c3df-4760-a531-a3c294ceb3f3": ("fb399a4b-2df9-4c6f-b491-bfccc5b46fbe", "Harnoncourt's BWV 57 again on Christmas Cantatas (checker, run 28)"),
+    "210ff22a-43c1-4f79-af69-bf48ddd67d39": ("33e2f656-a95a-474b-b157-35548b475dc5", "Harnoncourt's BWV 63 again on Christmas Cantatas (checker, run 28)"),
+    "6dc5f78c-fded-45a9-97b8-a98ed9157c74": ("6fc12cc7-b825-445b-b673-c21ae0cefbf8", "Harnoncourt's BWV 64 again on Christmas Cantatas (checker, run 28)"),
+    "e727d422-2fc6-497b-bbf8-08458715246f": ("d49e4d2d-4bc5-40f6-ad58-08b18d81297a", "Harnoncourt's BWV 80: the choruses credited to the Tölzer Knabenchor (checker, run 28)"),
+    "e3d946b5-562a-45f3-80ab-3ee76576bb59": ("100f41ab-fb6b-43ba-8aad-6cf034e99f0b", "Gönnenwein's BWV 80 again (checker, run 28)"),
+    "fee72167-763f-496c-94f3-0755b7cc83c9": ("a5e94c39-ea56-4448-8823-fe1f995d7439", "Kurt Thomas's BWV 71 again (checker, run 28)"),
+    "6ecf16c3-ed62-45b2-a938-6b11093adfdd": ("d172a8a1-0330-4e17-90a1-44242cfa9e4a", "Rotzsch's BWV 61 again (Kantaten BWV 140, 61, 36, as run 27) (checker, run 28)"),
+    "c2c6c6a9-42c5-445f-b923-ddacbd8045b0": ("2e8895cc-c1c1-47a6-9d33-de5a81e17dc3", "Rotzsch's BWV 80 again (checker, run 28)"),
+    "d335e4e9-2247-492a-97aa-e803d0046f11": ("2e8895cc-c1c1-47a6-9d33-de5a81e17dc3", "Rotzsch's BWV 80 again (checker, run 28)"),
+    "b9245bb9-cb40-4447-8d00-c9f4c8ba9987": ("556d0f6d-5f71-47bf-97e3-ae74a6d2ab22", "Somary's BWV 80 again (checker, run 28)"),
+    "080f4b9b-7cfe-4fce-9c13-73745ef05e64": ("a07ee280-a995-430c-8ee4-7e7ed34874ff", "Deller and Leonhardt's BWV 54 again on Vanguard (checker, run 28)"),
+    "8a7edb36-c5a3-4db8-a324-93b484f21857": ("0448351b-96c7-4181-8d26-9764eb9d63dd", "Vox Luminis's BWV 73: movement V credited to a soloist (checker, run 28)"),
+    "290375f8-e84a-4d11-9a69-f66cf8234072": ("6d1c56f9-f69e-41e4-99ed-45c9393c7d33", "Gardiner and Kirkby's BWV 51 again (checker, run 28)"),
+    "280bb119-13e8-4bc9-87c6-a073b0c1f4ab": ("9ff58b6d-f29b-4e2a-ba8c-4c46dca12bcb", "Rilling's BWV 80: same release and year (checker, run 28)"),
+    "786ed252-83b1-49d9-9e34-0431c35b8a40": ("28593c0a-b2e1-4d5f-a94b-dfd0fe27123b", "Rilling's BWV 80: same release and year (checker, run 28)"),
+    "d2fb6f35-059e-4f6c-aad3-a5dce7073595": ("16b01c8e-bc57-48a1-8154-1618eaa81afd", "Werner's BWV 98 again (checker, run 28)"),
+}
+
 def _dumper():
     class D(yaml.SafeDumper):
         pass

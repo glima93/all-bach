@@ -1,0 +1,32 @@
+id: english-baroque-soloists-2000-31
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Monteverdi Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Church of San Domingos de Bonaval; Unser Lieben Frauen
+released: 2005
+original_label: null
+works:
+- {bwv: '51', complete: true}
+- {bwv: '95', complete: true}
+- {bwv: '99', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4d69c1b5-a393-4be1-8649-ebb64bc8a88e
+  title: 'Cantatas, Volume 8: Bremen/Santiago'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [1a65eb25-a1e4-4129-8138-a3c74383430a, 651e5949-446a-42b2-bdfe-b971998e823d, a69b2c16-503f-4069-a7af-be72c1174a08]

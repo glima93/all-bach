@@ -1,0 +1,32 @@
+id: lorraine-hunt-1990
+performers:
+- name: Lorraine Hunt
+  role: performer
+- name: David Bowles
+  role: performer
+- name: Nicholas McGegan
+  role: clavichord
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1990]
+  place: Skywalker Ranch
+released: 2001
+original_label: null
+works:
+- {bwv: '82', complete: false, movements: ['Kantate, BWV 82 "Ich habe genung": II. Recitativo (Bass) "Ich habe genung!
+      Mein Trost ist nur allein"', 'Kantate, BWV 82 "Ich habe genung": III. Aria (Bass) "Schlummert ein, ihr matten
+      Augen"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fe5b545c-2507-4641-bc5f-25543a4fff1f
+  title: The Notebook of Anna Magdalena Bach
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e03e03f4-5c58-42b5-bccf-27188bcb4292
+  recordings: [379d916b-d8bb-419d-9f2f-bc5b48140cec]

@@ -1,0 +1,40 @@
+id: pforzheim-chamber-orchestra-1963-3
+performers:
+- name: Pforzheim Chamber Orchestra
+  role: orchestra
+- name: Heinrich-Schütz-Chor Heilbronn
+  role: choir
+- name: Fritz Werner
+  role: conductor
+- name: Agnes Giebel
+  role: soprano
+- name: Barry McDaniel
+  role: baritone
+- name: Jakob Stämpfli
+  role: performer
+- name: Südwestdeutsches Kammerorchester Pforzheim
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1963]
+  place: Ilsfeld
+released: 2004
+original_label: null
+works:
+- {bwv: '57', complete: true}
+- {bwv: '68', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8699ad72-4aeb-409a-b6a9-fc9f50732141
+  title: Cantatas, Vol. 1
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7728bbd6-1fd8-4027-9203-1e480fb56dbe
+  recordings: [3498bcc9-dd8b-4476-aa11-037e18e0ebb8, 5e1136ab-d830-49bd-ac51-9e1c8317e673, 94244b08-20c0-4f2c-80f1-2e3e2d220f2a,
+    bca04978-16cd-4f9b-b02b-ac85a71f7405]

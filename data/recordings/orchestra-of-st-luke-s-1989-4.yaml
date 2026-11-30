@@ -1,0 +1,33 @@
+id: orchestra-of-st-luke-s-1989-4
+performers:
+- name: Orchestra of St. Luke’s
+  role: orchestra
+- name: Kathleen Battle
+  role: soprano
+- name: Itzhak Perlman
+  role: violin
+- name: John Nelson
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1989]
+  place: RCA Studio A
+released: 1991
+original_label: null
+works:
+- {bwv: '58', complete: false, movements: [III. Aria (Soprano) "Ich bin vergnügt in meinem Leiden"]}
+- {bwv: '97', complete: false, movements: [IV. Aria (Tenor) "Ich traue seiner Gnaden"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0f856896-3343-4fc9-b650-3f9d3a472ebc
+  title: Arias
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 2dc04707-7cf9-4e9b-8869-6cb5644794b8
+  recordings: [5da92e01-ffae-4b45-9ded-19315628b744, 68dd109a-9d5f-4fe5-ad26-e5bc94474605]

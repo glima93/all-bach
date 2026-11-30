@@ -1,0 +1,31 @@
+id: paul-robeson-undated
+performers:
+- name: Paul Robeson
+  role: performer
+- name: Lawrence Brown
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2024
+original_label: null
+works:
+- {bwv: '80', complete: false, movements: [VIII. Choral "Das Wort sie sollen lassen stahn"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e79df517-4baa-4b63-a6d4-326289ef7014
+  title: Paul Robeson Live in New York 1958
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With piano, piano.
+musicbrainz:
+  artist: bbc5febe-0321-4bb2-adcd-8dafbf8d8841
+  recordings: [4e136a52-a419-4efd-aea8-2fa8d3b60aac]

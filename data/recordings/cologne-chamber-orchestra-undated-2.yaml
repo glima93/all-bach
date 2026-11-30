@@ -1,0 +1,38 @@
+id: cologne-chamber-orchestra-undated-2
+performers:
+- name: Cologne Chamber Orchestra
+  role: orchestra
+- name: Helmut Müller‐Brühl
+  role: conductor
+- name: Hanno Müller‐Brachmann
+  role: bass-baritone
+- name: Siri Karoline Thornhill
+  role: soprano
+- name: Kölner Kammerorchester
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2010
+original_label: null
+works:
+- {bwv: '51', complete: false, movements: [I. Aria "Jauchzet Gott in allen Landen"]}
+- {bwv: '56', complete: false, movements: [I. Aria "Ich will den Kreuzstab gerne tragen"]}
+- {bwv: '82', complete: false, movements: ['I. Aria (Bass) “Ich habe genung, ich habe den Heiland”']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7ad1f634-8f73-43a0-841b-8cd252b9b50f
+  title: Favourite Arias and Choruses
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b93816c3-b729-439c-95f3-d9976e0620cc
+  recordings: [2338a19d-45a7-4047-ba4e-76767aa0d327, 42297a0f-6211-4e02-8040-4ca2f4faced6, 8a23342e-fa99-4bbb-9a2f-814663f5e07f]

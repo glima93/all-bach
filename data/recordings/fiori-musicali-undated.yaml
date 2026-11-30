@@ -1,0 +1,33 @@
+id: fiori-musicali-undated
+performers:
+- name: Fiori Musicali
+  role: orchestra
+- name: Harry van der Kamp
+  role: bass
+- name: Thomas Albert
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1991
+original_label: null
+works:
+- {bwv: '82', complete: false, movements: ['Kantate, BWV 82 "Ich habe genung": V. Aria (Bass) "Ich freue mich auf
+      meinen Tod"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/74909c7c-13ae-4458-8284-be809a2aa463
+  title: 'Intermezzo: Audiophile Klänge für Klassische Liebhaber'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5e30f78c-c99d-4a4c-97a1-65ef8c5be29e
+  recordings: [279aef4c-5d8f-40de-b4ea-662c59cddb23]

@@ -1,0 +1,32 @@
+id: concerto-koln-2018-4
+performers:
+- name: Concerto Köln
+  role: orchestra
+- name: Benjamin Appl
+  role: baritone
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2018]
+  place: Immanuelskirche
+released: 2018
+original_label: null
+works:
+- {bwv: '70', complete: false, movements: ['Kantate, BWV 70 "Wachet! betet! betet! wachet!": IX. Recitativo (Bass)
+      "Ach, soll nicht dieser große Tag"', 'Kantate, BWV 70 "Wachet! betet! betet! wachet!": X. Aria (Bass) "Seligster
+      Erquickungstag"']}
+- {bwv: '75', complete: false, movements: [VIII. Sinfonia]}
+- {bwv: '88', complete: false, movements: ['I. Aria (Bass) "Siehe, ich will viel Fischer aussenden"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1f8c645c-8c5f-4390-9be5-10930ef43a36
+  title: Bach
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 16a29583-0a91-415c-ac87-6ee5c6c2c406
+  recordings: [2352658b-451e-4ab6-8476-ce6554aaa491, 363942e5-68c4-41ef-9640-c4f18b63ecab, a3810ef7-16d2-411c-91ca-076eac716fb2]

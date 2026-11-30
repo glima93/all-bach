@@ -1,0 +1,49 @@
+id: chamber-choir-of-europe-1999-6
+performers:
+- name: Chamber Choir of Europe
+  role: choir
+- name: Nicol Matt
+  role: conductor
+- name: Freiburger Barockorchester
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: null
+released: 2000
+original_label: null
+works:
+- {bwv: '56', complete: false, movements: ['V. Chorale "Komm, o Tod, du Schlafes Bruder"']}
+- {bwv: '60', complete: false, movements: ['V. Choral "Es ist genug; Herr, wenn es dir gefällt"']}
+- {bwv: '62', complete: false, movements: ['VI. Choral "Lob sei Gott, dem Vater, g''ton"']}
+- {bwv: '64', complete: false, movements: [II. Choral "Das hat er alles uns getan", IV. Choral "Was frag ich nach
+      der Welt", 'VIII. Choral "Gute Nacht, o Wesen"']}
+- {bwv: '65', complete: false, movements: [II. Choral "Die Kön'ge aus Saba kamen dar", 'VII. Choral "Ei nun, mein
+      Gott, so fall ich dir"']}
+- {bwv: '67', complete: false, movements: [IV. Choral "Erschienen ist der herrlich Tag", 'VII. Choral "Du Friedefürst,
+      Herr Jesu Christ"']}
+- {bwv: '70', complete: false, movements: ['Kantate, BWV 70 "Wachet! betet! betet! wachet!": VII. Choral "Freu dich
+      sehr, o meine Seele"']}
+- {bwv: '78', complete: false, movements: ['VII. Choral "Herr, ich glaube, hilf mir Schwachen"']}
+- {bwv: '80', complete: false, movements: [VIII. Choral "Das Wort sie sollen lassen stahn"]}
+- {bwv: '81', complete: false, movements: [VII. Choral "Unter deinen Schirmen"]}
+- {bwv: '89', complete: false, movements: [VI. Choral "Mir mangelt zwar sehr viel"]}
+- {bwv: '96', complete: false, movements: [VI. Choral "Ertöt uns durch dein Güte"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/209df44d-1205-4506-8536-0a0f467fb7e7
+  title: 'Bach Edition, Volume 23: Chorale / Chorales'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3550ab78-4fa4-465d-9cd1-fba1543a949d
+  recordings: [3cd8e56a-f820-4f0b-8124-daabd05c95ec, 4409df4e-5486-4a0c-a98a-68a0174b401d, 4b47a166-2319-43be-8983-b647deb8cfe7,
+    83b21c0c-fb5f-4b90-87dc-6a8d735e8ac6, 8c92113b-aebe-4e9c-982c-665bf6470ce3, c509cf6d-5cf7-43cb-9681-a32cb22b1425,
+    c5715301-2a29-4ad9-aff1-3990a410e867, c61fb1f4-0d64-4481-b21f-33283cdebbbd, d9ca4e75-62d1-4aca-a7af-86a5b5afc32e,
+    e47b9a7a-f1e0-4c8a-ae1c-b723de38c7bf, e91fa7d6-2ec4-4a22-98a7-667fc1a18817, f2fdd774-8ddd-44b8-b576-d20b80470a09]

@@ -1,0 +1,31 @@
+id: bach-collegium-stuttgart-1978-2
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1978, 1979]
+  place: null
+released: 1989
+original_label: null
+works:
+- {bwv: '65', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2b79da9d-f40c-4546-bfa6-86118f03a754
+  title: 'Die Bach-Kantate, Volume 21: BWV 65, 123, 154, 124'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [93dfe106-5c10-4f7a-ad6b-bdd2405acbd1]

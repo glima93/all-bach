@@ -1,0 +1,40 @@
+id: thomanerchor-leipzig-undated-7
+performers:
+- name: Thomanerchor Leipzig
+  role: choir
+- name: Gewandhausorchester Leipzig
+  role: orchestra
+- name: Hans Lissmann
+  role: tenor
+- name: Dorothea Schröder
+  role: contralto
+- name: Günther Ramin
+  role: organ
+- name: Friedbert Sammler
+  role: harpsichord
+- name: Karl Straube
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Grassimuseum
+released: 2018
+original_label: null
+works:
+- {bwv: '67', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d996abaa-ce14-45c7-944a-9c62adee19fe
+  title: Bach 333 - J.S. Bach The New Complete Edition
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 995a8150-123b-4f04-8c2c-904a262dd607
+  recordings: [6698ce94-7cae-4837-8fac-afea2e9d9ae4]

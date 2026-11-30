@@ -1,0 +1,28 @@
+id: william-davies-undated-2
+performers:
+- name: William Davies
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: St. Gabriel’s
+released: 1968
+original_label: null
+works:
+- {bwv: '80', complete: false, movements: [VIII. Choral "Das Wort sie sollen lassen stahn"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5b28d2a4-ca63-4455-af08-f5ad8c786b20
+  title: The Organ Plays Music for a Merry Christmas
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6ffe4a4b-9b17-4223-be2f-fc07a0f04083
+  recordings: [d3bada78-76ea-4708-b250-d29f092b5074]

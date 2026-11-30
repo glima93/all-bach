@@ -1,0 +1,27 @@
+id: vikingur-olafsson-2018-6
+performers:
+- name: Víkingur Ólafsson
+  role: piano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: [2018]
+  place: Harpa
+released: 2018
+original_label: null
+works:
+- {bwv: '54', complete: false, movements: [I. Aria (Alto) "Widerstehe doch der Sünde"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a2f33218-b59c-44f2-ad71-f59ffa360a52
+  title: Johann Sebastian Bach
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With piano, piano.
+musicbrainz:
+  artist: cea4a3b8-c26c-4b61-a243-cf72555e2c71
+  recordings: [a9f7a878-e65f-4ca6-b5ae-39017bbfdadd]

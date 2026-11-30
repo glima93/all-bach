@@ -1,0 +1,31 @@
+id: symphonieorchester-des-bayerischen-rundfunks-1951
+performers:
+- name: Symphonieorchester des Bayerischen Rundfunks
+  role: orchestra
+- name: Eugen Jochum
+  role: conductor
+- name: Elisabeth Schwarzkopf
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1951]
+  place: null
+released: 2007
+original_label: null
+works:
+- {bwv: '51', complete: false, movements: [I. Aria "Jauchzet Gott in allen Landen", V. "Alleluja"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1372fee3-e145-4a95-8d15-e50def7c1157
+  title: 'Bach: The Ultimate Collection'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 59cf9a49-c3b2-4388-8717-4fb836cc7269
+  recordings: [2c006706-d54b-452f-b325-dc79ca9ff889]

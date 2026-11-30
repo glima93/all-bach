@@ -1,0 +1,47 @@
+id: leonhardt-consort-1978
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Collegium Vocale Gent
+  role: choir
+- name: Knabenchor Hannover
+  role: choir
+- name: Gustav Leonhardt
+  role: conductor
+- name: Kurt Equiluz
+  role: tenor
+- name: Claus Lengert
+  role: performer
+- name: Paul Esswood
+  role: performer
+- name: Max van Egmond
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1978]
+  place: Doopsgezinde kerk
+released: 1994
+original_label: null
+works:
+- {bwv: '88', complete: true}
+- {bwv: '89', complete: true}
+- {bwv: '90', complete: true}
+- {bwv: '91', complete: true}
+- {bwv: '92', complete: true}
+- {bwv: '98', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/50a2f1ea-d3be-3ca8-8260-76052e32b911
+  title: 'Bach 2000: The Complete Bach Edition'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [38a66297-30a4-4ef3-8448-99b5ebc56ed4, 40b65c97-e9d2-4f7b-843c-2791ba9a3be5, 4b61e60b-b26a-4a46-8c37-fcf7d3e2a9cc,
+    5a0e6cd6-f194-4b84-b9fc-9e6ae36acc62, 6291df12-3197-4732-ae87-f0e16bffdc0a, 820a3a6e-83a2-4940-9550-9cc3edf89cb5,
+    83073646-4ae9-458e-9865-c9905dc924db]

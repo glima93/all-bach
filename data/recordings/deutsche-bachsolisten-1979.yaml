@@ -1,0 +1,30 @@
+id: deutsche-bachsolisten-1979
+performers:
+- name: Deutsche Bachsolisten
+  role: orchestra
+- name: Edita Gruberová
+  role: soprano
+- name: Helmut Winschermann
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1979]
+  place: Wiener Konzerthaus
+released: 1990
+original_label: null
+works:
+- {bwv: '51', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/23b42ba3-927d-4c8a-908c-f15c5f17a34a
+  title: Bach Masterpieces, Volume 5
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 3bf5a484-6a6a-40a2-bbd4-95129f53fbc3
+  recordings: [8bfb1bd2-db22-49d0-95f2-8b1fffe973fc]

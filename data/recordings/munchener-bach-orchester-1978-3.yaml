@@ -1,0 +1,40 @@
+id: munchener-bach-orchester-1978-3
+performers:
+- name: Münchener Bach‐Orchester
+  role: orchestra
+- name: Münchener Bach‐Chor
+  role: choir
+- name: Karl Richter
+  role: conductor
+- name: Peter Schreier
+  role: performer
+- name: Dietrich Fischer‐Dieskau
+  role: bass
+- name: Trudeliese Schmidt
+  role: alto
+- name: Edith Mathis
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1978]
+  place: Herkulessaal
+released: 1994
+original_label: null
+works:
+- {bwv: '70', complete: true}
+- {bwv: '96', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0e14db34-175e-48f7-811f-29a0a28df0c5
+  title: 'Kantaten, Vol. 5: Sonntage nach Trinitatis II'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 0b03ac9e-6647-4fe7-9924-d18f7b2643ee
+  recordings: [43bdeebd-4d2e-46fe-9d13-b9019ec1be77, 45f1c330-17e1-4a3b-90a3-dc885716000f, 9b9db97d-5e35-4b38-93b9-ed51a1ea8e6b,
+    ae0beb22-1d5b-4ca9-ac6f-56591cc5cf11]

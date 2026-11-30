@@ -1,0 +1,30 @@
+id: le-concert-d-astree-2008
+performers:
+- name: Le Concert d'Astrée
+  role: orchestra
+- name: Natalie Dessay
+  role: soprano
+- name: Emmanuelle Haïm
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2008]
+  place: Église Notre‐Dame du Liban
+released: 2008
+original_label: null
+works:
+- {bwv: '51', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/17417226-694f-43fa-a8a4-1442d91bea71
+  title: Cantatas BWV 51, 82a & 199
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: af36e5d8-b8d2-4d09-af20-44db75126d64
+  recordings: [ea7a555a-8dbd-413a-b177-838dd10bbe02]

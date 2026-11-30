@@ -1,0 +1,33 @@
+id: ricercar-consort-undated
+performers:
+- name: Ricercar Consort
+  role: orchestra
+- name: Carlos Mena
+  role: countertenor
+- name: Philippe Pierlot
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2001
+original_label: null
+works:
+- {bwv: '53', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c59ca21d-8707-4f50-a0d8-55e462d43bf0
+  title: De Æternitate
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6264b98d-4ddc-4b96-a79d-18f53394a99e
+  recordings: [888696dd-7823-45d2-8355-bc07eb54ca37]

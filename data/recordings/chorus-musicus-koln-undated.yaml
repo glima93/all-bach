@@ -1,0 +1,35 @@
+id: chorus-musicus-koln-undated
+performers:
+- name: Chorus Musicus Köln
+  role: choir
+- name: Das Neue Orchester
+  role: orchestra
+- name: Tobias Berndt
+  role: baritone
+- name: Hannah Morrison
+  role: soprano
+- name: Christoph Spering
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: Melanchthonkirche
+released: 2018
+original_label: null
+works:
+- {bwv: '80', complete: false, movements: ['II. Aria (Bass) con Choral (Sopran) "Alles, was von Gott geboren"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d996abaa-ce14-45c7-944a-9c62adee19fe
+  title: Bach 333 - J.S. Bach The New Complete Edition
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6f59dc73-dac1-437d-9e79-05eb4c98be69
+  recordings: [bac65b41-ec65-427b-9b98-b1f23bbac2b8]

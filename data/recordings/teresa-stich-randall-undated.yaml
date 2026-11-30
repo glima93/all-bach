@@ -1,0 +1,35 @@
+id: teresa-stich-randall-undated
+performers:
+- name: Teresa Stich‐Randall
+  role: soprano
+- name: Maurice André
+  role: trumpet
+- name: Karl Ristenpart
+  role: conductor
+- name: Kammerorchester des Saarländischen Rundfunks
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1982
+original_label: null
+works:
+- {bwv: '51', complete: false, movements: [I. Aria "Jauchzet Gott in allen Landen", IV. Chorale "Sei Lob und Preis
+      mit Ehren", V. "Alleluja"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2c22406d-5fb9-414b-97cb-e9d5e54796dd
+  title: 'Mozart: Exsultate Jubilate K. 165 / Bach: Cantate BWV 51'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: af743ad3-79e8-4ade-b308-0894cfd5a416
+  recordings: [5e66c2df-b617-4bff-8ea5-e0faa96c68dc]

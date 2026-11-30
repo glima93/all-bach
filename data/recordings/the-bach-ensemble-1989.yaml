@@ -1,0 +1,33 @@
+id: the-bach-ensemble-1989
+performers:
+- name: The Bach Ensemble
+  role: orchestra
+- name: Jan Opalach
+  role: bass
+- name: Joshua Rifkin
+  role: conductor
+- name: Helmuth Rilling
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1989]
+  place: Methuen Memorial Music Hall
+released: null
+original_label: null
+works:
+- {bwv: '56', complete: true}
+- {bwv: '82', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fac2d880-118e-46cd-ae85-cf5347fee024
+  title: Actus Tragicus - Cantatas 106, 131, 99, 56, 82 & 158
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8eea2dff-8c06-4a9b-b3f9-4acd0365522a
+  recordings: [1007e436-774a-43c8-8d72-e6299c60ef3f, ecb06a85-b6dd-48df-9a70-9d18e01a5b63]

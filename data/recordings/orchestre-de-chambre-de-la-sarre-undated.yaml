@@ -1,0 +1,38 @@
+id: orchestre-de-chambre-de-la-sarre-undated
+performers:
+- name: Orchestre de Chambre de la Sarre
+  role: orchestra
+- name: Ensemble vocal Yves Rudelle
+  role: choir
+- name: Karl Ristenpart
+  role: conductor
+- name: Jakob Stämpfli
+  role: bass
+- name: Kammerorchester des Saarländischen Rundfunks
+  role: orchestra
+- name: Yves Rudelle Vocal Ensemble
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1976
+original_label: null
+works:
+- {bwv: '56', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7a6a730a-aabd-40bb-8824-25ca923a4128
+  title: Cantate N° 56 "Ich Will Den Kreuzstab Gerne Tragen" / Cantate N° 169 "Got Soll Allein Herze Haben"
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 42da034d-8355-4237-885c-ac00656924aa
+  recordings: [36e93450-6f63-4abd-bbd7-b4a3ea36a190, a78a0085-c645-4bbc-9083-c8d80545e329]

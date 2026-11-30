@@ -1,0 +1,46 @@
+id: pforzheim-chamber-orchestra-1959-2
+performers:
+- name: Pforzheim Chamber Orchestra
+  role: orchestra
+- name: Heinrich Schütz Choir, Heilbronn
+  role: choir
+- name: Fritz Werner
+  role: conductor
+- name: Franz Kelch
+  role: bass
+- name: Helmut Krebs
+  role: tenor
+- name: Hertha Töpper
+  role: alto
+- name: Ingeborg Reichelt
+  role: soprano
+- name: Heinrich-Schütz-Chor Heilbronn
+  role: choir
+- name: Südwestdeutsches Kammerorchester Pforzheim
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1959]
+  place: Bartholomäuskirche
+released: 2004
+original_label: null
+works:
+- {bwv: '65', complete: true}
+- {bwv: '76', complete: true}
+- {bwv: '87', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8699ad72-4aeb-409a-b6a9-fc9f50732141
+  title: Cantatas, Vol. 1
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7728bbd6-1fd8-4027-9203-1e480fb56dbe
+  recordings: [25f5a1a7-024f-46b9-acbc-6fc159ae97c3, 7cbf00fa-5ca1-4583-bb93-e76fbd769855, 804aa800-710c-4855-b3b1-408d785c0d3c,
+    cf91bcdb-f855-4536-892f-f1254a552995, e10b2589-d618-40e8-9069-60ccccdb3b2d, e95f80cc-6a3d-45ec-9fdf-78e7ad2003dc,
+    f13719cc-da5e-49fb-b920-9f2fab39ad33]

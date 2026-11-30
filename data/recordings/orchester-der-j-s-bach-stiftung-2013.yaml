@@ -1,0 +1,38 @@
+id: orchester-der-j-s-bach-stiftung-2013
+performers:
+- name: Orchester der J. S. Bach-Stiftung
+  role: orchestra
+- name: Chor der J. S. Bach-Stiftung
+  role: choir
+- name: Rudolf Lutz
+  role: conductor
+- name: Wolf Matthias Friedrich
+  role: bass
+- name: Daniel Johannsen
+  role: performer
+- name: Margot Oitzinger
+  role: performer
+- name: Gudrun Sidonie Otto
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2013]
+  place: Evangelische Kirche
+released: 2014
+original_label: null
+works:
+- {bwv: '70', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/718b0792-a169-413d-b27f-c3bd1b71db39
+  title: Kantaten N° 12
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 7ec77a1b-c25e-4ef9-9f3e-8cc1e497bcaf
+  recordings: [366f5fa6-48c6-4afb-8c60-57afcb3bf520, f0fab4f4-60ad-45f4-a16d-24da72c7714a]

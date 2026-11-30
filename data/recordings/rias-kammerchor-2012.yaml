@@ -1,0 +1,31 @@
+id: rias-kammerchor-2012
+performers:
+- name: RIAS Kammerchor
+  role: choir
+- name: Akademie für Alte Musik Berlin
+  role: orchestra
+- name: René Jacobs
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2012]
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '55', complete: false, movements: [V. Choral "Bin ich gleich von dir gewichen"]}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/7fefb9c2-e6d5-4d36-94cd-a691306a1f9a
+  title: null
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f461b350-a814-4341-b427-c8fd59430d1f
+  recordings: [7fefb9c2-e6d5-4d36-94cd-a691306a1f9a]

@@ -1,0 +1,37 @@
+id: amsterdam-baroque-orchestra-1995-5
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Ton Koopman
+  role: conductor
+- name: Ruth Holton
+  role: soprano
+- name: Klaus Mertens
+  role: bass
+- name: Andreas Scholl
+  role: alto
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1995]
+  place: Waalse Kerk
+released: 1996
+original_label: null
+works:
+- {bwv: '54', complete: true}
+- {bwv: '63', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5436599d-16f6-436d-8e59-4f0bf4b54da9
+  title: Complete Cantatas, Volume 3
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [05132a51-b818-41ce-a6d8-619d621cb4b3, 53e79ac1-ac66-4483-b9e2-d4aaabb5b40a, 776d7025-de98-469c-a9b3-28b1b49452ee]

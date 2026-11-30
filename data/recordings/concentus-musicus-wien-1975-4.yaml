@@ -1,0 +1,36 @@
+id: concentus-musicus-wien-1975-4
+performers:
+- name: Concentus Musicus Wien
+  role: orchestra
+- name: Tölzer Knabenchor
+  role: choir
+- name: Nikolaus Harnoncourt
+  role: conductor
+- name: Paul Esswood
+  role: alto
+- name: Peter Jelosits
+  role: performer
+- name: Ruud van der Meer
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1975]
+  place: Casino Zögernitz
+released: 1988
+original_label: null
+works:
+- {bwv: '64', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4b326f14-60cf-473a-85a4-f69ca1019cf8
+  title: Das Kantatenwerk (Complete Cantatas) | BWV 61-64 | Vol. 16
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9b891046-35af-4eb0-a058-eba4c9b8d01f
+  recordings: [6dc5f78c-fded-45a9-97b8-a98ed9157c74, 6fc12cc7-b825-445b-b673-c21ae0cefbf8, 8e93c3bc-22b7-420d-92f9-c488ee7235e4]

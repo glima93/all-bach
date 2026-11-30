@@ -1,0 +1,44 @@
+id: amsterdam-baroque-orchestra-1998-7
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Ton Koopman
+  role: conductor
+- name: Klaus Mertens
+  role: bass
+- name: Jörg Dürmüller
+  role: tenor
+- name: Bogna Bartosz
+  role: alto
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1998]
+  place: Waalse Kerk
+released: 1999
+original_label: null
+works:
+- {bwv: '64', complete: true}
+- {bwv: '65', complete: true}
+- {bwv: '77', complete: true}
+- {bwv: '81', complete: true}
+- {bwv: '83', complete: true}
+- {bwv: '89', complete: true}
+- {bwv: '90', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/374087a0-4ed6-41d5-982f-0af781d98605
+  title: Complete Cantatas, Volume 8
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [02898699-efab-4530-be01-2cf6755c6933, 6c3b64fc-ae47-49e1-82fc-855cec3329b5, 7505f8b0-484a-42e5-a75d-a70f890e56c5,
+    80f86f68-c220-4118-9abc-315d545559e6, 8f571d8d-1623-439f-ac06-42f3154e27e7, c496dbab-0a7a-4194-8a28-c17f5c0d40b5,
+    e1308b6f-c232-4604-9e64-b16b05efccca, f3c2f879-c80b-4aed-a73f-70505acfe977]

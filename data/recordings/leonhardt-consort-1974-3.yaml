@@ -1,0 +1,33 @@
+id: leonhardt-consort-1974-3
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Gustav Leonhardt
+  role: conductor
+- name: Marianne Kweksilber
+  role: soprano
+- name: Paul Esswood
+  role: alto
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1974]
+  place: Doopsgezinde kerk
+released: 1988
+original_label: null
+works:
+- {bwv: '51', complete: true}
+- {bwv: '54', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/bc8a1462-d303-4d24-98af-faa34da3fce3
+  title: 'Das Kantatenwerk: Sacred Cantatas Vol. 3: BWV 37-52, 54-60'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [03671b55-f9d1-48db-b2be-a34bb18c45f1, c4502a6c-eb97-4b6b-8480-bb26be4eca0f]

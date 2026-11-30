@@ -1,0 +1,39 @@
+id: nederlands-vocal-ensemble-undated
+performers:
+- name: Nederlands Vocal Ensemble
+  role: choir
+- name: Deutsche Bachsolisten
+  role: orchestra
+- name: Ileana Cotrubaș
+  role: soprano
+- name: Kurt Equiluz
+  role: tenor
+- name: Julia Hamari
+  role: mezzo-soprano
+- name: William Reimer
+  role: bass-baritone
+- name: Helmut Winschermann
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Viersen
+released: 2018
+original_label: null
+works:
+- {bwv: '74', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d996abaa-ce14-45c7-944a-9c62adee19fe
+  title: Bach 333 - J.S. Bach The New Complete Edition
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5ba366dc-2fcf-43d8-a19a-933e691cb0be
+  recordings: [8bb93149-16a4-4d59-af60-19345496b9ac]
