@@ -4,8 +4,12 @@ performers:
   role: orchestra
 - name: Sir John Eliot Gardiner
   role: conductor
+- name: Malin Hartelius
+  role: soprano
 - name: Monteverdi Choir
   role: choir
+- name: Mark Padmore
+  role: tenor
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false

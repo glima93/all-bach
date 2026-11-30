@@ -6,6 +6,8 @@ performers:
   role: conductor
 - name: Monteverdi Choir
   role: choir
+- name: Peter Harvey
+  role: bass
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false

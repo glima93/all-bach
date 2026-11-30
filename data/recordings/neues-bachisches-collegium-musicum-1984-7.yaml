@@ -2,12 +2,10 @@ id: neues-bachisches-collegium-musicum-1984-7
 performers:
 - name: Neues Bachisches Collegium Musicum
   role: orchestra
-- name: Ludwig Güttler
-  role: trumpet
-- name: Heidi Riess
-  role: alto
 - name: Max Pommer
   role: conductor
+- name: Siegfried Lorenz
+  role: bass
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
@@ -17,16 +15,16 @@ recorded:
 released: 1984
 original_label: null
 works:
-- {bwv: '77', complete: false, movements: ['V. Aria (Alt) "Ach, es bleibt in meiner Liebe"']}
+- {bwv: '82', complete: true}
 links:
 - platform: musicbrainz
   kind: release
-  url: https://musicbrainz.org/release/72dc27ee-e7d3-49fa-af78-d38432862e38
-  title: Die Bach-Trompete
+  url: https://musicbrainz.org/release/be2d4032-f881-44f6-b9ae-ff0b1cb1b743
+  title: Kantaten
 status: draft
 help_wanted:
 - Streaming links (Spotify, Apple Music, YouTube …)
 notes: null
 musicbrainz:
   artist: 9140cc7a-66d1-4375-9846-d0e5d1f80ca9
-  recordings: [1f609ca0-21d8-48c9-8beb-1d48782c00b3]
+  recordings: [bda4b735-d8d8-45e5-aa63-ed59f0ca93c6]

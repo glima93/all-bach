@@ -1,4 +1,4 @@
-id: rca-symphony-orchestra-undated
+id: rca-symphony-orchestra-1946
 performers:
 - name: RCA Symphony Orchestra
   role: orchestra
@@ -12,7 +12,7 @@ instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
 recorded:
-  years: []
+  years: [1946]
   place: null
 released: 1996
 original_label: null
@@ -25,10 +25,9 @@ links:
   title: 'Prima Voce: Marian Anderson'
 status: draft
 help_wanted:
-- Recording year
 - Recording place
 - Streaming links (Spotify, Apple Music, YouTube …)
 notes: null
 musicbrainz:
   artist: 3b3ad270-1e27-4086-9d15-a9fba99009d7
-  recordings: [516e50b6-435a-4948-b170-d08cda58ba66]
+  recordings: [46990a44-28c5-4272-88ec-32d6043865d4, 516e50b6-435a-4948-b170-d08cda58ba66]

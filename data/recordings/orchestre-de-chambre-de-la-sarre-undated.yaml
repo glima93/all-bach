@@ -8,10 +8,10 @@ performers:
   role: conductor
 - name: Jakob Stämpfli
   role: bass
-- name: Kammerorchester des Saarländischen Rundfunks
-  role: orchestra
 - name: Yves Rudelle Vocal Ensemble
   role: choir
+- name: Kammerorchester des Saarländischen Rundfunks
+  role: orchestra
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false

@@ -2,6 +2,8 @@ id: concerto-amsterdam-1967
 performers:
 - name: Concerto Amsterdam
   role: orchestra
+- name: Monteverdi‐Chor Hamburg
+  role: choir
 - name: Amsterdamer Kantorei
   role: choir
 - name: Jaap Schröder
@@ -9,13 +11,13 @@ performers:
 - name: Max van Egmond
   role: bass
 - name: Jürgen Jürgens
-  role: performer
+  role: conductor
 - name: Rotraud Hansmann
   role: soprano
 - name: Sheila Armstrong
-  role: performer
+  role: organ
 instrument: voices-and-instruments
-performance_practice: unknown
+performance_practice: historical
 arrangement: false
 recorded:
   years: [1967]
@@ -37,4 +39,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: c512571f-512d-4acf-9e9e-d196918f901a
-  recordings: [b0e7c24c-a7ce-47a9-a6d9-b769290828d3, ded88467-6208-4ebf-b317-6348462df65e]
+  recordings: [277a7864-1114-4de7-8ba2-3413b9950fa6, b0e7c24c-a7ce-47a9-a6d9-b769290828d3, ded88467-6208-4ebf-b317-6348462df65e]

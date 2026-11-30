@@ -4,8 +4,14 @@ performers:
   role: orchestra
 - name: Sir John Eliot Gardiner
   role: conductor
+- name: Joanne Lunn
+  role: soprano
 - name: Monteverdi Choir
   role: choir
+- name: Julian Podger
+  role: tenor
+- name: Stephen Varcoe
+  role: bass
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false

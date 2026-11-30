@@ -12,10 +12,11 @@ arrangement: false
 recorded:
   years: [1958]
   place: Grunewaldkirche
-released: 1999
+released: 1994
 original_label: null
 works:
-- {bwv: '73', complete: false, movements: ['IV. Aria (Bass) "Herr, so du willt"']}
+- {bwv: '73', complete: false, movements: ['III. Recitativo (Bass) "Ach, unser Wille bleibt verkehrt"', 'IV. Aria
+      (Bass) "Herr, so du willt"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: dea28aa9-1086-4ffa-8739-0ccc759de1ce
-  recordings: [b68e69e9-3b03-442c-83ec-9498b8b06eb2]
+  recordings: [31eb2df4-fba6-4156-b143-5ed2148a8166, b68e69e9-3b03-442c-83ec-9498b8b06eb2]

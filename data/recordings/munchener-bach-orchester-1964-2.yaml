@@ -4,12 +4,12 @@ performers:
   role: orchestra
 - name: Münchener Bach‐Chor
   role: choir
-- name: Hertha Töpper
-  role: alto
 - name: Karl Richter
   role: conductor
 - name: Ernst Haefliger
   role: tenor
+- name: Hertha Töpper
+  role: alto
 - name: Kieth Engen
   role: performer
 instrument: voices-and-instruments
@@ -18,7 +18,7 @@ arrangement: false
 recorded:
   years: [1964]
   place: Herkulessaal
-released: 1994
+released: 1978
 original_label: null
 works:
 - {bwv: '60', complete: true}
@@ -33,4 +33,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 0b03ac9e-6647-4fe7-9924-d18f7b2643ee
-  recordings: [6c39778d-464e-4552-853f-1565b942b032, b1826bfb-17a8-476d-a9c0-adef8e05d550]
+  recordings: [28e8f63b-c60a-46b2-b185-0608f0f5adc2, 6c39778d-464e-4552-853f-1565b942b032, b1826bfb-17a8-476d-a9c0-adef8e05d550]

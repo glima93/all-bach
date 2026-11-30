@@ -10,7 +10,7 @@ performers:
   role: orchestra
 instrument: voices-and-instruments
 performance_practice: historical
-arrangement: false
+arrangement: true
 recorded:
   years: []
   place: null

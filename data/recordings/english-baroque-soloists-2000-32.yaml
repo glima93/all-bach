@@ -4,8 +4,12 @@ performers:
   role: orchestra
 - name: Sir John Eliot Gardiner
   role: conductor
+- name: James Gilchrist
+  role: tenor
 - name: Monteverdi Choir
   role: choir
+- name: Peter Harvey
+  role: bass
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false

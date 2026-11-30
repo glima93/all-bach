@@ -2,12 +2,14 @@ id: concerto-amsterdam-1969
 performers:
 - name: Concerto Amsterdam
   role: orchestra
+- name: Monteverdi‐Chor Hamburg
+  role: choir
 - name: Junge Kantorei
   role: choir
 - name: Jaap Schröder
   role: conductor
 - name: Jürgen Jürgens
-  role: performer
+  role: conductor
 - name: Sheila Armstrong
   role: performer
 - name: Max van Egmond
@@ -15,7 +17,7 @@ performers:
 - name: Helen Watts
   role: performer
 instrument: voices-and-instruments
-performance_practice: unknown
+performance_practice: historical
 arrangement: false
 recorded:
   years: [1969]
@@ -35,4 +37,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: c512571f-512d-4acf-9e9e-d196918f901a
-  recordings: [032aa678-a3de-4cf2-b2a5-24115039d65f, d689b463-a2b1-4878-b9b8-e84a088b5fcb]
+  recordings: [032aa678-a3de-4cf2-b2a5-24115039d65f, b5058804-502c-40db-a77c-a8a7068aaa00, d689b463-a2b1-4878-b9b8-e84a088b5fcb]

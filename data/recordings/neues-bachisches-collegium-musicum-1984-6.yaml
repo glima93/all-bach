@@ -2,29 +2,31 @@ id: neues-bachisches-collegium-musicum-1984-6
 performers:
 - name: Neues Bachisches Collegium Musicum
   role: orchestra
+- name: Ludwig Güttler
+  role: trumpet
+- name: Heidi Riess
+  role: alto
 - name: Max Pommer
   role: conductor
-- name: Monika Frimmer
-  role: soprano
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
 recorded:
   years: [1984]
   place: Paul-Gerhardt-Kirche
-released: 1988
+released: 1984
 original_label: null
 works:
-- {bwv: '51', complete: false, movements: [I. Aria "Jauchzet Gott in allen Landen"]}
+- {bwv: '77', complete: false, movements: ['V. Aria (Alt) "Ach, es bleibt in meiner Liebe"']}
 links:
 - platform: musicbrainz
   kind: release
-  url: https://musicbrainz.org/release/4f6b880e-b442-4ec9-829e-faa00ec12c01
-  title: 'Sternstunden der Musik: J. S. Bach'
+  url: https://musicbrainz.org/release/72dc27ee-e7d3-49fa-af78-d38432862e38
+  title: Die Bach-Trompete
 status: draft
 help_wanted:
 - Streaming links (Spotify, Apple Music, YouTube …)
 notes: null
 musicbrainz:
   artist: 9140cc7a-66d1-4375-9846-d0e5d1f80ca9
-  recordings: [09a74326-9ce6-42e7-bd73-e47df3631858]
+  recordings: [1f609ca0-21d8-48c9-8beb-1d48782c00b3]
