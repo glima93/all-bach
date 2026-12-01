@@ -1,0 +1,41 @@
+id: munchener-kammerorchester-2008-4
+performers:
+- name: Münchener Kammerorchester
+  role: orchestra
+- name: Alexander Liebreich
+  role: conductor
+- name: Rosario Conte
+  role: theorbo
+- name: Kristin von der Goltz
+  role: cello
+- name: Hilary Hahn
+  role: violin
+- name: 北谷直樹
+  role: harpsichord
+- name: Matthias Goerne
+  role: bass
+- name: Christine Schäfer
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2008]
+  place: Himmelfahrtskirche
+released: 2010
+original_label: null
+works:
+- {bwv: '117', complete: false, movements: [VI. Aria (Bass) "Wenn Trost und Hülf ermangeln muss"]}
+- {bwv: '140', complete: false, movements: ['III. Aria (Sop, Bass) “Wann kömmst du, mein Heil?”']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/893fc1cf-7e80-4609-aac0-965f3b8472f9
+  title: Violin and Voice
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6cd8706c-2bf1-4406-8377-187136acb110
+  recordings: [013d0658-2a88-4d10-9151-855b67204fc7, b20c7ec2-ddab-4154-8637-517da1f8a9a0]

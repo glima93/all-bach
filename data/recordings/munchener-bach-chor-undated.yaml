@@ -1,0 +1,34 @@
+id: munchener-bach-chor-undated
+performers:
+- name: Münchener Bach‐Chor
+  role: choir
+- name: Münchener Bach‐Orchester
+  role: orchestra
+- name: Peter Schreier
+  role: tenor
+- name: Karl Richter
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1990
+original_label: null
+works:
+- {bwv: '140', complete: false, movements: [IV. Choral (Tenor) “Zion hört die Wächter singen”]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1295c869-680e-408b-b217-d6101b8d65d4
+  title: Splendeurs de la Musique sacrée
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6257766f-1331-4a57-8009-763febe5dcc9
+  recordings: [3e57211c-aa79-4a82-9640-72df4466557f]

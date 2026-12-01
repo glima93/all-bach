@@ -1,0 +1,31 @@
+id: orchestre-revolutionnaire-et-romantique-2008
+performers:
+- name: Orchestre Révolutionnaire et Romantique
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Monteverdi Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2008]
+  place: Royal Festival Hall
+released: 2010
+original_label: null
+works:
+- {bwv: '150', complete: false, movements: [VI. Coro "Meine Augen sehen stets zu dem Herrn", VII. Coro "Meine Tage
+      in dem Leide"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d70aaad6-7c52-4fb8-a1b2-a175a69c1a17
+  title: Symphony 4
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 1242f4ad-264d-4b7f-870b-91116d7885fd
+  recordings: [d5991f55-7a7b-43b9-bfa6-507e078cc4e3]

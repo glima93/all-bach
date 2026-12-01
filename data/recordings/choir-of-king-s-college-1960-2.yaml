@@ -1,0 +1,28 @@
+id: choir-of-king-s-college-1960-2
+performers:
+- name: Choir of King’s College, Cambridge
+  role: choir
+- name: Sir David Willcocks
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1960]
+  place: King’s College Chapel
+released: 2015
+original_label: null
+works:
+- {bwv: '140', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/74c2d7ba-835d-47a7-978c-5a939a4c7612
+  title: The Complete Argo Recordings
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 67af7195-bcc0-413e-969b-b26f8a41d5ff
+  recordings: [d76e4031-115d-41b2-9ad7-672baf706a76]

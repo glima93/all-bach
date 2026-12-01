@@ -1,0 +1,28 @@
+id: ricercar-consort-2004
+performers:
+- name: Ricercar Consort
+  role: orchestra
+- name: Philippe Pierlot
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2004]
+  place: Eglise de Saint Loup sur Thouet
+released: 2005
+original_label: null
+works:
+- {bwv: '150', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0c71322e-db17-427f-b6e8-311127bef615
+  title: Actus tragicus
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 6264b98d-4ddc-4b96-a79d-18f53394a99e
+  recordings: [c78cc70b-c56b-4d3c-9980-8a43c2a0cfe6]

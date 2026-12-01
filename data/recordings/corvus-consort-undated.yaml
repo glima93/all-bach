@@ -1,0 +1,31 @@
+id: corvus-consort-undated
+performers:
+- name: Corvus Consort
+  role: choir
+- name: Ferio Saxophone Quartet
+  role: ensemble
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2022
+original_label: null
+works:
+- {bwv: '138', complete: false, movements: [VI. Choral "Weil du mein Gott und Vater bist"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/80169b78-3f0c-4660-81d1-102e8ffadab5
+  title: Revoiced
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a46b7b37-0f16-4353-8226-ef753e0ce8d8
+  recordings: [36ee52db-0169-4937-9803-abd1fd24cbca]

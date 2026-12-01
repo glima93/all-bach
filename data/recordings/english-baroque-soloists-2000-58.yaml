@@ -1,0 +1,31 @@
+id: english-baroque-soloists-2000-58
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Monteverdi Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Chiesa di San Marco
+released: 2000
+original_label: null
+works:
+- {bwv: '111', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/dbed0457-ddfa-4659-aae4-bb263dc2c341
+  title: 'Cantatas for the 3rd Sunday after Epiphany: BWV 72, 73, 111, 156 (The Monteverdi Choir, The English Baroque
+    Soloists feat. conductor: John Eliot Gardiner)'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [f1db6888-dab9-47a3-9aef-206e9787f974]

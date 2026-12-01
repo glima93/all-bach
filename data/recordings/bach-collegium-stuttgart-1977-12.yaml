@@ -1,0 +1,35 @@
+id: bach-collegium-stuttgart-1977-12
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+- name: Aldo Baldin
+  role: tenor
+- name: Ria Bollen
+  role: alto
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1977, 1978]
+  place: Gedächtniskirche Stuttgart
+released: 2000
+original_label: null
+works:
+- {bwv: '136', complete: true}
+- {bwv: '138', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/bc6be9e5-d311-46ef-8f03-5010b14dae86
+  title: Cantatas, BWV 136–139
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [37ae8847-4ae5-41d4-9102-2d2d9f6e5167, f4184cb5-cc8d-41a7-9766-2ca63b965e23]

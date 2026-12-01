@@ -1,0 +1,30 @@
+id: bach-collegium-stuttgart-1974-6
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Figuralchor der Gedächtniskirche Stuttgart
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1974]
+  place: Gedächtniskirche Stuttgart
+released: 1988
+original_label: null
+works:
+- {bwv: '130', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b0500d07-c953-4fd2-ae02-cbc8310d6016
+  title: 'Die Bach Kantate, Volume 17: BWV 10, 130, 17'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [dc544d82-5496-4da6-bb18-34b1ba9a6b72]

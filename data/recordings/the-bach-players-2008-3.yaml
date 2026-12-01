@@ -1,0 +1,26 @@
+id: the-bach-players-2008-3
+performers:
+- name: The Bach Players
+  role: ensemble
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2008]
+  place: St Michael’s Church
+released: 2011
+original_label: null
+works:
+- {bwv: '150', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1a037299-8b28-43b5-b6fe-1039669cd5a1
+  title: Every One a Chaconne
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 1fb38ea7-8ad0-43e8-b046-d371eeb998ba
+  recordings: [aadccaa9-387d-45b6-94a5-7e06929056a1]

@@ -1,0 +1,36 @@
+id: gachinger-kantorei-stuttgart-1983
+performers:
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+- name: Württembergisches Kammerorchester Heilbronn
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Philippe Huttenlocher
+  role: performer
+- name: Arleen Augér
+  role: performer
+- name: Aldo Baldin
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1983, 1984]
+  place: Gedächtniskirche Stuttgart
+released: 1985
+original_label: null
+works:
+- {bwv: '140', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a3fc1891-e74f-45da-bc52-8e5393f5a8e7
+  title: 'Die Bach-Kantate, Volume 6: BWV 50, 140, 29'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e8e5f32c-41c6-453f-914e-08468b47f385
+  recordings: [4a517bac-8058-4dbb-afe8-a86a3eb49b55, d2a2203d-84b3-4d96-b14b-3c4449b79f2a]

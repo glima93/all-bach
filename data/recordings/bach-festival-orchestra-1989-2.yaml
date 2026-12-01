@@ -1,0 +1,38 @@
+id: bach-festival-orchestra-1989-2
+performers:
+- name: Bach Festival Orchestra
+  role: orchestra
+- name: Bach Choir of Bethlehem
+  role: choir
+- name: Greg Funfgeld
+  role: conductor
+- name: Daniel Lichti
+  role: performer
+- name: David Gordon
+  role: tenor
+- name: Henriette Schellenberg
+  role: performer
+- name: Bethlehem Bach Festival Orchestra
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1989]
+  place: First Presbyterian Church of Bethlehem
+released: 1989
+original_label: null
+works:
+- {bwv: '140', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/52be9326-8297-470b-88ee-e9d58142aebb
+  title: 'Wachet Auf!: Cantatas BWV 56 & 140 / Motet BWV Anh. 159'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 93f96bc2-2240-4876-a903-36f0be079e9a
+  recordings: [55f99369-187f-4ba1-a44c-6154660ee95e, 94861cdd-9cf4-4a9a-a98f-1eb831aacb07]

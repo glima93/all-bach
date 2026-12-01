@@ -1,0 +1,36 @@
+id: leonhardt-consort-1984-2
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Knabenchor Hannover
+  role: choir
+- name: Collegium Vocale Gent
+  role: choir
+- name: Gustav Leonhardt
+  role: conductor
+- name: Roger Cericius
+  role: treble
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1984]
+  place: null
+released: 1989
+original_label: null
+works:
+- {bwv: '143', complete: true}
+- {bwv: '144', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/92ff4769-fab0-4dd0-b8c5-e6878eac7400
+  title: Das Kantatenwerk, Volume 35
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [4a167a3f-48d4-4892-825a-31f870fc2f75, c6f7dec8-075c-4c4f-992c-8487231a0f27, efe975dd-63e6-435b-8782-9648588db675]

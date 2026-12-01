@@ -1,0 +1,32 @@
+id: nienke-oostenrijk-1998
+performers:
+- name: Nienke Oostenrijk
+  role: soprano
+- name: Pauline Oostenrijk
+  role: oboe d'amore
+- name: Siebe Henstra
+  role: keyboard
+- name: Lucia Swarts
+  role: cello
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1998]
+  place: Doopsgezinde kerk
+released: 2001
+original_label: null
+works:
+- {bwv: '144', complete: false, movements: [V. Aria (Sopran) "Genügsamkeit ist ein Schatz in diesem Leben"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/88028175-1a7a-40c6-9c77-2e8d5a994c03
+  title: Aangenaam Klassiek Editie 2001
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 19f39709-c73b-45f8-92e9-59dbe284ee2a
+  recordings: [a8ea218a-b462-4d86-94fa-83b68e1862a8]

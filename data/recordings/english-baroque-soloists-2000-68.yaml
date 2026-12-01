@@ -1,0 +1,31 @@
+id: english-baroque-soloists-2000-68
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Monteverdi Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Unser Lieben Frauen
+released: 2006
+original_label: null
+works:
+- {bwv: '130', complete: true}
+- {bwv: '149', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1780c3a3-4913-4f05-921a-2b100f4b1d1e
+  title: 'Cantatas, Volume 7: Ambronay/Bremen'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [46287278-5e05-4192-9999-76a37d4507fc, 89ec574e-aae8-4e1b-ad95-45391fa61b39]

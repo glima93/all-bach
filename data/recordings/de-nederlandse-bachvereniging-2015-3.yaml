@@ -1,0 +1,28 @@
+id: de-nederlandse-bachvereniging-2015-3
+performers:
+- name: De Nederlandse Bachvereniging
+  role: ensemble
+- name: Jos van Veldhoven
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2015]
+  place: Oostkerk
+released: null
+original_label: null
+works:
+- {bwv: '131', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/ddd6a515-33fb-46fc-b0f7-2d052aeeead2
+  title: null
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: d7b94f52-d41b-4a01-9679-ceb4f23dba8e
+  recordings: [ddd6a515-33fb-46fc-b0f7-2d052aeeead2]

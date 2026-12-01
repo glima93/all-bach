@@ -1,0 +1,36 @@
+id: bambini-di-praga-1997-3
+performers:
+- name: Bambini di Praga
+  role: choir
+- name: Jan Kalfus
+  role: performer
+- name: Bohumil Kulínský
+  role: conductor
+- name: Kühnův smíšený sbor
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1997]
+  place: St. Claire Church
+released: 1997
+original_label: null
+works:
+- {bwv: '115', complete: false, movements: [VI. Choral "Drum so laßt uns immerdar"]}
+- {bwv: '140', complete: false, movements: [VII. Choral “Gloria sei dir gesungen”]}
+- {bwv: '145', complete: false, movements: ['a. Chorale "Auf, mein Herz, des Herren Tag"']}
+- {bwv: '148', complete: false, movements: [VI. Choral "Amen zu aller Stund"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3646e2b1-553b-4378-bd80-dfc573fe5473
+  title: Jesus bleibet meine Freude
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 403d0055-8939-40f3-8fd5-8f7c47440fa6
+  recordings: [35ccfb5a-08ef-47d0-b488-27e8bb65bbfc, 5015947d-5a57-4cdb-a761-0d7cfcfee74b, 7a9e1f89-bef6-456c-a0b9-f72c66918c5a,
+    c75e4842-367a-45df-b229-34e3d3948f98]

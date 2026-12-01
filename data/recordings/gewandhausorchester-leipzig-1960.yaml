@@ -1,0 +1,42 @@
+id: gewandhausorchester-leipzig-1960
+performers:
+- name: Gewandhausorchester Leipzig
+  role: orchestra
+- name: Thomanerchor
+  role: choir
+- name: Kurt Thomas
+  role: conductor
+- name: Theo Adam
+  role: bass
+- name: Hans-Joachim Rotzsch
+  role: tenor
+- name: Elisabeth Grümmer
+  role: performer
+- name: Marga Höffgen
+  role: performer
+- name: Thomanerchor Leipzig
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1960]
+  place: Thomaskirche
+released: 1999
+original_label: null
+works:
+- {bwv: '111', complete: true}
+- {bwv: '140', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/02e403d1-bbb4-46ef-b403-d8488317005b
+  title: 'Cantatas IV: BWV 111, 140, 71'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c51f9557-009f-420b-a933-47889780aad3
+  recordings: [0d3476f9-1b52-4605-9320-772ab2662ade, 7a41f4d9-11e5-4f4b-a8be-76d5d1ce4fa0, e0879dc8-c3e4-4a4f-976e-dabe6c2b6b7b,
+    f792ca24-7f9c-4158-a549-1b9b202e83a1]

@@ -1,0 +1,36 @@
+id: concentus-musicus-wien-1983-4
+performers:
+- name: Concentus Musicus Wien
+  role: orchestra
+- name: Nikolaus Harnoncourt
+  role: conductor
+- name: Allan Bergius
+  role: treble
+- name: Kurt Equiluz
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1983]
+  place: null
+released: 1989
+original_label: null
+works:
+- {bwv: '145', complete: false, movements: ['I. Aria Duetto (Sopran, Tenor) "Ich lebe, mein Herze, zu deinem Ergötzen"',
+    'II. Recitativo (Tenor) "Nun fordre, Moses, wie du willt"', 'III. Aria (Bass) "Merke, mein Herze, beständig
+      nur dies"', IV. Recitativo (Sopran) "Mein Jesus lebt", V. Choral "Drum wir auch billig fröhlich sein"]}
+- {bwv: '146', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/92ff4769-fab0-4dd0-b8c5-e6878eac7400
+  title: Das Kantatenwerk, Volume 35
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9b891046-35af-4eb0-a058-eba4c9b8d01f
+  recordings: [19bbd311-0746-4909-abde-b177937dcc71, 5bcb9a4d-f35b-4c8b-8ed6-b3ebae29b555]

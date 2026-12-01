@@ -1,0 +1,49 @@
+id: ricercar-consort-1991
+performers:
+- name: Ricercar Consort
+  role: ensemble
+- name: François Fernandez
+  role: violin
+- name: Bernard Foccroulle
+  role: organ
+- name: Éric Mathot
+  role: double bass
+- name: Wouter Möller
+  role: cello
+- name: Philippe Pierlot
+  role: bass viol
+- name: Marcel Ponseele
+  role: oboe
+- name: Sophie Watillon
+  role: bass viol
+- name: James Bowman
+  role: countertenor
+- name: Max van Egmond
+  role: bass
+- name: Guy de Mey
+  role: tenor
+- name: Greta de Reyghere
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1991]
+  place: null
+released: 2020
+original_label: null
+works:
+- {bwv: '131', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/329e6c47-7736-4dd4-9d15-766807d2b3ce
+  title: Masters of the German Baroque
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 6264b98d-4ddc-4b96-a79d-18f53394a99e
+  recordings: [ce3a72ef-5adc-4587-a8eb-a1aa7be43248]

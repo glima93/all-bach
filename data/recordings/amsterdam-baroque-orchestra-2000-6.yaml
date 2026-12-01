@@ -1,0 +1,50 @@
+id: amsterdam-baroque-orchestra-2000-6
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Ton Koopman
+  role: conductor
+- name: Christoph Prégardien
+  role: tenor
+- name: Klaus Mertens
+  role: bass
+- name: Annette Markert
+  role: alto
+- name: Lisa Larsson
+  role: performer
+- name: Sibylla Rubens
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Waalse Kerk
+released: 2001
+original_label: null
+works:
+- {bwv: '107', complete: true}
+- {bwv: '111', complete: true}
+- {bwv: '114', complete: true}
+- {bwv: '116', complete: true}
+- {bwv: '121', complete: true}
+- {bwv: '124', complete: true}
+- {bwv: '135', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/689a52aa-923e-4816-8d47-3807c3147e82
+  title: Complete Cantatas, Volume 12
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [0d005cb1-fa82-4f8e-9922-47486e548b4a, 3aa10ee3-0c16-4d25-a58d-13cad6b6e910, 4355072f-0f11-460e-819d-0921f185b0c9,
+    6e8397bb-4a00-4100-8399-4f7ae88b3962, 6e94ae9a-4ab9-4a5b-9e1d-b87ca3732205, 74a1382c-8671-401f-a0fa-61cef1c7a924,
+    74dd7dab-ae35-41f3-bd86-8e6b8bd8a491, 9133cf7c-4b1e-4370-bd5f-245f86e60d0b, 963b8582-bdfb-4867-bfec-ddd3e93264ac,
+    b525f556-f79e-4fc9-8159-3cd206e2252d, d0d6bd23-fed0-40a7-a158-6ef035d6e0d0, efab37d7-bf26-4426-bedd-49ca0558f7de,
+    f24a122c-4c69-4806-b514-b4bc73dd5398, f95c9f8b-7955-4519-8d83-51029141a368]

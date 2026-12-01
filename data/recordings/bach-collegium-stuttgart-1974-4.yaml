@@ -1,0 +1,30 @@
+id: bach-collegium-stuttgart-1974-4
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1974]
+  place: Gedächtniskirche Stuttgart
+released: 1992
+original_label: null
+works:
+- {bwv: '110', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c7735623-07cf-4a61-abb1-f35321f794e3
+  title: Kantaten zum Weihnachtsfestkreis
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [077ec076-c97e-4ffc-aa62-cdb47e9709c0]

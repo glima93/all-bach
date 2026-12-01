@@ -1,0 +1,36 @@
+id: hymnuschor-undated
+performers:
+- name: Hymnuschor
+  role: choir
+- name: Stuttgart Chamber Orchestra
+  role: orchestra
+- name: Karl Münchinger
+  role: conductor
+- name: Stuttgarter Hymnus-Chorknaben
+  role: choir
+- name: Stuttgarter Kammerorchester
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1996
+original_label: null
+works:
+- {bwv: '140', complete: false, movements: ['I. Coro “Wachet auf, ruft uns die Stimme”']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8146cea0-ce58-458c-b9ee-42eec4a4ce8c
+  title: 'Music: An Appreciation, Sixth Edition'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 44d64561-c3b5-4364-9964-f4f4cf58180a
+  recordings: [7d827d82-5caf-42a8-b7a4-2b2e91bce8af]

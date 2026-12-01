@@ -1,0 +1,32 @@
+id: netherlands-bach-collegium-1999-19
+performers:
+- name: Netherlands Bach Collegium
+  role: orchestra
+- name: Pieter Jan Leusink
+  role: conductor
+- name: Holland Boys Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: Sint-Nicolaaskerk
+released: 2000
+original_label: null
+works:
+- {bwv: '111', complete: true}
+- {bwv: '114', complete: true}
+- {bwv: '135', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6038c192-1833-4f80-96ec-36c3196de856
+  title: 'Bach Edition, Volume 5: Cantatas/Kantaten, Volume II'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
+  recordings: [545ad256-d709-4ca9-a38f-9a7f71246064, 9609eb7a-00c3-4e2b-b216-dd8750cae48d, e5c4d61e-56cf-4776-a536-d0feffebfb4a]

@@ -1,0 +1,33 @@
+id: st-petersburg-conservatory-chamber-orchestra-1994-2
+performers:
+- name: St. Petersburg Conservatory Chamber Orchestra
+  role: orchestra
+- name: Alexander Titov
+  role: performer
+- name: Александр Титов
+  role: conductor
+- name: St. Petersburg Conservatory Chorus
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1994]
+  place: null
+released: 1994
+original_label: null
+works:
+- {bwv: '122', complete: false, movements: [I. Coro "Das neugeborne Kindelein"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/eb9c88e2-3934-4f6e-a140-c6208b13ceaf
+  title: Great Choral Music
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: dd161f86-d631-48a7-8bcd-eec8a1c6cf49
+  recordings: [7bbdf9a2-d758-401b-973d-bc8681b66319]

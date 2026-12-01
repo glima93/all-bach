@@ -1,0 +1,33 @@
+id: bach-collegium-stuttgart-1980-19
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+- name: Wolfgang Schöne
+  role: bass
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1980]
+  place: Gedächtniskirche Stuttgart
+released: 1989
+original_label: null
+works:
+- {bwv: '123', complete: true}
+- {bwv: '124', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2b79da9d-f40c-4546-bfa6-86118f03a754
+  title: 'Die Bach-Kantate, Volume 21: BWV 65, 123, 154, 124'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [10faf6d2-48b5-48d1-b0ab-331253dee7f4, 61aa0077-e4d8-4066-bb16-e6d88b2efdc0, f029f2b2-9af0-4db2-8adb-de2374d496de]

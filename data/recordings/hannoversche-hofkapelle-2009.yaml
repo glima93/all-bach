@@ -1,0 +1,30 @@
+id: hannoversche-hofkapelle-2009
+performers:
+- name: Hannoversche Hofkapelle
+  role: orchestra
+- name: Alsfelder Vokalensemble
+  role: choir
+- name: Wolfgang Helbich
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2009]
+  place: Festhalle der Johannischen Kirche
+released: 2012
+original_label: null
+works:
+- {bwv: '150', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/92c63a9e-4b25-42f5-933c-b08ece9cf7ba
+  title: Apocryphal Bach Masses II
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: cc612b8b-0c1d-4d90-b96b-70a82e789e55
+  recordings: [7e70d74e-d898-48a5-a54d-cb7bda68b1fb, 80066e4d-cf97-45bf-a2a7-9ed787963a51]

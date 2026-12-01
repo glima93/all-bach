@@ -1,0 +1,32 @@
+id: orchester-der-wiener-staatsoper-1952-4
+performers:
+- name: Orchester der Wiener Staatsoper
+  role: orchestra
+- name: Michael Gielen
+  role: conductor
+- name: Wiener Kammerchor
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1952]
+  place: null
+released: 2013
+original_label: null
+works:
+- {bwv: '122', complete: true}
+- {bwv: '133', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0824ea87-fd5d-431b-9ce0-9d9e9be33fe1
+  title: Bigger Bach Set
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 60cc7738-673d-45e3-8cdb-5412e09cb1c5
+  recordings: [3f8f15f0-cc74-4e44-bc95-e85fbf93737a, b57a8d94-033f-4a07-aed3-380b3925a0b3]

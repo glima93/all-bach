@@ -1,0 +1,32 @@
+id: mormon-tabernacle-choir-undated-2
+performers:
+- name: Mormon Tabernacle Choir
+  role: choir
+- name: The Philadelphia Orchestra
+  role: orchestra
+- name: The Tabernacle Choir at Temple Square
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 1994
+original_label: null
+works:
+- {bwv: '140', complete: false, movements: [IV. Choral (Tenor) “Zion hört die Wächter singen”]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/97a02d70-5343-42e2-aa64-e23f1b6b9cfc
+  title: Chœurs éternels
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 82799747-1c25-4df6-92e1-6803e330b7f7
+  recordings: [96be6cf1-c147-4161-b728-35847e47be1b]

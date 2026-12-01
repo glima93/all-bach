@@ -1,0 +1,42 @@
+id: neues-bachisches-collegium-musicum-1984-9
+performers:
+- name: Neues Bachisches Collegium Musicum
+  role: orchestra
+- name: Thomanerchor
+  role: choir
+- name: Ludwig Güttler
+  role: trumpet
+- name: Max Pommer
+  role: conductor
+- name: Roland Rudolph
+  role: trumpet
+- name: Kurt Sandau
+  role: trumpet
+- name: Heinz Stiefel
+  role: trumpet
+- name: Thomanerchor Leipzig
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1984]
+  place: Paul-Gerhardt-Kirche
+released: 1984
+original_label: null
+works:
+- {bwv: '103', complete: false, movements: ['V. Aria (Tenor) "Erholet euch, betrübte Sinnen"']}
+- {bwv: '119', complete: false, movements: [VII. Coro "Der Herr hat Guts an uns getan"]}
+- {bwv: '130', complete: false, movements: [III. Aria (Bass) "Der alte Drache brennt vor Neid"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/72dc27ee-e7d3-49fa-af78-d38432862e38
+  title: Die Bach-Trompete
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9140cc7a-66d1-4375-9846-d0e5d1f80ca9
+  recordings: [2294b55b-e9fb-4159-a828-611f4db52eb9, a06c65ab-61de-4781-a84b-e895ad416e87, de02cb92-a753-438b-887b-f179ae202788]

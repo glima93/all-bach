@@ -1,0 +1,32 @@
+id: english-baroque-soloists-2000-55
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Monteverdi Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Johann-Sebastian-Bach-Kirche; Basilique St. Willibrord
+released: 2007
+original_label: null
+works:
+- {bwv: '104', complete: true}
+- {bwv: '112', complete: true}
+- {bwv: '150', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5ada04cd-5861-4b60-be6c-d4b4969e3394
+  title: 'Cantatas, Volume 23: Arnstadt/Echternach'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [3e81dc1e-fecf-458b-b0fb-e4afdfa7fb94, 42795e44-1da1-4aa8-b2b7-9cdd2f7c74d0, e2814659-e55e-4ded-9e37-a4679f368e7b]

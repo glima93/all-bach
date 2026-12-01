@@ -1,0 +1,34 @@
+id: wurttembergisches-kammerorchester-heilbronn-1984-5
+performers:
+- name: Württembergisches Kammerorchester Heilbronn
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Costanza Cuccaro
+  role: soprano
+- name: Adalbert Kraus
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1984]
+  place: Gedächtniskirche Stuttgart
+released: 2000
+original_label: null
+works:
+- {bwv: '145', complete: false, movements: ['I. Aria Duetto (Sopran, Tenor) "Ich lebe, mein Herze, zu deinem Ergötzen"',
+    'II. Recitativo (Tenor) "Nun fordre, Moses, wie du willt"', 'III. Aria (Bass) "Merke, mein Herze, beständig
+      nur dies"', IV. Recitativo (Sopran) "Mein Jesus lebt", V. Choral "Drum wir auch billig fröhlich sein"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/075bb936-2d13-4684-bc09-d5e3d2c91b12
+  title: Cantatas, BWV 140, 143–145
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 556a5295-5b20-4da7-a9d1-49833162cb73
+  recordings: [27e9475a-8582-471e-a74d-819d48aebfb9]

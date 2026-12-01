@@ -1,0 +1,30 @@
+id: english-baroque-soloists-2000-67
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Monteverdi Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: St. Magnus Cathedral
+released: 2008
+original_label: null
+works:
+- {bwv: '129', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/578db3d1-f0ec-471c-8567-f1dfbed8be50
+  title: 'Cantatas, Volume 27: Blythburgh/Kirkwall'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [b9df8109-51c7-4011-8c52-c52d49df78af]

@@ -1,0 +1,36 @@
+id: american-bach-soloists-1994-2
+performers:
+- name: American Bach Soloists
+  role: orchestra
+- name: Jeffrey Thomas
+  role: conductor
+- name: Julianne Baird
+  role: soprano
+- name: Drew Minter
+  role: countertenor
+- name: Benjamin Butterfield
+  role: tenor
+- name: James Weaver
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1994]
+  place: St. Stephen’s Church
+released: null
+original_label: null
+works:
+- {bwv: '131', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c2a063f4-2cea-4766-869c-2da0eb83a5d1
+  title: 'Cantatas, Volume IV: Early Cantatas from Mühlhausen and Weimar – Cantatas for Holy Week'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: cfc35bbe-7855-4674-a8f9-9d5e2cb31ff9
+  recordings: [19250b4a-48c8-4baa-af00-1416fcac3d48]

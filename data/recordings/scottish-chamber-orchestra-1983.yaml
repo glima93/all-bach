@@ -1,0 +1,36 @@
+id: scottish-chamber-orchestra-1983
+performers:
+- name: Scottish Chamber Orchestra
+  role: orchestra
+- name: Raymond Leppard
+  role: conductor
+- name: Scottish Chamber Chorus
+  role: choir
+- name: Scottish Philharmonic Singers
+  role: choir
+- name: Ian McCrorie
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1983, 1984]
+  place: Usher Hall
+released: 1995
+original_label: null
+works:
+- {bwv: '135', complete: false, movements: ['I. Coro "Ach Herr, mich armen Sünder"', VI. Choral "Ehr sei ins Himmels
+      Throne"]}
+- {bwv: '140', complete: false, movements: [IV. Choral (Tenor) “Zion hört die Wächter singen”]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/43091d66-8d19-4606-a7a0-3e4fc7a9e462
+  title: Cantates célèbres / Magnificat in D major, BWV 243
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 068632ae-2db3-4817-be30-f035fdc2478b
+  recordings: [b14676f4-7bc9-451d-9973-5f9fe08d4efa, dbeafc62-4d50-41a1-893a-355e9601a070]

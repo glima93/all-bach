@@ -1,0 +1,36 @@
+id: ricercar-consort-2007-2
+performers:
+- name: Ricercar Consort
+  role: orchestra
+- name: Philippe Pierlot
+  role: conductor
+- name: Katherine Fuge
+  role: soprano
+- name: Stephan MacLeod
+  role: bass
+- name: Hans-Jörg Mammel
+  role: tenor
+- name: Carlos Mena
+  role: alto
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2007]
+  place: Eglise de Saint Loup sur Thouet
+released: 2008
+original_label: null
+works:
+- {bwv: '131', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ef799519-4cf8-4b89-9126-8d0684c1f245
+  title: Aus der Tieffen
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 6264b98d-4ddc-4b96-a79d-18f53394a99e
+  recordings: [94a3ffe6-9f26-4046-90f6-9d11b6a9372a]

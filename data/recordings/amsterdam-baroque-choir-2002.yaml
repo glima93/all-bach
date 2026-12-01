@@ -1,0 +1,32 @@
+id: amsterdam-baroque-choir-2002
+performers:
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Ton Koopman
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2002, 2003]
+  place: Waalse Kerk
+released: 2005
+original_label: null
+works:
+- {bwv: '117', complete: false, movements: [I. Coro "Sei Lob und Ehr dem höchsten Gut", IV. Choral "Ich rief dem
+      Herrn in meiner Not", IX. Choral "So kommet vor sein Angesicht"]}
+- {bwv: '145', complete: false, movements: [V. Choral "Drum wir auch billig fröhlich sein"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/20831f06-362c-4527-a3ce-313fbabdf94d
+  title: Cantatas, Volume 19
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7573ab88-b3ee-424a-84ec-3f8581385e5d
+  recordings: [18e4e3bb-9571-4d45-b0b9-98d25b5fd74f, 75d1b008-7bc6-4407-8d7f-78eaa0fd9fc7]

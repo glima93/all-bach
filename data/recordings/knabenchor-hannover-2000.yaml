@@ -1,0 +1,28 @@
+id: knabenchor-hannover-2000
+performers:
+- name: Knabenchor Hannover
+  role: choir
+- name: Heinz Hennig
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2000]
+  place: Marktkirche St. Georgii et Jacobi
+released: 2001
+original_label: null
+works:
+- {bwv: '140', complete: false, movements: ['I. Coro “Wachet auf, ruft uns die Stimme”']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9080ee66-a6a6-492c-bb85-f09545f667bd
+  title: Zu Weihnachten in Deutschland
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a15c1ec2-0423-4c43-8f8e-e3cd15b08c9c
+  recordings: [8f348790-f6ab-42a6-b026-367fc32cffb8]

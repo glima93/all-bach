@@ -1,0 +1,35 @@
+id: das-neue-orchester-undated-8
+performers:
+- name: Das Neue Orchester
+  role: orchestra
+- name: Christoph Spering
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2020
+original_label: null
+works:
+- {bwv: '115', complete: false, movements: ['I. Choral "Mache dich, mein Geist, bereit"', 'II. Aria (Alt) "Ach schläfrige
+      Seele, wie? ruhest du noch?"', 'III. Recitativo (Bass) "Gott, so vor deine Seele wacht"', V. Recitativo (Tenor)
+      "Er sehnet sich nach unsrem Schreien", VI. Choral "Drum so laßt uns immerdar"]}
+- {bwv: '137', complete: true}
+- {bwv: '140', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4bf8aafb-9c02-4d68-b1be-9e9a17d70187
+  title: 'Praise: Cantatas BWV 26, 41, 95, 115, 137, 140'
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a133824f-840d-478c-90b8-6b445e621c25
+  recordings: [bd6acdf9-6a5e-468a-981c-d3013bccbbe2, db227908-aa72-4d94-b0a5-cccc40831bff, f1fd9879-a451-47c6-9c8b-2f3c067bbfed]

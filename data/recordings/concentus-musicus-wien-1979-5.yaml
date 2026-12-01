@@ -1,0 +1,32 @@
+id: concentus-musicus-wien-1979-5
+performers:
+- name: Concentus Musicus Wien
+  role: orchestra
+- name: Nikolaus Harnoncourt
+  role: conductor
+- name: Tölzer Knabenchor
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1979]
+  place: Casino Zögernitz
+released: 1999
+original_label: null
+works:
+- {bwv: '109', complete: true}
+- {bwv: '111', complete: true}
+- {bwv: '112', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/50a2f1ea-d3be-3ca8-8260-76052e32b911
+  title: 'Bach 2000: The Complete Bach Edition'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9b891046-35af-4eb0-a058-eba4c9b8d01f
+  recordings: [2d7174c8-1891-4ddf-9a67-9129355cc4e3, 8719deca-70b1-44b6-8ad0-b53f6ab13ba7, d76cd583-1006-4f1d-b48c-a01e6aa4a79f]

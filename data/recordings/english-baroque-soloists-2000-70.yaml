@@ -1,0 +1,30 @@
+id: english-baroque-soloists-2000-70
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Brigitte Geller
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Michaeliskirche
+released: 2009
+original_label: null
+works:
+- {bwv: '132', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/de56adb4-85f6-47dd-9616-aa65faaa610f
+  title: 'Cantatas, Volume 13: Köln/Lüneburg'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [340be4c9-3447-4540-9483-5fa579a6f192]

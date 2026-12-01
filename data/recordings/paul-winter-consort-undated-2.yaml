@@ -1,0 +1,43 @@
+id: paul-winter-consort-undated-2
+performers:
+- name: Paul Winter Consort
+  role: ensemble
+- name: John Beal
+  role: bass
+- name: Richard Bock
+  role: cello
+- name: Steve Booker
+  role: drums (drum set)
+- name: Sam Brown
+  role: guitar
+- name: Paul McCandless
+  role: cor anglais
+- name: Virgil Scott
+  role: alto flute
+- name: Paul Winter
+  role: saxophone
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: A&M Studios
+released: 1969
+original_label: null
+works:
+- {bwv: '127', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/14f3386b-12ef-4ed8-9bbc-2cdf702a0559
+  title: Something in the Wind
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'With drums (drum set), guitar, saxophone. Linked to the whole work in MusicBrainz on a compilation: probably
+  a selection of movements.'
+musicbrainz:
+  artist: 9b77f3fb-b702-4a2d-a370-37e0624e0709
+  recordings: [4c0d62b1-c41c-4f9a-bafa-a20f4e251bda]

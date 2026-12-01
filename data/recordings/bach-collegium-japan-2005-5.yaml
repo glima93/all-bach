@@ -1,0 +1,42 @@
+id: bach-collegium-japan-2005-5
+performers:
+- name: Bach Collegium Japan
+  role: ensemble
+- name: Masaaki Suzuki
+  role: performer
+- name: Robin Blaze
+  role: performer
+- name: Peter Kooij
+  role: performer
+- name: Andreas Weller
+  role: performer
+- name: Yukari Nonoshita
+  role: performer
+- name: 鈴木雅明
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2005]
+  place: 神戸松蔭女子学院大学チャペル
+released: 2006
+original_label: null
+works:
+- {bwv: '111', complete: true}
+- {bwv: '123', complete: true}
+- {bwv: '124', complete: true}
+- {bwv: '125', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ce47a9b3-f390-4369-ba7a-8c82e4f1ea10
+  title: Cantatas, Volume 32
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e64ad5ad-9bdf-4ef1-a943-e1121aca8eef
+  recordings: [03fd3a52-3178-49cc-808d-03b28695acb2, 073b0eb3-7d26-487b-af0a-86ba66ad5195, 2705d927-5f40-4309-8d30-16590c5221b2,
+    3483fb75-fadb-42ac-8183-c1042962ff82]

@@ -1,0 +1,41 @@
+id: il-gardellino-2013-2
+performers:
+- name: Il Gardellino
+  role: orchestra
+- name: Marcel Ponseele
+  role: conductor
+- name: Caroline Weynants
+  role: performer
+- name: Marcus Ullmann
+  role: performer
+- name: Margot Oitzinger
+  role: performer
+- name: Lieven Termont
+  role: baritone
+- name: Reinoud Van Mechelen
+  role: performer
+- name: Damien Guillon
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2013]
+  place: Santuario del Divin Prigioniero; AMUZ
+released: 2014
+original_label: null
+works:
+- {bwv: '103', complete: true}
+- {bwv: '146', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1b0963c5-175c-4c8b-ac1c-7f3bf9d461ea
+  title: Cantatas 146, 33 & 103
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d0f2aa72-20bd-4ab9-b47c-0256fd01d2c6
+  recordings: [c11deba6-a27c-4eeb-b4ec-4d6bd8c8a4bb, fd8895b0-d54e-426a-8109-504e51ebabd6]

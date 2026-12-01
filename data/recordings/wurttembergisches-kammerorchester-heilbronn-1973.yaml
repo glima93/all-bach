@@ -1,0 +1,41 @@
+id: wurttembergisches-kammerorchester-heilbronn-1973
+performers:
+- name: Württembergisches Kammerorchester Heilbronn
+  role: orchestra
+- name: Heinrich-Schütz-Chor Heilbronn
+  role: choir
+- name: Fritz Werner
+  role: conductor
+- name: Bruce Abel
+  role: bass
+- name: Barbara Scherler
+  role: alto
+- name: Ingeborg Reichelt
+  role: performer
+- name: Theo Altmeyer
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1973]
+  place: null
+released: 2004
+original_label: null
+works:
+- {bwv: '102', complete: true}
+- {bwv: '137', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/cc4df1f8-81fe-42d6-94a9-29e8f9b80f02
+  title: Cantatas, Vol. 2
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 556a5295-5b20-4da7-a9d1-49833162cb73
+  recordings: [163d7e37-5ea8-4d8a-b26b-900529b0aa4b, 4e4251ce-b8b5-4069-8cc9-98d4ac868508, 501982ec-80aa-4cf5-b648-be14f60d8374,
+    8f3818af-70c1-4157-89ce-b130283ba02a]

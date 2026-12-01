@@ -1,0 +1,46 @@
+id: leonhardt-consort-1980
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Collegium Vocale Gent
+  role: choir
+- name: Knabenchor Hannover
+  role: choir
+- name: Gustav Leonhardt
+  role: conductor
+- name: Max van Egmond
+  role: bass
+- name: Kurt Equiluz
+  role: performer
+- name: René Jacobs
+  role: performer
+- name: Heinz Hennig
+  role: performer
+- name: Philippe Herreweghe
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1980]
+  place: Casino Zögernitz; Doopsgezinde kerk
+released: 1994
+original_label: null
+works:
+- {bwv: '107', complete: true}
+- {bwv: '113', complete: true}
+- {bwv: '114', complete: true}
+- {bwv: '117', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/50a2f1ea-d3be-3ca8-8260-76052e32b911
+  title: 'Bach 2000: The Complete Bach Edition'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [1de38cba-8648-4f2b-ab7a-4624b4404954, 3ac7e0aa-2743-4d0d-acb5-e08c16936d6a, 42ce54a1-40f9-4a17-9116-1500927e4609,
+    848665da-c9c1-4fe8-8e2d-395319580ebd, fc879c36-603f-439d-8aee-3f1bf7787059]

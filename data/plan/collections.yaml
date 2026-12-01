@@ -99,9 +99,10 @@ collections:
 - {id: church-cantatas-1, title: "Church Cantatas", chapter: Cantatas, bwv: ["1-10", "12-50"], mode: vocal, cache_from: church-cantatas, wave: 2, run: 27, status: imported,
    note: "Complete cycles (Rilling, Leusink, Koopman, Suzuki, Gardiner, Harnoncourt/Leonhardt) dominate; BWV 11 is the Ascension Oratorio (oratorios)"}
 - {id: church-cantatas-2, title: "Church Cantatas", chapter: Cantatas, bwv: ["51-100"], mode: vocal, cache_from: church-cantatas, wave: 2, run: 28, status: imported}
-- {id: church-cantatas-3, title: "Church Cantatas", chapter: Cantatas, bwv: ["101-117", "119-150"], mode: vocal, cache_from: church-cantatas, wave: 2, run: 29, status: collected,
-   note: "BWV 118 is with the Motets"}
-- {id: church-cantatas-4, title: "Church Cantatas", chapter: Cantatas, bwv: ["151-200", "217-224"], mode: vocal, cache_from: church-cantatas, wave: 2, run: 30, status: todo,
+- {id: church-cantatas-3, title: "Church Cantatas", chapter: Cantatas, bwv: ["101-117", "119-150"], mode: vocal, cache_from: church-cantatas,
+   mb_works: {"120": 22504c7c-666d-4cf3-8a34-98c9e7773a31}, wave: 2, run: 29, status: queued,
+   note: "BWV 118 is with the Motets. The collector keeps the latest BWV³ version, which for 120 is 120.2 (Herr Gott, Beherrscher aller Dinge, formerly 120a): mb_works pins Gott, man lobet dich in der Stille (120.1)"}
+- {id: church-cantatas-4, title: "Church Cantatas", chapter: Cantatas, bwv: ["151-200", "217-224"], mode: vocal, cache_from: church-cantatas, wave: 2, run: 30, status: queued,
    note: "217–224 are doubtful"}
 
 # ── Wave 3: the long tail ────────────────────────────────────────────────────────────────

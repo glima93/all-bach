@@ -1,0 +1,30 @@
+id: academy-of-st-martin-in-the-fields-1975-5
+performers:
+- name: Academy of St. Martin in the Fields
+  role: orchestra
+- name: Janet Baker
+  role: mezzo-soprano
+- name: Sir Neville Marriner
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1975]
+  place: 'Abbey Road Studios: Studio 1'
+released: 2001
+original_label: null
+works:
+- {bwv: '129', complete: false, movements: [IV. Aria (Alt) "Gelobet sei der Herr"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f729107b-6755-4386-824a-aaff888ae6c2
+  title: Solo Cantatas / Vocal Works
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f0ac992d-edd9-4672-ac23-ba0ca93f6539
+  recordings: [c453e8d9-3091-40a8-b73e-fd01c6032e4a]

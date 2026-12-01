@@ -1,0 +1,28 @@
+id: american-bach-soloists-1995-2
+performers:
+- name: American Bach Soloists
+  role: orchestra
+- name: Jeffrey Thomas
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1995]
+  place: St. Stephen’s Church
+released: 2000
+original_label: null
+works:
+- {bwv: '140', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0d00e1f1-a8e2-4439-ae01-aca1c31ccced
+  title: 'Cantata Series, Volume VI: Favorite Cantatas'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: cfc35bbe-7855-4674-a8f9-9d5e2cb31ff9
+  recordings: [e624ece6-dd04-4416-a0c0-1be320f97380]
