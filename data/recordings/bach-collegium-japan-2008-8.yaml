@@ -3,7 +3,7 @@ performers:
 - name: Bach Collegium Japan
   role: orchestra
 - name: Masaaki Suzuki
-  role: performer
+  role: conductor
 - name: Gerd Türk
   role: performer
 - name: Peter Kooij
@@ -12,8 +12,6 @@ performers:
   role: performer
 - name: Hana Blažíková
   role: performer
-- name: 鈴木雅明
-  role: conductor
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false

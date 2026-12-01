@@ -10,18 +10,18 @@ performers:
   role: performer
 - name: James Gilchrist
   role: tenor
+- name: Amsterdam Baroque Choir
+  role: choir
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false
 recorded:
-  years: [2001, 2002]
+  years: [2001, 2002, 2003]
   place: Waalse Kerk
 released: 2006
 original_label: null
 works:
-- {bwv: '140', complete: false, movements: ['II. Recitativo (Tenor) “Er kommt, er kommt, der Bräutgam kommt!”',
-    'III. Aria (Sop, Bass) “Wann kömmst du, mein Heil?”', V. Recitativo (Bass) “So geh herein zu mir”, 'VI. Aria
-      (Sop, Bass) “Mein Freund ist mein”']}
+- {bwv: '140', complete: true}
 links:
 - platform: musicbrainz
   kind: release

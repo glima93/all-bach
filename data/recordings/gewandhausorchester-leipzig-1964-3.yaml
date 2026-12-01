@@ -27,7 +27,8 @@ status: draft
 help_wanted:
 - Recording place
 - Streaming links (Spotify, Apple Music, YouTube …)
-notes: null
+notes: MusicBrainz dates this Rotzsch recording 1964 and 1989; Rotzsch became Thomaskantor in 1972, so 1964 is doubtful.
+  Not checked.
 musicbrainz:
   artist: c51f9557-009f-420b-a933-47889780aad3
   recordings: [aa8d8089-dbea-4dc8-81fc-3800c6f25175]

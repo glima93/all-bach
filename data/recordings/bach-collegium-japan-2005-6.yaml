@@ -3,7 +3,7 @@ performers:
 - name: Bach Collegium Japan
   role: ensemble
 - name: Masaaki Suzuki
-  role: performer
+  role: conductor
 - name: Gerd Türk
   role: performer
 - name: Peter Kooij
@@ -12,8 +12,6 @@ performers:
   role: performer
 - name: Carolyn Sampson
   role: performer
-- name: 鈴木雅明
-  role: conductor
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false
@@ -24,9 +22,7 @@ released: 2007
 original_label: null
 works:
 - {bwv: '126', complete: true}
-- {bwv: '127', complete: false, movements: ['I. Coro "Herr Jesu Christ, wahr'' Mensch und Gott"', II. Recitativo
-      (Tenor) "Wenn alles sich zur letzten Zeit entsetzt", III. Aria (Sopran) "Die Seelen ruht in Jesu Händen",
-    IV. Recitativo ed Aria (Bass) "Wenn einst die Posaunen schallen", 'V. Choral "Ach, Herr, vergib all unser Schuld"']}
+- {bwv: '127', complete: true}
 links:
 - platform: musicbrainz
   kind: release

@@ -14,7 +14,7 @@ performers:
   role: performer
 instrument: voices-and-instruments
 performance_practice: historical
-arrangement: false
+arrangement: true
 recorded:
   years: [2020]
   place: Christuskirche

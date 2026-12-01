@@ -20,9 +20,7 @@ released: 2000
 original_label: null
 works:
 - {bwv: '124', complete: true}
-- {bwv: '127', complete: false, movements: ['I. Coro "Herr Jesu Christ, wahr'' Mensch und Gott"', II. Recitativo
-      (Tenor) "Wenn alles sich zur letzten Zeit entsetzt", III. Aria (Sopran) "Die Seelen ruht in Jesu Händen",
-    IV. Recitativo ed Aria (Bass) "Wenn einst die Posaunen schallen", 'V. Choral "Ach, Herr, vergib all unser Schuld"']}
+- {bwv: '127', complete: true}
 - {bwv: '131', complete: true}
 - {bwv: '134', complete: true}
 links:

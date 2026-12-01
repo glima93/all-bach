@@ -4,19 +4,20 @@ performers:
   role: orchestra
 - name: Helmuth Rilling
   role: conductor
+- name: Gabriele Schreckenbach
+  role: alto
 - name: Gächinger Kantorei Stuttgart
   role: choir
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
 recorded:
-  years: [1971]
+  years: [1971, 1981]
   place: Gedächtniskirche Stuttgart
 released: 2000
 original_label: null
 works:
-- {bwv: '109', complete: false, movements: ['I. Coro "Ich glaube, lieber Herr, hilf meinem Unglauben"', II. Recitativo
-      (Tenor) "Des Herren Hand ist ja noch nicht verkürzt", III. Aria (Tenor) "Wie zweifelhaftig ist mein Hoffen"]}
+- {bwv: '109', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -28,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
-  recordings: [03ddea9b-ced4-4a07-8d01-d216ddf170f6]
+  recordings: [03ddea9b-ced4-4a07-8d01-d216ddf170f6, fb3a6de4-df31-40a3-bdb6-f2488840d44a]

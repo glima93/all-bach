@@ -4,20 +4,20 @@ performers:
   role: orchestra
 - name: Helmuth Rilling
   role: conductor
+- name: Júlia Hamari
+  role: alto
 - name: Frankfurter Kantorei
   role: choir
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
 recorded:
-  years: [1974]
+  years: [1974, 1981]
   place: Gedächtniskirche Stuttgart
 released: 2000
 original_label: null
 works:
-- {bwv: '114', complete: false, movements: ['I. Coro "Ach, lieben Christen, seid getrost"', II. Aria (Tenor) "Wo
-      wird in diesem Jammertale", 'III. Recitativo (Bass) "O Sünder, trage mit Geduld"', IV. Choral (Sopran) "Kein
-      Frucht das Weizenkörnlein bringt", VI. Recitativo (Tenor) "Indes bedenke deine Seele"]}
+- {bwv: '114', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -29,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
-  recordings: [9435ba06-4268-4ee2-8b4c-1e0eda294408]
+  recordings: [9435ba06-4268-4ee2-8b4c-1e0eda294408, ddcf656f-83cf-440a-97ee-4260717552b9]

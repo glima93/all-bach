@@ -17,9 +17,7 @@ original_label: null
 works:
 - {bwv: '113', complete: true}
 - {bwv: '115', complete: true}
-- {bwv: '127', complete: false, movements: ['I. Coro "Herr Jesu Christ, wahr'' Mensch und Gott"', II. Recitativo
-      (Tenor) "Wenn alles sich zur letzten Zeit entsetzt", III. Aria (Sopran) "Die Seelen ruht in Jesu Händen",
-    IV. Recitativo ed Aria (Bass) "Wenn einst die Posaunen schallen", 'V. Choral "Ach, Herr, vergib all unser Schuld"']}
+- {bwv: '127', complete: true}
 - {bwv: '139', complete: true}
 links:
 - platform: musicbrainz

@@ -5,15 +5,13 @@ performers:
 - name: Bach Collegium Japan
   role: ensemble
 - name: Masaaki Suzuki
-  role: performer
+  role: conductor
 - name: Yukari Nonoshita
   role: performer
 - name: Gerd Türk
   role: performer
 - name: Peter Kooij
   role: performer
-- name: 鈴木雅明
-  role: conductor
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false

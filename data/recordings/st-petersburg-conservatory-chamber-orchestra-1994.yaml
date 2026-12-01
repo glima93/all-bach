@@ -3,11 +3,9 @@ performers:
 - name: St. Petersburg Conservatory Chamber Orchestra
   role: orchestra
 - name: Alexander Titov
-  role: performer
+  role: conductor
 - name: St. Petersburg Chamber Orchestra
   role: orchestra
-- name: Александр Титов
-  role: conductor
 - name: St. Petersburg Conservatory Chorus
   role: choir
 instrument: voices-and-instruments

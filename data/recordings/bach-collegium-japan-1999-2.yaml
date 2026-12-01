@@ -5,7 +5,7 @@ performers:
 - name: Concerto Palatino
   role: brass
 - name: Masaaki Suzuki
-  role: performer
+  role: conductor
 - name: Peter Kooij
   role: performer
 - name: Robin Blaze
@@ -16,8 +16,6 @@ performers:
   role: performer
 - name: Makoto Sakurada
   role: performer
-- name: 鈴木雅明
-  role: conductor
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false

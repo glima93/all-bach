@@ -364,6 +364,13 @@ SKIP_WORKS_BY_SNAPSHOT: dict[str, dict[str, str]] = {
     },
 }
 NO_JOIN_BY_SNAPSHOT: dict[str, dict[str, str]] = {}
+# Recording ids that a snapshot row shares with a file of another collection, per snapshot, with the reason.
+SHARED_RECORDING_BY_SNAPSHOT: dict[str, dict[str, str]] = {
+    "church-cantatas-3": {
+        "8f571d8d-1623-439f-ac06-42f3154e27e7": "represents Koopman's BWV 140 choruses but is also the BWV 83/I "
+            "recording in amsterdam-baroque-orchestra-1998-7 (Vol. 8); without this the choruses were merged there and dropped (run 29)",
+    },
+}
 NO_JOIN: set[str] = set()
 JOIN_BY_PLAYER_RELEASE = {
   "flute-works": "a flutist's set is split into the solo Partita, the obbligato sonatas and the continuo sonatas",
@@ -1576,7 +1583,9 @@ INSTRUMENTS = {
     "treble recorder": "recorder", "oboe": "oboe", "baroque oboe": "oboe",
     "bass viol": "viola-da-gamba", "treble recorder / alto recorder": "recorder",
 }
+SAME_PERSON = {"鈴木雅明": "Masaaki Suzuki", "Александр Титов": "Alexander Titov"}
 IMPLIED = {"1048": {1: [0, 2]},
+           "127": {5: [0, 1, 2, 3, 4]},  # the appendix version of the opening chorus (run 29): a set with I–V is complete
            "811": {4: [3]}}  # the Double of English Suite No. 6 is usually on the Sarabande's track
 CELLO_FAMILY = ["cello", "baroque-cello", "violoncello-piccolo", "violoncello-da-spalla"]
 HISTORICAL = {"baroque-cello", "violoncello-piccolo", "violoncello-da-spalla", "viola-da-gamba", "baroque-violin",
@@ -1920,6 +1929,14 @@ OVERRIDE_BY_SNAPSHOT["church-cantatas-2"] = {
 }
 
 
+OVERRIDE_BY_SNAPSHOT["church-cantatas-1"].update({
+    "0ff983dc-1628-491c-a399-009e8f0ba428": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25; set in run 29, decided with Gonçalo)"),
+    "1a085197-9e8a-44b9-b7f6-2d25a6045d20": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25; set in run 29, decided with Gonçalo)"),
+})
+OVERRIDE_BY_SNAPSHOT["church-cantatas-2"].update({
+    "3cd8e56a-f820-4f0b-8124-daabd05c95ec": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25; set in run 29, decided with Gonçalo)"),
+    "30f1790a-ecf1-451d-afc9-06f64a056e5f": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25; set in run 29, decided with Gonçalo)"),
+})
 JOIN_BY_SNAPSHOT["church-cantatas-2"] = {
     "f0aad5bf-ef9e-48ae-8482-6fa30e34c6a8": ("8c84c777-9110-41cb-996a-50274e117bc2", "Rifkin's BWV 78: movement V on a compilation (checker, run 28)"),
     "b4178be1-4d4d-4800-812f-950ebfd5e5e1": ("2b8a1101-58f8-42b9-ae93-ea4f091bceb7", "Koopman's BWV 88: the closing chorale (checker, run 28)"),
@@ -1972,6 +1989,7 @@ OVERRIDE_BY_SNAPSHOT["church-cantatas-3"] = {
 }
 
 EXCLUDE_BY_SNAPSHOT["church-cantatas-3"] = {
+    "b4a34bdb-6a47-4eea-9cd4-e517f95b51f1": "Tragicomedia's Notenbüchlein für Anna Magdalena Bach: 'Wachet auf' sung with harp and lute, not the cantata (as in the Schübler snapshot) (run 29)",
     "05706925-cbd5-4e27-aa74-b43811994316": "Koopman's Organ Works Vol. 2: the choir sings the plain chorale between organ settings, not a movement of a cantata (as runs 27-28) (checker, run 29)",
     "b477bde4-58cd-4dce-a6d1-d9442b3ea89e": "Ein feste Burg compilation: a reissue of Rilling's Hänssler cantatas with credits mixed from other tracks (as run 28) (checker, run 29)",
     "2c276cba-c760-4f99-83bc-8f39ec1d1a0a": "solo organ Wachet auf on a Christmas compilation: the Schübler chorale BWV 645, not the cantata (checker, run 29)",
@@ -1997,7 +2015,20 @@ OVERRIDE_BY_SNAPSHOT["church-cantatas-3"].update({
     "19250b4a-48c8-4baa-af00-1416fcac3d48": ({'performers': [{'name': 'American Bach Soloists', 'role': 'orchestra'}, {'name': 'Jeffrey Thomas', 'role': 'conductor'}, {'name': 'Julianne Baird', 'role': 'soprano'}, {'name': 'Drew Minter', 'role': 'countertenor'}, {'name': 'Benjamin Butterfield', 'role': 'tenor'}, {'name': 'James Weaver', 'role': 'bass'}]}, "American Bach Soloists credited as other instruments (checker, run 29)"),
     "22f2f5cc-fa06-4521-865c-df4abdf29a8c": ({'performers': [{'name': 'Netherlands Bach Society', 'role': 'ensemble'}, {'name': 'Jos van Veldhoven', 'role': 'conductor'}, {'name': 'Stephan MacLeod', 'role': 'performer'}, {'name': 'William Towers', 'role': 'performer'}, {'name': 'Charles Daniels', 'role': 'performer'}, {'name': 'Dorothee Mields', 'role': 'performer'}]}, "the Netherlands Bach Society is listed twice, under its Dutch name too (checker, run 29)"),
 })
+OVERRIDE_BY_SNAPSHOT["church-cantatas-3"].update({
+    "61a0515b-00e5-473d-9a89-570f2835646d": ({"released": 2006}, "the joined choruses' row carries the Vol. 8 release date (1999) of its shared recording (run 29)"),
+    "2199ef4c-9297-454d-806e-a5f25ec86abd": ({"arrangement": True}, "Lautten Compagney's Redemption: Katschner's arrangements, the BWV 135 chorale on cornett and trombones without singers (as Bacharkaden, run 28) (run 29, decided with Gonçalo)"),
+    "e04e08ab-b982-491e-9cf7-ecf6098df95a": ({"notes": "The opening chorus of BWV 133 on Stutzmann's Une cantate imaginaire, with no choir credited: possibly an instrumental version. Not checked."}, "run 29, decided with Gonçalo"),
+    "aa8d8089-dbea-4dc8-81fc-3800c6f25175": ({"notes": "MusicBrainz dates this Rotzsch recording 1964 and 1989; Rotzsch became Thomaskantor in 1972, so 1964 is doubtful. Not checked."}, "run 29, decided with Gonçalo"),
+})
 JOIN_BY_SNAPSHOT["church-cantatas-3"] = {
+    "8f571d8d-1623-439f-ac06-42f3154e27e7": ("61a0515b-00e5-473d-9a89-570f2835646d", "Koopman's BWV 140 choruses (I, IV, VII) into the rest of his BWV 140; see SHARED_RECORDING_BY_SNAPSHOT (run 29, decided with Gonçalo)"),
+    "66bd4b26-8b7e-4f02-bb5a-94ff529aa1e2": ("9ef3d259-f315-4fe6-adde-74ca4b3fa436", "Rilling's BWV 113: movement VII on the same release, dated 1981 (run 29, decided with Gonçalo)"),
+    "ddcf656f-83cf-440a-97ee-4260717552b9": ("9435ba06-4268-4ee2-8b4c-1e0eda294408", "Rilling's BWV 114: movements V and VII on the same release, dated 1981 (run 29, decided with Gonçalo)"),
+    "fb3a6de4-df31-40a3-bdb6-f2488840d44a": ("03ddea9b-ced4-4a07-8d01-d216ddf170f6", "Rilling's BWV 109: movements IV-VI on the same release, dated 1981 (as Rilling's BWV 44 in run 27) (run 29, decided with Gonçalo)"),
+    "4b1cb8dd-dfc2-4844-a8f5-6364ff84fbb6": ("f7ce173c-a3b1-4ac5-b25d-5d8864949f53", "Harnoncourt and Equiluz's BWV 140 opening chorus again on a compilation (run 29, decided with Gonçalo)"),
+    "3e57211c-aa79-4a82-9640-72df4466557f": ("c4c82813-b1b5-4dbb-a531-37a77fcdb52b", "Richter and Schreier's 1978 BWV 140 chorale again on a compilation (run 29, decided with Gonçalo)"),
+    "ca7d5a0b-8429-4fb9-bec5-c456c6207861": ("7bbdf9a2-d758-401b-973d-bc8681b66319", "Titov's BWV 122 opening chorus reissued in 2024 (run 29, decided with Gonçalo)"),
     "7307478e-eddc-4ec3-8ee0-b3cee7bf8ed5": ("4870777d-21b4-4d8d-9ced-4eb732791ed7", "Harnoncourt's BWV 131: the choruses credited to the Tölzer Knabenchor (checker, run 29)"),
     "a2909f60-b875-4e54-809b-66d32d873aa0": ("4870777d-21b4-4d8d-9ced-4eb732791ed7", "Harnoncourt's BWV 130: the choruses credited to the Tölzer Knabenchor (checker, run 29)"),
     "002a5b8d-3499-4278-a16a-a1330a8ebc50": ("0b5ea834-e025-4b93-afb8-e2188734c5fc", "Harnoncourt's BWV 137: the choruses credited to the Tölzer Knabenchor (checker, run 29)"),
@@ -2419,6 +2450,9 @@ def from_perf(perf: dict, bwvs: list[str], moves: dict[str, list[str]], native: 
         if any(name_key(p["name"]) == name_key(name) for p in performers):
             continue  # the same performer credited twice under two spellings (King's and King’s College)
         performers.append({"name": name, "role": role})
+    # One person credited in two scripts when both names have their own role (run 29): keep the Latin name, with
+    # the more specific role.
+    performers = same_person(performers)
     if mode == "vocal":
         # The choir, orchestra and conductor of a vocal work credited only in the relationships (King's College
         # Choir on Ledger's 1976 recording) are performers too.
@@ -2541,9 +2575,24 @@ def from_perf(perf: dict, bwvs: list[str], moves: dict[str, list[str]], native: 
     return rec
 
 
+def same_person(performers: list) -> list:
+    """Drop the second credit of one person named in two scripts (SAME_PERSON), keeping the more specific role."""
+    out = [dict(p) for p in performers]
+    for alias, canon in SAME_PERSON.items():
+        a = next((p for p in out if p["name"] == alias), None)
+        c = next((p for p in out if name_key(p["name"]) == name_key(canon)), None)
+        if a and c:
+            if c["role"] == "performer":
+                c["role"] = a["role"]
+            out.remove(a)
+    return out
+
+
 def merge(old: dict, new: dict) -> dict:
     """Fill gaps in an existing file from MusicBrainz without overwriting anything."""
     out = dict(old)
+    if old.get("performers"):
+        out["performers"] = same_person(old["performers"])  # run 29: Suzuki in Latin and Japanese script
     out["recorded"] = dict(old.get("recorded") or {})
     years = out["recorded"].get("years") or new["recorded"]["years"]
     out["recorded"]["years"] = Flow(years)
@@ -2562,6 +2611,10 @@ def merge(old: dict, new: dict) -> dict:
     have = {w["bwv"] for w in old["works"]}
     if have & SNAPSHOT_BWVS:
         out["works"] += [w for w in new["works"] if w["bwv"] not in have]
+    elif dropped := [w["bwv"] for w in new["works"] if w["bwv"] not in have]:
+        # Run 29: a row whose recording is filed under another collection loses these works; say so.
+        print(f"warning: {old.get('id')} (another collection) matched a row of BWV {', '.join(dropped)}; "
+              "those works are not added (see SHARED_RECORDING_BY_SNAPSHOT)")
     urls = {l["url"] for l in old["links"]}
     out["links"] = list(old["links"]) + [l for l in new["links"] if l["url"] not in urls]
     mb = dict(old.get("musicbrainz") or {})
@@ -2729,6 +2782,13 @@ def main(snapshot: str) -> int:
             a["places"] = list(dict.fromkeys(a["places"] + b["places"]))
             a["recIds"] = a["recIds"] + b["recIds"]
             perfs.remove(b)
+    # Recording ids MusicBrainz also files under a work of another collection (run 29: Koopman's BWV 140
+    # choruses are represented by a Vol. 8 recording already in the BWV 83 file). They are dropped from the
+    # performance's ids after the joins, so the row is not matched to that other file.
+    shared = SHARED_RECORDING_BY_SNAPSHOT.get(Path(snapshot).stem.removeprefix("musicbrainz-"), {})
+    for p in perfs:
+        if any(r in shared for r in p["recIds"]):
+            p["recIds"] = [r for r in p["recIds"] if r not in shared] or p["recIds"]
     if Path(snapshot).stem.removeprefix("musicbrainz-") in JOIN_BY_PLAYER_RELEASE:
         perfs = join_by_release(perfs, lead or [])
     if Path(snapshot).stem.removeprefix("musicbrainz-") in JOIN_BY_RELEASE:
