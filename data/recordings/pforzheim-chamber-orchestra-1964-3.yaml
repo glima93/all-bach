@@ -1,0 +1,40 @@
+id: pforzheim-chamber-orchestra-1964-3
+performers:
+- name: Pforzheim Chamber Orchestra
+  role: orchestra
+- name: Heinrich-Schütz-Chor Heilbronn
+  role: choir
+- name: Fritz Werner
+  role: conductor
+- name: Agnes Giebel
+  role: soprano
+- name: Jakob Stämpfli
+  role: bass
+- name: Claudia Hellmann
+  role: performer
+- name: Georg Jelden
+  role: performer
+- name: Südwestdeutsches Kammerorchester Pforzheim
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1964]
+  place: Heilbronn Harmonie
+released: 2004
+original_label: null
+works:
+- {bwv: '131', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/cc4df1f8-81fe-42d6-94a9-29e8f9b80f02
+  title: Cantatas, Vol. 2
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7728bbd6-1fd8-4027-9203-1e480fb56dbe
+  recordings: [3cadceb8-0b3b-4bc5-a924-a9306edcd27e, d14604ed-280d-4373-912d-f2219d45abf1]

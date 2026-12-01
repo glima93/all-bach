@@ -1,0 +1,54 @@
+id: leonhardt-consort-1983
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Collegium Vocale Gent
+  role: choir
+- name: Knabenchor Hannover
+  role: choir
+- name: Gustav Leonhardt
+  role: conductor
+- name: René Jacobs
+  role: alto
+- name: Heinz Hennig
+  role: performer
+- name: Philippe Herreweghe
+  role: performer
+- name: Max van Egmond
+  role: bass
+- name: Marius van Altena
+  role: tenor
+- name: Sebastian Hennig
+  role: treble
+- name: Kurt Equiluz
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1983]
+  place: Doopsgezinde kerk
+released: 1999
+original_label: null
+works:
+- {bwv: '128', complete: true}
+- {bwv: '129', complete: true}
+- {bwv: '132', complete: true}
+- {bwv: '133', complete: true}
+- {bwv: '134', complete: true}
+- {bwv: '135', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/50a2f1ea-d3be-3ca8-8260-76052e32b911
+  title: 'Bach 2000: The Complete Bach Edition'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [20729d89-d3b5-4feb-ad8c-9ecbf1162f05, 3e0cad3b-ba16-45f5-8c00-22e43cf0c8c1, 3efb1320-744b-4006-aca4-79e625bef4ed,
+    54c5ef17-19bf-4b34-b87d-106010d79b28, 66f5443c-f5f6-4327-b836-5a0484da6841, 80c2897c-d62a-4d3a-b770-a3b8c5a01e98,
+    92413e33-e37f-46ec-99cc-2c6d1524dee3, a3a9fa9f-7d91-43c7-9235-ee3c986978f1, ac969c9b-468a-4bcf-aaa1-7cd265075a4f,
+    c2283b3a-ddbf-4a74-b1e3-36452d6eef5d, d20efd6d-3577-461e-bee8-ae351eeef139, f6e150cc-0f78-4a43-b379-850498d20a44]

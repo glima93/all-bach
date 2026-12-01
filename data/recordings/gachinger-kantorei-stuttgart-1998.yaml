@@ -1,0 +1,29 @@
+id: gachinger-kantorei-stuttgart-1998
+performers:
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+- name: Helmuth Rilling
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1998, 1999]
+  place: Stadthalle Sindelfingen
+released: 2000
+original_label: null
+works:
+- {bwv: '145', complete: false, movements: ['a. Chorale "Auf, mein Herz, des Herren Tag"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e3f1cdc2-5a58-45a2-8635-b50a3273c128
+  title: 'A Book of Chorale‐Settings: Von Gottvertrauen, Kreuz & Trost / Von Rechtfertigung & Buße / Von Sterben,
+    Tod & Ewigkeit / Am Abend'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e8e5f32c-41c6-453f-914e-08468b47f385
+  recordings: [15675cbd-4bbf-4103-b687-c012ed5a4914]

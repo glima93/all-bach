@@ -1,0 +1,45 @@
+id: chamber-choir-of-europe-1999-9
+performers:
+- name: Chamber Choir of Europe
+  role: choir
+- name: Nicol Matt
+  role: conductor
+- name: Freiburger Barockorchester
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1999]
+  place: null
+released: 2000
+original_label: null
+works:
+- {bwv: '110', complete: false, movements: [VII. Choral "Alleluja! Gelobt sei Gott"]}
+- {bwv: '116', complete: false, movements: [VI. Choral "Erleucht auch unser Sinn und Herz"]}
+- {bwv: '117', complete: false, movements: [IV. Choral "Ich rief dem Herrn in meiner Not"]}
+- {bwv: '119', complete: false, movements: ['IX. Choral "Hilf deinem Volk, Herr Jesu Christ"']}
+- {bwv: '122', complete: false, movements: [VI. Choral "Es bringt das rechte Jubeljahr"]}
+- {bwv: '126', complete: false, movements: [VI. Choral "Verleih uns Frieden gnädiglich"]}
+- {bwv: '127', complete: false, movements: ['V. Choral "Ach, Herr, vergib all unser Schuld"']}
+- {bwv: '133', complete: false, movements: ['VI. Choral "Wohlan, so will ich mich"']}
+- {bwv: '140', complete: false, movements: [VII. Choral “Gloria sei dir gesungen”]}
+- {bwv: '145', complete: false, movements: ['a. Chorale "Auf, mein Herz, des Herren Tag"', V. Choral "Drum wir auch
+      billig fröhlich sein"]}
+- {bwv: '148', complete: false, movements: [VI. Choral "Amen zu aller Stund"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/209df44d-1205-4506-8536-0a0f467fb7e7
+  title: 'Bach Edition, Volume 23: Chorale / Chorales'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3550ab78-4fa4-465d-9cd1-fba1543a949d
+  recordings: [2887eeb9-18c6-40ab-a614-042dbdf523c8, 477f8e79-f133-4674-b70d-4cb93f56c3c5, 83a82f36-81d5-4a22-8fd9-c9f4ecb19290,
+    906688d4-6185-47e1-a572-2e17c120fc2b, 99b72ed6-161d-4821-b91d-4dd735f4957e, b4a0b18d-1fc2-4278-82ea-d734ceb8c621,
+    c56708c4-ec08-449f-b8a0-deeabd0d8f59, d4c9e390-b9bf-41bd-91dc-92c605fa1c27, d834a915-9dec-4f79-884b-0855a62133a9,
+    dc9c84de-bd93-4a1d-b66a-bb06a1a8ef64, e0ab6bb5-9208-4e6c-8c19-40761c4a59fe]

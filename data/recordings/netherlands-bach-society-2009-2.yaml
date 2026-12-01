@@ -1,0 +1,39 @@
+id: netherlands-bach-society-2009-2
+performers:
+- name: Netherlands Bach Society
+  role: ensemble
+- name: Jos van Veldhoven
+  role: conductor
+- name: Stephan MacLeod
+  role: performer
+- name: William Towers
+  role: performer
+- name: Charles Daniels
+  role: performer
+- name: Dorothee Mields
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2009]
+  place: Concertzaal, Theaters Tilburg, The Netherlands
+released: 2010
+original_label: null
+works:
+- {bwv: '110', complete: false, movements: [I. Coro "Unser Mund sei voll Lachens", 'III. Recitativo (Bass) "Dir,
+      Herr, ist niemand gleich"', 'IV. Aria (Tenor) "Ach Herr, was ist ein Menschenkind"', 'V. Duetto (Sopran, Tenor)
+      "Ehre sei Gott in der Höhe"', 'VI. Aria (Bass) "Wacht auf, ihr Adern und ihr Glieder"', VII. Choral "Alleluja!
+      Gelobt sei Gott"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a6ea2818-7294-4d23-93c8-8d378943b6d7
+  title: Magnificat / Unser Mund sei voll Lachens
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d7b94f52-d41b-4a01-9679-ceb4f23dba8e
+  recordings: [22f2f5cc-fa06-4521-865c-df4abdf29a8c]

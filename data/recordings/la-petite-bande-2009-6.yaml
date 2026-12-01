@@ -1,0 +1,42 @@
+id: la-petite-bande-2009-6
+performers:
+- name: La Petite Bande
+  role: orchestra
+- name: Christoph Genz
+  role: tenor
+- name: Sigiswald Kuijken
+  role: conductor
+- name: Petra Noskaiová
+  role: alto
+- name: Jan Van der Crabben
+  role: bass
+- name: Yeree Suh
+  role: performer
+- name: Gerlinde Sämann
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2009]
+  place: Academiezaal
+released: 2017
+original_label: null
+works:
+- {bwv: '134', complete: true}
+- {bwv: '138', complete: false, movements: ['I. Coro e Recitativo (Tenor, Alt) "Warum betrübst du dich, mein Herz?"',
+    II. Recitativo (Bass) "Ich bin veracht'", III. Recitativo (Tenor) "Ach süßer Trost!", IV. Aria (Bass) "Auf Gott
+      steht meine Zuversicht", V. Recitativo (Alt) "Ei nun! So will ich auch recht sanfte ruhn", VI. Choral "Weil
+      du mein Gott und Vater bist"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3f5ee870-221f-48f7-bc3e-289a5c5e9e7a
+  title: 'Cantatas: The Complete Liturgical Year in 64 Cantatas'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 1ce79c93-e3c5-42c7-b09e-6b43a2d1fdd2
+  recordings: [8e3eb7f1-1956-4629-ad65-0a53f7bf4c87, c0f1accb-0119-4d28-bfc7-23df568de4af]

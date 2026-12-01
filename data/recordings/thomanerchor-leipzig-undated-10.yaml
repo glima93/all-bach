@@ -1,0 +1,39 @@
+id: thomanerchor-leipzig-undated-10
+performers:
+- name: Thomanerchor Leipzig
+  role: choir
+- name: Hans-Joachim Rotzsch
+  role: conductor
+- name: Siegfried Lorenz
+  role: voice
+- name: Peter Schreier
+  role: voice
+- name: Arleen Augér
+  role: voice
+- name: Ortrun Wenkel
+  role: voice
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1994
+original_label: null
+works:
+- {bwv: '110', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d5a25844-6aed-488a-8158-0b9b86b87cbb
+  title: BACH KANTATEN BWV 110 - 40 - 71
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 995a8150-123b-4f04-8c2c-904a262dd607
+  recordings: [354039ba-91c7-4d44-b408-5a4f0d75feac]

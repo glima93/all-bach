@@ -1,0 +1,40 @@
+id: orchestre-de-la-suisse-romande-1968-2
+performers:
+- name: Orchestre de la Suisse Romande
+  role: orchestra
+- name: Chœur Pro Arte de Lausanne
+  role: choir
+- name: Ernest Ansermet
+  role: conductor
+- name: Helen Watts
+  role: contralto
+- name: Tom Krause
+  role: performer
+- name: Werner Krenn
+  role: performer
+- name: Elly Ameling
+  role: performer
+- name: André Pépin
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1968]
+  place: Victoria Hall
+released: 2000
+original_label: null
+works:
+- {bwv: '130', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/79e2922f-bf6a-470f-a0de-66a790cf900f
+  title: The 4 Missae Breves / Cantatas 67 & 130
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9914f9f9-36c0-4156-8799-6544c60ab08c
+  recordings: [07cc1a56-432f-4da8-9230-93d82a76410d, cb50cdba-e73f-4504-a063-e49c3530b43f]

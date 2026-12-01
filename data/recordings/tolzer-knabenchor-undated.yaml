@@ -1,0 +1,81 @@
+id: tolzer-knabenchor-undated
+performers:
+- name: Tölzer Knabenchor
+  role: choir
+- name: Collegium Aureum
+  role: orchestra
+- name: Theo Altmeyer
+  role: tenor
+- name: Siegmund Nimsgern
+  role: bass
+- name: Andreas Stein
+  role: voice
+- name: Ulrich Beetz
+  role: violin
+- name: Franz Beyer
+  role: viola
+- name: Robert Bodenröder
+  role: trumpet
+- name: Max Engel
+  role: cello
+- name: Jürgen Fichtner
+  role: double bass
+- name: Helmut Hucke
+  role: oboe
+- name: Günther Höller
+  role: flute
+- name: Friedrich C. Krebs
+  role: oboe
+- name: Barthold Kuijken
+  role: flute
+- name: Franz Lehrndorfer
+  role: organ
+- name: Franzjosef Maier
+  role: violin
+- name: Rudolf Mandalka
+  role: cello
+- name: Peter Mauruschat
+  role: bassoon
+- name: Ruth Neilen
+  role: violin
+- name: Wolfgang Neininger
+  role: violin
+- name: Werner Neuhaus
+  role: violin
+- name: Ralph Peinkofer
+  role: timpani
+- name: Hans‐Georg Renner
+  role: oboe
+- name: Karlheinz Steeb
+  role: viola
+- name: Kurt Christian Stier
+  role: violin
+- name: Günter Vollmer
+  role: violin
+- name: Doris Wolff-Malm
+  role: violin
+- name: Gerhard Schmidt‐Gaden
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: St. Jakob Lenggries
+released: 1979
+original_label: null
+works:
+- {bwv: '110', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/87af632e-6738-4bc3-aa94-2d53a15be873
+  title: Magnificat en ré majeur / Cantate pour le premier jour de Noël "Unser Mund sei voll Lachens"
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5d0be92a-f79e-4ea9-a61a-493b5573eece
+  recordings: [cd6579ae-0eb9-4a4a-bca5-813a8d666079]

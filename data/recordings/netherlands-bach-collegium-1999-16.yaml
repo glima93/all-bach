@@ -1,0 +1,41 @@
+id: netherlands-bach-collegium-1999-16
+performers:
+- name: Netherlands Bach Collegium
+  role: orchestra
+- name: Pieter Jan Leusink
+  role: conductor
+- name: Holland Boys Choir
+  role: choir
+- name: Sytse Buwalda
+  role: alto
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: Sint-Nicolaaskerk
+released: 2000
+original_label: null
+works:
+- {bwv: '102', complete: true}
+- {bwv: '116', complete: true}
+- {bwv: '122', complete: true}
+- {bwv: '130', complete: true}
+- {bwv: '138', complete: true}
+- {bwv: '144', complete: true}
+- {bwv: '149', complete: true}
+- {bwv: '150', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3954d3db-dfcd-4f31-9773-438b2bf3ed78
+  title: 'Bach Edition, Volume 9: Cantatas/Kantaten, Volume IV'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
+  recordings: [29ba61db-e490-408e-a77e-f9e033463ed5, 90b5af73-1882-49ee-b8f6-68cd06240daa, 9246c5ed-e1a8-438a-9102-a9500a35008e,
+    95dc61f3-9ba0-49ea-9e7e-f73994808956, d6b91618-62ea-4ef7-b8d4-8cc60348d81b, daa74d17-06fd-491a-8f90-3f8b25b57d2a,
+    ea4031f2-f46f-46c3-b917-bdec4a047c1e, f2497752-e40d-4db1-86c9-bde0ea8d6263]

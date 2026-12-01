@@ -1,0 +1,39 @@
+id: english-chamber-orchestra-1965
+performers:
+- name: English Chamber Orchestra
+  role: orchestra
+- name: Aldeburgh Festival Singers
+  role: choir
+- name: Benjamin Britten
+  role: conductor
+- name: Janet Baker
+  role: performer
+- name: Dietrich Fischer‐Dieskau
+  role: bass
+- name: Peter Pears
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1965]
+  place: Holy Trinity Church
+released: 2000
+original_label: null
+works:
+- {bwv: '102', complete: false, movements: ['I. Coro "Herr, deine Augen sehen nach dem Glauben"', 'II. Recitativo
+      (Bass) "Wo ist das Ebenbild, das Gott uns eingepräget"', 'III. Aria (Alt) "Weh der Seele, die den Schaden"',
+    'V. Aria (Tenor) "Erschrecke doch, du allzu sichre Seele"', VI. Recitativo (Alt) "Beim Warten ist Gefahr", 'VII.
+      Choral "Heute lebst du, heut bekehre dich"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/df724e64-325b-41d2-b139-b4e43869e5d6
+  title: 'Bach: Cantatas nos. 102 & 151 / Purcell: Celebrate this Festival'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 8c936585-f1e5-4729-9402-98f319d265b0
+  recordings: [243d68c7-1a2b-417d-9f33-42e9f34b01f1, cba844ba-696d-4dc2-ab28-59dcf34897ff]

@@ -1,0 +1,30 @@
+id: english-baroque-soloists-2000-74
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Monteverdi Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Jakobskirche
+released: 2007
+original_label: null
+works:
+- {bwv: '137', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7f0866e2-a730-44bb-bf50-106de63c332e
+  title: 'Cantatas, Volume 6: Köthen/Frankfurt'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [e6ca12e8-dd8c-41ad-993e-541df100a9b4]

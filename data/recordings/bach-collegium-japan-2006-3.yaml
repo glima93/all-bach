@@ -3,15 +3,13 @@ performers:
 - name: Bach Collegium Japan
   role: orchestra
 - name: Masaaki Suzuki
-  role: performer
+  role: conductor
 - name: Carolyn Sampson
   role: performer
 - name: Gerd Türk
   role: tenor
 - name: Peter Kooij
   role: bass
-- name: 鈴木雅明
-  role: conductor
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false

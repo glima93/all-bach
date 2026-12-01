@@ -1,0 +1,32 @@
+id: bach-collegium-stuttgart-1974-5
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Júlia Hamari
+  role: alto
+- name: Frankfurter Kantorei
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1974, 1981]
+  place: Gedächtniskirche Stuttgart
+released: 2000
+original_label: null
+works:
+- {bwv: '114', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8909bcad-2c34-49d9-922c-80b35fe2e630
+  title: Cantatas, BWV 112–114
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [9435ba06-4268-4ee2-8b4c-1e0eda294408, ddcf656f-83cf-440a-97ee-4260717552b9]

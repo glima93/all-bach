@@ -1,0 +1,37 @@
+id: orchestra-of-the-antipodes-2003-7
+performers:
+- name: Orchestra of the Antipodes
+  role: orchestra
+- name: Sara Macliver
+  role: soprano
+- name: Sally-Anne Russell
+  role: alto
+- name: Antony Walker
+  role: conductor
+- name: Neal Peres Da Costa
+  role: chamber organ
+- name: Daniel Yeadon
+  role: cello
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2003]
+  place: Eugene Goossens Hall, ABC Centre
+released: 2003
+original_label: null
+works:
+- {bwv: '124', complete: false, movements: ['V. Aria (Duetto Sopran, Alt) "Entziehe dich eilends, mein Herze, der
+      Welt"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6f0c81d9-3006-41d7-b3bc-3bcb6fcd01b0
+  title: Arias & Duets
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: bb991732-f9ac-4396-bc66-e13793250056
+  recordings: [e4d7ed19-f4d2-4692-a94b-af5342ee2714]

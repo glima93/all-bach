@@ -1,0 +1,30 @@
+id: bach-collegium-stuttgart-1980-22
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1980, 1982]
+  place: Gedächtniskirche Stuttgart
+released: 1987
+original_label: null
+works:
+- {bwv: '137', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a8c04951-9bba-403b-ba2c-36d55624ce1c
+  title: 'Die Bach-Kantate, Volume 10: BWV 137, 129, 78'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [c8814946-335f-44ce-be3a-3669b5dc1a2c]

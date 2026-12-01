@@ -1,0 +1,34 @@
+id: magdalena-consort-2013-2
+performers:
+- name: Magdalena Consort
+  role: orchestra
+- name: Peter Harvey
+  role: conductor
+- name: James Gilchrist
+  role: performer
+- name: Daniel Taylor
+  role: performer
+- name: Elin Manahan Thomas
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2013]
+  place: St John the Evangelist
+released: 2014
+original_label: null
+works:
+- {bwv: '150', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3fa3679a-a36c-400a-908c-0c921ba40b35
+  title: Recreation for the Soul
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: c01ed390-837c-4fda-9ecb-19e53e57c2fc
+  recordings: [ecff8708-83a4-44e0-96ce-d559f5219173]

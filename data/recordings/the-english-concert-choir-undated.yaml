@@ -1,0 +1,31 @@
+id: the-english-concert-choir-undated
+performers:
+- name: The English Concert Choir
+  role: voice
+- name: The English Concert
+  role: orchestra
+- name: Trevor Pinnock
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: Henry Wood Hall
+released: 1995
+original_label: null
+works:
+- {bwv: '110', complete: false, movements: [I. Coro "Unser Mund sei voll Lachens"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b55330fc-1a37-4963-93c4-e88a422f6ef0
+  title: Orchestral Suites / Ouvertüren BWV 1066-1069 (Sinfonias from BWV 42, 52, 110, 174, 249)
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d522c2c9-0174-43d9-b4eb-89ac98bb0aa0
+  recordings: [ccf49994-1ac5-4836-8ccf-3a7931627b85]

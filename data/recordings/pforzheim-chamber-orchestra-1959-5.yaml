@@ -1,0 +1,38 @@
+id: pforzheim-chamber-orchestra-1959-5
+performers:
+- name: Pforzheim Chamber Orchestra
+  role: orchestra
+- name: Heinrich-Schütz-Chor Heilbronn
+  role: choir
+- name: Fritz Werner
+  role: conductor
+- name: Franz Kelch
+  role: performer
+- name: Helmut Krebs
+  role: tenor
+- name: Ingeborg Reichelt
+  role: performer
+- name: Südwestdeutsches Kammerorchester Pforzheim
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1959]
+  place: Bartholomäuskirche
+released: 1995
+original_label: null
+works:
+- {bwv: '140', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7ec2182c-7394-4aaa-bfe5-f2b5f8882733
+  title: 'Kantaten: BWV 19, 40, 70, 140, 149, 180'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7728bbd6-1fd8-4027-9203-1e480fb56dbe
+  recordings: [0c63af83-e726-4d44-b5ee-f790862ce55b, 4e5caf7c-e923-4a12-aaa0-2ce4de5727d4]

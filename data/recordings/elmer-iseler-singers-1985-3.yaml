@@ -1,0 +1,38 @@
+id: elmer-iseler-singers-1985-3
+performers:
+- name: Elmer Iseler Singers
+  role: choir
+- name: Mainly Mozart Orchestra
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1985]
+  place: Metropolitan United Church
+released: 1985
+original_label: null
+works:
+- {bwv: '130', complete: false, movements: ['I. Coro "Herr Gott, dich loben alle wir"', VI. Choral "Darum wir billig
+      loben dich"]}
+- {bwv: '135', complete: false, movements: ['I. Coro "Ach Herr, mich armen Sünder"', VI. Choral "Ehr sei ins Himmels
+      Throne"]}
+- {bwv: '137', complete: false, movements: ['I. Coro "Lobe den Herren, den mächtigen König der Ehren"', 'V. Choral
+      "Lobe den Herren, den mächtigen König der Ehren"']}
+- {bwv: '141', complete: false, movements: ['Kantate, BWV 141 "Das ist je gewißlich wahr": I Coro "Das ist je gewißlich
+      wahr"']}
+- {bwv: '143', complete: false, movements: ['I. Coro "Lobe den Herrn, meine Seele"', 'VII. Coro "Alleluja. Gedenk
+      Herr, jetzund an dein Amt"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ac60b1a6-9ff7-4f98-84c8-1817284587f8
+  title: Jesu, Joy of Man's Desiring and Other Great Bach Choruses
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 482f4035-636a-4cb5-a90e-47439f5f964b
+  recordings: [0bb26d47-263c-4417-9b8d-a7c9f705b2b7, 678ab6b1-55f2-442c-8f94-814beff1b7b8, 98a609ff-e71b-409c-a521-fe4b8e683305,
+    996752ad-d1d1-4d4b-bbcc-9998612515c9, b384be34-6fc4-4666-b89f-ca36a70d7ffe]

@@ -1,0 +1,31 @@
+id: amsterdam-baroque-choir-2003-2
+performers:
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Ton Koopman
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2003]
+  place: Waalse Kerk
+released: 2005
+original_label: null
+works:
+- {bwv: '149', complete: false, movements: [I. Coro "Man singet mit Freuden vom Sieg", 'VII. Choral "Ach Herr, laß
+      dein lieb Engelein"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/dc172f9d-ebb0-4ab8-be98-8ca0ebfb8e5a
+  title: Cantatas, Volume 20
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7573ab88-b3ee-424a-84ec-3f8581385e5d
+  recordings: [c1c94b27-054e-469e-9e43-4634dc56551e]

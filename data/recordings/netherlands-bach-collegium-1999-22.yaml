@@ -1,0 +1,30 @@
+id: netherlands-bach-collegium-1999-22
+performers:
+- name: Netherlands Bach Collegium
+  role: orchestra
+- name: Pieter Jan Leusink
+  role: conductor
+- name: Holland Boys Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: Sint-Nicolaaskerk
+released: 1999
+original_label: null
+works:
+- {bwv: '133', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/917d4d8d-840d-4018-8f14-8f371f8f4e95
+  title: 'Bach Edition: Introduction'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
+  recordings: [395f3d67-a026-4221-9e23-57df26c5bc0b]

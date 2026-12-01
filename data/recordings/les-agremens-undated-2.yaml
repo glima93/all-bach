@@ -1,0 +1,47 @@
+id: les-agremens-undated-2
+performers:
+- name: Les Agrémens
+  role: ensemble
+- name: Chœur de Chambre de Namur
+  role: choir
+- name: Jean Tubéry
+  role: conductor
+- name: Hennig Kaiser
+  role: tenor
+- name: Paulin Bündgen
+  role: countertenor
+- name: Aurore Bucher
+  role: soprano
+- name: Étienne Debaisieux
+  role: bass
+- name: Cécile Côte
+  role: soprano
+- name: Benoît Giaux
+  role: bass
+- name: Petra Noskaiová
+  role: alto
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: Église Saint-Loup
+released: 2008
+original_label: null
+works:
+- {bwv: '121', complete: true}
+- {bwv: '133', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/07b5a23d-1302-4902-88c9-75dd3f6d1dd1
+  title: Weihnachtskantaten
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a4a2d216-5c92-4bc3-a1db-e132e7021fa2
+  recordings: [05bea86e-f7e0-4489-81ef-38f98a71ed35, 6311e363-8b60-41e8-b881-3af9c9c68d2f, 78e330b8-75eb-4fc1-bb87-b0f28c4db76e,
+    b4fce9c9-14b3-405b-a507-2f1e6952906f]

@@ -1,0 +1,35 @@
+id: reinoud-van-mechelen-2016-3
+performers:
+- name: Reinoud Van Mechelen
+  role: tenor
+- name: Benjamin Alard
+  role: organ
+- name: Anna Besson
+  role: flute
+- name: Ronan Kernoa
+  role: cello
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2016]
+  place: Église Sainte-Aurélie
+released: 2016
+original_label: null
+works:
+- {bwv: '107', complete: false, movements: [IV. Aria (Tenor) "Wenn auch gleich aus der Höllen", VI. Aria (Tenor)
+      "Drum ich mich ihm ergebe"]}
+- {bwv: '114', complete: false, movements: [II. Aria (Tenor) "Wo wird in diesem Jammertale"]}
+- {bwv: '130', complete: false, movements: ['V. Aria (Tenor) "Laß, o Fürst der Cherubinen"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e3c303fc-4e7b-4aed-aed2-8d4debbcc9c3
+  title: Erbarme dich
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 99089cae-cee9-47f4-8f39-004382e906ef
+  recordings: [4a51ec8b-af8b-4150-aab3-d163f04e9ed0, 6747911b-18c7-46d4-ab0f-da4bb6842602, d209e019-786a-4968-a04c-88676756f24c]

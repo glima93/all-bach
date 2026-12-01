@@ -1,0 +1,30 @@
+id: orchestra-of-st-luke-s-undated-4
+performers:
+- name: Orchestra of St. Luke’s
+  role: orchestra
+- name: Blanche Honegger Moyse
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: River Valley Performing Arts Center Putney Vermont.
+released: 1988
+original_label: null
+works:
+- {bwv: '140', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ebf5aacf-e513-48b0-9a5d-f136bbe5184c
+  title: Magnificat in D major, BWV 243 / Kantate, BWV 140
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 2dc04707-7cf9-4e9b-8869-6cb5644794b8
+  recordings: [8ad7799f-fc34-473e-b27c-53837dae9620]

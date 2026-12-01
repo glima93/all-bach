@@ -1,0 +1,33 @@
+id: academy-of-ancient-music-undated-8
+performers:
+- name: Academy of Ancient Music
+  role: orchestra
+- name: Voces8
+  role: voice
+- name: Barnaby Smith
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2020
+original_label: null
+works:
+- {bwv: '150', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b9b51aaf-9b71-497b-b4bd-c9c2c4175afd
+  title: After Silence III. Redemption
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 5c8fd1e4-574d-495f-9a24-2dfaadf2e8c0
+  recordings: [50f5b8d2-ca10-47da-a919-a063ed2093bb, 94bf6f97-408d-45ab-bd76-b9799e5b8d42]

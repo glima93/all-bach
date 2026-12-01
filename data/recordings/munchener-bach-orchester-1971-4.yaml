@@ -1,0 +1,54 @@
+id: munchener-bach-orchester-1971-4
+performers:
+- name: Münchener Bach‐Orchester
+  role: orchestra
+- name: Münchener Bach‐Chor
+  role: choir
+- name: Karl Kolbinger
+  role: bassoon
+- name: Herbert Duft
+  role: double bass
+- name: Johannes Fink
+  role: cello
+- name: Fritz Kiskalt
+  role: cello
+- name: Manfred Clement
+  role: oboe d'amore
+- name: Detlef Kühl
+  role: performer
+- name: Elmar Schloter
+  role: organ
+- name: Hedwig Bilgram
+  role: organ
+- name: Karl Richter
+  role: conductor
+- name: Peter Schreier
+  role: tenor
+- name: Anna Reynolds
+  role: performer
+- name: Dietrich Fischer‐Dieskau
+  role: performer
+- name: Edith Mathis
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1971]
+  place: Herkulessaal
+released: 1993
+original_label: null
+works:
+- {bwv: '121', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1746c566-3b05-4acb-a9e3-0b85dfbb81aa
+  title: 'Kantaten, Vol. 1: Advent und Weihnachten'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 0b03ac9e-6647-4fe7-9924-d18f7b2643ee
+  recordings: [65801d1d-9e0a-4f43-a48e-eab566d03b54, b4173cda-f59b-4ddf-9505-7ec529eb5ddf]

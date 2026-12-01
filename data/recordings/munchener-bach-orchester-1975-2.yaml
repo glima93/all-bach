@@ -1,0 +1,36 @@
+id: munchener-bach-orchester-1975-2
+performers:
+- name: Münchener Bach‐Orchester
+  role: orchestra
+- name: Münchener Bach‐Chor
+  role: choir
+- name: Karl Richter
+  role: conductor
+- name: Kieth Engen
+  role: performer
+- name: Ursula Buckel
+  role: performer
+- name: Hertha Töpper
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1975]
+  place: Herkulessaal
+released: 1989
+original_label: null
+works:
+- {bwv: '129', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0bbe8dd5-a544-47aa-ad23-458d38c86261
+  title: Kantaten Cantatas BWV 51 / BWV 93 / BWV 129
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 0b03ac9e-6647-4fe7-9924-d18f7b2643ee
+  recordings: [918228b6-85fb-4483-ba53-d798d7197ce3, f38fb3a8-2faf-4a07-95d4-df0695f07347]

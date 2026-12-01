@@ -1,0 +1,38 @@
+id: freiburger-barockorchester-undated-2
+performers:
+- name: Freiburger Barockorchester
+  role: orchestra
+- name: Vox Luminis
+  role: choir
+- name: Lionel Meunier
+  role: conductor
+- name: Raphael Höhn
+  role: tenor
+- name: Sebastian Myrus
+  role: performer
+- name: William Shelton
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2024
+original_label: null
+works:
+- {bwv: '128', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6defff1b-5814-4eff-aabe-1bd5e4d12003
+  title: Himmelfahrt
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 21a558f0-22b1-4959-aa24-df7b0d7a571d
+  recordings: [050668e7-d084-4ddc-95f4-693415d85c9b, 4522d09e-3143-48a8-9419-de19310ecbc2]

@@ -1,0 +1,27 @@
+id: vincent-dubois-2008
+performers:
+- name: Vincent Dubois
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: [2008]
+  place: 'Kimmel Center for the Performing Arts: Verizon Hall'
+released: null
+original_label: null
+works:
+- {bwv: '146', complete: false, movements: [II. Coro "Wir müssen durch viel Trübsal"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/cf315df8-f176-431b-888a-384902af93ea
+  title: '2008-10-25: Verizon Hall, Kimmel Center, Philadelphia, PA, USA'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: e623c745-f957-4965-9079-2cfedc64f928
+  recordings: [2135e3e2-fa5d-479e-8041-1bcbb593d83b]

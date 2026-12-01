@@ -1,0 +1,34 @@
+id: netherlands-bach-collegium-2000-14
+performers:
+- name: Netherlands Bach Collegium
+  role: orchestra
+- name: Pieter Jan Leusink
+  role: conductor
+- name: Holland Boys Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Sint-Nicolaaskerk
+released: 2000
+original_label: null
+works:
+- {bwv: '110', complete: true}
+- {bwv: '121', complete: true}
+- {bwv: '125', complete: true}
+- {bwv: '129', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f96f95d2-645d-4c24-aefa-c70739ce713c
+  title: 'Bach Edition, Volume 14: Cantatas/Kantaten, Volume VII'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
+  recordings: [04327884-32b0-4031-a304-2b994541c15e, 0d7f687c-b1b9-42ee-895b-96d303bd27f5, 6c91b271-2789-4a10-8e89-558d9fd7d3d3,
+    d5f445e6-dc88-4559-a2da-7c1944dfe109]

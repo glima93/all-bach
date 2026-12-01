@@ -1,0 +1,37 @@
+id: the-bach-ensemble-1985-2
+performers:
+- name: The Bach Ensemble
+  role: orchestra
+- name: Joshua Rifkin
+  role: conductor
+- name: Edmund Brownless
+  role: tenor
+- name: Ann Monoyios
+  role: soprano
+- name: Jan Opalach
+  role: bass
+- name: Steven Rickards
+  role: countertenor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1985]
+  place: The American Academy of Arts and Letters
+released: 1987
+original_label: null
+works:
+- {bwv: '131', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f98a8da3-8521-449d-a2cd-dc66928a759d
+  title: Cantatas BWV 106 "Gottes Zeit ist die allerbeste Zeit" (Actus tragicus), 131 "Aus den Tiefen rufe ich,
+    Herr, zu dir"
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8eea2dff-8c06-4a9b-b3f9-4acd0365522a
+  recordings: [bd033e85-2d34-4b90-8776-dad5c2d9deda]

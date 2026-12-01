@@ -1,0 +1,43 @@
+id: netherlands-bach-collegium-2000-15
+performers:
+- name: Netherlands Bach Collegium
+  role: orchestra
+- name: Holland Boys Choir
+  role: choir
+- name: Pieter Jan Leusink
+  role: conductor
+- name: Sytse Buwalda
+  role: alto
+- name: Bas Ramselaar
+  role: performer
+- name: Nico van der Meel
+  role: tenor
+- name: Marcel Beekman
+  role: tenor
+- name: Ruth Holton
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Sint-Nicolaaskerk
+released: 2000
+original_label: null
+works:
+- {bwv: '112', complete: true}
+- {bwv: '126', complete: true}
+- {bwv: '148', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/230a08d9-0488-41fe-b331-4c0787288a14
+  title: 'Bach Edition, Volume 21: Cantatas/Kantaten, Volume XII'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
+  recordings: [4f6979ba-5bc7-412e-938b-1eef931b6d1e, 68e33b92-0bee-49bd-9a4b-f83607e90ce0, 88c8c166-ef3d-4997-94b7-cbf9db7321ee,
+    8aec48ff-23ba-469a-886d-9b7eec588a0f, c541adde-1e65-427a-9bb8-418efe2f3053, f0cfe0a9-9042-4472-adea-786ebc6a017c]

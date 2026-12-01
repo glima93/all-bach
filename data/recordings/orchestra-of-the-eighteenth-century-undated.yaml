@@ -1,0 +1,30 @@
+id: orchestra-of-the-eighteenth-century-undated
+performers:
+- name: Orchestra of the Eighteenth Century
+  role: orchestra
+- name: Frans Brüggen
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2013
+original_label: null
+works:
+- {bwv: '107', complete: false, movements: ['VII. Choral "Herr, gib, daß ich dein Ehre"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/38b486ab-37b9-4f92-aba1-3be78df5434c
+  title: 'Symphonies: No 3, "Scottish" - Symphony No 4, "Italian"'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 818b4526-69e0-4ce8-96ff-4586af1ef1f4
+  recordings: [5bf983a2-5960-4a5b-862e-864e73b184dc]

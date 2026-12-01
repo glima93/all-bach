@@ -1,0 +1,40 @@
+id: netherlands-bach-collegium-1999-17
+performers:
+- name: Netherlands Bach Collegium
+  role: orchestra
+- name: Pieter Jan Leusink
+  role: conductor
+- name: Ruth Holton
+  role: soprano
+- name: Nico van der Meel
+  role: tenor
+- name: Holland Boys Choir
+  role: choir
+- name: Bas Ramselaar
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: Sint-Nicolaaskerk
+released: 2000
+original_label: null
+works:
+- {bwv: '103', complete: true}
+- {bwv: '128', complete: true}
+- {bwv: '145', complete: false, movements: ['I. Aria Duetto (Sopran, Tenor) "Ich lebe, mein Herze, zu deinem Ergötzen"',
+    'II. Recitativo (Tenor) "Nun fordre, Moses, wie du willt"', 'III. Aria (Bass) "Merke, mein Herze, beständig
+      nur dies"', IV. Recitativo (Sopran) "Mein Jesus lebt", V. Choral "Drum wir auch billig fröhlich sein"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d009f71f-0857-4908-9011-d58914b59250
+  title: 'Bach Edition, Volume 12: Cantatas/Kantaten, Volume VI'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
+  recordings: [6d2f7c12-a7ea-487f-8cc7-20e0b4010387, b984dcb4-ee6d-4690-9b67-463a359862c5, f26f7a81-9b3f-4c2a-82ad-11e4cc7e241e]

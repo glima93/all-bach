@@ -1,0 +1,36 @@
+id: the-bach-ensemble-1986-2
+performers:
+- name: The Bach Ensemble
+  role: orchestra
+- name: Joshua Rifkin
+  role: conductor
+- name: Jan Opalach
+  role: bass
+- name: Julianne Baird
+  role: soprano
+- name: Jeffrey Thomas
+  role: tenor
+- name: Drew Minter
+  role: countertenor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1986]
+  place: Performing Arts Center
+released: 1987
+original_label: null
+works:
+- {bwv: '140', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/18ff585a-ecf6-45b6-8807-a0ec360871eb
+  title: Cantatas BWV 140 "Wachet auf, ruft uns die Stimme", 51 "Jauchzet Gott in allen Landen"
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8eea2dff-8c06-4a9b-b3f9-4acd0365522a
+  recordings: [e4fc1ead-bfff-4281-b545-6d1073456cc6]

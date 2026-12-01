@@ -1,0 +1,28 @@
+id: philippe-herreweghe-undated-2
+performers:
+- name: Philippe Herreweghe
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2001
+original_label: null
+works:
+- {bwv: '122', complete: false, movements: ['II. Aria (Bass) "O Menschen, die ihr täglich sündigt"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6812261b-bb39-43ec-877e-d76005a038d6
+  title: Philippe Herreweghe Edition
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 411bdab3-0606-46ef-81c6-92390211fc6e
+  recordings: [b1b80069-1df6-4922-bc79-d2fadf6d096f]

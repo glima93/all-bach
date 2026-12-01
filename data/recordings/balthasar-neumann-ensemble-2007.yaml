@@ -1,0 +1,43 @@
+id: balthasar-neumann-ensemble-2007
+performers:
+- name: Balthasar-Neumann-Ensemble
+  role: orchestra
+- name: Balthasar-Neumann-Chor
+  role: choir
+- name: Thomas Hengelbrock
+  role: conductor
+- name: Marek Rzepka
+  role: performer
+- name: Hans-Jörg Mammel
+  role: performer
+- name: Tanya Aspelmeier
+  role: performer
+- name: Jürgen Banholzer
+  role: performer
+- name: Mirko Heimerl
+  role: performer
+- name: Hans Wijers
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2007]
+  place: Kirche Maria Himmelfarht
+released: 2007
+original_label: null
+works:
+- {bwv: '131', complete: true}
+- {bwv: '150', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/940d768c-c7db-4e6b-893f-232425ca5104
+  title: 'Bach & Purcell: Motetten & Kantaten'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b7eefc42-b1f8-439d-b583-ec3d3abc3d76
+  recordings: [39faf013-1947-4d31-84b7-39a451a2cf64, 60749707-e22a-4888-ad4d-493c555ec9cd, f5e3f09a-3956-4335-8d13-37b4540f8bb3]

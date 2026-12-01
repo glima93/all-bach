@@ -1,0 +1,43 @@
+id: wurttemberg-chamber-orchestra-1966
+performers:
+- name: Württemberg Chamber Orchestra
+  role: orchestra
+- name: Heinrich-Schütz-Chor Heilbronn
+  role: choir
+- name: Guy Laporte
+  role: conductor
+- name: Fritz Werner
+  role: conductor
+- name: Ingeborg Reichelt
+  role: performer
+- name: Bruce Abel
+  role: performer
+- name: Friedreich Melzer
+  role: performer
+- name: Barbara Scherler
+  role: performer
+- name: Württembergisches Kammerorchester Heilbronn
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1966]
+  place: null
+released: 2004
+original_label: null
+works:
+- {bwv: '150', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/cc4df1f8-81fe-42d6-94a9-29e8f9b80f02
+  title: Cantatas, Vol. 2
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 556a5295-5b20-4da7-a9d1-49833162cb73
+  recordings: [4763236c-97ad-4901-948e-cb4a7fb69104, f5bf32d1-f7b3-4156-b11e-666fc922f5b7]

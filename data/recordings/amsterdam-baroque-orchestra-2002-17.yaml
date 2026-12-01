@@ -1,0 +1,48 @@
+id: amsterdam-baroque-orchestra-2002-17
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Ton Koopman
+  role: conductor
+- name: Klaus Mertens
+  role: bass
+- name: Bogna Bartosz
+  role: performer
+- name: Johannette Zomer
+  role: soprano
+- name: James Gilchrist
+  role: performer
+- name: Christoph Prégardien
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2002]
+  place: Waalse Kerk
+released: 2005
+original_label: null
+works:
+- {bwv: '117', complete: false, movements: [II. Recitativo (Bass) "Es danken dir die Himmelsheer", III. Aria (Tenor)
+      "Was unser Gott geschaffen hat", V. Recitativo (Alt) "Der Herr ist noch und nimmer nicht", VI. Aria (Bass)
+      "Wenn Trost und Hülf ermangeln muss", VII. Aria (Alt) "Ich will dich all mein Leben lang", 'VIII. Recitativo
+      (Tenor) "Ihr, die ihr Christi Namen nennt"']}
+- {bwv: '129', complete: true}
+- {bwv: '145', complete: false, movements: ['I. Aria Duetto (Sopran, Tenor) "Ich lebe, mein Herze, zu deinem Ergötzen"',
+    'II. Recitativo (Tenor) "Nun fordre, Moses, wie du willt"', 'III. Aria (Bass) "Merke, mein Herze, beständig
+      nur dies"', IV. Recitativo (Sopran) "Mein Jesus lebt"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/20831f06-362c-4527-a3ce-313fbabdf94d
+  title: Cantatas, Volume 19
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [3bdd08eb-35f6-4d99-bc86-facba8527f64, 41500109-c446-4bb5-b767-81fe1b4936c5, 6ebb757a-a164-40bc-a38c-5b1129b03a95,
+    d72c52f0-3dfb-40bb-923b-bfc0089e31cf]

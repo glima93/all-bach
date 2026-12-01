@@ -1,0 +1,51 @@
+id: concentus-musicus-wien-1981-3
+performers:
+- name: Concentus Musicus Wien
+  role: orchestra
+- name: Tölzer Knabenchor
+  role: choir
+- name: Nikolaus Harnoncourt
+  role: conductor
+- name: Kurt Equiluz
+  role: tenor
+- name: Gerhard Schmidt‐Gaden
+  role: performer
+- name: Robert Holl
+  role: bass
+- name: Allan Bergius
+  role: performer
+- name: Paul Esswood
+  role: alto
+- name: Stefan Rampf
+  role: alto
+- name: Walter Heldwein
+  role: performer
+- name: Albert Hartinger
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1981, 1982]
+  place: Casino Zögernitz
+released: 1994
+original_label: null
+works:
+- {bwv: '136', complete: true}
+- {bwv: '137', complete: true}
+- {bwv: '138', complete: true}
+- {bwv: '139', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/50a2f1ea-d3be-3ca8-8260-76052e32b911
+  title: 'Bach 2000: The Complete Bach Edition'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9b891046-35af-4eb0-a058-eba4c9b8d01f
+  recordings: [002a5b8d-3499-4278-a16a-a1330a8ebc50, 0b5ea834-e025-4b93-afb8-e2188734c5fc, 3b796f77-1c29-4dc2-8135-bd16973fb8da,
+    c1c17b19-44e2-4d09-bc3d-8c4fb3b9b13c, c2c70c68-9a32-4139-aa75-ef4e30966df1, cb77d137-7bc7-4046-b6be-6006c4638b68,
+    ed91d25d-7b20-4da4-a2e8-abe0f41cd131, f2680a75-9e59-4590-9af4-ce7cc53c613e]

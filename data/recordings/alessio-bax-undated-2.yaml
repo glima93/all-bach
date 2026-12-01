@@ -1,0 +1,29 @@
+id: alessio-bax-undated-2
+performers:
+- name: Alessio Bax
+  role: voices and instruments
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2017
+original_label: null
+works:
+- {bwv: '140', complete: false, movements: [IV. Choral (Tenor) “Zion hört die Wächter singen”]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2a75d348-1eaa-4b2a-b0b8-e0a900f8e01c
+  title: 'Call Me By Your Name: Original Motion Picture Soundtrack'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5e2f6561-b801-49ac-88de-a530f9b7d769
+  recordings: [1872b920-05e6-4e56-b03b-9708fce29b84]

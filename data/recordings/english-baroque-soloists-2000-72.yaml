@@ -1,0 +1,37 @@
+id: english-baroque-soloists-2000-72
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: James Gilchrist
+  role: tenor
+- name: Angharad Gruffydd Jones
+  role: soprano
+- name: Daniel Taylor
+  role: alto
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Georgenkirche
+released: 2007
+original_label: null
+works:
+- {bwv: '134', complete: true}
+- {bwv: '145', complete: false, movements: ['I. Aria Duetto (Sopran, Tenor) "Ich lebe, mein Herze, zu deinem Ergötzen"',
+    'II. Recitativo (Tenor) "Nun fordre, Moses, wie du willt"', 'III. Aria (Bass) "Merke, mein Herze, beständig
+      nur dies"', IV. Recitativo (Sopran) "Mein Jesus lebt", V. Choral "Drum wir auch billig fröhlich sein"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/dfdc5c3d-400a-485e-9cf2-1b7226579c30
+  title: 'Cantatas, Volume 22: Eisenach'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [9dc2ed72-3dd0-4202-bdb1-242717430e74, ac8d4caa-f7e0-4aca-8d65-0d123cd09ff1]

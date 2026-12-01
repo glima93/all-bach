@@ -1,0 +1,28 @@
+id: rita-ford-music-boxes-undated
+performers:
+- name: Rita Ford Music Boxes
+  role: voices and instruments
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 1961
+original_label: null
+works:
+- {bwv: '137', complete: false, movements: ['V. Choral "Lobe den Herren, den mächtigen König der Ehren"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/bd3ce3f7-6b2e-4be0-9aa2-b117edc1426c
+  title: A Music Box Christmas
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3a53285e-af7b-43e5-bc0c-159e713ce3a4
+  recordings: [e086c942-9c9e-41f7-b9f3-8f54ff8dc11e]

@@ -1,0 +1,40 @@
+id: amsterdam-baroque-orchestra-2000-7
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Ton Koopman
+  role: conductor
+- name: Deborah York
+  role: performer
+- name: Franziska Gottwald
+  role: alto
+- name: Paul Agnew
+  role: performer
+- name: Klaus Mertens
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Waalse Kerk
+released: 2003
+original_label: null
+works:
+- {bwv: '122', complete: true}
+- {bwv: '133', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4d1eb87d-1c2a-4a82-b48b-0b8713652ecd
+  title: Cantatas, Volume 13
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [4c188328-b7da-4ab2-87e5-74c8d62b5469, 91eb52b9-c696-46a0-813b-740404e240a3, ab6c91c1-1482-48f1-8b1b-0803efcc4cc3,
+    b0564607-45f5-4306-99c7-34bbbf4f86b0]

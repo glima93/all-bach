@@ -1,0 +1,32 @@
+id: stuttgarter-kammerorchester-1984-2
+performers:
+- name: Stuttgarter Kammerorchester
+  role: orchestra
+- name: Karl Münchinger
+  role: conductor
+- name: Gösta Winbergh
+  role: tenor
+- name: Stuttgarter Hymnus-Chorknaben
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1984]
+  place: Evangelisches Schloßkirche
+released: 1985
+original_label: null
+works:
+- {bwv: '140', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d83d2088-4b57-46d0-b999-499a31669bc6
+  title: Cantata, BWV 80 “Ein’ feste Burg ist unser Gott” / Cantata, BWV 140 “Wachet auf, ruft uns die Stimme”
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 65c56f38-ee1e-4668-b284-64cc8ba2ad53
+  recordings: [752192b3-0143-474c-961f-c0939a8ec289]

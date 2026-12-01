@@ -1,0 +1,37 @@
+id: concerto-copenhagen-2008-6
+performers:
+- name: Concerto Copenhagen
+  role: orchestra
+- name: Anne Sofie von Otter
+  role: mezzo-soprano
+- name: Karin Roman
+  role: performer
+- name: Thomas Medici
+  role: performer
+- name: Jakob Bloch Jespersen
+  role: bass-baritone
+- name: Lars Ulrik Mortensen
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2008]
+  place: null
+released: 2009
+original_label: null
+works:
+- {bwv: '117', complete: false, movements: [I. Coro "Sei Lob und Ehr dem höchsten Gut"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/40e619a9-9834-4530-b582-96dea82c370e
+  title: Bach
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7dfcbf3a-84c1-4fcd-8428-03589244b125
+  recordings: [60bdcf3b-e4be-451c-959b-ab60a32de64d]

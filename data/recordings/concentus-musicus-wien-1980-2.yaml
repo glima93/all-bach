@@ -1,0 +1,31 @@
+id: concentus-musicus-wien-1980-2
+performers:
+- name: Concentus Musicus Wien
+  role: orchestra
+- name: Nikolaus Harnoncourt
+  role: conductor
+- name: Tölzer Knabenchor
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1980, 1981]
+  place: null
+released: 1989
+original_label: null
+works:
+- {bwv: '126', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d36c171b-46dc-438f-8c27-06d7f899266f
+  title: Das Kantatenwerk, Volume 31
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9b891046-35af-4eb0-a058-eba4c9b8d01f
+  recordings: [e9fd6c20-71dc-40fe-96d5-a7cc7f720d4c]

@@ -1,0 +1,54 @@
+id: munchener-bach-orchester-1967-3
+performers:
+- name: Münchener Bach‐Orchester
+  role: orchestra
+- name: Münchener Bach‐Chor
+  role: choir
+- name: Karl Kolbinger
+  role: bassoon
+- name: Herbert Duft
+  role: double bass
+- name: Johannes Fink
+  role: cello
+- name: Fritz Kiskalt
+  role: cello
+- name: Manfred Clement
+  role: oboe d'amore
+- name: Detlef Kühl
+  role: performer
+- name: Elmar Schloter
+  role: organ
+- name: Hedwig Bilgram
+  role: organ
+- name: Karl Richter
+  role: conductor
+- name: Ernst Haefliger
+  role: tenor
+- name: Dietrich Fischer‐Dieskau
+  role: performer
+- name: Hertha Töpper
+  role: performer
+- name: Lotte Schädle
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1967]
+  place: Herkulessaal
+released: 1993
+original_label: null
+works:
+- {bwv: '124', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1746c566-3b05-4acb-a9e3-0b85dfbb81aa
+  title: 'Kantaten, Vol. 1: Advent und Weihnachten'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 0b03ac9e-6647-4fe7-9924-d18f7b2643ee
+  recordings: [8bb5a18a-c5d6-4059-9230-105423feb1d7, a5ecf662-4444-4c3c-9eaf-71fecc7ea870]

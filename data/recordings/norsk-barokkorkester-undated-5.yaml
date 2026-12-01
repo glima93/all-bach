@@ -1,0 +1,30 @@
+id: norsk-barokkorkester-undated-5
+performers:
+- name: Norsk Barokkorkester
+  role: orchestra
+- name: Catherine King
+  role: alto
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2001
+original_label: null
+works:
+- {bwv: '112', complete: false, movements: [II. Aria (Alt) "Zum reinen Wasser er mich weist"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8b6bb040-fc8e-424a-a939-b302295d5b26
+  title: Alto Arias
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f2458365-5aaa-4069-9d45-9aa09745ed8a
+  recordings: [377531fb-157e-42e8-bc20-11c69c6e128b]

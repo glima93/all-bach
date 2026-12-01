@@ -1,0 +1,29 @@
+id: calmus-ensemble-leipzig-undated-4
+performers:
+- name: Calmus Ensemble Leipzig
+  role: ensemble
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2017
+original_label: null
+works:
+- {bwv: '121', complete: false, movements: [I. Coro "Christum wir sollen loben schon", 'VI. Choral "Lob, Ehr und
+      Dank sei dir gesagt"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/22348aa2-7b0d-43df-9c99-9bb9e65ec877
+  title: Luther Collage
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b75a3d00-c21c-48d6-a73a-fdd1b3474e06
+  recordings: [7e4597dd-40ed-4fb1-8d4c-7f0e496f5a76]

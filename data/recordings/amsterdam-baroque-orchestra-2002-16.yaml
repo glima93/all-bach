@@ -1,0 +1,36 @@
+id: amsterdam-baroque-orchestra-2002-16
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Ton Koopman
+  role: conductor
+- name: Klaus Mertens
+  role: bass
+- name: Bogna Bartosz
+  role: performer
+- name: James Gilchrist
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2002]
+  place: Waalse Kerk
+released: 2004
+original_label: null
+works:
+- {bwv: '102', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5ff204c2-63b8-497f-9d44-d96c2bb1d944
+  title: Cantatas, Volume 16
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [eaf471b4-47b9-45f7-91aa-28e113b29c44, f50a537f-9a3f-4e04-a4c1-ae72a7b90c1d]

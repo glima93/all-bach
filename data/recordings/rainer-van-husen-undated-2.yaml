@@ -1,0 +1,31 @@
+id: rainer-van-husen-undated-2
+performers:
+- name: Rainer van Husen
+  role: performer
+- name: Konrad Hünteler
+  role: performer
+- name: Kurt-Ludwig Forg
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: Barockkirche Zwillbrock
+released: 2005
+original_label: null
+works:
+- {bwv: '140', complete: false, movements: [IV. Choral (Tenor) “Zion hört die Wächter singen”]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6f5055e3-f773-4443-8d40-904abe402906
+  title: Meine Seele hört im Sehen
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 49373161-e225-4ec3-98aa-e45e8afa461b
+  recordings: [0455e9aa-e016-4487-b13f-c06f9f7fab12]

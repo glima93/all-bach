@@ -1,0 +1,31 @@
+id: english-baroque-soloists-2000-63
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Monteverdi Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Nikolaikirche; Hauptkirche St. Jacobi
+released: 2010
+original_label: null
+works:
+- {bwv: '123', complete: true}
+- {bwv: '124', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d2146cfa-322e-4fbd-ba94-9bbb443891e8
+  title: 'Cantatas, Volume 18: Weimar/Leipzig/Hamburg'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [0580afd4-e442-422b-898a-9af6dd39c802, 65540285-2e36-47fd-8308-cb7721442673]

@@ -1,0 +1,32 @@
+id: english-baroque-soloists-2000-75
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Malin Hartelius
+  role: soprano
+- name: William Towers
+  role: alto
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Unser Lieben Frauen
+released: 2005
+original_label: null
+works:
+- {bwv: '138', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4d69c1b5-a393-4be1-8649-ebb64bc8a88e
+  title: 'Cantatas, Volume 8: Bremen/Santiago'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [d83bb79b-d11a-4e6b-8058-0bd93bd896df]
