@@ -1,0 +1,385 @@
+{
+ "collection": "chorale-partitas",
+ "collector": 8,
+ "taken": "2026-12-02",
+ "recordings": 959,
+ "performances": 119,
+ "works": [
+  {
+   "bwv": "766",
+   "id": "8f1fe09e-9929-3b54-8988-6fe979d5de27",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "8f1fe09e-9929-3b54-8988-6fe979d5de27",
+     "title": "Christ, du bist der helle Tag, BWV 766"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Christ, du bist der helle Tag, BWV 766",
+   "key": "F minor",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "2e97bdf0-b5d8-3acd-b088-dae46bff6090",
+     "title": "Christ, du bist der helle Tag, BWV 766: I."
+    },
+    {
+     "id": "83408f5c-74af-3a7b-b19c-611dcf3da320",
+     "title": "Christ, du bist der helle Tag, BWV 766: II."
+    },
+    {
+     "id": "7a41ee74-88a3-3586-8fa1-de3fb9e5df7d",
+     "title": "Christ, du bist der helle Tag, BWV 766: III."
+    },
+    {
+     "id": "a81bf746-a4ef-3fff-8846-33598c55bce1",
+     "title": "Christ, du bist der helle Tag, BWV 766: IV."
+    },
+    {
+     "id": "bfe4a935-461b-3d49-8165-9a070f1eb9c6",
+     "title": "Christ, du bist der helle Tag, BWV 766: V."
+    },
+    {
+     "id": "488c7a2c-332f-3205-8408-78927d074eb5",
+     "title": "Christ, du bist der helle Tag, BWV 766: VI."
+    },
+    {
+     "id": "077aefad-f5dd-3547-a58d-dcfcf43a91c2",
+     "title": "Christ, du bist der helle Tag, BWV 766: VII."
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "767",
+   "id": "ecd65a43-8759-3b0e-b89a-ea8601cd8645",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "ecd65a43-8759-3b0e-b89a-ea8601cd8645",
+     "title": "O Gott, du frommer Gott, BWV 767"
+    }
+   ],
+   "ambiguous": false,
+   "title": "O Gott, du frommer Gott, BWV 767",
+   "key": "C minor",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "fbfb803a-9d72-3740-b956-9b49e776534d",
+     "title": "O Gott, du frommer Gott, BWV 767: I."
+    },
+    {
+     "id": "94c45966-8f92-3c1b-9cf4-b331a93c4289",
+     "title": "O Gott, du frommer Gott, BWV 767: II."
+    },
+    {
+     "id": "d69c2397-f389-371f-bc83-cbf7b13ff61d",
+     "title": "O Gott, du frommer Gott, BWV 767: III."
+    },
+    {
+     "id": "d996b778-9148-3893-8f73-1eeddb100095",
+     "title": "O Gott, du frommer Gott, BWV 767: IV."
+    },
+    {
+     "id": "898ccbe0-bddd-3393-8505-7556c27757e9",
+     "title": "O Gott, du frommer Gott, BWV 767: V."
+    },
+    {
+     "id": "46ec33d2-26fd-3a94-9b10-373b06a1c492",
+     "title": "O Gott, du frommer Gott, BWV 767: VI."
+    },
+    {
+     "id": "6efafd70-5266-3158-95c6-d814a9fc6631",
+     "title": "O Gott, du frommer Gott, BWV 767: VII."
+    },
+    {
+     "id": "00bbd293-6eb8-3cea-b9e7-f2b9bbc425b3",
+     "title": "O Gott, du frommer Gott, BWV 767: VIII."
+    },
+    {
+     "id": "99ba6ced-574d-349f-b276-1b63544bf4f9",
+     "title": "O Gott, du frommer Gott, BWV 767: IX."
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "768",
+   "id": "87eafaa9-1368-37b3-9f73-4c040d4210a6",
+   "also": [],
+   "skipped": {
+    "4fee7d78-60aa-4899-9b65-a4aca467626f": "earlier version (768.1)"
+   },
+   "candidates": [
+    {
+     "id": "4fee7d78-60aa-4899-9b65-a4aca467626f",
+     "title": "Partite diverse sopra \"Sei gegrüßet, Jesu gütig\", BWV 768.1"
+    },
+    {
+     "id": "87eafaa9-1368-37b3-9f73-4c040d4210a6",
+     "title": "Partite diverse sopra \"Sei gegrüßet, Jesu gütig\", BWV 768.2"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Partite diverse sopra \"Sei gegrüßet, Jesu gütig\", BWV 768.2",
+   "key": "G minor",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "f3d68615-ba8d-3d95-8790-1097f94c0e43",
+     "title": "Partite diverse sopra \"Sei gegrüßet, Jesu gütig\", BWV 768.2: I. Choral"
+    },
+    {
+     "id": "b825d5a2-24ee-3104-b707-cb3528f62c25",
+     "title": "Partite diverse sopra \"Sei gegrüßet, Jesu gütig\", BWV 768.2: II. Variatio I"
+    },
+    {
+     "id": "d276bc0e-259e-3227-94ad-687bdd19931d",
+     "title": "Partite diverse sopra \"Sei gegrüßet, Jesu gütig\", BWV 768.2: III. Variatio II"
+    },
+    {
+     "id": "1bcf36db-2a7f-3a43-8d1d-d5bb69e2c612",
+     "title": "Partite diverse sopra \"Sei gegrüßet, Jesu gütig\", BWV 768.2: IV. Variatio III"
+    },
+    {
+     "id": "48793ce4-3f11-3754-b763-d7b951c8e284",
+     "title": "Partite diverse sopra \"Sei gegrüßet, Jesu gütig\", BWV 768.2: V. Variatio IV"
+    },
+    {
+     "id": "21b5aceb-c5b9-365f-8006-5cdf4f328131",
+     "title": "Partite diverse sopra \"Sei gegrüßet, Jesu gütig\", BWV 768.2: VI. Variatio V"
+    },
+    {
+     "id": "3383f5ba-3806-327f-a2cf-b22e53bea034",
+     "title": "Partite diverse sopra \"Sei gegrüßet, Jesu gütig\", BWV 768.2: VII. Variatio VI"
+    },
+    {
+     "id": "2cf5f577-4951-38ad-ac5a-4f4713a63755",
+     "title": "Partite diverse sopra \"Sei gegrüßet, Jesu gütig\", BWV 768.2: VIII. Variatio VII, à 2 Clav. e Ped."
+    },
+    {
+     "id": "e6a00212-d9e2-3c02-8cd5-c86ce0ff0fb1",
+     "title": "Partite diverse sopra \"Sei gegrüßet, Jesu gütig\", BWV 768.2: IX. Variatio VIII"
+    },
+    {
+     "id": "8e586393-d014-37a6-8018-aae5179693a4",
+     "title": "Partite diverse sopra \"Sei gegrüßet, Jesu gütig\", BWV 768.2: X. Variatio IX, à 2 Clav. e Ped."
+    },
+    {
+     "id": "424f02fb-f0bb-3b38-8409-935e02e803eb",
+     "title": "Partite diverse sopra \"Sei gegrüßet, Jesu gütig\", BWV 768.2: XI. Variatio X, à 2 Clav. e Ped."
+    },
+    {
+     "id": "03a54f6b-49d6-3254-9e84-9a372b459968",
+     "title": "Partite diverse sopra \"Sei gegrüßet, Jesu gütig\", BWV 768.2: XII. Variatio XI, à 5 voci, in Organo pleno"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "769",
+   "id": "9a186f31-9bd3-356b-b770-ee2bd9b59495",
+   "also": [],
+   "skipped": {
+    "8039c9ff-cfc7-457e-9416-6604c24c040b": "arrangement of Canonische Veränderungen: Vom Himmel hoch, da komm ich her, BWV 769"
+   },
+   "candidates": [
+    {
+     "id": "9a186f31-9bd3-356b-b770-ee2bd9b59495",
+     "title": "Canonische Veränderungen: Vom Himmel hoch, da komm ich her, BWV 769"
+    },
+    {
+     "id": "8039c9ff-cfc7-457e-9416-6604c24c040b",
+     "title": "Canonische Veränderungen: Vom Himmel hoch, da komm ich her, BWV 769"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Canonische Veränderungen: Vom Himmel hoch, da komm ich her, BWV 769",
+   "key": "C major",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "bbeadc1f-1083-4196-a6f0-159dae988c08",
+     "title": "Einige canonische Veränderungen über das Weihnachtslied Vom Himmel hoch, da komm ich her, BWV 769: I. Canon all' Ottava. Pedal. Canto fermo (Variatio 1)"
+    },
+    {
+     "id": "95bd4842-337c-44fa-8675-e4dab6bce468",
+     "title": "Einige canonische Veränderungen über das Weihnachtslied Vom Himmel hoch, da komm ich her, BWV 769: II. Canon alla Quinta. Canto fermo in Pedel (Variatio 2)"
+    },
+    {
+     "id": "fc4ee1f3-cf5e-4da9-99ba-331e6e059a82",
+     "title": "Einige canonische Veränderungen über das Weihnachtslied Vom Himmel hoch, da komm ich her, BWV 769: III. Canone alla settima (Variatio 3)"
+    },
+    {
+     "id": "8a20b93e-fddc-4272-957c-dc2a821b1372",
+     "title": "Einige canonische Veränderungen über das Weihnachtslied Vom Himmel hoch, da komm ich her, BWV 769: IV. In canone all'Ottava per augmentationem (Variatio 4)"
+    },
+    {
+     "id": "74dfb137-831c-4cd5-9591-eb9e4afc18e1",
+     "title": "Einige canonische Veränderungen über das Weihnachtslied Vom Himmel hoch, da komm ich her, BWV 769: V. L'altra sorte del canone al rovescio: alle sesta, alla terza, alla seconda e, alla nona (Variatio 5)"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "770",
+   "id": "998af23f-c197-33af-a112-760377a72800",
+   "also": [],
+   "skipped": {
+    "f01912d1-0686-448c-94da-9daee28bf7fb": "arrangement of Partite diverse für Orgel sopra \"Ach, was soll ich Sünder machen\", BWV 770"
+   },
+   "candidates": [
+    {
+     "id": "998af23f-c197-33af-a112-760377a72800",
+     "title": "Partite diverse für Orgel sopra \"Ach, was soll ich Sünder machen\", BWV 770"
+    },
+    {
+     "id": "f01912d1-0686-448c-94da-9daee28bf7fb",
+     "title": "Partite diverse für Orgel sopra \"Ach, was soll ich Sünder machen\", BWV 770"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Partite diverse für Orgel sopra \"Ach, was soll ich Sünder machen\", BWV 770",
+   "key": "E minor",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "123cd024-70df-3152-a87f-71313a683e63",
+     "title": "Partite diverse für Orgel sopra \"Ach, was soll ich Sünder machen\", BWV 770: I."
+    },
+    {
+     "id": "868bff1f-05f1-34f4-96f5-ab671dd87ef8",
+     "title": "Partite diverse für Orgel sopra \"Ach, was soll ich Sünder machen\", BWV 770: II."
+    },
+    {
+     "id": "b9ca5c2a-d318-32f8-9f20-9501f4126bde",
+     "title": "Partite diverse für Orgel sopra \"Ach, was soll ich Sünder machen\", BWV 770: III."
+    },
+    {
+     "id": "5ae10c43-719c-3a2f-b44f-77744d3f5bf3",
+     "title": "Partite diverse für Orgel sopra \"Ach, was soll ich Sünder machen\", BWV 770: IV."
+    },
+    {
+     "id": "c91f0038-15ac-3cc6-87dd-c8c053486f90",
+     "title": "Partite diverse für Orgel sopra \"Ach, was soll ich Sünder machen\", BWV 770: V."
+    },
+    {
+     "id": "c140f84e-8002-330c-bee1-5322724b1325",
+     "title": "Partite diverse für Orgel sopra \"Ach, was soll ich Sünder machen\", BWV 770: VI."
+    },
+    {
+     "id": "fba12842-28f7-3358-bd84-2fd3a3240653",
+     "title": "Partite diverse für Orgel sopra \"Ach, was soll ich Sünder machen\", BWV 770: VII."
+    },
+    {
+     "id": "e4c85dee-831a-3f9b-a7af-0cd437b9eb90",
+     "title": "Partite diverse für Orgel sopra \"Ach, was soll ich Sünder machen\", BWV 770: VIII."
+    },
+    {
+     "id": "f58eb008-2e17-3126-8f8d-4ededbe9878c",
+     "title": "Partite diverse für Orgel sopra \"Ach, was soll ich Sünder machen\", BWV 770: IX."
+    },
+    {
+     "id": "b2cd6358-3cf4-3ac9-9b70-b4c94a5a1e38",
+     "title": "Partite diverse für Orgel sopra \"Ach, was soll ich Sünder machen\", BWV 770: X."
+    },
+    {
+     "id": "fcfacfcd-7ab7-41c8-8e8a-6f3fb5982197",
+     "title": "Partite diverse für Orgel sopra \"Ach, was soll ich Sünder machen\", BWV 770: XI."
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "771",
+   "id": "585a1488-ac2a-3d2c-b2af-76c5c3980b4e",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "585a1488-ac2a-3d2c-b2af-76c5c3980b4e",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\"",
+   "key": "G major",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "f6c0b2e6-26ff-4abd-8efb-f7b662781fb7",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 1"
+    },
+    {
+     "id": "af7145a9-1258-4ff5-8330-20bde4e3c99b",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 2"
+    },
+    {
+     "id": "1924d17d-0c65-448e-aa4e-5941c88d51eb",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 3"
+    },
+    {
+     "id": "a58c02f3-5724-4dea-a070-79277e99d507",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 4"
+    },
+    {
+     "id": "3f9795a9-dd7c-4384-b8c8-84168a3f644c",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 5"
+    },
+    {
+     "id": "599eb677-0578-45a4-bd47-32366ff13ba0",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 6"
+    },
+    {
+     "id": "56609f04-7bbc-400c-85db-88b4fd692ba9",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 7"
+    },
+    {
+     "id": "7259061c-b19d-4e2a-9ec4-c4b734bc68f4",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 8"
+    },
+    {
+     "id": "96f431a8-0484-4209-a078-db7570dd8464",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 9"
+    },
+    {
+     "id": "4059565d-c704-476c-8e14-64b02159dc63",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 10"
+    },
+    {
+     "id": "c1b5b9c4-77e4-49b6-954f-45f9c938558e",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 11"
+    },
+    {
+     "id": "20162c02-d307-4b91-9e67-a8fbba886d0d",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 12"
+    },
+    {
+     "id": "9bfca675-1496-4f8d-aa3b-3dea1961cee2",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 13"
+    },
+    {
+     "id": "9b7e07a7-2922-40c9-8f73-838aebbb5538",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 14"
+    },
+    {
+     "id": "3e5b6b4c-6c7a-40c0-a939-ecc96bf1ff76",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 15"
+    },
+    {
+     "id": "9d85f87e-27cb-43a8-bf52-7470c75773c3",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 16"
+    },
+    {
+     "id": "bfee62ed-1db1-420e-8097-c28a9d68c72a",
+     "title": "Partita, BWV 771 \"Allein Gott in der Höh sei Ehr\": Variation 17"
+    }
+   ],
+   "sections": []
+  }
+ ]
+}
