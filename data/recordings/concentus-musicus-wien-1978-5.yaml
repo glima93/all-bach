@@ -1,0 +1,38 @@
+id: concentus-musicus-wien-1978-5
+performers:
+- name: Concentus Musicus Wien
+  role: orchestra
+- name: Nikolaus Harnoncourt
+  role: conductor
+- name: Kurt Equiluz
+  role: tenor
+- name: Paul Esswood
+  role: alto
+- name: Tölzer Knabenchor
+  role: choir
+- name: Ruud van der Meer
+  role: bass
+- name: Wilhelm Wiedl
+  role: treble
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1978, 1979]
+  place: Casino Zögernitz
+released: 1989
+original_label: null
+works:
+- {bwv: '105', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/63668890-b44d-4bea-bbfd-57dc0a154561
+  title: Das Kantatenwerk Vol. 26
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9b891046-35af-4eb0-a058-eba4c9b8d01f
+  recordings: [b2b6afc7-6310-41e4-8af3-c3ee191ae330]

@@ -1,0 +1,34 @@
+id: taverner-choir-undated
+performers:
+- name: Taverner Choir
+  role: choir
+- name: Taverner Consort
+  role: choir
+- name: Taverner Players
+  role: orchestra
+- name: Andrew Parrott
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2012
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b9b1682a-24d0-4a25-8649-a719093e8d14
+  title: Sacred Treasures
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: ff4829d4-ea7f-413e-9674-6c5fad12d6be
+  recordings: [da5edc75-2539-45b2-94ea-d8365e676d5e]

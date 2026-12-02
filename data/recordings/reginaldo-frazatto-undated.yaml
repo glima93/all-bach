@@ -1,0 +1,28 @@
+id: reginaldo-frazatto-undated
+performers:
+- name: Reginaldo Frazatto, Jr.
+  role: voices and instruments
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2002
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e6e5df8c-7dbb-4db7-b47a-fd6915ad40db
+  title: As mais belas melodias de Natal
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6e9e5010-e141-4621-b36e-fa6a6378052e
+  recordings: [dde070df-ba65-49ae-a944-3a588bfb7a74]

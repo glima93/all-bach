@@ -16,6 +16,8 @@ works:
 - {bwv: '4', complete: false, movements: [I. Sinfonia]}
 - {bwv: '21', complete: false, movements: ['Teil I, I. Sinfonia']}
 - {bwv: '36', complete: false, movements: ['V. Aria (Basso) “Willkommen, werter Schatz!”']}
+- {bwv: '159', complete: false, movements: [IV. Aria (Bass) "Es ist vollbracht"]}
+- {bwv: '194', complete: false, movements: [III. Aria (Bass) "Was des Höchsten Glanz erfüllt"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +29,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 16a29583-0a91-415c-ac87-6ee5c6c2c406
-  recordings: [1526b7fe-0b56-4334-a240-12641ec722a9, a5cab04d-a258-461f-bead-e84c494cae69, c0441cbe-c197-4489-b132-667a0426ca00]
+  recordings: [1526b7fe-0b56-4334-a240-12641ec722a9, 86ed57ca-2c32-491e-832d-4ded89e7d365, a5cab04d-a258-461f-bead-e84c494cae69,
+    c0441cbe-c197-4489-b132-667a0426ca00, d4d84611-c0d5-444a-8c11-acfd6c49cf04]

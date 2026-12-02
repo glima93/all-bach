@@ -50,8 +50,6 @@ performers:
   role: violin
 - name: Sabine Devieilhe
   role: soprano
-- name: Ensemble Pygmalion
-  role: orchestra
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false
@@ -62,6 +60,7 @@ released: 2021
 original_label: null
 works:
 - {bwv: '146', complete: false, movements: [I. Sinfonia]}
+- {bwv: '199', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -73,4 +72,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: a62aaaee-e9ec-403f-b7f1-274a5e46adb1
-  recordings: [178f38ec-cd20-4b5b-9a0a-d2da6482db91]
+  recordings: [178f38ec-cd20-4b5b-9a0a-d2da6482db91, 87d90fd8-33ec-474c-ba74-c55425dc815f]

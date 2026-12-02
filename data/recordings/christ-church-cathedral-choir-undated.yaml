@@ -1,0 +1,28 @@
+id: christ-church-cathedral-choir-undated
+performers:
+- name: Christ Church Cathedral Choir, Oxford
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1991
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4642ae36-937a-4f27-b58a-8e72ce11f8a7
+  title: 'The Classical Collection, Volume 1: 50 of the World''s Musical Masterpieces'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8a028c5e-2c8e-434c-901e-74edada31080
+  recordings: [731268d4-1cdd-4435-a14b-10a26421f77d]

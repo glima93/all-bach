@@ -1,0 +1,44 @@
+id: leonhardt-consort-1987
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Collegium Vocale Gent
+  role: choir
+- name: Knabenchor Hannover
+  role: choir
+- name: Gustav Leonhardt
+  role: conductor
+- name: Alexander Raymann
+  role: performer
+- name: Kurt Equiluz
+  role: tenor
+- name: Paul Esswood
+  role: performer
+- name: Heinz Hennig
+  role: performer
+- name: Philippe Herreweghe
+  role: performer
+- name: Max van Egmond
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1987]
+  place: Doopsgezinde kerk
+released: 1994
+original_label: null
+works:
+- {bwv: '184', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7b6a9504-340e-4b4f-a5b4-c98cd3fd679e
+  title: 'Das Kantatenwerk: Sacred Cantatas, Vol. 10: BWV 183-188, 192, 194-199'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [0b70113d-f77c-4ca5-b086-de5dc67b43b6, c45b291c-ce36-452f-9604-97598e83b520]

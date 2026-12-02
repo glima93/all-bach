@@ -1,0 +1,33 @@
+id: chorus-viennensis-1983
+performers:
+- name: Chorus Viennensis
+  role: choir
+- name: Wiener Sängerknaben
+  role: choir
+- name: Wiener Symphoniker
+  role: orchestra
+- name: Uwe Christian Harrer
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1983]
+  place: null
+released: 1998
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2cb1b037-3ad5-4f9c-985a-22a9e3bfa2e2
+  title: 'Angelic Voices: The Best of the Vienna Boys'' Choir'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f697be33-b942-4a66-a78f-e33f5fdf6206
+  recordings: [da807f28-999b-4d3d-ade0-4ab0c9ec7a32]

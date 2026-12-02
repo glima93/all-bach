@@ -1,0 +1,26 @@
+id: ecole-nationale-de-musique-de-villeurbanne-2013
+performers:
+- name: École nationale de musique de Villeurbanne
+  role: ensemble
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2013]
+  place: Basilique Saint-Martin d'Ainay
+released: 2013
+original_label: null
+works:
+- {bwv: '106', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/acb68833-8772-49ac-ac2f-88923377900b
+  title: Actus tragicus, Musique pour le temps de la passion
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: aa3b23a6-04cc-4880-b975-81900d0a0a87
+  recordings: [c0432c06-4a46-4911-83a8-80839029a3ef]

@@ -1,0 +1,38 @@
+id: english-chamber-orchestra-1968-3
+performers:
+- name: English Chamber Orchestra
+  role: orchestra
+- name: Wandsworth School Choir
+  role: choir
+- name: Benjamin Britten
+  role: conductor
+- name: Heather Harper
+  role: soprano
+- name: John Shirley‐Quirk
+  role: performer
+- name: Helen Watts
+  role: performer
+- name: Peter Pears
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1968]
+  place: St Andrew's Church
+released: 2000
+original_label: null
+works:
+- {bwv: '151', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/df724e64-325b-41d2-b139-b4e43869e5d6
+  title: 'Bach: Cantatas nos. 102 & 151 / Purcell: Celebrate this Festival'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 8c936585-f1e5-4729-9402-98f319d265b0
+  recordings: [05004067-06db-4564-9c0b-b85760d6e6b2, b89930dc-bc13-4d4b-b93a-7719a22ff8fa]

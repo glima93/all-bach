@@ -1,0 +1,51 @@
+id: leonhardt-consort-undated-6
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Collegium Vocale Gent
+  role: voice
+- name: Tölzer Knabenchor
+  role: choir
+- name: Gustav Leonhardt
+  role: conductor
+- name: Max van Egmond
+  role: bass
+- name: Philippe Herreweghe
+  role: performer
+- name: Gerhard Schmidt‐Gaden
+  role: performer
+- name: Paul Esswood
+  role: alto
+- name: Tobias Eiwanger
+  role: performer
+- name: Kurt Equiluz
+  role: performer
+- name: Christoph Wegmann
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1986
+original_label: null
+works:
+- {bwv: '158', complete: true}
+- {bwv: '159', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fe57b17a-076a-438d-81ff-ea267d84eac8
+  title: Das Kantatenwerk, Volume 38
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [61e921e8-78f2-4fa5-9426-424de93a8761, a1c51646-29d2-497d-8e37-02fb9c6b49e4, beabec79-9794-40a3-aae1-d63db8e562ce,
+    d12b29ec-2d05-4519-9141-e19281e45888]

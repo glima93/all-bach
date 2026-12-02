@@ -1,0 +1,30 @@
+id: musica-antiqua-koln-2003
+performers:
+- name: Musica Antiqua Köln
+  role: orchestra
+- name: Magdalena Kožená
+  role: mezzo-soprano
+- name: Reinhard Goebel
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2003]
+  place: Melanchthonkirche
+released: 2005
+original_label: null
+works:
+- {bwv: '170', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/711cf968-db9f-4fcc-911b-efe8c851f1f0
+  title: Aangenaam klassiek 2005
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 16f26d89-eabf-46fd-9786-4b66bb9a2302
+  recordings: [726c2b4a-9e1c-40d9-bf89-bbe23bb42403]

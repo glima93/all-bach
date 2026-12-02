@@ -1,0 +1,32 @@
+id: english-chamber-orchestra-1980-2
+performers:
+- name: English Chamber Orchestra
+  role: orchestra
+- name: Raymond Leppard
+  role: conductor
+- name: Neil Black
+  role: oboe
+- name: Oboe
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1980]
+  place: Kingsway Hall
+released: 1982
+original_label: null
+works:
+- {bwv: '156', complete: false, movements: [I. Sinfonia]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/edc17272-8624-46e7-9381-62b020e277ea
+  title: Alla Barocca
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8c936585-f1e5-4729-9402-98f319d265b0
+  recordings: [74460683-a292-46bb-8e18-ca958ecb9b9a, 8cc2fec2-88d1-4020-a79a-5c6aa70db272]

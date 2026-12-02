@@ -1,0 +1,51 @@
+id: deutsche-bachsolisten-undated-3
+performers:
+- name: Deutsche Bachsolisten
+  role: orchestra
+- name: Kantorei Barmen-Gemarke
+  role: choir
+- name: Westfälische Kantorei
+  role: choir
+- name: Helmut Winschermann
+  role: conductor
+- name: Ileana Cotrubaș
+  role: soprano
+- name: Kurt Equiluz
+  role: tenor
+- name: Julia Hamari
+  role: mezzo-soprano
+- name: Hermann Prey
+  role: baritone
+- name: Dieter Ellenbeck
+  role: tenor
+- name: Birgit Finnilä
+  role: contralto
+- name: Agnes Giebel
+  role: soprano
+- name: William Reimer
+  role: bass-baritone
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Viersen; Herforder Münsterkirche
+released: 2018
+original_label: null
+works:
+- {bwv: '151', complete: true}
+- {bwv: '173', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d996abaa-ce14-45c7-944a-9c62adee19fe
+  title: Bach 333 - J.S. Bach The New Complete Edition
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3bf5a484-6a6a-40a2-bbd4-95129f53fbc3
+  recordings: [9b32cd2e-c9f8-4427-b78a-31717fa80bdd, f14ce07b-0425-4ad1-b358-ff6195ba4289]

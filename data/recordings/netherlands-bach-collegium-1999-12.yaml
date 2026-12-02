@@ -23,6 +23,7 @@ works:
 - {bwv: '80', complete: true}
 - {bwv: '82', complete: true}
 - {bwv: '97', complete: true}
+- {bwv: '170', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -35,4 +36,5 @@ notes: null
 musicbrainz:
   artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
   recordings: [27780783-f00e-4b14-9ebe-0f3855fb9c10, 4c3ded27-563c-4ad1-b3c1-b490e7f3007a, 84fcb0d1-402b-4b4c-a172-4907acd8bc97,
-    b436b18e-31fa-42c2-b500-19b6405eed63, c8e5d823-4be1-4d4e-8c6f-c8bdff6a2770, cd178840-99a7-46f1-98bb-36a1b6012d82]
+    93b75350-535e-4d10-b497-b0b80013eb3c, b436b18e-31fa-42c2-b500-19b6405eed63, c8e5d823-4be1-4d4e-8c6f-c8bdff6a2770,
+    cd178840-99a7-46f1-98bb-36a1b6012d82]

@@ -16,6 +16,7 @@ released: 2000
 original_label: null
 works:
 - {bwv: '34', complete: true}
+- {bwv: '172', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: bae23557-5de4-4510-9234-caea078c34b4
-  recordings: [e3011b7b-0271-4087-b23d-ac48767838d8]
+  recordings: [76d92357-5487-4ac2-8455-f81f2d00d676, e3011b7b-0271-4087-b23d-ac48767838d8]

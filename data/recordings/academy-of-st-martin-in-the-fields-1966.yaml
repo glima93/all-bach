@@ -1,0 +1,40 @@
+id: academy-of-st-martin-in-the-fields-1966
+performers:
+- name: Academy of St Martin in the Fields
+  role: orchestra
+- name: St. Anthony Singers
+  role: choir
+- name: Philip Ledger
+  role: harpsichord
+- name: Sir Neville Marriner
+  role: conductor
+- name: Janet Baker
+  role: contralto
+- name: John Shirley‐Quirk
+  role: bass
+- name: Robert Tear
+  role: performer
+- name: Roger Lord
+  role: oboe
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1966]
+  place: Decca Studios
+released: 2004
+original_label: null
+works:
+- {bwv: '159', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9b968cee-1ec9-4460-8ed5-88d5896cbc78
+  title: Cantatas Nos. 170, 82 & 159
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f0ac992d-edd9-4672-ac23-ba0ca93f6539
+  recordings: [a2b79267-955a-4f56-a6dc-a28f5bc365c4, f108b4d8-b54e-46ee-b907-4418debe7601]

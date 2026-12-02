@@ -1,0 +1,29 @@
+id: ernie-hammes-undated
+performers:
+- name: Ernie Hammes
+  role: trumpet
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/36f90c1c-3c18-44de-b667-eb6b4ea8b67e
+  title: Festival
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 91aec407-ae5d-4497-a741-eed2a9e6721a
+  recordings: [14ca5451-0ec8-4030-8784-24120323ca09]

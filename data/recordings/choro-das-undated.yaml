@@ -1,0 +1,28 @@
+id: choro-das-undated
+performers:
+- name: Choro das 3
+  role: ensemble
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2020
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/dc10ebb7-61f9-4d65-9d03-2627f7fca0c6
+  title: Merry Christmas
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 39fa0235-b600-4395-bc4f-8f4bbf0ce0da
+  recordings: [965dfacf-d532-453d-be88-c3129e4d98d0]

@@ -1,0 +1,41 @@
+id: munchener-bach-chor-1961
+performers:
+- name: Münchener Bach‐Chor
+  role: choir
+- name: Münchener Bach‐Orchester
+  role: orchestra
+- name: Karl Richter
+  role: conductor
+- name: John van Kesteren
+  role: tenor
+- name: Hertha Töpper
+  role: performer
+- name: Kieth Engen
+  role: performer
+- name: Ursula Buckel
+  role: performer
+- name: Solistengemeinschaft der Bachwoche Ansbach
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1961]
+  place: Münster zu Heilsbronn
+released: 1978
+original_label: null
+works:
+- {bwv: '147', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/06df4eee-17ff-46ac-879d-8e3e8e136cab
+  title: Kantaten = Cantatas = Cantates
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6257766f-1331-4a57-8009-763febe5dcc9
+  recordings: [0cdba4b5-73b0-4c52-8764-53a199ba5e6a, 1fd6187c-53f8-4514-a2d8-d5fe806d7cfb, 73ad7b35-3fa9-4d32-80fd-594a60e1bdba,
+    887a24f1-1ea3-4ad9-a2e4-c01aedd045ae, c291f894-e656-4546-b0d8-a87ad793e380]

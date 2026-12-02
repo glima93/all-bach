@@ -26,6 +26,8 @@ works:
 - {bwv: '135', complete: false, movements: [VI. Choral "Ehr sei ins Himmels Throne"]}
 - {bwv: '150', complete: false, movements: [I. Sinfonia, 'II. Coro "Nach dir, Herr, verlanget mich"', IV. Coro "Leite
       mich in deiner Wahrheit", VII. Coro "Meine Tage in dem Leide"]}
+- {bwv: '105', complete: false, movements: [III. Aria (Sopran) "Wie zittern und wanken", 'VI. Choral "Nun, ich weiß,
+      du wirst mir stillen"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -37,5 +39,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 61e6953a-1b1c-40fe-8b72-fdf86ce718ec
-  recordings: [2199ef4c-9297-454d-806e-a5f25ec86abd, 75f2f3da-47a5-43bd-858b-b595ba3d3e6a, 9a76800e-5f3d-45f5-a815-c6f338ace4e6,
-    a4d5fb8c-fb37-4fab-92de-c001b14fbeb8]
+  recordings: [2199ef4c-9297-454d-806e-a5f25ec86abd, 30907df7-8799-41da-933b-df68f6a25806, 75f2f3da-47a5-43bd-858b-b595ba3d3e6a,
+    9a76800e-5f3d-45f5-a815-c6f338ace4e6, a4d5fb8c-fb37-4fab-92de-c001b14fbeb8]

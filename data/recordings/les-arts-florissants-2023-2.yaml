@@ -20,6 +20,7 @@ released: 2025
 original_label: null
 works:
 - {bwv: '61', complete: true}
+- {bwv: '182', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -31,4 +32,4 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: 8dba5ace-9224-4b1c-aa84-dcfcf2ac59b7
-  recordings: [f4b0134f-2493-4e0c-8cfc-943b8cda4e78]
+  recordings: [d0eab4e2-2ee1-4a24-b347-396454cf9451, f4b0134f-2493-4e0c-8cfc-943b8cda4e78]

@@ -15,6 +15,12 @@ original_label: null
 works:
 - {bwv: '52', complete: false, movements: [I. Sinfonia]}
 - {bwv: '75', complete: false, movements: [VIII. Sinfonia]}
+- {bwv: '152', complete: false, movements: [I. Sinfonia]}
+- {bwv: '156', complete: false, movements: [I. Sinfonia]}
+- {bwv: '169', complete: false, movements: [I. Sinfonia]}
+- {bwv: '174', complete: false, movements: [I. Sinfonia]}
+- {bwv: '182', complete: false, movements: [I. Sonata]}
+- {bwv: '196', complete: false, movements: [I. Sinfonia]}
 links:
 - platform: musicbrainz
   kind: release
@@ -26,4 +32,6 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 2c422cb3-2c82-483d-8815-d38b388d1ee5
-  recordings: [829ab60e-d7dc-4eef-a5ec-201876e2fe8d, d7d2d2a3-bbbe-4ada-9801-ed6d991d8baf]
+  recordings: [2a56d4b1-c6f8-4dc6-8a34-15aed48c3ae2, 56f65602-851b-455f-a51a-cacef873f8d7, 829ab60e-d7dc-4eef-a5ec-201876e2fe8d,
+    a62a0f51-bf67-4cbe-8fc4-bda54db8bb13, b406ebaf-38cf-4b86-93c7-9d0c9b21013d, cae4841e-5511-40d9-a585-55df0cd4ea1c,
+    d7a46388-9208-4c1c-abd1-a248300170b5, d7d2d2a3-bbbe-4ada-9801-ed6d991d8baf]

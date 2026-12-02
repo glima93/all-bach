@@ -1,0 +1,64 @@
+id: leonhardt-consort-undated-4
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Collegium Vocale Gent
+  role: choir
+- name: Tölzer Knabenchor
+  role: choir
+- name: Knabenchor Hannover
+  role: choir
+- name: Gustav Leonhardt
+  role: conductor
+- name: Paul Esswood
+  role: alto
+- name: Max van Egmond
+  role: bass
+- name: Philippe Herreweghe
+  role: performer
+- name: Kurt Equiluz
+  role: tenor
+- name: Gerhard Schmidt‐Gaden
+  role: performer
+- name: Christoph Wegmann
+  role: performer
+- name: Heinz Hennig
+  role: performer
+- name: Marius van Altena
+  role: tenor
+- name: Tobias Eiwanger
+  role: treble
+- name: Matthias Echternach
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1994
+original_label: null
+works:
+- {bwv: '164', complete: true}
+- {bwv: '165', complete: true}
+- {bwv: '166', complete: true}
+- {bwv: '175', complete: true}
+- {bwv: '176', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8145396b-7ab3-46ff-a108-7211d145b737
+  title: 'Das Kantatenwerk/Sacred Cantatas, Volume 9: BWV 163-182'
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [0454e2fe-dbbe-4a78-b29a-0dc22288b72f, 2c29e032-e441-4511-9210-39f967879306, 46f4b47b-29f0-466f-9253-7dde194051f0,
+    55fea27a-ec80-4e7f-91e9-0449712cfdc2, 665dc8a0-5a2a-4c8b-b3a7-ec885c5739b1, 70f972f2-8c51-4c37-b686-7855b4f4f982,
+    83af395d-0835-494c-9898-36ff78dff8e3, 87b2d687-7482-4e99-81e8-5af39f314791, c0e6535a-86bc-4d6c-a2a4-c2cfef1119ed,
+    ce364724-68ce-46c9-a15d-d6fdd09658e0]

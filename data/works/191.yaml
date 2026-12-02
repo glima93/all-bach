@@ -1,0 +1,16 @@
+bwv: "191"
+title: "Gloria in excelsis Deo"
+key: "D major"
+collection: "Church Cantatas"
+genre: cantata
+scoring: "Soloists (ST), five-part choir, 3 trumpets, timpani, 2 flutes, 2 oboes, 2 violins, viola and continuo"
+composed: "Leipzig, probably 1742; Christmas Day service of the University at the Paulinerkirche"
+movements:
+  - "I. Coro \"Gloria in excelsis Deo\""
+  - "II. Duetto (Sopran, Tenor) \"Gloria Patri et Filio et Spiritui sancto\""
+  - "III. Coro \"Sicut erat in principio\""
+notes: "Bach's only church cantata to a Latin text. All three movements are adapted from the Gloria of his 1733 Missa for Dresden, which later became part of the Mass in B minor."
+links:
+  wikipedia: "https://en.wikipedia.org/wiki/Gloria_in_excelsis_Deo,_BWV_191"
+  bach_digital: null
+# MusicBrainz work: https://musicbrainz.org/work/8d2b6217-233b-4177-a107-9ea9ce78a976

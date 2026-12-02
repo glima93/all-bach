@@ -1,0 +1,33 @@
+id: deutsche-bachsolisten-undated-4
+performers:
+- name: Deutsche Bachsolisten
+  role: orchestra
+- name: Agnes Giebel
+  role: soprano
+- name: Helmut Winschermann
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2001
+original_label: null
+works:
+- {bwv: '151', complete: false, movements: ['I. Aria (Sopran) "Süßer Trost, mein Jesus kömmt"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/791ed0ea-bbdb-49bc-b50b-b2b57ed84333
+  title: Christmas Adagios
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3bf5a484-6a6a-40a2-bbd4-95129f53fbc3
+  recordings: [db605828-758b-4047-a268-860f54ec77c7]

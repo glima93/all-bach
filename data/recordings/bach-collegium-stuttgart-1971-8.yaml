@@ -1,0 +1,30 @@
+id: bach-collegium-stuttgart-1971-8
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Ingeborg Reichelt
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1971]
+  place: Gedächtniskirche Stuttgart
+released: 2000
+original_label: null
+works:
+- {bwv: '155', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4bafabd8-684f-4e4b-ac22-04caf4429512
+  title: Cantatas, BWV 152–155
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [157f378a-fd4f-4fcf-9a73-e932f7cc8f47]

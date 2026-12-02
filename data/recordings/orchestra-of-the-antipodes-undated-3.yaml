@@ -14,6 +14,7 @@ released: 2011
 original_label: null
 works:
 - {bwv: '29', complete: false, movements: [I. Sinfonia]}
+- {bwv: '174', complete: false, movements: [I. Sinfonia]}
 links:
 - platform: musicbrainz
   kind: release
@@ -28,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: bb991732-f9ac-4396-bc66-e13793250056
-  recordings: [cced3922-41e0-424b-8a65-1693a0d483e7]
+  recordings: [1bbf4d23-7bf3-45a2-b8c8-2fcc38626634, cced3922-41e0-424b-8a65-1693a0d483e7]

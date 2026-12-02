@@ -1,0 +1,33 @@
+id: chamber-choir-of-europe-undated-2
+performers:
+- name: Chamber Choir of Europe
+  role: choir
+- name: Nicol Matt
+  role: conductor
+- name: Freiburger Barockorchester
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2000
+original_label: null
+works:
+- {bwv: '157', complete: false, movements: [V. Choral "Meinen Jesum laß ich nicht"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c3b1d921-8855-4c7a-9154-ea5badb209fe
+  title: 'Bach Edition, Volume 17: Vocal Works / Vokalwerke Vol.II'
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3550ab78-4fa4-465d-9cd1-fba1543a949d
+  recordings: [38a56dd2-ef4d-459e-8583-56e8ff0cd25f]

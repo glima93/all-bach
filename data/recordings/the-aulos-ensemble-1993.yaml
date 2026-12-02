@@ -15,6 +15,7 @@ original_label: null
 works:
 - {bwv: '68', complete: false, movements: [II. Aria (Sopran) + Ritornello "Mein gläubiges Herze"]}
 - {bwv: '84', complete: false, movements: [III. Aria (Sopran) "Ich esse mit Freuden mein weniges Brot"]}
+- {bwv: '151', complete: false, movements: ['I. Aria (Sopran) "Süßer Trost, mein Jesus kömmt"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -26,4 +27,4 @@ help_wanted:
 notes: Live recording.
 musicbrainz:
   artist: 5b31561f-f24d-4099-b561-8d52a063a69e
-  recordings: [e6e5406a-34cd-4180-a6e3-5306d2473e27, f0de63cd-ab42-4e2b-bf09-0c801e5e8b00]
+  recordings: [6b5afffe-c7d2-4120-9813-73f62a056ca7, e6e5406a-34cd-4180-a6e3-5306d2473e27, f0de63cd-ab42-4e2b-bf09-0c801e5e8b00]

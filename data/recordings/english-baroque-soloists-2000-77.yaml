@@ -1,0 +1,30 @@
+id: english-baroque-soloists-2000-77
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Monteverdi Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: St. Mary’s
+released: 2009
+original_label: null
+works:
+- {bwv: '186', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/cf4a4e50-4bd2-48d1-817e-1a847112282a
+  title: 'Eternal Fire: Great Cantata Choruses'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [2b949c68-b27e-43fe-a90b-9be1325dde60]

@@ -24,6 +24,8 @@ released: 2019
 original_label: null
 works:
 - {bwv: '149', complete: true}
+- {bwv: '158', complete: true}
+- {bwv: '169', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -35,4 +37,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: e8e5f32c-41c6-453f-914e-08468b47f385
-  recordings: [6346fe59-c162-4b0c-9f54-08dca58d9100]
+  recordings: [09d7c34d-b717-4d1e-a394-90fb529c4155, 6346fe59-c162-4b0c-9f54-08dca58d9100, d2095a3a-5478-4b56-a176-80479ece03fa]

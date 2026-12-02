@@ -21,6 +21,8 @@ works:
       (Alt) "Meine Seele, auf! erzähle"', IV. Recitativo (Tenor) "Der Herr hat große Ding an uns getan", 'VI. Choral
       "Es danke, Gott, und lobe dich"']}
 - {bwv: '81', complete: true}
+- {bwv: '169', complete: true}
+- {bwv: '196', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -32,4 +34,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
-  recordings: [008f5a72-b165-42a3-80e2-ff53c56a8127, 94ebc2fe-af45-4321-8ba3-6e8ab184fea3]
+  recordings: [008f5a72-b165-42a3-80e2-ff53c56a8127, 94ebc2fe-af45-4321-8ba3-6e8ab184fea3, b5cc5aea-299a-4711-97a5-e85b1b0ada1d,
+    d665d7b2-a795-45df-bf4f-2ec8777f0429]

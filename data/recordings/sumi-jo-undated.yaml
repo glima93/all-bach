@@ -17,6 +17,7 @@ released: 2014
 original_label: null
 works:
 - {bwv: '49', complete: false, movements: ['IV. Aria (Soprano) "Ich bin herrlich, ich bin schön"']}
+- {bwv: '196', complete: false, movements: ['III. Aria (Sopran) "Er segnet, die den Herrn fürchten"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -29,4 +30,4 @@ help_wanted:
 notes: With guitar.
 musicbrainz:
   artist: dd21a142-cf44-4e22-add6-a50eea696854
-  recordings: [b182a60a-22fc-4aae-b4fc-490116685100]
+  recordings: [a651340b-2325-4c75-ba14-15707cce121f, b182a60a-22fc-4aae-b4fc-490116685100]

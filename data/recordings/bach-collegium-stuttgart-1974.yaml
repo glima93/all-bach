@@ -16,6 +16,7 @@ released: 1988
 original_label: null
 works:
 - {bwv: '61', complete: true}
+- {bwv: '191', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
-  recordings: [b38f2420-e1c7-46f1-8be6-137b01292e75]
+  recordings: [0fd39be7-59b0-4e64-8c32-1f4fda4ecb12, 4f231fe2-5bdc-4ce6-8737-7c71fc70f4b0, b38f2420-e1c7-46f1-8be6-137b01292e75]

@@ -21,6 +21,8 @@ works:
       II, XI. Coro "Das Lamm, das erwürget ist"']}
 - {bwv: '29', complete: false, movements: ['II. Coro "Wir danken dir, Gott, wir danken dir"', VIII. Choral "Sei
       Lob und Preis mit Ehren"]}
+- {bwv: '198', complete: false, movements: ['I. Coro "Laß, Fürstin, laß noch einen Strahl"', 'VII. Coro "An dir,
+      du Fürbild großer Frauen"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -35,4 +37,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 995a8150-123b-4f04-8c2c-904a262dd607
-  recordings: [ab5d6469-d0c9-41c3-9dd1-e256502cb367, cae43e4f-f144-4281-8d8b-a59af769f25d]
+  recordings: [76785573-c554-4734-b55a-3c893825b819, ab5d6469-d0c9-41c3-9dd1-e256502cb367, cae43e4f-f144-4281-8d8b-a59af769f25d]

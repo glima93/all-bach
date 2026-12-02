@@ -20,6 +20,16 @@ works:
 - {bwv: '36', complete: false, movements: [IV. Choral “Zwingt die Saiten in Cythara”, 'VIII. Choral “Lob sei Gott,
       dem Vater g’ton”']}
 - {bwv: '47', complete: false, movements: [V. Choral "Der zeitlichen Ehrn will ich gern entbehrn"]}
+- {bwv: '154', complete: false, movements: ['III. Choral "Jesu, mein Hort und Erretter"']}
+- {bwv: '165', complete: false, movements: ['VI. Choral "Sein Wort, sein Tauf, sein Nachtmahl"']}
+- {bwv: '166', complete: false, movements: ['VI. Choral "Wer weiß, wie nahe mir mein Ende"']}
+- {bwv: '169', complete: false, movements: ['VII. Choral "Du süße Liebe, schenk uns deine Gunst"']}
+- {bwv: '178', complete: false, movements: [VII. Choral "Die Feind sind all in deiner Hand"]}
+- {bwv: '179', complete: false, movements: ['VI. Choral "Ich armer Mensch, ich armer Sünder"']}
+- {bwv: '180', complete: false, movements: ['VII. Choral "Jesu, wahres Brot des Lebens"']}
+- {bwv: '184', complete: false, movements: ['V. Choral "Herr, ich hoffe je, du werdest die"']}
+- {bwv: '187', complete: false, movements: [VII. Choral "Gott hat die Erde zugericht'"]}
+- {bwv: '197', complete: false, movements: [X. Choral "So wandelt froh auf Gottes Wegen"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -32,5 +42,8 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 3550ab78-4fa4-465d-9cd1-fba1543a949d
-  recordings: [1a085197-9e8a-44b9-b7f6-2d25a6045d20, 24582306-f3c4-4e3e-b290-b64ee1cd985d, ed5328fd-9b05-4812-9f43-54cb20242c39,
-    f4916069-efb3-4367-aaf3-f4a170bb5dd9]
+  recordings: [1a085197-9e8a-44b9-b7f6-2d25a6045d20, 223c9acc-aec3-428f-8d06-7d961c9569ea, 24582306-f3c4-4e3e-b290-b64ee1cd985d,
+    4415503a-f8e3-43e2-8b58-f8702ac47543, 4bf442d8-8239-4427-9551-6afd00302e24, 7fa8754a-0698-40df-96f6-1f43415aab5e,
+    86fd3310-f8ee-4567-b54c-7da403433308, 976473b3-786c-4316-a4e4-9a676277c12d, d93365fc-a40c-4d37-8884-e5754f5db582,
+    e11560d8-0fe4-4be5-950c-8dd80a05e017, e57019d4-dee8-4fb3-8b56-642d8f581a1b, ed5328fd-9b05-4812-9f43-54cb20242c39,
+    f4916069-efb3-4367-aaf3-f4a170bb5dd9, fbd47b79-3ef7-4dca-bbaf-a10231090672]

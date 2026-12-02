@@ -14,6 +14,7 @@ released: 1985
 original_label: null
 works:
 - {bwv: '80', complete: false, movements: [I. Coro "Ein feste Burg ist unser Gott"]}
+- {bwv: '192', complete: false, movements: [I. Coro "Nun danket alle Gott"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -25,4 +26,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 482f4035-636a-4cb5-a90e-47439f5f964b
-  recordings: [39f50f97-11de-427d-9999-7073fac1b145]
+  recordings: [39f50f97-11de-427d-9999-7073fac1b145, f1dea266-41f2-4876-bfa3-b6056fab05c8]

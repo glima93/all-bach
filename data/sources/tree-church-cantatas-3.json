@@ -1,10 +1,53 @@
 {
  "collection": "church-cantatas-3",
  "collector": 8,
- "taken": "2026-11-30",
- "recordings": 2635,
- "performances": 658,
+ "taken": "2026-12-01",
+ "recordings": 3389,
+ "performances": 900,
  "works": [
+  {
+   "bwv": "101",
+   "id": "d9c9f554-e316-4fb5-956d-bf994f00cca5",
+   "also": [],
+   "skipped": {},
+   "candidates": [],
+   "ambiguous": false,
+   "pinned": true,
+   "title": "Kantate, BWV 101 \"Nimm von uns, Herr, du treuer Gott\"",
+   "key": "D minor",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "46996736-c9e3-366a-84bf-36c05b7ccfd3",
+     "title": "Kantate, BWV 101 \"Nimm von uns, Herr, du treuer Gott\": I. Coro \"Nimm von uns, Herr, du treuer Gott\""
+    },
+    {
+     "id": "36e5c347-65da-3a05-943c-b41d534e4b3e",
+     "title": "Kantate, BWV 101 \"Nimm von uns, Herr, du treuer Gott\": II. Aria (Tenor) \"Handle nicht nach deinen Rechten\""
+    },
+    {
+     "id": "c897a280-9ef4-32c1-9bac-e6992d2a7a08",
+     "title": "Kantate, BWV 101 \"Nimm von uns, Herr, du treuer Gott\": III. Recitativo (Sopran) \"Ach! Herr Gott, durch die Treue dein\""
+    },
+    {
+     "id": "cbba9f90-e238-3ed8-abb0-f9268a067c12",
+     "title": "Kantate, BWV 101 \"Nimm von uns, Herr, du treuer Gott\": IV. Aria (Bass) \"Warum willst du so zornig sein\""
+    },
+    {
+     "id": "20ac0c71-d33e-3ce0-a298-ac029691e8de",
+     "title": "Kantate, BWV 101 \"Nimm von uns, Herr, du treuer Gott\": V. Recitativo (Tenor) \"Die Sünd hat uns verderbet sehr\""
+    },
+    {
+     "id": "e39d9e1a-336a-3ce9-b5b0-2beb84ea9c56",
+     "title": "Kantate, BWV 101 \"Nimm von uns, Herr, du treuer Gott\": VI. Aria (Sopran, Alt) \"Gedenk an Jesu bittern Tod\""
+    },
+    {
+     "id": "5e764748-66ca-380f-a3db-d366ba0c0cec",
+     "title": "Kantate, BWV 101 \"Nimm von uns, Herr, du treuer Gott\": VII. Choral \"Leit uns mit deiner rechten Hand\""
+    }
+   ],
+   "sections": []
+  },
   {
    "bwv": "102",
    "id": "f8213e50-c3e3-4819-8588-de432ac076b6",
@@ -139,6 +182,92 @@
    "sections": []
   },
   {
+   "bwv": "105",
+   "id": "dff0de75-8645-45c9-8cfd-d2330bb8cbca",
+   "also": [],
+   "skipped": {},
+   "candidates": [],
+   "ambiguous": false,
+   "pinned": true,
+   "title": "Kantate, BWV 105 „Herr, gehe nicht ins Gericht mit deinem Knecht“",
+   "key": "G minor",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "fc74e929-aaf9-3f6a-8c4d-7142061e86a6",
+     "title": "Kantate, BWV 105 \"Herr, gehe nicht ins Gericht mit deinem Knecht\": I. Coro (+ Sopran, Alt, Tenor, Bass) \"Herr, gehe nicht ins Gericht mit deinem Knecht\""
+    },
+    {
+     "id": "2251a2b3-09e2-31de-9b05-d92f4df72c22",
+     "title": "Kantate, BWV 105 \"Herr, gehe nicht ins Gericht mit deinem Knecht\": II. Recitativo (Alt) \"Mein Gott, verwirf mich nicht\""
+    },
+    {
+     "id": "ce9afbf6-4e2f-33b8-bfaa-7835752ae374",
+     "title": "Kantate, BWV 105 \"Herr, gehe nicht ins Gericht mit deinem Knecht\": III. Aria (Sopran) \"Wie zittern und wanken\""
+    },
+    {
+     "id": "b6d7ad12-7051-367d-8ec5-3cf4facaa6c0",
+     "title": "Kantate, BWV 105 \"Herr, gehe nicht ins Gericht mit deinem Knecht\": IV. Recitativo (Bass) \"Wohl aber dem, der seinen Bürgen weiß\""
+    },
+    {
+     "id": "581862da-f145-37e4-955a-65fe66ac3924",
+     "title": "Kantate, BWV 105 \"Herr, gehe nicht ins Gericht mit deinem Knecht\": V. Aria (Tenor) \"Kann ich nur Jesum mir zum Freunde machen\""
+    },
+    {
+     "id": "e4400443-683b-3493-b7c1-31c4a2344778",
+     "title": "Kantate, BWV 105 \"Herr, gehe nicht ins Gericht mit deinem Knecht\": VI. Choral \"Nun, ich weiß, du wirst mir stillen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "106",
+   "id": "85da3806-fd52-4556-917f-e6c55eab1e3c",
+   "also": [],
+   "skipped": {},
+   "candidates": [],
+   "ambiguous": false,
+   "pinned": true,
+   "title": "Kantate, BWV 106 \"Gottes Zeit ist die allerbeste Zeit\"",
+   "key": "E-flat major",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "c9adae7f-630d-3984-aad1-9d717e279e99",
+     "title": "Kantate, BWV 106 \"Gottes Zeit ist die allerbeste Zeit\": I. Sonatina"
+    },
+    {
+     "id": "a7c4edfa-650e-3af7-bd6f-9ed06bffbba4",
+     "title": "Kantate, BWV 106 \"Gottes Zeit ist die allerbeste Zeit\": IIa. Coro \"Gottes Zeit ist die allerbeste Zeit\""
+    },
+    {
+     "id": "31a0cdcd-a6dd-3944-935e-a901e7d07380",
+     "title": "Kantate, BWV 106 \"Gottes Zeit ist die allerbeste Zeit\": IIb. Arioso (Tenor) \"Ach, Herr, Lehre uns bedenken\""
+    },
+    {
+     "id": "240505c2-5406-37df-8fd5-d2531a95cb05",
+     "title": "Kantate, BWV 106 \"Gottes Zeit ist die allerbeste Zeit\": IIc. Aria (Bass) \"Bestell dein Haus\""
+    },
+    {
+     "id": "e8c3181f-9b7c-31d1-8476-b76b6cf6a502",
+     "title": "Kantate, BWV 106 \"Gottes Zeit ist die allerbeste Zeit\": IId. Coro (+ Sopran) \"Es ist der alte Bund\""
+    },
+    {
+     "id": "d8a3df6e-94a0-3619-8c1c-22d6a470e98e",
+     "title": "Kantate, BWV 106 \"Gottes Zeit ist die allerbeste Zeit\": IIIa. Aria (Alt, Bass) \"In deine Hände befehle ich meinen Geist\""
+    },
+    {
+     "id": "fd614ae4-c3b2-366d-9a61-5981539a90f4",
+     "title": "Kantate, BWV 106 \"Gottes Zeit ist die allerbeste Zeit\": IIIb. Arioso (Bass, Coro Alt) \"Heute wirst du mit mir\""
+    },
+    {
+     "id": "fcc5c983-55d6-3eae-bf8d-70c480ba4b95",
+     "title": "Kantate, BWV 106 \"Gottes Zeit ist die allerbeste Zeit\": IV. Choral \"Glorie, Lob, Ehr und Herrlichkeit\""
+    }
+   ],
+   "sections": []
+  },
+  {
    "bwv": "107",
    "id": "0c289990-ae22-4331-a400-562e3a8fb6f8",
    "also": [],
@@ -181,6 +310,45 @@
     {
      "id": "34c5b70a-0e1f-3fb2-9a17-2b18008ec38c",
      "title": "Kantate, BWV 107 \"Was willst du dich betrüben\": VII. Choral \"Herr, gib, daß ich dein Ehre\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "108",
+   "id": "f0dec6a5-f56f-4215-8f53-286c2b156695",
+   "also": [],
+   "skipped": {},
+   "candidates": [],
+   "ambiguous": false,
+   "pinned": true,
+   "title": "Kantate, BWV 108 \"Es ist euch gut, daß ich hingehe\"",
+   "key": "A major",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "d32fc38d-b9f1-3bad-9edb-ecc41d0971e8",
+     "title": "Kantate, BWV 108 \"Es ist euch gut, daß ich hingehe\": I. Aria (Bass) \"Es ist euch gut, daß ich hingehe\""
+    },
+    {
+     "id": "f9919e97-5b29-34ed-8d0e-fcd6db4c5299",
+     "title": "Kantate, BWV 108 \"Es ist euch gut, daß ich hingehe\": II. Aria (Tenor) \"Mich kann kein Zweifel stören\""
+    },
+    {
+     "id": "64d92a14-514b-3770-9215-62fcc0a8b2f3",
+     "title": "Kantate, BWV 108 \"Es ist euch gut, daß ich hingehe\": III. Recitativo (Tenor) \"Dein Geist wird mich also regieren\""
+    },
+    {
+     "id": "0beebdd5-4ea3-3372-9d4d-db3f4195d71d",
+     "title": "Kantate, BWV 108 \"Es ist euch gut, daß ich hingehe\": IV. Coro \"Wenn aber jener, der Geist der Wahrheit\""
+    },
+    {
+     "id": "4cb21ddb-dc78-39b1-b73d-8fcb8ec25add",
+     "title": "Kantate, BWV 108 \"Es ist euch gut, daß ich hingehe\": V. Aria (Alt) \"Was mein Herz von dir begehrt\""
+    },
+    {
+     "id": "2ad6d131-ffdb-3d7b-9aa8-c9ac8cd45264",
+     "title": "Kantate, BWV 108 \"Es ist euch gut, daß ich hingehe\": VI. Choral \"Dein Geist, den Gott vom Himmel gibt\""
     }
    ],
    "sections": []
@@ -653,57 +821,39 @@
   },
   {
    "bwv": "120",
-   "id": "5604b4c2-e5f0-41b3-b070-1812b5b4bda7",
+   "id": "22504c7c-666d-4cf3-8a34-98c9e7773a31",
    "also": [],
-   "skipped": {
-    "22504c7c-666d-4cf3-8a34-98c9e7773a31": "earlier version (120.1)"
-   },
-   "candidates": [
-    {
-     "id": "5604b4c2-e5f0-41b3-b070-1812b5b4bda7",
-     "title": "Kantate, BWV 120.2 \"Herr Gott, Beherrscher aller Dinge\""
-    },
-    {
-     "id": "22504c7c-666d-4cf3-8a34-98c9e7773a31",
-     "title": "Kantate, BWV 120.1 \"Gott, man lobet dich in der Stille\""
-    }
-   ],
+   "skipped": {},
+   "candidates": [],
    "ambiguous": false,
-   "title": "Kantate, BWV 120.2 \"Herr Gott, Beherrscher aller Dinge\"",
-   "key": "D major",
+   "pinned": true,
+   "title": "Kantate, BWV 120.1 \"Gott, man lobet dich in der Stille\"",
+   "key": "A major",
    "has_parts": true,
    "movements": [
     {
-     "id": "da33d8dc-0fc0-4662-80d0-c44a55a8f052",
-     "title": "Kantate, BWV 120.2 \"Herr Gott, Beherrscher aller Dinge\": I. Coro \"Herr Gott, Beherrscher aller Dinge\""
+     "id": "87a1b8f2-1775-36d3-b651-fa0e18327cfb",
+     "title": "Kantate, BWV 120.1 \"Gott, man lobet dich in der Stille\": I. Aria (Alt) \"Gott, man lobet dich in der Stille\""
     },
     {
-     "id": "8692a494-40bc-36ed-ab7d-a5fe883fa0f8",
-     "title": "Kantate, BWV 120.2 \"Herr Gott, Beherrscher aller Dinge\": II. Recitativo (Bass, Tenor) e Coro \"Wie wunderbar, o Gott, sind deine Werke\""
+     "id": "e0993f1a-6f72-3eef-bce4-35d59a5e94a9",
+     "title": "Kantate, BWV 120.1 \"Gott, man lobet dich in der Stille\": II. Coro \"Jauchzet, ihr erfreuten Stimmen\""
     },
     {
-     "id": "cc3fa7b4-9725-4ab5-8338-4447b19ccd8c",
-     "title": "Kantate, BWV 120.2 \"Herr Gott, Beherrscher aller Dinge\": III. Aria (Sopran) \"Leit, o Gott, durch deine Liebe\""
+     "id": "933302f2-fff9-354c-af55-2ee2693b46a3",
+     "title": "Kantate, BWV 120.1 \"Gott, man lobet dich in der Stille\": III. Recitativo (Bass) \"Auf, du geliebte Lindenstadt\""
     },
     {
-     "id": "7600800c-6c17-4aba-a496-c6b54df6462b",
-     "title": "Kantate, BWV 120.2 \"Herr Gott, Beherrscher aller Dinge\": IV. Sinfonia"
+     "id": "23bb9c5d-3286-31bc-8e8e-ea86eeb02c46",
+     "title": "Kantate, BWV 120.1 \"Gott, man lobet dich in der Stille\": IV. Aria (Sopran) \"Heil und Segen\""
     },
     {
-     "id": "9f82e433-8f67-33fa-a220-9172ecde4974",
-     "title": "Kantate, BWV 120.2 \"Herr Gott, Beherrscher aller Dinge\": V. Recitativo (Tenor, Coro) \"Herr Zebaoth\""
+     "id": "ea647da5-0ad6-323c-a825-92ae0ef0caa7",
+     "title": "Kantate, BWV 120.1 \"Gott, man lobet dich in der Stille\": V. Recitativo (Tenor) \"Nun, Herr, so weihe selbst\""
     },
     {
-     "id": "635c15d2-3da8-3ce0-bc33-5a4d6b9ed3b8",
-     "title": "Kantate, BWV 120.2 \"Herr Gott, Beherrscher aller Dinge\": VI. Aria (Alt, Tenor) \"Herr, fange an und sprich den Segen\""
-    },
-    {
-     "id": "6d6cf8c5-38bf-38c8-8772-da384ae445bc",
-     "title": "Kantate, BWV 120.2 \"Herr Gott, Beherrscher aller Dinge\": VII. Recitativo (Bass) \"Der Herr, Herr unser Gott\""
-    },
-    {
-     "id": "038bc6ec-089c-3782-a940-6b31f0485ea6",
-     "title": "Kantate, BWV 120.2 \"Herr Gott, Beherrscher aller Dinge\": VIII. Choral \"Lobe den Herren\""
+     "id": "a07a39ab-0b44-3779-bae4-cfc0ef6a5050",
+     "title": "Kantate, BWV 120.1 \"Gott, man lobet dich in der Stille\": VI. Choral \"Nun hilf uns, Herr, den Dienern dein\""
     }
    ],
    "sections": []
@@ -1832,6 +1982,61 @@
     {
      "id": "f6b40124-2dac-3f4f-aa80-cdae329657e5",
      "title": "Kantate, BWV 146 \"Wir müssen durch viel Trübsal\": VIII. Choral \"Denn wer selig dahin fähret\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "147",
+   "id": "b064a388-1c4a-4483-bdb7-e025ad3b963d",
+   "also": [],
+   "skipped": {},
+   "candidates": [],
+   "ambiguous": false,
+   "pinned": true,
+   "title": "Kantate, BWV 147 „Herz und Mund und Tat und Leben“",
+   "key": "C major",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "af9f8203-6a38-3d83-a1c8-41bd85466bd0",
+     "title": "Kantate, BWV 147 „Herz und Mund und Tat und Leben“: Teil I, I. Coro „Herz und Mund und Tat und Leben“"
+    },
+    {
+     "id": "f0f5a90d-a0e1-37eb-85b3-ababff4dd1da",
+     "title": "Kantate, BWV 147 „Herz und Mund und Tat und Leben“: Teil I, II. Recitativo (Tenore) „Gebenedeiter Mund!“"
+    },
+    {
+     "id": "0b583292-0083-3cb4-9837-4920d9705a7b",
+     "title": "Kantate, BWV 147 „Herz und Mund und Tat und Leben“: Teil I, III. Aria (Alto) „Schäme dich, o Seele, nicht“"
+    },
+    {
+     "id": "ef1d4b0e-ade2-3d13-84fb-7bd843d5ba6e",
+     "title": "Kantate, BWV 147 „Herz und Mund und Tat und Leben“: Teil I, IV. Recitativo (Basso) „Verstockung kann Gewaltige verblenden“"
+    },
+    {
+     "id": "8a70ff6d-f9c7-3f81-a7c8-18329ff9bed6",
+     "title": "Kantate, BWV 147 „Herz und Mund und Tat und Leben“: Teil I, V. Aria (Soprano) „Bereite dir, Jesu, noch itzo die Bahn“"
+    },
+    {
+     "id": "360240c8-00fd-3119-a709-2c9340d0a8ba",
+     "title": "Kantate, BWV 147 „Herz und Mund und Tat und Leben“: Teil I, VI. Choral „Wohl mir, dass ich Jesum habe“"
+    },
+    {
+     "id": "e4fe1b9f-3d9c-3e62-a8a5-bf353f79efef",
+     "title": "Kantate, BWV 147 „Herz und Mund und Tat und Leben“: Teil II, VII. Aria (Tenore) „Hilf, Jesu, hilf, dass ich auch dich bekenne“"
+    },
+    {
+     "id": "2580b671-089b-3ec6-9203-420f2d939fe6",
+     "title": "Kantate, BWV 147 „Herz und Mund und Tat und Leben“: Teil II, VIII. Recitativo (Alto) „Der höchsten Allmacht Wunderhand“"
+    },
+    {
+     "id": "93d188f3-8559-3015-b666-8e03a0a3cb92",
+     "title": "Kantate, BWV 147 „Herz und Mund und Tat und Leben“: Teil II, IX. Aria (Basso) „Ich will von Jesu Wundern singen“"
+    },
+    {
+     "id": "bb71e7f6-8cd0-37fa-8eef-dac459e03a09",
+     "title": "Kantate, BWV 147 „Herz und Mund und Tat und Leben“: Teil II, X. Choral „Jesus bleibet meine Freude“"
     }
    ],
    "sections": []

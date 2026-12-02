@@ -1,0 +1,28 @@
+id: artur-zmijewski-undated
+performers:
+- name: Artur Żmijewski
+  role: voices and instruments
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2011
+original_label: null
+works:
+- {bwv: '147', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d33e6d09-219f-441b-a74c-260eeb851cfc
+  title: Singing Lesson
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: e106a48b-5efb-4da7-a68a-2e7ba75090b2
+  recordings: [03cbc35b-bad3-4d64-ac04-1258b297e2d9]

@@ -20,6 +20,9 @@ released: 1997
 original_label: null
 works:
 - {bwv: '143', complete: true}
+- {bwv: '152', complete: true}
+- {bwv: '155', complete: true}
+- {bwv: '161', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -31,4 +34,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: e64ad5ad-9bdf-4ef1-a943-e1121aca8eef
-  recordings: [bdcf0dab-0ed6-40da-9359-49601291d4e3]
+  recordings: [0542bf6c-aca8-4907-bc53-df0090d02426, ad246ce9-6059-4aaa-aae7-e6d1cffca040, bdcf0dab-0ed6-40da-9359-49601291d4e3,
+    c1232c8e-5516-4e67-8011-8d1bcdb7ba9f]

@@ -1,0 +1,31 @@
+id: the-orchestra-of-emmanuel-music-2002
+performers:
+- name: The Orchestra of Emmanuel Music
+  role: orchestra
+- name: Lorraine Hunt Lieberson
+  role: mezzo-soprano
+- name: Craig Smith
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2002]
+  place: null
+released: 2003
+original_label: null
+works:
+- {bwv: '199', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4944fc63-55d8-41f8-83cb-3f68ecc11330
+  title: Cantatas, BWV 82 and 199
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 19d3ca62-1bb9-4e6c-bdd8-893dbb9067e8
+  recordings: [1a5383ce-4849-4fd6-8325-5dc02dbe2281]

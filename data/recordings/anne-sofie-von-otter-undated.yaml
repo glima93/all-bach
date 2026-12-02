@@ -1,0 +1,30 @@
+id: anne-sofie-von-otter-undated
+performers:
+- name: Anne Sofie Von Otter
+  role: performer
+- name: Bengt Forsberg
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2006
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9a6e521b-aa1e-4dcc-88b5-e39225fd6585
+  title: Noël
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: da7c775b-ea4e-4e5f-a9a4-878574ca2c75
+  recordings: [a94164a1-8f57-4604-82ce-dd92d99d8f60]

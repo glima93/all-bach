@@ -25,6 +25,7 @@ works:
     II. Coro "Es kömmt aber die Zeit", III. Aria (Alto) "Christen müssen auf der Erden", V. Recitativo (Basso) "Es
       sucht der Antichrist", VI. Aria (Soprano) "Es ist und bleibt der Christen Trost", 'VII. Choral "So sei nun,
       Seele, deine"']}
+- {bwv: '108', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -36,4 +37,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 1ce79c93-e3c5-42c7-b09e-6b43a2d1fdd2
-  recordings: [464057aa-bdce-4c68-8640-19f26a470aa8]
+  recordings: [464057aa-bdce-4c68-8640-19f26a470aa8, da46b6a2-194b-475f-99df-3d6834d3aa2f]

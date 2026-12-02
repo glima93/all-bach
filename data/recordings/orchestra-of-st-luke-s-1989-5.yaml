@@ -1,0 +1,34 @@
+id: orchestra-of-st-luke-s-1989-5
+performers:
+- name: Orchestra of St. Luke’s
+  role: orchestra
+- name: Kathleen Battle
+  role: soprano
+- name: Itzhak Perlman
+  role: violin
+- name: John Nelson
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: [1989, 1990]
+  place: RCA Studio A
+released: 1991
+original_label: null
+works:
+- {bwv: '171', complete: false, movements: [IV. Aria (Sopran) "Jesus soll mein erstes Wort"]}
+- {bwv: '187', complete: false, movements: [V. Aria (Sopran) "Gott versorget alles Leben"]}
+- {bwv: '197', complete: false, movements: [VIII. Aria (Sopran) "Vergnügen und Lust"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0f856896-3343-4fc9-b650-3f9d3a472ebc
+  title: Arias
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 2dc04707-7cf9-4e9b-8869-6cb5644794b8
+  recordings: [2224679d-8063-4177-99ba-3e27f5ae0bd3, a6b914f6-d89b-4ca1-a37b-ff437b72768a, c35fe5a3-fa48-4b25-9318-39fbb72b8363]

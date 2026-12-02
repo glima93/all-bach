@@ -6,8 +6,6 @@ performers:
   role: conductor
 - name: Monica Groop
   role: performer
-- name: Keski‐Pohjanmaan Kamariorkesteri
-  role: orchestra
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
@@ -18,6 +16,8 @@ released: 1998
 original_label: null
 works:
 - {bwv: '35', complete: true}
+- {bwv: '169', complete: true}
+- {bwv: '170', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -29,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 680d4a74-9b58-409f-b02f-81a1f752f86c
-  recordings: [6931c8cc-d935-4ccb-a06a-951c03cabf08]
+  recordings: [606fc125-100e-4366-84f5-ce1a11c8a67b, 6931c8cc-d935-4ccb-a06a-951c03cabf08, 8b16302f-9577-4d1a-ac2c-b1f910a67500]

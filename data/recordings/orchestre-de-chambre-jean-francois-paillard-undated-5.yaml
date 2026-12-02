@@ -1,0 +1,29 @@
+id: orchestre-de-chambre-jean-francois-paillard-undated-5
+performers:
+- name: Orchestre de chambre Jean‐François Paillard
+  role: orchestra
+- name: Jean‐François Paillard
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: Église Notre‐Dame du Liban
+released: 1984
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1621f6eb-19c6-4020-9290-1e3cedfa8acb
+  title: 'Pachelbel: Canon / Albinoni: Adagio / Bach / Bonporti / Molter'
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 736d2231-9b64-4f71-b3aa-f5936eb55938
+  recordings: [c0e44dc7-da21-4be5-8a9c-4e4095ac20a1]

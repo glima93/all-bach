@@ -1,0 +1,32 @@
+id: the-choir-of-st-john-s-college-undated
+performers:
+- name: The Choir of St John’s College, Cambridge
+  role: choir
+- name: Peter White
+  role: performer
+- name: George Guest
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1959
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f03d330e-79ce-4f6e-a3b3-8fc85d5b8df4
+  title: Hear My Prayer (Choral Favourites)
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 993c0cbf-7708-40fb-b7c2-1d6a2e4b8790
+  recordings: [2f6efded-e2fd-4641-a292-c879d5f5dd11]

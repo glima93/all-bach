@@ -1,0 +1,32 @@
+id: de-nederlandse-bachvereniging-2007
+performers:
+- name: De Nederlandse Bachvereniging
+  role: orchestra
+- name: Jos van Veldhoven
+  role: conductor
+- name: Harry van der Kamp
+  role: performer
+- name: Marcel Beekman
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2007]
+  place: Lokhorstkerk; Muziekgebouw Frits Philips
+released: 2008
+original_label: null
+works:
+- {bwv: '196', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b67a1ee5-7afe-45b1-af13-313bbb6ceafe
+  title: 'Beloved & Beautiful: Meine Freundin, du bist schön'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: d7b94f52-d41b-4a01-9679-ceb4f23dba8e
+  recordings: [0ef67afd-5059-4d0e-be41-2fa706209308, cebab6f5-427a-4d1a-a616-e3335595febd]

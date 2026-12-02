@@ -16,6 +16,7 @@ released: 1990
 original_label: null
 works:
 - {bwv: '51', complete: true}
+- {bwv: '199', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: 3bf5a484-6a6a-40a2-bbd4-95129f53fbc3
-  recordings: [8bfb1bd2-db22-49d0-95f2-8b1fffe973fc]
+  recordings: [8bfb1bd2-db22-49d0-95f2-8b1fffe973fc, a86c465b-c3a5-4468-8feb-c440caf2d917]

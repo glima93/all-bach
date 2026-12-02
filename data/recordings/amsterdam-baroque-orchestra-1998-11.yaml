@@ -20,6 +20,10 @@ released: 1999
 original_label: null
 works:
 - {bwv: '138', complete: true}
+- {bwv: '153', complete: true}
+- {bwv: '154', complete: true}
+- {bwv: '166', complete: true}
+- {bwv: '194', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -31,4 +35,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: fed3aea9-0069-4970-9344-522066f0b0c1
-  recordings: [013cbdc6-6912-4dad-9712-96237423f474]
+  recordings: [013cbdc6-6912-4dad-9712-96237423f474, 51e4ccaa-6da3-4baf-be6f-227a74100555, 834a7ec7-3848-4908-8f1d-09bd87ac9d8b,
+    e612db72-bea1-4178-adc0-aa42022e7db3, ee7f0bb1-377b-4bcb-935f-376f04e7a172]

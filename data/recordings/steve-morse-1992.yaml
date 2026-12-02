@@ -1,0 +1,27 @@
+id: steve-morse-1992
+performers:
+- name: Steve Morse
+  role: guitar
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: [1992]
+  place: The Bottom Line
+released: 2008
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3d609c91-aec4-4985-acd6-809a4e49ac02
+  title: Live in Connecticut 2001 + Cruise Control DVD
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording. With guitar.
+musicbrainz:
+  artist: 6f0d1ab4-a0b8-4d59-acda-5fe3b63058f0
+  recordings: [9c4cf074-a161-44a2-bcce-ea59ab3c9242]

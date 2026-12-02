@@ -1,0 +1,28 @@
+id: reginald-dixon-undated
+performers:
+- name: Reginald Dixon
+  role: voices and instruments
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 1967
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8d44d0bb-0eee-4483-b242-0fc5f05e4fe8
+  title: At Your Request
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d92d354a-fd9d-4acd-8016-020f7782deee
+  recordings: [ce316563-bbf8-4dca-8064-335132eb168f]

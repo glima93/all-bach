@@ -14,6 +14,7 @@ released: 1970
 original_label: null
 works:
 - {bwv: '42', complete: false, movements: [I. Sinfonia]}
+- {bwv: '196', complete: false, movements: [I. Sinfonia]}
 links:
 - platform: musicbrainz
   kind: release
@@ -25,4 +26,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 4ab56484-5a98-47e2-9b32-25ac9f890f08
-  recordings: [fdb74693-ba39-4a40-b144-9334538e401b]
+  recordings: [fdb74693-ba39-4a40-b144-9334538e401b, fdfcb251-d65a-41af-9452-ba8b218ecb5f]

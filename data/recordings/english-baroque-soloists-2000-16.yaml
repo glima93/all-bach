@@ -14,6 +14,8 @@ released: 2008
 original_label: null
 works:
 - {bwv: '24', complete: true}
+- {bwv: '177', complete: true}
+- {bwv: '185', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -25,4 +27,4 @@ help_wanted:
 notes: Live recording.
 musicbrainz:
   artist: bae23557-5de4-4510-9234-caea078c34b4
-  recordings: [969e13ae-7fb5-47db-a89b-3df298206fa6]
+  recordings: [79655865-2268-4078-8c31-78993058a998, 969e13ae-7fb5-47db-a89b-3df298206fa6, 98ebfbd6-ab77-4eb3-a18c-f8dbcce82472]

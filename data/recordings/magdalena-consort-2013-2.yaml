@@ -20,6 +20,7 @@ released: 2014
 original_label: null
 works:
 - {bwv: '150', complete: true}
+- {bwv: '147', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -31,4 +32,4 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: c01ed390-837c-4fda-9ecb-19e53e57c2fc
-  recordings: [ecff8708-83a4-44e0-96ce-d559f5219173]
+  recordings: [05084a44-3e00-4352-ae57-e74262f68353, ecff8708-83a4-44e0-96ce-d559f5219173]

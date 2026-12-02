@@ -1,0 +1,32 @@
+id: taverner-consort-1987
+performers:
+- name: Taverner Consort
+  role: choir
+- name: Taverner Players
+  role: orchestra
+- name: Andrew Parrott
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1987]
+  place: null
+released: 1988
+original_label: null
+works:
+- {bwv: '106', complete: false, movements: [I. Sonatina]}
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4b066c30-6db4-4530-9471-87cf8ed88452
+  title: Pachelbel / Bach / Handel / Purcell
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8d37a750-4b6f-4aa9-aefa-796edc82eb31
+  recordings: [56904245-f730-493d-818c-a82740b82f41, 906d0895-36f7-4531-a3e6-829104c65392]

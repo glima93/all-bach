@@ -22,6 +22,7 @@ released: 2003
 original_label: null
 works:
 - {bwv: '10', complete: true}
+- {bwv: '178', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -33,4 +34,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: e64ad5ad-9bdf-4ef1-a943-e1121aca8eef
-  recordings: [e9ae871e-06a8-4eb8-8ec2-cdad991b9131]
+  recordings: [4193d71b-4b86-4bca-99be-21e2cfda88e6, e9ae871e-06a8-4eb8-8ec2-cdad991b9131]

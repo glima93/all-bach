@@ -1,0 +1,33 @@
+id: netherlands-chamber-orchestra-undated
+performers:
+- name: Netherlands Chamber Orchestra
+  role: orchestra
+- name: Aafje Heynis
+  role: contralto
+- name: Szymon Goldberg
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2002
+original_label: null
+works:
+- {bwv: '170', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b4149626-7909-4c50-b89a-194d5fb7edd5
+  title: Cantatas, BWV 169 & 170 - Seven Sacred Songs
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d6feca46-ae5f-422b-9851-b2b8cf0bf28e
+  recordings: [77f1e9f6-97b1-454e-a91b-c2528cbf22f8]

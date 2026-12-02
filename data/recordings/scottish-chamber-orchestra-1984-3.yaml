@@ -16,6 +16,7 @@ released: 1995
 original_label: null
 works:
 - {bwv: '22', complete: false, movements: [V. Choral "Ertöt uns durch dein Güte"]}
+- {bwv: '167', complete: false, movements: [V. Choral "Sei Lob und Preis mit Ehren"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 068632ae-2db3-4817-be30-f035fdc2478b
-  recordings: [493ea325-3996-49fb-9f65-144942d322e7]
+  recordings: [493ea325-3996-49fb-9f65-144942d322e7, ba503ffb-f285-46e4-9a50-6290f75080e8]

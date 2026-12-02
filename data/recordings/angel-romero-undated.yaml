@@ -1,0 +1,29 @@
+id: angel-romero-undated
+performers:
+- name: Ángel Romero
+  role: guitar
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 1994
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/47ad8580-c6da-4c28-916e-16fd96aac0f4
+  title: The Telarc Collection, Volume 10
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With guitar.
+musicbrainz:
+  artist: 8f867e44-d3fb-4ae1-9177-5b186a64afce
+  recordings: [20f8de6a-a582-4d19-ae0e-ae9e5bf63270]

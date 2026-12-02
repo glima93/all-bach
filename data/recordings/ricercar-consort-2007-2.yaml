@@ -22,6 +22,7 @@ released: 2008
 original_label: null
 works:
 - {bwv: '131', complete: true}
+- {bwv: '182', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -33,4 +34,4 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: 6264b98d-4ddc-4b96-a79d-18f53394a99e
-  recordings: [94a3ffe6-9f26-4046-90f6-9d11b6a9372a]
+  recordings: [09234920-1227-4c67-93be-0d8acf50d8b0, 94a3ffe6-9f26-4046-90f6-9d11b6a9372a]

@@ -1,0 +1,29 @@
+id: don-dorsey-undated-4
+performers:
+- name: Don Dorsey
+  role: voices and instruments
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 1985
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c9ffc13d-c71f-48b0-94b7-da411b453f32
+  title: Bachbusters
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 20f7d8cf-805a-41f1-8e11-ffd14b0c059e
+  recordings: [ddb3bde0-4ed5-43fe-a431-88f9603a024f]

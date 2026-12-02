@@ -13,6 +13,7 @@ released: 2026
 original_label: null
 works:
 - {bwv: '38', complete: false, movements: [VI. Choral "Ob bei uns ist der Sünden viel"]}
+- {bwv: '158', complete: false, movements: ['II. Aria (Bass) con Choral (Sop) "Welt, ade, ich bin dein müde"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -25,4 +26,4 @@ help_wanted:
 - Streaming links (Spotify, Apple Music, YouTube …)
 notes: With piano, piano.
 musicbrainz:
-  recordings: [9ed1bd4f-e247-4a5e-8354-f60484f8285d]
+  recordings: [685ed6bb-9105-49be-9e74-e0450b47340d, 9ed1bd4f-e247-4a5e-8354-f60484f8285d]

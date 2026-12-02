@@ -1,0 +1,41 @@
+id: concentus-musicus-wien-1989
+performers:
+- name: Concentus Musicus Wien
+  role: orchestra
+- name: Tölzer Knabenchor
+  role: choir
+- name: Nikolaus Harnoncourt
+  role: conductor
+- name: Paul Esswood
+  role: performer
+- name: Thomas Hampson
+  role: performer
+- name: Kurt Equiluz
+  role: tenor
+- name: Helmut Wittek
+  role: treble
+- name: Gerhard Schmidt‐Gaden
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1989]
+  place: null
+released: 1994
+original_label: null
+works:
+- {bwv: '185', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7b6a9504-340e-4b4f-a5b4-c98cd3fd679e
+  title: 'Das Kantatenwerk: Sacred Cantatas, Vol. 10: BWV 183-188, 192, 194-199'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9b891046-35af-4eb0-a058-eba4c9b8d01f
+  recordings: [bf1992ab-4c1f-465c-bdd3-974dd6c2a7f9, c88d6d1f-1d90-4f01-b677-e5d2d3e0000e]

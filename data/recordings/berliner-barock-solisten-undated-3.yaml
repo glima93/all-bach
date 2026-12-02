@@ -20,6 +20,7 @@ released: 2017
 original_label: null
 works:
 - {bwv: '42', complete: false, movements: [I. Sinfonia]}
+- {bwv: '174', complete: false, movements: [I. Sinfonia]}
 links:
 - platform: musicbrainz
   kind: release
@@ -33,4 +34,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 5a22dc2a-1479-4bb7-b914-b8d55569b8e0
-  recordings: [5a2e1cc0-bd92-4a57-923c-582b973e3e5c]
+  recordings: [5a2e1cc0-bd92-4a57-923c-582b973e3e5c, 6294d950-ced6-4f0b-9efe-c3f809da2510]

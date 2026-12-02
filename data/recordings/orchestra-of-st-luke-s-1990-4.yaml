@@ -18,6 +18,7 @@ released: 1991
 original_label: null
 works:
 - {bwv: '115', complete: false, movements: [IV. Aria (Sopran) "Bete aber auch dabei"]}
+- {bwv: '105', complete: false, movements: [V. Aria (Tenor) "Kann ich nur Jesum mir zum Freunde machen"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -29,4 +30,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 2dc04707-7cf9-4e9b-8869-6cb5644794b8
-  recordings: [a20a0c1f-54e9-4c8c-977a-72fe39584f4d]
+  recordings: [03afd463-7b75-4bbd-8ff1-e52fd455e196, a20a0c1f-54e9-4c8c-977a-72fe39584f4d]

@@ -12,6 +12,7 @@ released: 2007
 original_label: null
 works:
 - {bwv: '146', complete: false, movements: [I. Sinfonia]}
+- {bwv: '199', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -23,4 +24,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: a6b7a55b-d3ff-4461-b817-58cc6f24de09
-  recordings: [d7bb61e6-3878-4f7b-b54c-fcd083ae59cb]
+  recordings: [be8661fd-a893-46c0-b747-0b5388311f2d, d7bb61e6-3878-4f7b-b54c-fcd083ae59cb]

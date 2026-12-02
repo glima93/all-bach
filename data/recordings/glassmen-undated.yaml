@@ -1,0 +1,28 @@
+id: glassmen-undated
+performers:
+- name: Glassmen
+  role: ensemble
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 1995
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ee3c4b2d-6322-4049-a588-25e8b5a42d8b
+  title: The 1995 Summer Music Games World Championships
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 41aa9cab-950c-4c4f-bb91-8b2cfe65938c
+  recordings: [82f8abf9-0e39-4e0d-940b-1e157b4cb989]

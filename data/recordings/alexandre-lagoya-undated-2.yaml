@@ -1,0 +1,29 @@
+id: alexandre-lagoya-undated-2
+performers:
+- name: Alexandre Lagoya
+  role: guitar
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 1994
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/073127e6-8187-48a9-b8f5-7994de3e4f2d
+  title: Musique en Fête
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With guitar.
+musicbrainz:
+  artist: 96d81072-051a-4323-b28b-1b201279cdfe
+  recordings: [152a5da1-87a9-4322-961c-9ae8dc1c0985]

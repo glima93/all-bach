@@ -16,6 +16,7 @@ released: 2018
 original_label: null
 works:
 - {bwv: '54', complete: true}
+- {bwv: '170', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: 60cc7738-673d-45e3-8cdb-5412e09cb1c5
-  recordings: [5d0e86e9-62ed-4ece-b2aa-88cb617e4857]
+  recordings: [459b7220-90e7-4ef6-8b48-a1d280bd4844, 5d0e86e9-62ed-4ece-b2aa-88cb617e4857]

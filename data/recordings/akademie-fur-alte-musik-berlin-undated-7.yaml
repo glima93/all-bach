@@ -16,6 +16,8 @@ released: 2019
 original_label: null
 works:
 - {bwv: '21', complete: false, movements: ['Teil I, I. Sinfonia']}
+- {bwv: '174', complete: false, movements: [I. Sinfonia]}
+- {bwv: '182', complete: false, movements: [I. Sonata]}
 links:
 - platform: musicbrainz
   kind: release
@@ -28,4 +30,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: ad1b876d-1f4a-4126-8965-7e35076b9962
-  recordings: [655d37e4-9890-4636-b500-8bc1c7efbbcb]
+  recordings: [25071703-5aaa-4f34-bc3a-be64f6ffe61d, 655d37e4-9890-4636-b500-8bc1c7efbbcb, b3876ff9-f367-4cc3-94ed-c95badb75ffc]

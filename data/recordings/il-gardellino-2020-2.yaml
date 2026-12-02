@@ -1,0 +1,28 @@
+id: il-gardellino-2020-2
+performers:
+- name: Il Gardellino
+  role: ensemble
+- name: Griet De Geyter
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2020]
+  place: Lutherse Kerk
+released: 2020
+original_label: null
+works:
+- {bwv: '199', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a32911e9-1855-48f5-ad44-2d7c434adbc7
+  title: Stille Klagen
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: d0f2aa72-20bd-4ab9-b47c-0256fd01d2c6
+  recordings: [2a81cbed-45bf-45fb-a248-8443f94271b9]

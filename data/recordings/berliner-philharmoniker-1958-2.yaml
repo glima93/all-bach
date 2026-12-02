@@ -17,6 +17,11 @@ original_label: null
 works:
 - {bwv: '73', complete: false, movements: ['III. Recitativo (Bass) "Ach, unser Wille bleibt verkehrt"', 'IV. Aria
       (Bass) "Herr, so du willt"']}
+- {bwv: '157', complete: false, movements: ['IV. Aria, Recitativo ed Arioso (Bass) "Ja, ja, ich halte Jesum feste"',
+    V. Choral "Meinen Jesum laß ich nicht"]}
+- {bwv: '158', complete: true}
+- {bwv: '159', complete: false, movements: [IV. Aria (Bass) "Es ist vollbracht", 'V. Choral "Jesu, deine Passion
+      ist mir lauter Freude"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -28,4 +33,7 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: dea28aa9-1086-4ffa-8739-0ccc759de1ce
-  recordings: [31eb2df4-fba6-4156-b143-5ed2148a8166, b68e69e9-3b03-442c-83ec-9498b8b06eb2]
+  recordings: [0e931ab3-6417-43f7-8add-fb83dbb5f7c5, 31eb2df4-fba6-4156-b143-5ed2148a8166, 5d78bd60-130d-4f45-8ecd-ad51bd1ce77c,
+    7e0cfbb0-70d5-41b8-bd8a-411d3587db23, 8ba9044c-3fc4-404c-9a1a-0aed78f86794, a14582be-eedb-4b28-bc5d-90748bf2eeaf,
+    b3c56d26-f3d5-48a4-af2b-a4b1808c52fe, b68e69e9-3b03-442c-83ec-9498b8b06eb2, e3168173-a73e-414a-965a-891287be5324,
+    f51f7cdd-531a-4774-8033-c5e7204d4fdc, fcbd861e-9990-4d72-bf11-d3bf12db0f9c]

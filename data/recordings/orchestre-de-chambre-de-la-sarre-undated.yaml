@@ -8,10 +8,6 @@ performers:
   role: conductor
 - name: Jakob Stämpfli
   role: bass
-- name: Yves Rudelle Vocal Ensemble
-  role: choir
-- name: Kammerorchester des Saarländischen Rundfunks
-  role: orchestra
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
@@ -22,6 +18,7 @@ released: 1976
 original_label: null
 works:
 - {bwv: '56', complete: true}
+- {bwv: '169', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -35,4 +32,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 42da034d-8355-4237-885c-ac00656924aa
-  recordings: [36e93450-6f63-4abd-bbd7-b4a3ea36a190, a78a0085-c645-4bbc-9083-c8d80545e329]
+  recordings: [23fbf203-b17a-4ab7-857a-60b313ffca01, 36e93450-6f63-4abd-bbd7-b4a3ea36a190, a78a0085-c645-4bbc-9083-c8d80545e329,
+    e2627dd0-13ea-4548-a4f5-e026e533168d]

@@ -22,6 +22,7 @@ released: 1987
 original_label: null
 works:
 - {bwv: '80', complete: true}
+- {bwv: '147', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -34,4 +35,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 8eea2dff-8c06-4a9b-b3f9-4acd0365522a
-  recordings: [7578d849-a582-4833-8488-09234342d724]
+  recordings: [6fa3026d-8ab3-4ab4-bfb7-860e8da9d19f, 7578d849-a582-4833-8488-09234342d724]

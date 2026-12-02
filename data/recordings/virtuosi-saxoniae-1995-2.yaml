@@ -1,0 +1,30 @@
+id: virtuosi-saxoniae-1995-2
+performers:
+- name: Virtuosi Saxoniae
+  role: orchestra
+- name: Ludwig Güttler
+  role: conductor
+- name: Concentus Vocalis
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1995]
+  place: Lukaskirche
+released: 1995
+original_label: null
+works:
+- {bwv: '191', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4e02ff5e-9818-4f92-9b38-af3857467d38
+  title: Weihnachtsoratorium
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 50415566-1dfc-4185-a900-d257bce41b55
+  recordings: [06e2ad5a-0126-445c-996a-9808a1d9fbc3]

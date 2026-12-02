@@ -1,0 +1,51 @@
+id: leonhardt-consort-1988-2
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Collegium Vocale Gent
+  role: choir
+- name: Knabenchor Hannover
+  role: choir
+- name: Gustav Leonhardt
+  role: conductor
+- name: Heinz Hennig
+  role: chorus master
+- name: Philippe Herreweghe
+  role: chorus master
+- name: Jan Patrick O'Farrell
+  role: soprano
+- name: René Jacobs
+  role: alto
+- name: John Elwes
+  role: tenor
+- name: Harry van der Kamp
+  role: bass
+- name: Max van Egmond
+  role: bass
+- name: Siebe Henstra
+  role: harpsichord
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1988]
+  place: Lutherse Kerk, Haarlem
+released: 1989
+original_label: null
+works:
+- {bwv: '196', complete: true}
+- {bwv: '197', complete: true}
+- {bwv: '198', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/61f85e57-07af-4aa9-be76-aa4b4c43b21d
+  title: Das Kantatenwerk, Vol. 45
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 95790653-fbba-495b-8701-c857a815880d
+  recordings: [0c8b17ec-f5c8-44d2-bac9-c45f293dfac5, 2d0a3587-6db8-4acb-95dd-0a410d2037d3, 72ce5afb-1820-40a9-a3fa-e959ddfd0980,
+    c1f3ef5d-c8e1-4a3a-b84b-6a814be25f2d, f038e99f-9744-4716-b620-b91579cec15e, f650bed5-5368-477c-82d4-c834de31ce0a]

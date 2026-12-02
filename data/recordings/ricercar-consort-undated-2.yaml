@@ -26,6 +26,7 @@ works:
       (Tenore) "So kehret sich nun heut das bange Leid", 'V. Aria (Duetto: Alto, Tenore) "Ruft und fleht den Himmel
       an"', 'VI. Recitativo (Basso) "Verdoppelt euch demnach, ihr heißen Andachtsflammen"', 'VII. Coro "Höchster,
       schau in Gnaden an diese Glut gebückter Seelen!"']}
+- {bwv: '151', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -40,4 +41,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 6264b98d-4ddc-4b96-a79d-18f53394a99e
-  recordings: [b8b6ab9e-8fd9-4cad-90b9-01bbcf7560c0]
+  recordings: [031432f0-2b53-4c81-9184-2f14ab632387, b8b6ab9e-8fd9-4cad-90b9-01bbcf7560c0]

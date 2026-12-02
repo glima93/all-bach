@@ -1,0 +1,30 @@
+id: leipziger-universitatschor-1982
+performers:
+- name: Leipziger Universitätschor
+  role: choir
+- name: Neues Bachisches Collegium Musicum
+  role: orchestra
+- name: Max Pommer
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1982, 1984]
+  place: Paul-Gerhardt-Kirche
+released: 1985
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e96597b6-bd23-4a9d-83b0-cfd577d88737
+  title: Kanon
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8a27560a-ed27-4a80-90a3-19b529c8fde9
+  recordings: [405cbd16-da8c-47c1-af85-7f81883f3a01]

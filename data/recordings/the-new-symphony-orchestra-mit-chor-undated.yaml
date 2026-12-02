@@ -1,0 +1,30 @@
+id: the-new-symphony-orchestra-mit-chor-undated
+performers:
+- name: The New Symphony Orchestra mit Chor
+  role: orchestra
+- name: Eric Robinson
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1989
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d1f43a78-6e83-44f6-86ff-e1541e633ee8
+  title: 'Klassische Kostbarkeiten: Johann Sebastian Bach'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7e86d4e2-91be-4f63-8369-e13610fb7d7f
+  recordings: [366e11fd-9bc6-42b6-b20e-b299337c712b]

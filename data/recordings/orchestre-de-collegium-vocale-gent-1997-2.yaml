@@ -2,12 +2,12 @@ id: orchestre-de-collegium-vocale-gent-1997-2
 performers:
 - name: Orchestre de Collegium Vocale Gent
   role: orchestra
-- name: Andreas Scholl
-  role: alto
+- name: Collegium Vocale Gent
+  role: choir
 - name: Philippe Herreweghe
   role: conductor
-- name: Collegium Vocale Gent
-  role: orchestra
+- name: Andreas Scholl
+  role: alto
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false
@@ -18,6 +18,7 @@ released: 1998
 original_label: null
 works:
 - {bwv: '54', complete: true}
+- {bwv: '170', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -30,4 +31,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 95790653-fbba-495b-8701-c857a815880d
-  recordings: [198f8e52-7ffc-4174-a983-6bb2b45c71f8]
+  recordings: [198f8e52-7ffc-4174-a983-6bb2b45c71f8, e74e3911-c224-499b-928e-ab00505d23a7]

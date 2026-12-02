@@ -1,0 +1,30 @@
+id: sirius-ensemble-undated
+performers:
+- name: Sirius Ensemble
+  role: ensemble
+- name: Belinda Montgomery
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2005
+original_label: null
+works:
+- {bwv: '151', complete: false, movements: ['I. Aria (Sopran) "Süßer Trost, mein Jesus kömmt"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3d5839ba-437c-4f8d-a11c-cf0e7a954312
+  title: 'Peace on Earth: Christmas Music of Peace and Tranquility'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 57654d3b-17f0-4d6e-8912-960450487ef4
+  recordings: [e29faeac-6132-4771-b28c-dce864086187]

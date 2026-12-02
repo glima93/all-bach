@@ -15,6 +15,8 @@ original_label: null
 works:
 - {bwv: '21', complete: false, movements: ['Teil I, I. Sinfonia']}
 - {bwv: '42', complete: false, movements: [I. Sinfonia]}
+- {bwv: '156', complete: false, movements: [I. Sinfonia]}
+- {bwv: '182', complete: false, movements: [I. Sonata]}
 links:
 - platform: musicbrainz
   kind: release
@@ -29,4 +31,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: bb991732-f9ac-4396-bc66-e13793250056
-  recordings: [661a3beb-256d-43a6-9e77-6bb97d46bf06, d93e611a-75b0-4f52-9445-efdbee5bed12]
+  recordings: [3549a36a-841b-4d70-a2f6-2f61e7950cd8, 61268d9b-8fe4-43b0-a646-5b0bed99596c, 661a3beb-256d-43a6-9e77-6bb97d46bf06,
+    d93e611a-75b0-4f52-9445-efdbee5bed12]

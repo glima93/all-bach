@@ -20,6 +20,9 @@ works:
 - {bwv: '4', complete: false, movements: ['III. Duett (Sopran, Alt) Versus II „Den Tod niemand zwingen kunnt“']}
 - {bwv: '30', complete: false, movements: ['Teil I, V. Aria (Alto) "Kommt, ihr angefochtnen Sünder"']}
 - {bwv: '37', complete: false, movements: ['III. Choral (Soprano, Alto) "Herr Gott Vater, mein starker Held!"']}
+- {bwv: '159', complete: false, movements: [II. Aria (Alt) con Choral (Sopran) "Ich folge dir nach"]}
+- {bwv: '170', complete: false, movements: [I. Aria (Alt) "Vergnügte Ruh! beliebte Seelenlust!"]}
+- {bwv: '186', complete: false, movements: ['X. Duetto (Sopran, Alt) "Laß, Seele, kein Leiden"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -31,4 +34,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: bb991732-f9ac-4396-bc66-e13793250056
-  recordings: [3452baca-517d-4a5c-8a5f-d42c91b9d3bc, a66891ff-e61a-4df4-93ad-c3d65bfb7eb4, bc4d910b-5ee7-4158-8b88-baa21d4ba167]
+  recordings: [00de27bf-4e82-4021-a183-42ddae3b88da, 1ce7959c-33ca-4212-99b9-c984ef97eb96, 20c56984-7b22-4f1b-9a99-68f6f4dd1608,
+    3452baca-517d-4a5c-8a5f-d42c91b9d3bc, a66891ff-e61a-4df4-93ad-c3d65bfb7eb4, bc4d910b-5ee7-4158-8b88-baa21d4ba167]

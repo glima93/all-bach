@@ -19,6 +19,8 @@ works:
 - {bwv: '14', complete: false, movements: [II. Aria (Soprano) "Unsre Stärke heißt zu schwach"]}
 - {bwv: '30', complete: false, movements: ['Teil I, V. Aria (Alto) "Kommt, ihr angefochtnen Sünder"']}
 - {bwv: '34', complete: false, movements: ['III. Aria (Alto) "Wohl euch, ihr auserwählten Seelen"']}
+- {bwv: '198', complete: false, movements: ['III. Aria (Sopran) "Verstummt, verstummt, ihr holden Saiten"', V. Aria
+      (Alt) "Wie starb die Heldin so vergnügt"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -31,4 +33,4 @@ notes: null
 musicbrainz:
   artist: b8812130-8da9-4b13-a64e-a46f02ed2778
   recordings: [04a7bfd6-8dcf-4b59-a5ad-a07fb9eaeca2, 1151e569-648f-4dbf-9201-e7ca8d0ca1f7, 3570486a-1459-41b9-9539-d840c0dce4ba,
-    6fda4943-2f6c-4dcc-bb07-245edb5e2d31]
+    5fff4cef-02ce-4a6c-acf6-c7e38610f021, 6fda4943-2f6c-4dcc-bb07-245edb5e2d31]

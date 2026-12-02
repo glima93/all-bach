@@ -1,0 +1,28 @@
+id: antony-gray-undated
+performers:
+- name: Antony Gray
+  role: piano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: Eugene Goossens Hall, ABC Centre
+released: 2018
+original_label: null
+works:
+- {bwv: '182', complete: false, movements: [I. Sonata]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d996abaa-ce14-45c7-944a-9c62adee19fe
+  title: Bach 333 - J.S. Bach The New Complete Edition
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With piano, piano.
+musicbrainz:
+  artist: 389d58d2-66f9-48f5-b2d2-8a24f0428240
+  recordings: [64012e14-c5c1-48f2-a0d8-c9c5076f030f]

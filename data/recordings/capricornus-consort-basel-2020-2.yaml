@@ -16,6 +16,7 @@ released: 2023
 original_label: null
 works:
 - {bwv: '35', complete: true}
+- {bwv: '170', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: af883649-c8f6-4628-99cb-730338f5b662
-  recordings: [7c5994d8-fddf-4a0c-a062-982e58e8c408]
+  recordings: [7c5994d8-fddf-4a0c-a062-982e58e8c408, c9cea080-7c1b-4644-b07d-2439c2e2a9c0]

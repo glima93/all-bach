@@ -1,0 +1,32 @@
+id: trinity-baroque-undated
+performers:
+- name: Trinity Baroque
+  role: choir
+- name: The English Concert
+  role: orchestra
+- name: Albrecht Mayer
+  role: oboe
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2010
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2d4ee6aa-0bd9-437e-90a6-5597c90b08a6
+  title: Best of Klassik 2010
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e591fae3-555a-45f1-b91a-0ade9b6e5153
+  recordings: [b57e1273-9a61-45d2-83f2-87f6d1b3ca6d]

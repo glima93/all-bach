@@ -16,6 +16,7 @@ released: 2017
 original_label: null
 works:
 - {bwv: '119', complete: false, movements: [V. Aria (Alt) "Die Obrigkeit ist Gottes Gabe"]}
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 64d2599b-6c33-45ba-ab16-ee8877ab2245
-  recordings: [72e683e9-3c46-4ac4-87e4-30eb6858b274]
+  recordings: [195f6e61-deeb-4a0b-ae03-a63ccda5a8af, 72e683e9-3c46-4ac4-87e4-30eb6858b274]

@@ -20,6 +20,7 @@ released: 1998
 original_label: null
 works:
 - {bwv: '65', complete: true}
+- {bwv: '180', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -31,4 +32,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: fa3d98c3-9390-4985-9a9b-c600e2d8f205
-  recordings: [1e09e341-22ef-4aab-b86f-3b468884d54d, 5551729f-4847-4938-8bfd-1c414247a77f]
+  recordings: [1e09e341-22ef-4aab-b86f-3b468884d54d, 490c481f-dedc-42b5-a826-126dcabfd80c, 5551729f-4847-4938-8bfd-1c414247a77f,
+    94fd9cc3-c52c-4f89-a2c7-d291f25e6370]

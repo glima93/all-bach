@@ -1,0 +1,28 @@
+id: choir-of-holy-cross-undated
+performers:
+- name: Choir of Holy Cross, Crediton
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2006
+original_label: null
+works:
+- {bwv: '151', complete: false, movements: ['I. Aria (Sopran) "Süßer Trost, mein Jesus kömmt"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ac35371d-b40b-4e7f-bd0d-8f8b0c920153
+  title: Blessed Morn
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 727f23ba-4f1e-4c06-a0c3-cc4604f0c0bf
+  recordings: [4460ee0d-df05-4d43-b53f-6b6663f8c3c1]

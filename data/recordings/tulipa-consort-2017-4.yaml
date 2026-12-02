@@ -25,6 +25,8 @@ works:
       Kummer, Not"']}
 - {bwv: '32', complete: false, movements: ['I. Aria (Soprano) "Liebster Jesu, mein Verlangen"']}
 - {bwv: '49', complete: false, movements: [I. Sinfonia]}
+- {bwv: '105', complete: false, movements: [III. Aria (Sopran) "Wie zittern und wanken"]}
+- {bwv: '196', complete: false, movements: [I. Sinfonia]}
 links:
 - platform: musicbrainz
   kind: release
@@ -36,4 +38,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 51274ef9-8a66-40c8-9dbc-a97f44a2889d
-  recordings: [084d63c2-1bed-45b9-9735-a12b69c5563e, a95d261a-32cd-42b2-a9d9-f6ec8c94f7d3, fbf3d4b2-8940-428e-af38-24a6745f2f48]
+  recordings: [084d63c2-1bed-45b9-9735-a12b69c5563e, a95d261a-32cd-42b2-a9d9-f6ec8c94f7d3, e43f05a8-76ed-4a1d-b33f-53b4127020d5,
+    f2ebd504-f966-44f4-b689-c7fcdcddef01, fbf3d4b2-8940-428e-af38-24a6745f2f48]

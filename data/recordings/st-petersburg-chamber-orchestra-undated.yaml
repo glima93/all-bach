@@ -1,0 +1,30 @@
+id: st-petersburg-chamber-orchestra-undated
+performers:
+- name: St. Petersburg Chamber Orchestra
+  role: orchestra
+- name: Alexander Titov
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2024
+original_label: null
+works:
+- {bwv: '191', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/709b0fef-c65c-4c72-9882-3cfb7fae6e8a
+  title: Ave Maria, Ave Verum, Hallelujah
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 121b068c-e6e5-47f3-905e-7678a4bc6c22
+  recordings: [80e747f4-6cd1-4685-8dae-fb87843959ba]

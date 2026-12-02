@@ -48,6 +48,7 @@ works:
       bin ein Kind der Sünden", 'IV. Aria (Tenor) "Das Blut, so meine Schuld durchstreicht"', 'V. Recitativo (Bass)
       "Die Wunden, Nägel, Kron und Grab"', VI. Aria (Bass) "Nun du wirst mein Gewissen stillen", 'VII. Choral "Herr,
       ich glaube, hilf mir Schwachen"']}
+- {bwv: '198', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -59,4 +60,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: d9cf920f-3b1d-4577-a104-5a3d462cefa6
-  recordings: [1766a03a-609f-4230-81e7-1e18c7346a34, 531c0a93-bd2e-403f-beed-f0764f40bc9f, cd68d900-4c71-44b5-813c-96a8dfd24bb1]
+  recordings: [1766a03a-609f-4230-81e7-1e18c7346a34, 22923bb3-86c6-4420-97b4-3ec3f414ab06, 531c0a93-bd2e-403f-beed-f0764f40bc9f,
+    ca06d282-1981-4ed7-8b5a-e9850c5c047c, cd68d900-4c71-44b5-813c-96a8dfd24bb1]

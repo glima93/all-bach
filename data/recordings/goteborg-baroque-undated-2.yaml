@@ -22,6 +22,8 @@ works:
 - {bwv: '73', complete: false, movements: [II. Aria (Tenor) "Ach senke doch den Geist der Freuden"]}
 - {bwv: '90', complete: false, movements: [I. Aria (Tenor) "Es reißet euch ein schrecklich Ende"]}
 - {bwv: '95', complete: false, movements: ['V. Aria (Tenor) "Ach, schlage doch bald, selge Stunde"']}
+- {bwv: '171', complete: false, movements: ['II. Aria (Tenor) "Herr, so weit die Wolken gehen"']}
+- {bwv: '198', complete: false, movements: [VIII. Aria (Tenor) "Der Ewigkeit saphirnes Haus"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -36,4 +38,5 @@ notes: null
 musicbrainz:
   artist: 45105c8e-1ee1-4385-8a3b-16264bce89ea
   recordings: [065355e3-c47e-4374-a21a-6e61962efd1e, 4c6c8413-c47f-484a-bdae-a7ff203c996e, 74c8e9a6-729b-4261-84da-7e0744030e14,
-    a319d673-a014-4d02-bdc5-85390886213e, b240a678-cab0-4ca2-a7bc-6ca9bfd0956f]
+    a319d673-a014-4d02-bdc5-85390886213e, b240a678-cab0-4ca2-a7bc-6ca9bfd0956f, c8569e3d-41b5-4413-a7de-cf55a2ba9a2f,
+    dd44242b-adbd-4294-b592-51e2dbdca0e2]

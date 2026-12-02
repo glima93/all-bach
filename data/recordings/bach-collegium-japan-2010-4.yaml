@@ -20,6 +20,7 @@ released: 2011
 original_label: null
 works:
 - {bwv: '117', complete: true}
+- {bwv: '120', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -31,4 +32,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: e64ad5ad-9bdf-4ef1-a943-e1121aca8eef
-  recordings: [bf75a46f-97fe-4dc5-844e-e0f7deb6e109]
+  recordings: [7ad3bc5f-a489-4a6c-9ccb-91f2ae9ccc41, bf75a46f-97fe-4dc5-844e-e0f7deb6e109]

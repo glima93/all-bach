@@ -16,6 +16,7 @@ released: 2021
 original_label: null
 works:
 - {bwv: '82', complete: true}
+- {bwv: '106', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 1cca9a39-48c5-48f8-9710-969f81c4d319
-  recordings: [42ea4a9e-f402-4700-b8da-083d5385a633]
+  recordings: [42ea4a9e-f402-4700-b8da-083d5385a633, e283cd93-3112-4c2f-b166-382eab740859]

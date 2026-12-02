@@ -1,0 +1,32 @@
+id: the-swingle-singers-1968-5
+performers:
+- name: The Swingle Singers
+  role: ensemble
+- name: Bernard Lubat
+  role: membranophone
+- name: Guy Pedersen
+  role: double bass
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: [1968]
+  place: null
+released: 2000
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e86e71ce-8ae5-421d-a804-8a284c2aff9d
+  title: Jazz Sebastian Bach
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 1709e9f2-c77f-4779-b67d-44905fbc35c0
+  recordings: [5998f847-35ed-4629-b966-860f47c22032]

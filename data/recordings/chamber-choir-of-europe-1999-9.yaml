@@ -27,6 +27,7 @@ works:
 - {bwv: '145', complete: false, movements: ['a. Chorale "Auf, mein Herz, des Herren Tag"', V. Choral "Drum wir auch
       billig fröhlich sein"]}
 - {bwv: '148', complete: false, movements: [VI. Choral "Amen zu aller Stund"]}
+- {bwv: '120', complete: false, movements: ['VI. Choral "Nun hilf uns, Herr, den Dienern dein"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -39,7 +40,7 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 3550ab78-4fa4-465d-9cd1-fba1543a949d
-  recordings: [2887eeb9-18c6-40ab-a614-042dbdf523c8, 477f8e79-f133-4674-b70d-4cb93f56c3c5, 83a82f36-81d5-4a22-8fd9-c9f4ecb19290,
-    906688d4-6185-47e1-a572-2e17c120fc2b, 99b72ed6-161d-4821-b91d-4dd735f4957e, b4a0b18d-1fc2-4278-82ea-d734ceb8c621,
-    c56708c4-ec08-449f-b8a0-deeabd0d8f59, d4c9e390-b9bf-41bd-91dc-92c605fa1c27, d834a915-9dec-4f79-884b-0855a62133a9,
-    dc9c84de-bd93-4a1d-b66a-bb06a1a8ef64, e0ab6bb5-9208-4e6c-8c19-40761c4a59fe]
+  recordings: [0dbe21d7-1fb9-490d-bb5e-15c1018a8274, 2887eeb9-18c6-40ab-a614-042dbdf523c8, 477f8e79-f133-4674-b70d-4cb93f56c3c5,
+    83a82f36-81d5-4a22-8fd9-c9f4ecb19290, 906688d4-6185-47e1-a572-2e17c120fc2b, 99b72ed6-161d-4821-b91d-4dd735f4957e,
+    b4a0b18d-1fc2-4278-82ea-d734ceb8c621, c56708c4-ec08-449f-b8a0-deeabd0d8f59, d4c9e390-b9bf-41bd-91dc-92c605fa1c27,
+    d834a915-9dec-4f79-884b-0855a62133a9, dc9c84de-bd93-4a1d-b66a-bb06a1a8ef64, e0ab6bb5-9208-4e6c-8c19-40761c4a59fe]

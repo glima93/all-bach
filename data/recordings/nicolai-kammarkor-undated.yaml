@@ -1,0 +1,42 @@
+id: nicolai-kammarkor-undated
+performers:
+- name: Nicolai Kammarkör
+  role: choir
+- name: Christian Ljunggren
+  role: conductor
+- name: Annette Mannheimer
+  role: violin
+- name: Mira Malek
+  role: violin
+- name: Christina Pålsson
+  role: viola
+- name: Åsa Forsberg
+  role: cello
+- name: Eva Erlandsson
+  role: double bass
+- name: Håkan Martinsson
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2010
+original_label: null
+works:
+- {bwv: '191', complete: false, movements: ['II. Duetto (Sopran, Tenor) "Gloria Patri et Filio et Spiritui sancto"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a64f5b87-7815-4c40-ad98-54982a23e5b9
+  title: Adventsmusik Live
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e7abad09-1c10-4c3b-9611-9441bb4a75d9
+  recordings: [b11a7e4c-a75d-4a51-ad5a-1b85f8fb5e25]

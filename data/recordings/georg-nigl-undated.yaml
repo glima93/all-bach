@@ -1,0 +1,35 @@
+id: georg-nigl-undated
+performers:
+- name: Georg Nigl
+  role: baritone
+- name: Anna Lucia Richter
+  role: performer
+- name: Roel Dieltiens
+  role: cello
+- name: Petra Müllejans
+  role: violin
+- name: Andreas Staier
+  role: harpsichord
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: Teldex Studio
+released: 2017
+original_label: null
+works:
+- {bwv: '158', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2e123d3b-c056-4d60-8059-68f31785b394
+  title: Bach Privat
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 5ab9addb-c932-4f66-9bbc-a64b5a12a13a
+  recordings: [69224155-01f1-4381-869d-5008502b6876]

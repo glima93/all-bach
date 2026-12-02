@@ -16,6 +16,9 @@ works:
       "Ich folge Christo nach", 'VII. Choral "Was Gott tut, das ist wohlgetan"']}
 - {bwv: '22', complete: false, movements: [V. Choral "Ertöt uns durch dein Güte"]}
 - {bwv: '39', complete: false, movements: [I. Coro "Brich dem Hungrigen dein Brot"]}
+- {bwv: '155', complete: false, movements: ['II. Aria (Duetto Alt, Tenor) "Du mußt glauben, du mußt hoffen"', 'V.
+      Choral "Ob sichs anließ, als wollt er nicht"']}
+- {bwv: '182', complete: false, movements: [VIII. Coro „So lasset uns gehen in Salem der Freuden“]}
 links:
 - platform: musicbrainz
   kind: release
@@ -29,4 +32,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 5313be6b-8f63-437f-94b3-59529c1d199a
-  recordings: [1c3cd53c-6627-4ee1-bc8e-8d5fac3862c6, ea725ad3-2a36-4979-bddd-eb62ce5c107e, ec688d1e-22c8-4820-970a-59fe93e73060]
+  recordings: [1c3cd53c-6627-4ee1-bc8e-8d5fac3862c6, 7e1e33c1-0b00-4c0b-90ac-1e088709fa37, c80eb81b-26a4-4375-b83c-76e97e3d98c2,
+    ea725ad3-2a36-4979-bddd-eb62ce5c107e, ec688d1e-22c8-4820-970a-59fe93e73060]

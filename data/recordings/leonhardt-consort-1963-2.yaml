@@ -1,0 +1,38 @@
+id: leonhardt-consort-1963-2
+performers:
+- name: Leonhardt-Consort
+  role: orchestra
+- name: Monteverdi‐Chor Hamburg
+  role: choir
+- name: Jürgen Jürgens
+  role: conductor
+- name: Jacques Villisech
+  role: performer
+- name: Julia Falk
+  role: performer
+- name: Bert van t'Hoff
+  role: performer
+- name: Frans Brüggen
+  role: recorder
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1963]
+  place: Hervormde Kerk
+released: 2008
+original_label: null
+works:
+- {bwv: '182', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7a46ded6-b9e5-4b1b-a741-74b3e8793dce
+  title: Cantatas BWV 106, 182, 152, 118, 18, 89, 90, 161, 59
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [3505d991-2713-403d-9116-1c635f1380e4, 6721288d-d7d3-421b-91dd-ae8d62032ab6]

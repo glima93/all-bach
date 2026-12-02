@@ -1,0 +1,38 @@
+id: amsterdam-baroque-orchestra-1996-5
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Ton Koopman
+  role: conductor
+- name: Lisa Larsson
+  role: performer
+- name: Elisabeth von Magnus
+  role: performer
+- name: Paul Agnew
+  role: performer
+- name: Klaus Mertens
+  role: performer
+- name: Amsterdam Baroque Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1996]
+  place: Waalse Kerk
+released: 1996
+original_label: null
+works:
+- {bwv: '198', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1ef35fc9-6b8b-4f0a-a105-04114b9dad8d
+  title: Complete Cantatas, Volume 4
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [1eb9ee33-f948-420f-b496-dc8074024fd6, a4aa86c4-e378-48e8-b278-051ee6881c88]

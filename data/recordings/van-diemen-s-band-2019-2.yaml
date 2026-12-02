@@ -15,6 +15,10 @@ original_label: null
 works:
 - {bwv: '21', complete: false, movements: ['Teil I, I. Sinfonia']}
 - {bwv: '35', complete: false, movements: ['Teil II, V. Sinfonia']}
+- {bwv: '159', complete: false, movements: [IV. Aria (Bass) "Es ist vollbracht", 'V. Choral "Jesu, deine Passion
+      ist mir lauter Freude"']}
+- {bwv: '162', complete: false, movements: ['I. Aria (Bass) "Ach! ich sehe, itzt, da ich zur Hochzeit gehe"']}
+- {bwv: '196', complete: false, movements: [I. Sinfonia]}
 links:
 - platform: musicbrainz
   kind: release
@@ -26,4 +30,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 29b39558-f0f4-426e-b38d-068b227c2d4b
-  recordings: [62f2e59d-5608-4f82-8fe5-1cabcc24467b, 8b1fff41-b2dd-4643-820a-3a3c49867a48]
+  recordings: [62f2e59d-5608-4f82-8fe5-1cabcc24467b, 8b1fff41-b2dd-4643-820a-3a3c49867a48, a0f14565-d266-4a18-990b-81581d7eb3c7,
+    b720bada-a30c-411c-9d5e-ab1b45832b81, ed5ee0d4-1b98-496d-8662-3b99b4fe81cb]

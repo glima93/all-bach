@@ -23,6 +23,7 @@ works:
       wahr"']}
 - {bwv: '143', complete: false, movements: ['I. Coro "Lobe den Herrn, meine Seele"', 'VII. Coro "Alleluja. Gedenk
       Herr, jetzund an dein Amt"']}
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
 links:
 - platform: musicbrainz
   kind: release
@@ -34,5 +35,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 482f4035-636a-4cb5-a90e-47439f5f964b
-  recordings: [0bb26d47-263c-4417-9b8d-a7c9f705b2b7, 678ab6b1-55f2-442c-8f94-814beff1b7b8, 98a609ff-e71b-409c-a521-fe4b8e683305,
-    996752ad-d1d1-4d4b-bbcc-9998612515c9, b384be34-6fc4-4666-b89f-ca36a70d7ffe]
+  recordings: [0bb26d47-263c-4417-9b8d-a7c9f705b2b7, 2cd467fa-f5ea-49e4-93e1-32af3b2c5bdf, 678ab6b1-55f2-442c-8f94-814beff1b7b8,
+    98a609ff-e71b-409c-a521-fe4b8e683305, 996752ad-d1d1-4d4b-bbcc-9998612515c9, b384be34-6fc4-4666-b89f-ca36a70d7ffe]

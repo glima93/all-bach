@@ -1,0 +1,30 @@
+id: bach-collegium-japan-1999-4
+performers:
+- name: Bach Collegium Japan
+  role: orchestra
+- name: Masaaki Suzuki
+  role: conductor
+- name: Peter Kooij
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: 神戸松蔭女子学院大学チャペル
+released: 2000
+original_label: null
+works:
+- {bwv: '147', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/dc4e8cf4-4d48-4e3b-afbb-491ee1b8cce6
+  title: Cantatas, Volume 12
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e64ad5ad-9bdf-4ef1-a943-e1121aca8eef
+  recordings: [067bcaa0-4ef0-43db-9d52-2df13ae07f98]

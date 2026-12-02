@@ -16,6 +16,7 @@ released: 2009
 original_label: null
 works:
 - {bwv: '35', complete: true}
+- {bwv: '169', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -28,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 21a558f0-22b1-4959-aa24-df7b0d7a571d
-  recordings: [b538015a-4523-4323-85c5-6e8ee5bb862e]
+  recordings: [b538015a-4523-4323-85c5-6e8ee5bb862e, d1dda3c5-4dd8-498a-9380-f94e3e83cc67]

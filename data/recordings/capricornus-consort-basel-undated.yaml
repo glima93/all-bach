@@ -1,0 +1,31 @@
+id: capricornus-consort-basel-undated
+performers:
+- name: Capricornus Consort Basel
+  role: ensemble
+- name: Miriam Feuersinger
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2016
+original_label: null
+works:
+- {bwv: '199', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/22c8a02f-47f8-4283-90eb-d481d3a46e92
+  title: Herzens-Lieder
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: af883649-c8f6-4628-99cb-730338f5b662
+  recordings: [3bc0ceca-d4a3-4a27-8f73-8d6505f10cf1]

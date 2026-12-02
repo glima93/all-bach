@@ -1,0 +1,45 @@
+id: leonhardt-consort-undated-5
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Collegium Vocale Gent
+  role: choir
+- name: Knabenchor Hannover
+  role: choir
+- name: Gustav Leonhardt
+  role: conductor
+- name: Max van Egmond
+  role: bass
+- name: Michael Emmermann
+  role: performer
+- name: Paul Esswood
+  role: performer
+- name: Heinz Hennig
+  role: performer
+- name: Philippe Herreweghe
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1994
+original_label: null
+works:
+- {bwv: '187', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7b6a9504-340e-4b4f-a5b4-c98cd3fd679e
+  title: 'Das Kantatenwerk: Sacred Cantatas, Vol. 10: BWV 183-188, 192, 194-199'
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [3ac8ba2e-60f3-4b25-b98e-3027e12cdf01, 4f00ea80-7c44-464b-9413-1182a54e09fb]

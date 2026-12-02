@@ -1,0 +1,37 @@
+id: leonhardt-consort-1985
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Knabenchor Hannover
+  role: choir
+- name: Collegium Vocale Gent
+  role: choir
+- name: Gustav Leonhardt
+  role: conductor
+- name: Max van Egmond
+  role: bass
+- name: Paul Esswood
+  role: alto
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1985]
+  place: Doopsgezinde kerk
+released: 1987
+original_label: null
+works:
+- {bwv: '170', complete: true}
+- {bwv: '172', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7b66d13f-1d1e-482f-8d36-b7d9c0cfbcb4
+  title: Das Kantatenwerk, Vol. 40
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [0be9bd8a-b239-40cd-b89b-81944a9bed18, 65e75fb6-5b07-40cf-97f0-4b210e464ee5, 67976510-ce6d-490c-8dbd-b1b9b02201fa]

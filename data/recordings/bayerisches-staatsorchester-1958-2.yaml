@@ -22,6 +22,7 @@ works:
 - {bwv: '127', complete: false, movements: [II. Recitativo (Tenor) "Wenn alles sich zur letzten Zeit entsetzt",
     III. Aria (Sopran) "Die Seelen ruht in Jesu Händen", IV. Recitativo ed Aria (Bass) "Wenn einst die Posaunen
       schallen", 'V. Choral "Ach, Herr, vergib all unser Schuld"']}
+- {bwv: '108', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -33,4 +34,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 315899f2-e6b5-4b73-8830-cc2dceb55eac
-  recordings: [239fce3d-04eb-492e-a77c-f6fef30670d4, 586a4de5-646a-4165-ae21-fea32a40b42a]
+  recordings: [04d970a4-29c4-4c6b-a40a-a751af8ecef1, 239fce3d-04eb-492e-a77c-f6fef30670d4, 586a4de5-646a-4165-ae21-fea32a40b42a,
+    95ef0606-d37a-421b-86a0-dbcc5d4f5b29]

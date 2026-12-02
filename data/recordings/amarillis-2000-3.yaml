@@ -17,6 +17,7 @@ original_label: null
 works:
 - {bwv: '6', complete: false, movements: ['III. Choral (Soprano) "Ach bleib bei uns, Herr Jesu Christ"']}
 - {bwv: '12', complete: false, movements: [IV. Aria (Alto) "Kreuz und Krone sind verbunden"]}
+- {bwv: '187', complete: false, movements: [V. Aria (Sopran) "Gott versorget alles Leben"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -28,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: cd10fc54-5b2d-488f-85ec-bb1b5e3c93b1
-  recordings: [3bbb9712-9695-4d04-b188-0cff9a3cc3df, d90f9fc0-e0ac-41d4-9a28-f29901b4afa3]
+  recordings: [3bbb9712-9695-4d04-b188-0cff9a3cc3df, 47cfe9b9-590e-4b85-9738-37bb62406ab3, d90f9fc0-e0ac-41d4-9a28-f29901b4afa3]

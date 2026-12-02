@@ -1,0 +1,48 @@
+id: leonhardt-consort-1987-2
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Collegium Vocale Gent
+  role: choir
+- name: Knabenchor Hannover
+  role: choir
+- name: Gustav Leonhardt
+  role: conductor
+- name: Kurt Equiluz
+  role: tenor
+- name: Paul Esswood
+  role: performer
+- name: Max van Egmond
+  role: bass
+- name: Heinz Hennig
+  role: performer
+- name: Philippe Herreweghe
+  role: performer
+- name: Jan Patrick O'Farrell
+  role: performer
+- name: Alexander Raymann
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1987]
+  place: Doopsgezinde kerk
+released: 1994
+original_label: null
+works:
+- {bwv: '180', complete: true}
+- {bwv: '181', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8145396b-7ab3-46ff-a108-7211d145b737
+  title: 'Das Kantatenwerk/Sacred Cantatas, Volume 9: BWV 163-182'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [55752099-0468-4c92-82e3-302b5f9fcfbf, a1a9b8ba-5ab4-4bbe-8eaa-97a0615be086, c0853028-6a22-4885-8053-b04e39c006cc,
+    f5fbec16-b2f4-4be2-975c-6bff9861f2dc]

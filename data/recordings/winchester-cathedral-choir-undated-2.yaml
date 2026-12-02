@@ -1,0 +1,28 @@
+id: winchester-cathedral-choir-undated-2
+performers:
+- name: Winchester Cathedral Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1989
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a7ec6d8e-ee2e-40aa-9831-827b5958f082
+  title: 'Allegri: Miserere and Other Choral Favourites'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f3075ae1-c9d7-4213-a5c2-16d0763c069a
+  recordings: [b1b3834b-cd9f-4849-aed5-603943d0735e]

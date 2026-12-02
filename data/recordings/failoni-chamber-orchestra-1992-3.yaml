@@ -14,8 +14,6 @@ performers:
   role: soprano
 - name: Istvan Gati
   role: performer
-- name: Failoni Kamarazenekar
-  role: orchestra
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
@@ -26,6 +24,7 @@ released: 1992
 original_label: null
 works:
 - {bwv: '80', complete: true}
+- {bwv: '147', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -37,4 +36,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 2111f157-909f-4bcd-bc8e-c2af050d4a08
-  recordings: [7621a711-4162-4efc-b3de-449f2d71762d, fd36e956-bd9d-497e-b138-9aa0be48fc34]
+  recordings: [13b51bcf-3a33-4204-adb9-78e7ea669a95, 74257b7c-c8b8-43a4-8492-5f9d50276f84, 7621a711-4162-4efc-b3de-449f2d71762d,
+    8c1830a9-3e2f-4701-ad5e-0e996fb78d7c, fd36e956-bd9d-497e-b138-9aa0be48fc34]

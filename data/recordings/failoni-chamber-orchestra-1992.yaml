@@ -10,10 +10,6 @@ performers:
   role: performer
 - name: Magyar Rádió énekkara
   role: choir
-- name: Failoni Kamarazenekar
-  role: orchestra
-- name: Magyar Rádió és Televízió énekkara
-  role: choir
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false

@@ -1,0 +1,33 @@
+id: amsterdam-baroque-orchestra-2002-22
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Ton Koopman
+  role: conductor
+- name: Klaus Mertens
+  role: bass
+- name: Christoph Prégardien
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2002]
+  place: Waalse Kerk
+released: 2004
+original_label: null
+works:
+- {bwv: '168', complete: true}
+- {bwv: '175', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c9a1236d-3cbc-4923-8899-d6d0c0b5d0ca
+  title: Cantatas, Volume 15
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [02d81794-b88b-46de-8a54-28437406866b, 42365cd1-6d91-4f8c-a7fc-819e1871268f]

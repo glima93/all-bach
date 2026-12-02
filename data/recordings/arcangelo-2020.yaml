@@ -16,6 +16,7 @@ released: 2022
 original_label: null
 works:
 - {bwv: '35', complete: true}
+- {bwv: '169', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: 93f71f5a-9fad-48de-bd4a-25ffd625b3d6
-  recordings: [fa8b1b4a-e8d8-479b-8d3a-3f97a2566baf]
+  recordings: [b87abc5c-875c-4580-bb21-33fd26e6c771, fa8b1b4a-e8d8-479b-8d3a-3f97a2566baf]

@@ -25,6 +25,7 @@ works:
       Christ", IV. Recitativo (Bass) "So glaube nun!", V. Aria (Sopran) "Mein Jesus will es tun", 'VI. Choral "Was
       mein Gott will, das gscheh allzeit"']}
 - {bwv: '73', complete: true}
+- {bwv: '156', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -37,4 +38,4 @@ help_wanted:
 notes: Live recording.
 musicbrainz:
   artist: bae23557-5de4-4510-9234-caea078c34b4
-  recordings: [51cd1cf8-da0a-4086-ac01-aa58f256c6f6, 9135f12f-ec31-4ae3-a9f3-47f23f651397]
+  recordings: [51cd1cf8-da0a-4086-ac01-aa58f256c6f6, 9135f12f-ec31-4ae3-a9f3-47f23f651397, b5257e90-eeaf-44be-ac44-e7abee5075e2]

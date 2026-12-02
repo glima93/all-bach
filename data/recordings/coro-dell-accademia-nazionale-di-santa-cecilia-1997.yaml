@@ -1,0 +1,30 @@
+id: coro-dell-accademia-nazionale-di-santa-cecilia-1997
+performers:
+- name: Coro dell’Accademia Nazionale di Santa Cecilia
+  role: choir
+- name: Orchestra dell’Accademia Nazionale di Santa Cecilia
+  role: orchestra
+- name: Myung-Whun Chung
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1997]
+  place: Auditorium Conciliazione
+released: 1997
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/208f907b-db13-4327-895e-5f069c7043eb
+  title: A Hymn for the World
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d86cb847-d602-4b80-ac40-9579d9f6f964
+  recordings: [23e24628-4402-46c9-b631-58e39ae5c764]

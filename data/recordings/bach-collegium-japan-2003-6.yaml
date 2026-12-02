@@ -22,6 +22,7 @@ released: 2004
 original_label: null
 works:
 - {bwv: '96', complete: true}
+- {bwv: '180', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -33,4 +34,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: e64ad5ad-9bdf-4ef1-a943-e1121aca8eef
-  recordings: [a5313d58-121e-4d78-85f5-b760ee102ec1]
+  recordings: [a5313d58-121e-4d78-85f5-b760ee102ec1, e9be00ea-720b-4226-85a6-539221ea3a1c]

@@ -1,0 +1,29 @@
+id: eminus-undated
+performers:
+- name: Eminus
+  role: voices and instruments
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2020
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7a9d2c2f-f1c7-47cf-9a47-c24258774c22
+  title: Mario's Mystery Meat Soundtrack
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 1c0d6af0-660d-48a6-bf2e-cc5f82581e24
+  recordings: [a70e307f-6c75-4cbf-974e-70b82abca71a]

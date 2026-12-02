@@ -1,0 +1,37 @@
+id: pforzheimer-kammerorchester-1961
+performers:
+- name: Pforzheimer Kammerorchester
+  role: orchestra
+- name: Heinrich-Schütz-Chor Heilbronn
+  role: choir
+- name: Fritz Werner
+  role: conductor
+- name: Erich Wenk
+  role: performer
+- name: Claudia Hellmann
+  role: performer
+- name: Helmut Krebs
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1961]
+  place: null
+released: 1994
+original_label: null
+works:
+- {bwv: '182', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/14f017e8-3fb7-4828-9b68-19ae1a582894
+  title: 'Kantaten: BWV 8, 26, 43, 61, 81, 130, 132'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7728bbd6-1fd8-4027-9203-1e480fb56dbe
+  recordings: [c1bd7151-4a52-4122-beb8-f840c8e66699, cdc2bc89-fbfc-4193-98e8-5f03114bd19f]

@@ -23,6 +23,11 @@ original_label: null
 works:
 - {bwv: '73', complete: true}
 - {bwv: '91', complete: true}
+- {bwv: '152', complete: true}
+- {bwv: '157', complete: true}
+- {bwv: '166', complete: true}
+- {bwv: '184', complete: true}
+- {bwv: '198', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -34,4 +39,6 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
-  recordings: [184e47be-bcb9-4eba-bb57-e098c5eb7428, fb8bb2e9-575d-4d2e-8ebc-a397aa1a0764]
+  recordings: [0c15806f-252c-41a8-b8bf-2af3ffabea46, 184e47be-bcb9-4eba-bb57-e098c5eb7428, 60d8cfa3-0799-45b6-9aa7-e46620c46316,
+    99e5fafd-b7f0-4f1a-96ec-69cc2c224503, acf1128a-04f2-4e3a-aff8-2f0eae153195, c291a444-90bd-473f-aa61-63744bbb7446,
+    fb8bb2e9-575d-4d2e-8ebc-a397aa1a0764]

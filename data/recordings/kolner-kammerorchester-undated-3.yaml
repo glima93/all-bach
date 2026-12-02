@@ -17,6 +17,9 @@ original_label: null
 works:
 - {bwv: '53', complete: true}
 - {bwv: '54', complete: true}
+- {bwv: '169', complete: true}
+- {bwv: '170', complete: true}
+- {bwv: '200', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -31,4 +34,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: b93816c3-b729-439c-95f3-d9976e0620cc
-  recordings: [54993c5e-fd1a-4650-922f-71ffe37632b4, 7eff4181-6f9e-4e53-b1db-0a5b1aca524d]
+  recordings: [54993c5e-fd1a-4650-922f-71ffe37632b4, 7eff4181-6f9e-4e53-b1db-0a5b1aca524d, 85ee6106-bec4-4815-a6d8-83cee586f560,
+    d8c18422-0f4d-4627-91cb-b492db4b2311, ed941c02-28f3-418d-b72d-a81435a78ec0]

@@ -32,6 +32,7 @@ works:
 - {bwv: '103', complete: true}
 - {bwv: '117', complete: true}
 - {bwv: '146', complete: true}
+- {bwv: '108', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -43,5 +44,6 @@ help_wanted:
 notes: Live recording.
 musicbrainz:
   artist: bae23557-5de4-4510-9234-caea078c34b4
-  recordings: [16a93b99-aafb-463b-ba9a-615e59e7e120, 330aef93-a66b-4aaf-bf54-f249efc3be09, 542a5fcd-4c10-4c34-a509-1e371ecd876b,
-    659dd4b9-5315-4fc8-b42a-b5bfea12e22f, 8351c420-2712-4be7-90ee-3953018c7b98, d10315df-c4ea-4c2b-b0d1-94153dc19a17]
+  recordings: [16a93b99-aafb-463b-ba9a-615e59e7e120, 2eefe9ab-93e4-4abd-a79e-42d8968d7372, 330aef93-a66b-4aaf-bf54-f249efc3be09,
+    50fb8acb-a727-497b-b4b6-0ddda720c21f, 542a5fcd-4c10-4c34-a509-1e371ecd876b, 659dd4b9-5315-4fc8-b42a-b5bfea12e22f,
+    8351c420-2712-4be7-90ee-3953018c7b98, d10315df-c4ea-4c2b-b0d1-94153dc19a17]

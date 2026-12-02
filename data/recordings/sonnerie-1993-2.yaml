@@ -18,6 +18,7 @@ released: 1994
 original_label: null
 works:
 - {bwv: '51', complete: true}
+- {bwv: '199', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -29,4 +30,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 11554576-309b-45a5-b055-22d68fb4de65
-  recordings: [269b1f0a-2636-459d-8cff-f4357d3c0fa4]
+  recordings: [269b1f0a-2636-459d-8cff-f4357d3c0fa4, 64f374e2-c5ff-4591-b42e-2cf39c9a7f1c]

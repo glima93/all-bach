@@ -22,6 +22,7 @@ released: 2013
 original_label: null
 works:
 - {bwv: '30', complete: true}
+- {bwv: '191', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -33,4 +34,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: e64ad5ad-9bdf-4ef1-a943-e1121aca8eef
-  recordings: [61e5bc4a-d47f-40f7-883e-3d423c9f5ce7]
+  recordings: [22e3285a-efcb-472f-85c1-056d72eb8e0b, 61e5bc4a-d47f-40f7-883e-3d423c9f5ce7]

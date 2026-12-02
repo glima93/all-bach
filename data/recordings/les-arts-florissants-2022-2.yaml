@@ -24,6 +24,7 @@ works:
 - {bwv: '150', complete: false, movements: [I. Sinfonia, 'II. Coro "Nach dir, Herr, verlanget mich"', III. Aria
       (Sopran) "Doch bin und bleibe ich vergnügt", IV. Coro "Leite mich in deiner Wahrheit", 'V. Aria (Terzetto
       Alt, Tenor, Bass) "Zedern müssen von den Winden"', VII. Coro "Meine Tage in dem Leide"]}
+- {bwv: '106', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -35,4 +36,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 8dba5ace-9224-4b1c-aa84-dcfcf2ac59b7
-  recordings: [bb368d74-cb3b-4520-88f9-a3a4deb6e66f]
+  recordings: [89ac957e-f236-4b33-b52c-c45b62e2509c, bb368d74-cb3b-4520-88f9-a3a4deb6e66f]

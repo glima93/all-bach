@@ -18,6 +18,7 @@ released: 2009
 original_label: null
 works:
 - {bwv: '68', complete: false, movements: [II. Aria (Sopran) + Ritornello "Mein gläubiges Herze"]}
+- {bwv: '199', complete: false, movements: ['VI. Choral "Ich, dein betrübtes Kind"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -29,4 +30,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: bc6cebc8-6e51-464e-8589-6ae1c498f5d9
-  recordings: [462f745b-bd67-4b98-a0c4-682ce7da95e4]
+  recordings: [462f745b-bd67-4b98-a0c4-682ce7da95e4, e97b2b72-dee9-46e7-a11c-f0b8508f8c4b]

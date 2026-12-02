@@ -1,0 +1,31 @@
+id: orquesta-sinfonica-de-radio-television-espanola-2000-3
+performers:
+- name: Orquesta Sinfónica de Radio Televisión Española
+  role: orchestra
+- name: Coro de Radio Televisión Española
+  role: choir
+- name: Enrique García Asensio
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2000]
+  place: null
+released: 2000
+original_label: null
+works:
+- {bwv: '167', complete: false, movements: [V. Choral "Sei Lob und Preis mit Ehren"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e079c4c1-2c78-4168-b40f-08a17ccbf246
+  title: Clásicos populares V
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: cc0b6db0-9a21-431f-8a9a-a52a9e4b00f9
+  recordings: [70a4d9dc-011a-4cc3-8405-e35c6a6b641f]

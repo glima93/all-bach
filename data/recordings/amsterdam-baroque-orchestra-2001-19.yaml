@@ -1,0 +1,47 @@
+id: amsterdam-baroque-orchestra-2001-19
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Ton Koopman
+  role: conductor
+- name: James Gilchrist
+  role: tenor
+- name: Sandrine Piau
+  role: soprano
+- name: Klaus Mertens
+  role: bass
+- name: Christoph Prégardien
+  role: performer
+- name: Bogna Bartosz
+  role: performer
+- name: Johannette Zomer
+  role: performer
+- name: Amsterdam Baroque Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2001, 2002]
+  place: Waalse Kerk
+released: 2005
+original_label: null
+works:
+- {bwv: '151', complete: true}
+- {bwv: '157', complete: true}
+- {bwv: '164', complete: true}
+- {bwv: '187', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/639a7abb-c67a-49f7-b87f-f980bb64c2ff
+  title: Cantatas, Volume 18
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [1276e151-d5c5-44d9-b363-fb785c1b1bbc, 1fce8417-8243-4368-8bd0-f49734b01d6e, 73812bff-d016-47d5-9bdf-a9ef9b0de7f6,
+    8b076790-d27c-4653-8a45-a6cf233cea39, 9f48a3da-d69a-4921-a6e0-305fc9903883, bf5bc0f3-2083-4b29-801a-5885393e498e,
+    c13c9b18-daa4-4f3a-9d75-3e730e0a40d7, fd69e45d-666b-4bba-a1c6-4150ade20f84]

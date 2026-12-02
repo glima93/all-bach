@@ -1,0 +1,30 @@
+id: camerata-bern-1996-2
+performers:
+- name: Camerata Bern
+  role: orchestra
+- name: Heinz Holliger
+  role: oboe
+- name: Thomas Zehetmair
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1996]
+  place: Théâtre et Salle de musique
+released: 1998
+original_label: null
+works:
+- {bwv: '156', complete: false, movements: [I. Sinfonia]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3b0132f3-af09-49fc-9687-d624c41ae624
+  title: Aangenaam Klassiek Editie 1998
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b562bf23-c7db-4254-9435-4772b66d08cd
+  recordings: [a01de272-4bde-4191-a73a-d7b0920ab691]

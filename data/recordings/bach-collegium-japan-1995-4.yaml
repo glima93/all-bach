@@ -22,6 +22,7 @@ released: 1995
 original_label: null
 works:
 - {bwv: '150', complete: true}
+- {bwv: '196', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -33,4 +34,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: e64ad5ad-9bdf-4ef1-a943-e1121aca8eef
-  recordings: [ebe8da04-de5d-496b-b427-2fc30d612297]
+  recordings: [ebe8da04-de5d-496b-b427-2fc30d612297, fe02e30d-ea52-4389-b6ac-0429c452cc82]

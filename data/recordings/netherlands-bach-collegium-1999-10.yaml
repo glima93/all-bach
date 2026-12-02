@@ -25,6 +25,13 @@ works:
 - {bwv: '86', complete: true}
 - {bwv: '92', complete: true}
 - {bwv: '98', complete: true}
+- {bwv: '155', complete: true}
+- {bwv: '159', complete: true}
+- {bwv: '165', complete: true}
+- {bwv: '167', complete: true}
+- {bwv: '188', complete: false, movements: [II. Aria (Tenor) "Ich habe meine Zuversicht", III. Recitativo (Bass)
+      "Gott meint es gut mit jedermann", IV. Aria (Alt) "Unerforschlich ist die Weise", V. Recitativo (Sopran) "Die
+      Macht der Welt verlieret sich", VI. Choral "Auf meinen lieben Gott"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -36,5 +43,7 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
-  recordings: [4c01069e-ca79-4fca-a219-9d69ab99d3a3, 617f9a5c-770b-4dd6-a1c4-a0601b9ab2c3, 7357b16f-efec-4a3a-aceb-012299ed282f,
-    785333ce-45ac-408e-ae66-89545b7a8c79, 897850c3-83f9-48d2-b103-0c07217b00d2, db230abc-df31-410c-ac78-0db108c6c911]
+  recordings: [4c01069e-ca79-4fca-a219-9d69ab99d3a3, 617f9a5c-770b-4dd6-a1c4-a0601b9ab2c3, 635ee68f-b289-441d-a4b1-9846720fb731,
+    6674b08f-a037-4f16-a291-d94713ff0642, 7357b16f-efec-4a3a-aceb-012299ed282f, 785333ce-45ac-408e-ae66-89545b7a8c79,
+    897850c3-83f9-48d2-b103-0c07217b00d2, 9266c359-55d8-435d-8d45-c3437bab5c25, db230abc-df31-410c-ac78-0db108c6c911,
+    e158c8a6-a03b-4c1e-9bf2-3b67cae627a8, e9cd273d-19f4-45c2-ac38-d6e822d8217d]

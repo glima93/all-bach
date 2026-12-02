@@ -1,0 +1,28 @@
+id: leonhardt-consort-1978-2
+performers:
+- name: Leonhardt‐Consort
+  role: orchestra
+- name: Gustav Leonhardt
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1978, 1980]
+  place: Doopsgezinde kerk
+released: 1989
+original_label: null
+works:
+- {bwv: '106', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/63668890-b44d-4bea-bbfd-57dc0a154561
+  title: Das Kantatenwerk Vol. 26
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [3402d85d-0b56-4e64-a39d-916132b92377]

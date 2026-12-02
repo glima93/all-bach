@@ -22,6 +22,7 @@ released: 1993
 original_label: null
 works:
 - {bwv: '12', complete: true}
+- {bwv: '182', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -33,4 +34,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 0b03ac9e-6647-4fe7-9924-d18f7b2643ee
-  recordings: [6d7bf519-41bf-4180-9354-e3890aae086b, 7c6763c2-d3f1-4648-bb32-3f7fbe98bf1e]
+  recordings: [1b470fb8-6985-4ab0-b65f-a82d5e8f1183, 2f055e9e-89ea-4e40-934e-140dd8abc17f, 6d7bf519-41bf-4180-9354-e3890aae086b,
+    7c6763c2-d3f1-4648-bb32-3f7fbe98bf1e]

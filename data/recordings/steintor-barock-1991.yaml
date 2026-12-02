@@ -1,0 +1,46 @@
+id: steintor-barock-1991
+performers:
+- name: Steintor Barock
+  role: orchestra
+- name: Alsfelder Vokalensemble
+  role: choir
+- name: Wolfgang Helbich
+  role: conductor
+- name: Phillip Langshaw
+  role: bass
+- name: Kai Wessel
+  role: alto
+- name: Johanna Koslowsky
+  role: soprano
+- name: Harry Geraerts
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1991]
+  place: Radio Bremen Sendesaal
+released: 1992
+original_label: null
+works:
+- {bwv: '217', complete: true}
+- {bwv: '218', complete: true}
+- {bwv: '219', complete: true}
+- {bwv: '220', complete: true}
+- {bwv: '221', complete: true}
+- {bwv: '222', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f251a7ea-55d7-43f6-921b-28b10ef22ee2
+  title: The Apocryphal Bach Cantatas
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9e032cfa-9256-464f-8471-80e1f9e4f249
+  recordings: [0049dbcf-f9ec-402f-a528-d43143817909, 1c0878c9-f1b0-4182-92e1-c96326a47043, 4f4da448-63a7-48ed-9cd4-fa7e7188b94a,
+    6f882d5f-c756-4aa9-be04-74c3c668f151, a81b776c-ba1f-491f-907e-5beefb5eeb93, c2a6f0e4-8f5b-4323-970e-1518150a2a77,
+    c8eec7b6-4c81-4b47-8505-a12eebd4730a, ddbbc35b-7f72-4549-817f-d574915b8160, e0ec275c-e5c5-4dad-b9b1-c6d84d89693e,
+    fb509d5d-6fc6-40db-838b-2f507204cf9c, fbcc4340-6ae8-4753-839c-13e4a281e108]

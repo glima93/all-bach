@@ -1,0 +1,32 @@
+id: capella-istropolitana-1991-2
+performers:
+- name: Capella Istropolitana
+  role: orchestra
+- name: Christian Brembeck
+  role: conductor
+- name: Friederike Wagner
+  role: soprano
+- name: Jozef Cejka
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1991]
+  place: Moyzesova sieň
+released: 1992
+original_label: null
+works:
+- {bwv: '199', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/48cd639c-9bfb-4d95-b548-204d2be1717b
+  title: Soprano Cantatas
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 2e7119b5-a3a0-4d78-b8c8-55778f8b618c
+  recordings: [8e201264-ae77-4b74-90dc-85b8accf33f3]

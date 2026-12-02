@@ -8,8 +8,6 @@ performers:
   role: conductor
 - name: Marcel Ponseele
   role: oboe
-- name: 寺神戸亮
-  role: conductor
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false
@@ -21,6 +19,7 @@ original_label: null
 works:
 - {bwv: '56', complete: true}
 - {bwv: '82', complete: true}
+- {bwv: '158', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -33,4 +32,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: d0f2aa72-20bd-4ab9-b47c-0256fd01d2c6
-  recordings: [81b72f0d-9b83-4c7a-be93-2ef3fbf22df9, b25270d0-bd81-4fd5-832e-6bb773657940]
+  recordings: [133d2885-7ae9-43c0-bb11-9c2cf1e40ca4, 81b72f0d-9b83-4c7a-be93-2ef3fbf22df9, b25270d0-bd81-4fd5-832e-6bb773657940]

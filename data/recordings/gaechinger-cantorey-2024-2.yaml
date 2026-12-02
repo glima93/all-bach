@@ -10,8 +10,6 @@ performers:
   role: performer
 - name: Marie Henriette Reinhold
   role: alto
-- name: Gächinger Kantorei Stuttgart
-  role: orchestra
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false
@@ -24,6 +22,9 @@ works:
 - {bwv: '73', complete: true}
 - {bwv: '81', complete: true}
 - {bwv: '83', complete: true}
+- {bwv: '154', complete: true}
+- {bwv: '155', complete: true}
+- {bwv: '181', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -35,4 +36,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: e8e5f32c-41c6-453f-914e-08468b47f385
-  recordings: [13e0fa9f-5797-4478-93ae-86bae87ca530, 61ca855a-fc7d-44d8-8087-a9eea7f9057f, 7af45668-a43c-4e2f-aa07-7c00ffca575e]
+  recordings: [11af8a96-a370-48e8-bc8e-f40c4b96e569, 13e0fa9f-5797-4478-93ae-86bae87ca530, 21956e2d-5aa8-45ba-a992-effb5126cf0f,
+    61ca855a-fc7d-44d8-8087-a9eea7f9057f, 7af45668-a43c-4e2f-aa07-7c00ffca575e, 87106ff8-a9b3-4a7a-96fa-1b3d0ef459b0]

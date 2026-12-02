@@ -4,8 +4,6 @@ performers:
   role: orchestra
 - name: Raphaël Pichon
   role: conductor
-- name: Ensemble Pygmalion
-  role: orchestra
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false

@@ -1,0 +1,32 @@
+id: bbc-welsh-chorus-undated
+performers:
+- name: BBC Welsh Chorus
+  role: choir
+- name: Huw Tregelles Williams
+  role: organ
+- name: John Hugh Thomas
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1985
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fecc3b56-c683-484d-b9d9-d356c575fd80
+  title: Voices From the Holy Land
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 022be84c-bcb5-495f-8efe-71e31fb09801
+  recordings: [96ac973e-3088-4076-aca8-5228382f716e]

@@ -1,0 +1,28 @@
+id: de-nederlandse-bachvereniging-2016-13
+performers:
+- name: De Nederlandse Bachvereniging
+  role: ensemble
+- name: Jos van Veldhoven
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2016]
+  place: Waalse Kerk
+released: null
+original_label: null
+works:
+- {bwv: '170', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/ec445a4c-b68d-4a18-98cb-4966ebb5de2e
+  title: null
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: d7b94f52-d41b-4a01-9679-ceb4f23dba8e
+  recordings: [ec445a4c-b68d-4a18-98cb-4966ebb5de2e]

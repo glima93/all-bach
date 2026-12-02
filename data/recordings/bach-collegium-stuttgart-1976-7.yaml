@@ -1,0 +1,35 @@
+id: bach-collegium-stuttgart-1976-7
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Frankfurter Kantorei
+  role: choir
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+- name: Helmuth Rilling
+  role: conductor
+- name: Kurt Equiluz
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1976, 1977]
+  place: Gedächtniskirche Stuttgart
+released: 1997
+original_label: null
+works:
+- {bwv: '147', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/298f08e8-7341-42c8-8961-e2c5fdb952de
+  title: Cantatas, BWV 146–147
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [002cc650-165c-4e9f-8686-7572cf899edb, 138e38aa-4be9-4fe0-848e-b2f8b4704e10, 885c4003-c6c9-46a6-bd82-57bdf50f9203,
+    dc294565-5518-40fc-bbd5-9eda98623388]

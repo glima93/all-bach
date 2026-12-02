@@ -17,6 +17,7 @@ original_label: null
 works:
 - {bwv: '149', complete: false, movements: [I. Coro "Man singet mit Freuden vom Sieg", 'VII. Choral "Ach Herr, laß
       dein lieb Engelein"']}
+- {bwv: '120', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -28,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 7573ab88-b3ee-424a-84ec-3f8581385e5d
-  recordings: [c1c94b27-054e-469e-9e43-4634dc56551e]
+  recordings: [437c1efd-864e-4abd-97a1-dfaad7748b9a, 5f8a448f-6a93-4eae-b165-408fd3dd45c9, c1c94b27-054e-469e-9e43-4634dc56551e]

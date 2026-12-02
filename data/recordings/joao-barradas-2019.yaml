@@ -1,0 +1,28 @@
+id: joao-barradas-2019
+performers:
+- name: João Barradas
+  role: accordion
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: [2019, 2020]
+  place: null
+released: 2021
+original_label: null
+works:
+- {bwv: '106', complete: false, movements: [IIa. Coro "Gottes Zeit ist die allerbeste Zeit"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fdc89a82-48f4-4c59-a9c6-a4652f1d6bf0
+  title: Debut
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With accordion.
+musicbrainz:
+  artist: eabdc5ef-07b6-4903-806e-15aa97b832bd
+  recordings: [06bb9e2e-308c-453f-abb1-8d5004df07ce]

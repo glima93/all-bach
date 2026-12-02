@@ -14,8 +14,6 @@ performers:
   role: tenor
 - name: Agnes Giebel
   role: performer
-- name: Südwestdeutsches Kammerorchester Pforzheim
-  role: orchestra
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
@@ -28,6 +26,7 @@ works:
 - {bwv: '53', complete: true}
 - {bwv: '98', complete: true}
 - {bwv: '99', complete: false, movements: ['I. Coro "Was Gott tut, das ist wohlgetan"']}
+- {bwv: '105', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -40,5 +39,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 7728bbd6-1fd8-4027-9203-1e480fb56dbe
-  recordings: [10b3efbd-fc44-4f6c-b082-2f8fb3690472, 16b01c8e-bc57-48a1-8154-1618eaa81afd, 5785ab83-aec0-46a2-8550-7fe98b301a23,
-    d2fb6f35-059e-4f6c-aad3-a5dce7073595]
+  recordings: [10b3efbd-fc44-4f6c-b082-2f8fb3690472, 16b01c8e-bc57-48a1-8154-1618eaa81afd, 3b30ce03-35e4-4afc-939f-c5e40cc1df96,
+    4da77f9b-a3ef-4743-97c6-e9f548d1c59a, 5785ab83-aec0-46a2-8550-7fe98b301a23, d2fb6f35-059e-4f6c-aad3-a5dce7073595]

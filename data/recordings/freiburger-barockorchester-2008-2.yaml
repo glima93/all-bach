@@ -1,0 +1,33 @@
+id: freiburger-barockorchester-2008-2
+performers:
+- name: Freiburger Barockorchester
+  role: orchestra
+- name: Petra Müllejans
+  role: conductor
+- name: Bernarda Fink
+  role: voice
+- name: Philippe Jaroussky
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2008]
+  place: null
+released: 2009
+original_label: null
+works:
+- {bwv: '170', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/db476163-0f69-40e2-9ac5-dfb9f50f8b80
+  title: The Essentials
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 21a558f0-22b1-4959-aa24-df7b0d7a571d
+  recordings: [2823bf19-6951-4feb-b1e0-4199e7fed8af]

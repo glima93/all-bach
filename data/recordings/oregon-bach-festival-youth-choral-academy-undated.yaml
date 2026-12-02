@@ -1,0 +1,184 @@
+id: oregon-bach-festival-youth-choral-academy-undated
+performers:
+- name: Oregon Bach Festival Youth Choral Academy
+  role: choir
+- name: Carina Austin
+  role: soprano
+- name: Philip Barnhart
+  role: tenor
+- name: Cole Blume
+  role: tenor
+- name: Cort Brazelton
+  role: bass
+- name: Jon Buhler
+  role: bass
+- name: John Butler
+  role: bass
+- name: Lucas Carlson
+  role: tenor
+- name: Corey Casper
+  role: tenor
+- name: Mario Chavarin
+  role: bass
+- name: Patrick Clancey
+  role: bass
+- name: Griffin Crafts
+  role: bass
+- name: Jamie Cragun
+  role: bass
+- name: Susannah Day
+  role: soprano
+- name: Chris Dobson
+  role: tenor
+- name: Josh Ewart
+  role: bass
+- name: Amanda Fackrell
+  role: alto
+- name: Mle Fazio
+  role: soprano
+- name: Judith Friedman
+  role: soprano
+- name: Carolyn Frosaker
+  role: soprano
+- name: Myra Garner
+  role: soprano
+- name: Randy Garver
+  role: bass
+- name: Rachel Gitner
+  role: soprano
+- name: Leah Gordon
+  role: soprano
+- name: Megan Marie Hart
+  role: soprano
+- name: Marcus Hathcock
+  role: tenor
+- name: Teryl Hawk
+  role: soprano
+- name: Amy Hintz
+  role: soprano
+- name: Andrew Hock
+  role: bass
+- name: Josh Hogan
+  role: tenor
+- name: Rose Hougen
+  role: alto
+- name: Jenna Huntsberger
+  role: soprano
+- name: Piper Iles
+  role: soprano
+- name: Josh Kagi
+  role: bass
+- name: Erin Kanagy-Loux
+  role: alto
+- name: Joby Knaus
+  role: tenor
+- name: Xavier Kyabule
+  role: tenor
+- name: Caresse Lemieux
+  role: soprano
+- name: Ivana Lopez
+  role: alto
+- name: Michelle Lopez
+  role: soprano
+- name: Olivia Mackintosh
+  role: alto
+- name: Cierra Mann
+  role: alto
+- name: Kiele Mauricio
+  role: soprano
+- name: Phillip McClung
+  role: bass
+- name: Stephanie McLean
+  role: alto
+- name: Tyler McMahon
+  role: tenor
+- name: Chris McVein
+  role: tenor
+- name: Scott Meeds
+  role: tenor
+- name: Amy Merriman
+  role: alto
+- name: Leslie Meyrovich
+  role: alto
+- name: John Miller
+  role: tenor
+- name: Evyn Mitchell
+  role: soprano
+- name: Hayden Muhl
+  role: tenor
+- name: Ariel Nelson
+  role: alto
+- name: Dustin Nelson
+  role: tenor
+- name: Chris Noble
+  role: tenor
+- name: Chris Noel
+  role: tenor
+- name: Angela Parker
+  role: alto
+- name: David Parnell
+  role: tenor
+- name: Rose Passione
+  role: alto
+- name: Levi Poasa
+  role: tenor
+- name: Robin Ricard
+  role: alto
+- name: Kieran Schnabel
+  role: tenor
+- name: Jeff Schroeder
+  role: tenor
+- name: Alicia Scogin
+  role: soprano
+- name: Dustin Smith
+  role: tenor
+- name: Keith Snell
+  role: tenor
+- name: Alison Stark
+  role: soprano
+- name: Julia Ulshafer
+  role: alto
+- name: Mark Vanbeever
+  role: tenor
+- name: Kenny Westcott
+  role: bass
+- name: Rachel Wierichs
+  role: alto
+- name: Doug Willey
+  role: bass
+- name: Cate Wolfenbarger
+  role: soprano
+- name: Angela Wood
+  role: alto
+- name: Kari Ylvisaker
+  role: alto
+- name: Emily Young
+  role: alto
+- name: Helmuth Rilling
+  role: conductor
+- name: Oregon Bach Festival Orchestra
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Hult Center for the Performing Arts
+released: 1999
+original_label: null
+works:
+- {bwv: '172', complete: false, movements: ['I. Coro "Erschallet, ihr Lieder, erklinget, ihr Saiten"', VI. Choral
+      "Von Gott kömmt mir ein Freudenschein"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f46a0de5-2bff-4ca6-a858-ab5b8dd7c9a5
+  title: Turn the world around
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 961a0ac6-76e5-4532-b90d-996f4595945b
+  recordings: [777865f6-4b54-4c52-b103-c5ca3b3e91ec]

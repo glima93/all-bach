@@ -1,0 +1,28 @@
+id: richard-crooks-undated
+performers:
+- name: Richard Crooks
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 1997
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/809b799f-41f2-4e4d-baa5-f4f880fd0e05
+  title: 'Opera Arias & Songs / Schubert: Die Schöne Müllerin'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fd05c4d3-6a2f-4901-93b8-8c65c4122546
+  recordings: [bf642db3-37a3-4119-b168-816941e3f067]

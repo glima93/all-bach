@@ -18,6 +18,10 @@ released: 2025
 original_label: null
 works:
 - {bwv: '131', complete: true}
+- {bwv: '106', complete: false, movements: [I. Sonatina, IIa. Coro "Gottes Zeit ist die allerbeste Zeit", 'IIb.
+      Arioso (Tenor) "Ach, Herr, Lehre uns bedenken"', IIc. Aria (Bass) "Bestell dein Haus", IId. Coro (+ Sopran)
+      "Es ist der alte Bund", 'IIIa. Aria (Alt, Bass) "In deine Hände befehle ich meinen Geist"', 'IV. Choral "Glorie,
+      Lob, Ehr und Herrlichkeit"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -30,4 +34,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: a55daa37-9bf1-4f36-ac1e-c60b79d7703c
-  recordings: [c93f42db-5588-4052-ad34-52afdd3e189b]
+  recordings: [8fc87ed5-75f2-4967-917b-4362fb456de5, c93f42db-5588-4052-ad34-52afdd3e189b]

@@ -1,0 +1,41 @@
+id: dawn-upshaw-1997
+performers:
+- name: Dawn Upshaw
+  role: soprano
+- name: John Feeney
+  role: bass
+- name: Krista Bennion Feeney
+  role: violin
+- name: Arthur Haas
+  role: organ
+- name: Myron Lutzke
+  role: cello
+- name: Lois Martin
+  role: viola
+- name: Peggy Pearson
+  role: oboe
+- name: Linda Quan
+  role: violin
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1997]
+  place: null
+released: 2001
+original_label: null
+works:
+- {bwv: '199', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b2e4d843-be8b-4c35-8a6a-5058d1d7432a
+  title: 'Angels Hide Their Faces: Dawn Upshaw Sings Bach and Purcell'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: cc199c4d-2e0b-4e35-8fce-1ccc10d2b1fa
+  recordings: [3d1f6f18-3ff3-4f67-9d1c-cde3ee9f3bc0]

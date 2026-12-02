@@ -17,6 +17,8 @@ original_label: null
 works:
 - {bwv: '6', complete: false, movements: ['II. Aria (Alto) "Hochgelobter Gottessohn, Laß es dir nicht sein entgegen"']}
 - {bwv: '34', complete: false, movements: ['III. Aria (Alto) "Wohl euch, ihr auserwählten Seelen"']}
+- {bwv: '161', complete: false, movements: ['I. Aria (Alt) "Komm, du süße Todesstunde"']}
+- {bwv: '190', complete: false, movements: ['III. Aria (Alt) "Lobe, Zion, deinen Gott"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -28,4 +30,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: f0ac992d-edd9-4672-ac23-ba0ca93f6539
-  recordings: [4a0dc29d-16e4-4177-b8f8-fc4eddbffcb5, b43934f0-8e4b-4876-a0fe-97b136696fb1]
+  recordings: [37ef9fe4-4ec0-411a-a428-f5098547400d, 4a0dc29d-16e4-4177-b8f8-fc4eddbffcb5, b43934f0-8e4b-4876-a0fe-97b136696fb1,
+    f11d9cca-79b3-4f88-a590-2c9a7125305b]

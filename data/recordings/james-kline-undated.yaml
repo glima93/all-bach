@@ -1,0 +1,29 @@
+id: james-kline-undated
+performers:
+- name: James Kline
+  role: guitar
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 1994
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/873c4a41-43cc-449b-b508-4bcb25daab2d
+  title: Baroque Music
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With guitar.
+musicbrainz:
+  artist: 9633ee34-d20a-4624-8cfe-40fa986c09a9
+  recordings: [89ea33c9-6d19-484e-936c-ddc69cc85ca0]

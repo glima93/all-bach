@@ -16,6 +16,7 @@ released: 2000
 original_label: null
 works:
 - {bwv: '83', complete: true}
+- {bwv: '200', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: Live recording.
 musicbrainz:
   artist: bae23557-5de4-4510-9234-caea078c34b4
-  recordings: [76cf938d-55cb-4fc9-9dbf-d49ce49f7297]
+  recordings: [76cf938d-55cb-4fc9-9dbf-d49ce49f7297, c3fc10be-a92a-443b-8f1e-f27f959c0df9]

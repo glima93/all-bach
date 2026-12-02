@@ -1,0 +1,28 @@
+id: dan-schwartz-undated
+performers:
+- name: Dan Schwartz
+  role: voices and instruments
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2004
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c3b2f8a8-652f-4c04-a7b0-5eaafcfb7424
+  title: 'Classical Guitar: ''Tis the Season'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 55c7df6f-248b-49a7-b050-2a0d03b4fd65
+  recordings: [67ed0ff5-4c7c-47e1-8580-9422ac5c79fa]
