@@ -1,0 +1,32 @@
+id: frankfurter-kantorei-undated
+performers:
+- name: Frankfurter Kantorei
+  role: choir
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2012
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3396d331-770b-41d8-9590-0e43c5bf1912
+  title: Jesu bleibet meine Freude
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: ae5ea6b1-d1ef-488b-99da-610cde54b15d
+  recordings: [002cc650-165c-4e9f-8686-7572cf899edb]

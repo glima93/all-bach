@@ -1,0 +1,41 @@
+id: ensemble-baroque-de-limoges-1994-2
+performers:
+- name: Ensemble Baroque de Limoges
+  role: orchestra
+- name: Das Leipziger Concerto Vocale
+  role: choir
+- name: Christophe Coin
+  role: conductor
+- name: Barbara Schlick
+  role: soprano
+- name: Christoph Prégardien
+  role: tenor
+- name: Andreas Scholl
+  role: performer
+- name: Gotthold Schwarz
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1994]
+  place: Die Evangelisch-Lutherische Friedenskirche zu Ponitz
+released: 1995
+original_label: null
+works:
+- {bwv: '175', complete: true}
+- {bwv: '183', complete: true}
+- {bwv: '199', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/037b8e7b-4983-4ba0-8d38-ef6ed4f20fda
+  title: Cantates BWV 85, 183, 199, 175
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b872d226-e1e1-4783-b8e4-d15f69b1f5ff
+  recordings: [00515814-44ed-4574-a457-e7b9e1d48e07, 2e9f3387-5b24-463f-992d-cf0f03daba3b, 560101ef-63f0-481b-b8d5-533cfe87b301,
+    5ed3f869-f2b5-40e5-ae22-db451e415b9f, 6b030d94-5d79-495a-8ed6-382e28a899e4, dc3dc6d5-5d55-45e2-a92a-7ee943bc4d9a]

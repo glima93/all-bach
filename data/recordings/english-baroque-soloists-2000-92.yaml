@@ -1,0 +1,36 @@
+id: english-baroque-soloists-2000-92
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Monteverdi Choir
+  role: choir
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Stephen Varcoe
+  role: bass
+- name: James Gilchrist
+  role: performer
+- name: Robin Tyson
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: St. Mary's Collegiate Church
+released: 2005
+original_label: null
+works:
+- {bwv: '166', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ec201e46-a0c8-4a58-a3c0-690acd988909
+  title: 'Cantatas, Volume 24: Altenburg/Warwick'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [644a56ae-0417-415d-af3c-525c2eeb99a7, aaf863c1-391b-491d-9d31-d108e9ff0356]

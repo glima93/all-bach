@@ -1,0 +1,46 @@
+id: de-nederlandse-bachvereniging-2014-9
+performers:
+- name: De Nederlandse Bachvereniging
+  role: ensemble
+- name: Julia Doyle
+  role: soprano
+- name: Alfredo Bernardini
+  role: conductor
+- name: Benny Aghassi
+  role: bassoon
+- name: Cecilia Bernardi
+  role: violin
+- name: Leo van Doeselaar
+  role: pipe organ
+- name: Robert Franenberg
+  role: double bass
+- name: Siebe Henstra
+  role: harpsichord
+- name: Shunske Sato
+  role: violin
+- name: Lucia Swarts
+  role: cello
+- name: Staas Swierstra
+  role: viola
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2014]
+  place: Waalse Kerk
+released: null
+original_label: null
+works:
+- {bwv: '199', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/e7c8b2e6-1bc4-4e1a-b118-3c9d95947625
+  title: null
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: d7b94f52-d41b-4a01-9679-ceb4f23dba8e
+  recordings: [e7c8b2e6-1bc4-4e1a-b118-3c9d95947625]

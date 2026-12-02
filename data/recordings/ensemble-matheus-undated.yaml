@@ -1,0 +1,32 @@
+id: ensemble-matheus-undated
+performers:
+- name: Ensemble Matheus
+  role: ensemble
+- name: Malena Ernman
+  role: alto
+- name: Jean‐Christophe Spinosi
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2013
+original_label: null
+works:
+- {bwv: '170', complete: false, movements: [III. Aria (Alt) "Wie jammern mich doch die verkehrten Herzen"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/47c4bea5-15ff-480e-9e64-4be74f55e619
+  title: mɪᴙᴏɪʀꜱ
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3ca28675-2739-41a6-95e4-f2dd723deac1
+  recordings: [36ca8cf0-8564-4a93-97d3-695f4aedb6bb]

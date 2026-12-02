@@ -1,0 +1,30 @@
+id: bach-collegium-stuttgart-1975-8
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Frankfurter Kantorei
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1975]
+  place: Gedächtniskirche Stuttgart
+released: 1997
+original_label: null
+works:
+- {bwv: '172', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/af2bb438-229e-4878-a56e-9d18bde253dd
+  title: 'Ich bete an die Macht der Liebe: Große geistliche Chöre'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [ba76eadb-fcd9-42f7-9e67-e53cb0eac488]

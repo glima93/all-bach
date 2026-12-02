@@ -1,0 +1,42 @@
+id: netherlands-bach-collegium-1999-23
+performers:
+- name: Netherlands Bach Collegium
+  role: orchestra
+- name: Pieter Jan Leusink
+  role: conductor
+- name: Holland Boys Choir
+  role: choir
+- name: Ruth Holton
+  role: soprano
+- name: Knut Schoch
+  role: tenor
+- name: Marcel Beekman
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: Sint-Nicolaaskerk
+released: 2000
+original_label: null
+works:
+- {bwv: '151', complete: true}
+- {bwv: '154', complete: true}
+- {bwv: '171', complete: true}
+- {bwv: '185', complete: true}
+- {bwv: '186', complete: true}
+- {bwv: '192', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d009f71f-0857-4908-9011-d58914b59250
+  title: 'Bach Edition, Volume 12: Cantatas/Kantaten, Volume VI'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
+  recordings: [2d749aed-09d2-4998-82ae-47cb1b476d21, 6215c358-e0fb-48a5-95c6-4bbf5fec9727, 95c5c469-1178-43b3-9144-3afcb867e206,
+    9b2fd194-f194-4ac6-8d83-441de19d1480, e0986ef9-e07a-427a-92c0-7c0c16f884c7, f37de7b2-ac33-4506-b064-acf9e8f70ee4]

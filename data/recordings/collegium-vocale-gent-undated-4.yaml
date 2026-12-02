@@ -1,0 +1,33 @@
+id: collegium-vocale-gent-undated-4
+performers:
+- name: Collegium Vocale Gent
+  role: orchestra
+- name: Hana Blažíková
+  role: soprano
+- name: Philippe Herreweghe
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2015
+original_label: null
+works:
+- {bwv: '105', complete: false, movements: [III. Aria (Sopran) "Wie zittern und wanken"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5e96d653-6206-4270-8cfd-e5ac00b0db8c
+  title: Klara Serveert 3
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 95790653-fbba-495b-8701-c857a815880d
+  recordings: [5613b6ce-d856-4b83-9f93-7b191d1878e5]

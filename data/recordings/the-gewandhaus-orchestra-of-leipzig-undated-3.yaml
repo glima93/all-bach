@@ -1,0 +1,36 @@
+id: the-gewandhaus-orchestra-of-leipzig-undated-3
+performers:
+- name: The Gewandhaus Orchestra of Leipzig
+  role: orchestra
+- name: E. Power Biggs
+  role: organ
+- name: Almuth Reuther
+  role: harpsichord
+- name: Hans-Joachim Rotzsch
+  role: conductor
+- name: Gewandhausorchester Leipzig
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2019
+original_label: null
+works:
+- {bwv: '169', complete: false, movements: [I. Sinfonia]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c7ab61d1-1e0b-4a77-b4b1-c5530094d83a
+  title: Music for Organ, Brass and Percussion / The Six Organ-Concerto Sinfonias
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c51f9557-009f-420b-a933-47889780aad3
+  recordings: [df2e5e3e-c740-4521-b0d9-aae21eff9891]

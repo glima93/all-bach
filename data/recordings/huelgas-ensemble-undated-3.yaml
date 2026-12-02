@@ -15,6 +15,7 @@ original_label: null
 works:
 - {bwv: '125', complete: false, movements: [I. Coro "Mit Fried und Freud ich fahr dahin", VI. Choral "Er ist das
       Heil und selig Licht"]}
+- {bwv: '108', complete: false, movements: ['VI. Choral "Dein Geist, den Gott vom Himmel gibt"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -28,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 393ec3fa-66f4-4f34-b181-0e3e84232f41
-  recordings: [4a7ac408-777e-4598-bc41-6d527d966e79]
+  recordings: [4a7ac408-777e-4598-bc41-6d527d966e79, 8774a42c-606a-4bfb-998c-e134025442a6]

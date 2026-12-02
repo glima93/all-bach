@@ -1,0 +1,38 @@
+id: amsterdam-baroque-choir-2001
+performers:
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Ton Koopman
+  role: conductor
+- name: Klaus Mertens
+  role: bass
+- name: Bogna Bartosz
+  role: alto
+- name: Sandrine Piau
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2001, 2002, 2003]
+  place: Waalse Kerk
+released: 2005
+original_label: null
+works:
+- {bwv: '156', complete: true}
+- {bwv: '192', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/dc172f9d-ebb0-4ab8-be98-8ca0ebfb8e5a
+  title: Cantatas, Volume 20
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7573ab88-b3ee-424a-84ec-3f8581385e5d
+  recordings: [726edcb9-3714-4df5-ba13-650ffd5eda54, 9b0c1173-af4d-43bd-97f1-21fa0ff14dd5, 9cdebc4c-9d61-4408-9f9e-ede7f104e1f0,
+    c5522d82-fb1c-4719-af1d-4d2d271847c1]

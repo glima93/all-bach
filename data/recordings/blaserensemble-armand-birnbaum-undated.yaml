@@ -1,0 +1,32 @@
+id: blaserensemble-armand-birnbaum-undated
+performers:
+- name: Bläserensemble Armand Birnbaum
+  role: orchestra
+- name: Maurice André
+  role: performer
+- name: Pierre Cochereau
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/edd5d8f2-a380-45a9-a342-a4c7cd88bdd8
+  title: Best of Brass
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 29591713-94d0-4c09-b0db-902c91cd38a0
+  recordings: [e4e41e94-9003-4ab7-8262-104cf51d6e69]

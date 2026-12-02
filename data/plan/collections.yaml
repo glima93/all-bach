@@ -101,14 +101,14 @@ collections:
 - {id: church-cantatas-2, title: "Church Cantatas", chapter: Cantatas, bwv: ["51-100"], mode: vocal, cache_from: church-cantatas, wave: 2, run: 28, status: imported}
 - {id: church-cantatas-3, title: "Church Cantatas", chapter: Cantatas, bwv: ["101-117", "119-150"], mode: vocal, cache_from: church-cantatas,
    mb_works: {"101": d9c9f554-e316-4fb5-956d-bf994f00cca5, "105": dff0de75-8645-45c9-8cfd-d2330bb8cbca, "106": 85da3806-fd52-4556-917f-e6c55eab1e3c,
-             "108": f0dec6a5-f56f-4215-8f53-286c2b156695, "120": 22504c7c-666d-4cf3-8a34-98c9e7773a31, "147": b064a388-1c4a-4483-bdb7-e025ad3b963d}, wave: 2, run: 29, status: collected,
+             "108": f0dec6a5-f56f-4215-8f53-286c2b156695, "120": 22504c7c-666d-4cf3-8a34-98c9e7773a31, "147": b064a388-1c4a-4483-bdb7-e025ad3b963d}, wave: 2, run: 29, status: imported,
    note: "BWV 118 is with the Motets. The collector keeps the latest BWV³ version, which for 120 is 120.2 (Herr Gott, Beherrscher aller Dinge, formerly 120a): mb_works pins Gott, man lobet dich in der Stille (120.1). BWV 101, 105, 106, 108 and 147 were not found by the search on 30 Nov 2026; their pins come from the MusicBrainz Bach Compendium series (run 29): check the titles in the tree when importing"}
-- {id: church-cantatas-4, title: "Church Cantatas", chapter: Cantatas, bwv: ["151-200", "217-224"], mode: vocal, cache_from: church-cantatas, wave: 2, run: 30, status: collected,
+- {id: church-cantatas-4, title: "Church Cantatas", chapter: Cantatas, bwv: ["151-200", "217-224"], mode: vocal, cache_from: church-cantatas, wave: 2, run: 30, status: imported,
    note: "217–224 are doubtful"}
 
 # ── Wave 3: the long tail ────────────────────────────────────────────────────────────────
-- {id: kirnberger, title: "Kirnberger Chorale Preludes", chapter: Organ, bwv: ["690-713"], mode: organ, wave: 3, run: 31, status: todo}
-- {id: chorale-partitas, title: "Chorale Partitas and Variations", chapter: Organ, bwv: ["766-771"], mode: organ, wave: 3, run: 31, status: todo,
+- {id: kirnberger, title: "Kirnberger Chorale Preludes", chapter: Organ, bwv: ["690-713"], mode: organ, wave: 3, run: 31, status: queued}
+- {id: chorale-partitas, title: "Chorale Partitas and Variations", chapter: Organ, bwv: ["766-771"], mode: organ, wave: 3, run: 31, status: queued,
    note: "Canonic Variations on Vom Himmel hoch (769)"}
 - {id: organ-chorale-preludes, title: "Other Chorale Preludes for organ", chapter: Organ, bwv: ["714-765", "1085", "1128"], mode: organ, wave: 3, run: 32, status: todo}
 - {id: neumeister, title: "Neumeister Chorales", chapter: Organ, bwv: ["1090-1120"], mode: organ, wave: 3, run: 33, status: todo}

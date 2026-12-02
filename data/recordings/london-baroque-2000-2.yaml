@@ -1,0 +1,30 @@
+id: london-baroque-2000-2
+performers:
+- name: London Baroque
+  role: ensemble
+- name: Emma Kirkby
+  role: soprano
+- name: Charles Medlam
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: St Martin’s Church
+released: 2000
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil I, V. Aria (Soprano) „Bereite dir, Jesu, noch itzo die Bahn“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/960fcb61-2bcb-4ff1-9ce2-6c0579a02e3f
+  title: Christmas Music
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 07a23662-947c-45ef-b9a3-789392e24932
+  recordings: [223453ff-18ee-4dfa-97af-465c53947583]

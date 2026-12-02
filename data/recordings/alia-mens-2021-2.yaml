@@ -22,6 +22,7 @@ released: 2023
 original_label: null
 works:
 - {bwv: '131', complete: true}
+- {bwv: '106', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -33,4 +34,4 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: fd20f92e-1a13-4a73-b93f-b1290395f6d9
-  recordings: [5cc79c46-e933-4319-86bd-5e2590399113]
+  recordings: [2c7277c1-eb47-4ce8-bd0a-ce4a8f35fa15, 5cc79c46-e933-4319-86bd-5e2590399113]

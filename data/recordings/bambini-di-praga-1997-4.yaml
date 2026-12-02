@@ -1,0 +1,34 @@
+id: bambini-di-praga-1997-4
+performers:
+- name: Bambini di Praga
+  role: choir
+- name: Jan Kalfus
+  role: organ
+- name: Kühnův smíšený sbor
+  role: choir
+- name: Bohumil Kulínský
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1997]
+  place: St. Claire Church
+released: 1997
+original_label: null
+works:
+- {bwv: '151', complete: false, movements: [V. Choral "Heut schleußt er wieder auf die Tür"]}
+- {bwv: '164', complete: false, movements: [VI. Choral "Ertöt uns durch deine Güte"]}
+- {bwv: '180', complete: false, movements: ['VII. Choral "Jesu, wahres Brot des Lebens"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3646e2b1-553b-4378-bd80-dfc573fe5473
+  title: Jesus bleibet meine Freude
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 403d0055-8939-40f3-8fd5-8f7c47440fa6
+  recordings: [67592c4b-cdff-49ca-838c-5e68fe9ca8eb, a16b3348-26fb-4ed1-b121-1678a06e13cb, bb194a97-7955-4502-b0c4-6a60e22e54a5]

@@ -1,0 +1,38 @@
+id: orchester-der-j-s-bach-stiftung-2013-2
+performers:
+- name: Orchester der J. S. Bach-Stiftung
+  role: orchestra
+- name: Chor der J. S. Bach-Stiftung
+  role: choir
+- name: Rudolf Lutz
+  role: conductor
+- name: Gerlinde Sämann
+  role: soprano
+- name: Philippe Rayot
+  role: performer
+- name: Alex Potter
+  role: performer
+- name: Clemens Flämig
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2013]
+  place: Evangelische Kirche
+released: 2014
+original_label: null
+works:
+- {bwv: '151', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/718b0792-a169-413d-b27f-c3bd1b71db39
+  title: Kantaten N° 12
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 7ec77a1b-c25e-4ef9-9f3e-8cc1e497bcaf
+  recordings: [343b12ad-ac1a-4092-a3ba-bf059278c558, a5d156b8-165c-4c64-9027-dfd1ea472190]

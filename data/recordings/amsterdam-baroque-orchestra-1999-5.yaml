@@ -1,0 +1,40 @@
+id: amsterdam-baroque-orchestra-1999-5
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Ton Koopman
+  role: conductor
+- name: Caroline Stam
+  role: soprano
+- name: Michael Chance
+  role: performer
+- name: Klaus Mertens
+  role: performer
+- name: Paul Agnew
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: Waalse Kerk
+released: 1999
+original_label: null
+works:
+- {bwv: '191', complete: true}
+- {bwv: '193', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/50a2f1ea-d3be-3ca8-8260-76052e32b911
+  title: 'Bach 2000: The Complete Bach Edition'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [0062460b-4f14-44de-aa5d-3b7100e88bb3, 1ecba6b2-e6fa-4911-8abc-9b8dbcc4079e, 5db52bfb-dda2-4435-b3ff-c02678483cc4,
+    85cd0724-19ee-43f5-b651-09f1a8e68820]

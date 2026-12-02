@@ -1,0 +1,38 @@
+id: jose-carreras-undated
+performers:
+- name: José Carreras
+  role: tenor
+- name: Michael G. Gormley
+  role: organ
+- name: Chorus Viennensis
+  role: choir
+- name: Wiener Sängerknaben
+  role: choir
+- name: Uwe Christian Harrer
+  role: conductor
+- name: Wiener Symphoniker
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2008
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2f491411-a761-4904-b501-cc3361ee0b1c
+  title: The Three Tenors at Christmas
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7716ddac-2f24-44fa-81b1-bfa920811445
+  recordings: [63d02d3c-305b-4cc0-9861-c763ad8af4ff]

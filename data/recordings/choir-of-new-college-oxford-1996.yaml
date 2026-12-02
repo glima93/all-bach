@@ -1,0 +1,31 @@
+id: choir-of-new-college-oxford-1996
+performers:
+- name: Choir of New College Oxford
+  role: choir
+- name: Edward Higginbottom
+  role: conductor
+- name: Capricorn Ensemble
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1996]
+  place: null
+released: 1996
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2d206acb-2a1c-3d98-bd91-f5d3d1a99043
+  title: 'Agnus Dei: Music of Inner Harmony'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 430770c6-7720-4086-b5b6-045a6edad385
+  recordings: [5221a9d7-cf91-4268-af2a-b7e505cbdabf]

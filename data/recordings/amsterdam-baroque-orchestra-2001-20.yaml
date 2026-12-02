@@ -1,0 +1,33 @@
+id: amsterdam-baroque-orchestra-2001-20
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Ton Koopman
+  role: conductor
+- name: Klaus Mertens
+  role: bass
+- name: Amsterdam Baroque Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2001]
+  place: Waalse Kerk
+released: 2004
+original_label: null
+works:
+- {bwv: '176', complete: true}
+- {bwv: '183', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c9a1236d-3cbc-4923-8899-d6d0c0b5d0ca
+  title: Cantatas, Volume 15
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [009ee0ad-3e99-489c-bf81-97d6fee76b8c, 8048e896-7ee5-4875-9fb6-5c212271fbb3]

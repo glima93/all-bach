@@ -33,6 +33,10 @@ original_label: null
 works:
 - {bwv: '131', complete: true}
 - {bwv: '150', complete: true}
+- {bwv: '106', complete: false, movements: [IIa. Coro "Gottes Zeit ist die allerbeste Zeit", 'IIb. Arioso (Tenor)
+      "Ach, Herr, Lehre uns bedenken"', IIc. Aria (Bass) "Bestell dein Haus", IId. Coro (+ Sopran) "Es ist der alte
+      Bund", 'IIIa. Aria (Alt, Bass) "In deine Hände befehle ich meinen Geist"', 'IIIb. Arioso (Bass, Coro Alt)
+      "Heute wirst du mit mir"', 'IV. Choral "Glorie, Lob, Ehr und Herrlichkeit"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -44,4 +48,4 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: b00bc079-7c5f-4a1b-a65f-e86bba64b751
-  recordings: [2d77bfed-deb5-43ad-88b1-cfb5b165aa77, 8c54b5be-8fdf-4ef4-8c0b-31b9fc1f5715]
+  recordings: [2d77bfed-deb5-43ad-88b1-cfb5b165aa77, 3994ab23-7bf6-4953-9948-97419c6d6ba4, 8c54b5be-8fdf-4ef4-8c0b-31b9fc1f5715]

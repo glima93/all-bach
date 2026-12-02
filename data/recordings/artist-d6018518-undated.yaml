@@ -1,0 +1,30 @@
+id: artist-d6018518-undated
+performers:
+- name: 宮本笑里
+  role: violin
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2018
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9d2c374e-3a95-4b81-aa44-89ba41402c57
+  title: classique
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d6018518-3378-46e4-80c5-8bb292a452e7
+  recordings: [5b5c14c6-5bf3-454f-ab0e-e0495d5b4fa9]

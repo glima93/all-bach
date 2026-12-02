@@ -14,6 +14,7 @@ released: 1999
 original_label: null
 works:
 - {bwv: '119', complete: true}
+- {bwv: '120', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -25,4 +26,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 95790653-fbba-495b-8701-c857a815880d
-  recordings: [d910a5ab-e853-4303-805f-18b6dc13dc04]
+  recordings: [7b558755-f9be-4502-81fb-97e63c6ef7dd, d910a5ab-e853-4303-805f-18b6dc13dc04]

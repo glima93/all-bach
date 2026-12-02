@@ -1,0 +1,39 @@
+id: gaechinger-cantorey-2018-3
+performers:
+- name: Gaechinger Cantorey
+  role: choir
+- name: David Franke
+  role: organ
+- name: Hans-Christoph Rademann
+  role: conductor
+- name: Anke Vondung
+  role: performer
+- name: Peter Harvey
+  role: bass
+- name: Lenneke Ruiten
+  role: performer
+- name: Gächinger Kantorei Stuttgart
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2018]
+  place: Stadtkirche St. Wenzel
+released: 2019
+original_label: null
+works:
+- {bwv: '158', complete: true}
+- {bwv: '169', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/50427720-efc6-46bf-bd7b-c220c24890e5
+  title: 'Stay, ye angels: Cantatas'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e8e5f32c-41c6-453f-914e-08468b47f385
+  recordings: [09d7c34d-b717-4d1e-a394-90fb529c4155, d2095a3a-5478-4b56-a176-80479ece03fa]

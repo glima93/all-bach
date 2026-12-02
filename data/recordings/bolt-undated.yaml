@@ -1,0 +1,28 @@
+id: bolt-undated
+performers:
+- name: Bolt
+  role: voices and instruments
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2009
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3050db6f-5136-4adc-8cae-eb455bb7412f
+  title: Harmony Leech
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 04fd8d5f-1fcb-42c7-acd6-803ef4fb150f
+  recordings: [4bbe9c30-6505-4d73-bad0-a59a053cdb02]

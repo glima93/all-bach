@@ -1,0 +1,38 @@
+id: orchestre-de-chambre-de-lausanne-1971-2
+performers:
+- name: Orchestre de Chambre de Lausanne
+  role: orchestra
+- name: Ensemble Vocal de Lausanne
+  role: choir
+- name: Michel Corboz
+  role: conductor
+- name: Philippe Huttenlocher
+  role: bass
+- name: Claudine Perret
+  role: performer
+- name: Michael Kühn
+  role: oboe
+- name: Wally Stämpfli
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1971]
+  place: Casino de Vevey
+released: 2022
+original_label: null
+works:
+- {bwv: '187', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/52fbba97-bbaf-4e5e-be21-20abd43aa2b9
+  title: 'The Complete Erato Recordings: Baroque & Renaissance Eras'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d9cf920f-3b1d-4577-a104-5a3d462cefa6
+  recordings: [50784910-ec2b-4d8b-a1c0-467022c63e9b, 8d5e0ce7-57bc-4a97-abf4-42bc13369026]

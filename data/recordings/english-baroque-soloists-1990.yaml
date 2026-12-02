@@ -28,6 +28,7 @@ released: 1992
 original_label: null
 works:
 - {bwv: '140', complete: true}
+- {bwv: '147', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -39,4 +40,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: bae23557-5de4-4510-9234-caea078c34b4
-  recordings: [ae8e0265-b1a6-49af-a702-b534af5b152e, b652226c-ad63-4dc3-b0f5-bdd347fb394d]
+  recordings: [ae8e0265-b1a6-49af-a702-b534af5b152e, b652226c-ad63-4dc3-b0f5-bdd347fb394d, cc9e70dd-a315-4465-8c85-eb1046a6bf4a,
+    ec8a0778-e8a5-4197-9c1f-c749e6787750]

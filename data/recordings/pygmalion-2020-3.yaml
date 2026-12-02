@@ -1,0 +1,72 @@
+id: pygmalion-2020-3
+performers:
+- name: Pygmalion
+  role: orchestra
+- name: Sabine Devieilhe
+  role: soprano
+- name: Raphaël Pichon
+  role: conductor
+- name: Julien Barre
+  role: cello
+- name: Georges Barthel
+  role: flute
+- name: Paul-Marie Beauny
+  role: violin
+- name: Lucile Boulanger
+  role: viola da gamba
+- name: Matthieu Boutineau
+  role: organ
+- name: Louis Creac’h
+  role: violin
+- name: Thomas Dunford
+  role: lute
+- name: Sandrine Dupé
+  role: violin
+- name: Gabriel Ferry
+  role: violin
+- name: Pierre Gallon
+  role: harpsichord
+- name: Sophie Gent
+  role: violin
+- name: Béatrice Linon
+  role: violin
+- name: Coline Ormond
+  role: violin
+- name: Fanny Paccoud
+  role: viola
+- name: Marta Páramo
+  role: viola
+- name: Thomas de Pierrefeu
+  role: double bass
+- name: Katya Polin
+  role: viola
+- name: Cyril Poulet
+  role: cello
+- name: Hannes Rux
+  role: trumpet
+- name: Yukiko Tezuka
+  role: violin
+- name: Ensemble Pygmalion
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2020]
+  place: Temple protestant du Saint-Esprit de Paris
+released: 2021
+original_label: null
+works:
+- {bwv: '199', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/cc6faecf-324a-4839-bbad-a9cb3d7eaba2
+  title: Bach / Handel
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: a62aaaee-e9ec-403f-b7f1-274a5e46adb1
+  recordings: [87d90fd8-33ec-474c-ba74-c55425dc815f]

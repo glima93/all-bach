@@ -1,0 +1,34 @@
+id: les-petits-chanteurs-du-mont-royal-undated
+performers:
+- name: Les Petits Chanteurs du Mont‐Royal
+  role: choir
+- name: Angèle Dubeau
+  role: violin
+- name: Rachel Laurin
+  role: organ
+- name: Gilbert Patenaude
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2006
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/93d8afa8-8a12-4b2a-ab6a-dfb2a3e5c8a2
+  title: 'Alleluía: Remember My Soul: Sacred Music'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4a694a45-a494-4911-af6d-bd5f984e1807
+  recordings: [b8842118-6dc4-4e5d-b6f7-52f733af8c17]

@@ -1,0 +1,28 @@
+id: fred-thomas-2012
+performers:
+- name: Fred Thomas
+  role: piano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: [2012, 2018]
+  place: University of Huddersfield
+released: 2021
+original_label: null
+works:
+- {bwv: '105', complete: false, movements: ['I. Coro (+ Sopran, Alt, Tenor, Bass) "Herr, gehe nicht ins Gericht
+      mit deinem Knecht"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fa7aab21-4fd5-477f-aa18-ddcb5ef4c356
+  title: Three or One
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With piano, piano.
+musicbrainz:
+  artist: 6e6745a0-c4ea-4d1f-ae8c-53eb0b2c9de1
+  recordings: [65532a36-cb61-4879-9151-269e0944cfdc]

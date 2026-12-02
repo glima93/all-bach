@@ -1,0 +1,28 @@
+id: theatre-of-early-music-2002-2
+performers:
+- name: Theatre of Early Music
+  role: orchestra
+- name: Daniel Taylor
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2002]
+  place: Église Saint-Augustin
+released: 2003
+original_label: null
+works:
+- {bwv: '200', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8b05f0c0-8176-4e1b-90fd-e4f3f1b73be3
+  title: Actus Tragicus
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5fdce434-6c5e-42fe-a8a3-2f6b650cc290
+  recordings: [f7cb240d-022c-4f5b-a956-7d4b1913b8b8]

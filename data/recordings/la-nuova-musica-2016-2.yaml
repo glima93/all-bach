@@ -1,0 +1,30 @@
+id: la-nuova-musica-2016-2
+performers:
+- name: La Nuova Musica
+  role: orchestra
+- name: Tim Mead
+  role: alto
+- name: David Bates
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2016]
+  place: All Saints’ Church
+released: 2017
+original_label: null
+works:
+- {bwv: '170', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ed095fd3-d644-4ecc-8c77-a2ca2997888c
+  title: 'Pergolesi: Stabat Mater / Bach: Cantatas BWV 54 & 170'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 093cd268-3d70-40c9-bad2-349cde83275a
+  recordings: [063ccb24-a932-49cd-9fe4-55b2be0702dc]

@@ -1,0 +1,28 @@
+id: michele-nobler-undated
+performers:
+- name: Michele Nobler
+  role: voices and instruments
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2020
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0251c5cb-9063-4881-8a4f-35af5e753b95
+  title: Twilight
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: ac637b44-5d22-404e-a471-a39975d48de4
+  recordings: [0ada9606-758a-4a13-97d4-1e8544b04d12]

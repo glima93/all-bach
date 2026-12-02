@@ -1,0 +1,60 @@
+id: de-nederlandse-bachvereniging-2015-5
+performers:
+- name: De Nederlandse Bachvereniging
+  role: ensemble
+- name: Jos van Veldhoven
+  role: conductor
+- name: Benny Aghassi
+  role: bassoon
+- name: Mike Fentross
+  role: theorbo
+- name: Lucia Giraudo
+  role: violin
+- name: Anneke van Haaften
+  role: viola
+- name: Siebe Henstra
+  role: pipe organ
+- name: James Munro
+  role: double bass
+- name: Shunske Sato
+  role: violin
+- name: Lucia Swarts
+  role: cello
+- name: Tobias Berndt
+  role: bass
+- name: Charles Daniels
+  role: tenor
+- name: Jelle Draijer
+  role: bass
+- name: Barnabás Hegyi
+  role: alto
+- name: Dorothee Mields
+  role: soprano
+- name: Alex Potter
+  role: alto
+- name: Immo Schröder
+  role: tenor
+- name: Marjon Strijk
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2015]
+  place: Oostkerk
+released: null
+original_label: null
+works:
+- {bwv: '196', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/b14dc197-7c5a-4d44-ad15-8fc3df1c5149
+  title: null
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: d7b94f52-d41b-4a01-9679-ceb4f23dba8e
+  recordings: [b14dc197-7c5a-4d44-ad15-8fc3df1c5149]

@@ -1,0 +1,30 @@
+id: choral-arts-philadelphia-undated-2
+performers:
+- name: Choral Arts Philadelphia
+  role: choir
+- name: Matthew Glandorf
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2016
+original_label: null
+works:
+- {bwv: '161', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/45da7c63-75cb-4631-8625-87728eabb5ae
+  title: Bach @ 7 (April 6, 2016)
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 33588761-de79-443e-a3db-2e307da054b8
+  recordings: [95ee39c2-9398-4c45-a386-8dfa42369633, a932efbc-eb29-4f3f-ac2e-924f6b2fca82]

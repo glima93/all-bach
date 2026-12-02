@@ -1,0 +1,33 @@
+id: munchener-kammerorchester-undated-4
+performers:
+- name: Münchener Kammerorchester
+  role: orchestra
+- name: Christine Schäfer
+  role: soprano
+- name: Alexander Liebreich
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '197', complete: false, movements: [VIII. Aria (Sopran) "Vergnügen und Lust"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f5b7840b-e1dc-4570-84d0-531ccccfea08
+  title: Violin and Voice
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6cd8706c-2bf1-4406-8377-187136acb110
+  recordings: [fca18d9a-3332-4f8e-80ed-d7e869d330e8]

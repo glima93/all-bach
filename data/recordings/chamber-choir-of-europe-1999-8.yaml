@@ -27,6 +27,7 @@ works:
 - {bwv: '144', complete: false, movements: ['III. Choral "Was Gott tut, das ist wohlgetan"', 'VI. Choral "Was mein
       Gott will, das gscheh allzeit"']}
 - {bwv: '146', complete: false, movements: [VIII. Choral "Denn wer selig dahin fähret"]}
+- {bwv: '108', complete: false, movements: ['VI. Choral "Dein Geist, den Gott vom Himmel gibt"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -39,7 +40,7 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 3550ab78-4fa4-465d-9cd1-fba1543a949d
-  recordings: [051bed3f-c30a-400e-a501-5705f94969ab, 44b48d07-528b-4a87-b869-d03ffb7d1d46, 46a600b8-0e90-4e47-994a-913c0be6053f,
-    672a5e51-8dfc-487b-85bf-1b9b0a786e28, 6ddde4b3-24e6-4a0b-a369-5857e6ea10b4, 6f4e64e6-17c1-4dde-8f11-33c2873561d7,
-    836ffae6-6952-4b18-9f26-2a64f938b289, 901e3c82-07ff-4681-81eb-5025480db5bc, aa1b01e8-d126-4544-8122-51b8fde8847c,
-    ee6324f7-8e7e-4874-ae3f-f1f6e30ca9eb, fd7b3eea-df73-4c36-bc4d-55238c4c6cc2]
+  recordings: [051bed3f-c30a-400e-a501-5705f94969ab, 38c77251-f49a-41dc-92af-25eb06584622, 44b48d07-528b-4a87-b869-d03ffb7d1d46,
+    46a600b8-0e90-4e47-994a-913c0be6053f, 672a5e51-8dfc-487b-85bf-1b9b0a786e28, 6ddde4b3-24e6-4a0b-a369-5857e6ea10b4,
+    6f4e64e6-17c1-4dde-8f11-33c2873561d7, 836ffae6-6952-4b18-9f26-2a64f938b289, 901e3c82-07ff-4681-81eb-5025480db5bc,
+    aa1b01e8-d126-4544-8122-51b8fde8847c, ee6324f7-8e7e-4874-ae3f-f1f6e30ca9eb, fd7b3eea-df73-4c36-bc4d-55238c4c6cc2]

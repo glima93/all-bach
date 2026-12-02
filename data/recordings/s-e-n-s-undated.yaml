@@ -1,0 +1,28 @@
+id: s-e-n-s-undated
+performers:
+- name: S.E.N.S.
+  role: ensemble
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 1993
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil I, VI. Choral „Wohl mir, dass ich Jesum habe“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c5dac648-ae6e-4317-92f5-5fac56049385
+  title: あすなろ白書
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b4157bbc-1f6b-4284-914d-379be1550729
+  recordings: [9859ba5c-29c4-4bac-9972-5ff5aea346ab]

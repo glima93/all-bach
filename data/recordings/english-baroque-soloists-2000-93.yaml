@@ -1,0 +1,30 @@
+id: english-baroque-soloists-2000-93
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Peter Harvey
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Duomo di San Nicolò
+released: 2000
+original_label: null
+works:
+- {bwv: '168', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/155cf03b-ae0b-45cf-a144-ef5e45380b64
+  title: Cantatas for the 9th Sunday after Trinity
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [7524830f-a918-4582-998a-8b32d482a189]

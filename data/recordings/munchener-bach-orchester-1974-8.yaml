@@ -1,0 +1,36 @@
+id: munchener-bach-orchester-1974-8
+performers:
+- name: Münchener Bach‐Orchester
+  role: orchestra
+- name: Münchener Bach‐Chor
+  role: choir
+- name: Karl Richter
+  role: conductor
+- name: John van Kesteren
+  role: performer
+- name: Hertha Töpper
+  role: performer
+- name: Kieth Engen
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1974]
+  place: Herkulessaal
+released: 1993
+original_label: null
+works:
+- {bwv: '175', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2b8bb121-3c53-4636-8d07-0c6e36ba1339
+  title: 'Kantaten, Vol. 3: Himmelfahrt · Pfingsten · Trinitatis'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 0b03ac9e-6647-4fe7-9924-d18f7b2643ee
+  recordings: [09aed717-729b-4419-9b06-69cc5460e2af, 11be52b8-36e5-4398-b014-1cc4204c95f4]

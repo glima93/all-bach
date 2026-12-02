@@ -14,6 +14,9 @@ released: 2005
 original_label: null
 works:
 - {bwv: '150', complete: true}
+- {bwv: '106', complete: false, movements: [I. Sonatina, IIa. Coro "Gottes Zeit ist die allerbeste Zeit", 'IIb.
+      Arioso (Tenor) "Ach, Herr, Lehre uns bedenken"', 'IIIa. Aria (Alt, Bass) "In deine Hände befehle ich meinen
+      Geist"', 'IV. Choral "Glorie, Lob, Ehr und Herrlichkeit"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -25,4 +28,4 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: 6264b98d-4ddc-4b96-a79d-18f53394a99e
-  recordings: [c78cc70b-c56b-4d3c-9980-8a43c2a0cfe6]
+  recordings: [956d6a58-5f9d-43ff-9462-282f8c0f9b5e, c78cc70b-c56b-4d3c-9980-8a43c2a0cfe6]

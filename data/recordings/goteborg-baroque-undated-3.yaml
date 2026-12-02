@@ -23,6 +23,8 @@ original_label: null
 works:
 - {bwv: '104', complete: false, movements: [III. Aria (Tenor) "Verbirgt mein Hirte sich zu lange"]}
 - {bwv: '114', complete: false, movements: [II. Aria (Tenor) "Wo wird in diesem Jammertale"]}
+- {bwv: '101', complete: false, movements: [II. Aria (Tenor) "Handle nicht nach deinen Rechten"]}
+- {bwv: '108', complete: false, movements: [II. Aria (Tenor) "Mich kann kein Zweifel stören"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -36,4 +38,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 45105c8e-1ee1-4385-8a3b-16264bce89ea
-  recordings: [12ea1b02-dba7-49e0-87e8-2608c621eb16, 7d29c7e1-02a5-4b17-9fda-6e0317bb827f]
+  recordings: [12ea1b02-dba7-49e0-87e8-2608c621eb16, 5e6004c6-f655-4e89-bb16-df630f0c1f6f, 7d29c7e1-02a5-4b17-9fda-6e0317bb827f,
+    e474da32-8bb6-42b6-88f6-03c82d21e959]

@@ -14,6 +14,7 @@ released: 1999
 original_label: null
 works:
 - {bwv: '140', complete: false, movements: ['I. Coro “Wachet auf, ruft uns die Stimme”']}
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 299597ae-3a20-4bf1-973e-03704af69f6b
-  recordings: [68d393ed-b759-484d-a1ce-d946d29677e7]
+  recordings: [68d393ed-b759-484d-a1ce-d946d29677e7, bbf1e9e7-644d-494c-b8b1-0c48245d86ef]

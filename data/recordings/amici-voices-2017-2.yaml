@@ -1,0 +1,39 @@
+id: amici-voices-2017-2
+performers:
+- name: Amici Voices
+  role: ensemble
+- name: Reiko Ichise
+  role: tenor viol
+- name: Peter McCarthy
+  role: violone
+- name: Julian Perkins
+  role: organ
+- name: Henrik Persson
+  role: bass viol
+- name: Elspeth Robertson
+  role: recorder
+- name: Ashley Solomon
+  role: recorder
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2017]
+  place: St Michael’s Church
+released: 2019
+original_label: null
+works:
+- {bwv: '106', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/72f029d2-35dd-4957-af58-c2f0b22ecd48
+  title: Gottes Zeit ist die allerbeste Zeit "Actus tragicus", BWV 106 / Himmelskönig, sei willkommen, BWV 182 /
+    Komm, Jesu, komm, BWV 229
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 1fe25300-0791-4453-8a82-58894a9ee3da
+  recordings: [1742bc84-43d3-47c8-a2de-f16bde21d6bf]

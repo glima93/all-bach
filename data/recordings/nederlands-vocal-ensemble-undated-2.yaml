@@ -1,0 +1,32 @@
+id: nederlands-vocal-ensemble-undated-2
+performers:
+- name: Nederlands Vocal Ensemble
+  role: choir
+- name: Deutsche Bachsolisten
+  role: orchestra
+- name: Helmut Winschermann
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2001
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil I, VI. Choral „Wohl mir, dass ich Jesum habe“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/feaedc8a-7975-48b4-8343-767e4575d1ca
+  title: 'Ultimate Joy: Jesu, Joy of Man’s Desiring'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5ba366dc-2fcf-43d8-a19a-933e691cb0be
+  recordings: [f7441638-66fc-43b2-981b-c1073d20cdb8]

@@ -1,0 +1,30 @@
+id: hamburger-symphoniker-undated-4
+performers:
+- name: Hamburger Symphoniker
+  role: orchestra
+- name: Pietro di la Corona
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e9433d5e-20e1-4158-bc85-a77f1bf81f9b
+  title: La música de las bodas reales
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 42899fac-2d00-44c9-a9e7-049aa953aae2
+  recordings: [804fe997-44ac-4c9b-8b61-df0fe6852101]

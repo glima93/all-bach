@@ -1,0 +1,33 @@
+id: mikaeli-kammarkor-undated
+performers:
+- name: Mikaeli kammarkör
+  role: voice
+- name: Orfeo 55
+  role: orchestra
+- name: Nathalie Stutzmann
+  role: voice
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2012
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil I, I. Coro „Herz und Mund und Tat und Leben“', 'Teil II, X. Choral
+      „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/88a3f644-967a-4182-8df3-24dfcae0cecf
+  title: 50 Chefs d'œuvre de la musique classique
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b0f254dc-46ef-488a-8aa8-8f7e015e2046
+  recordings: [3a90e7b2-e514-411a-b196-2059546d0037]

@@ -1,0 +1,41 @@
+id: amsterdam-baroque-orchestra-1995-9
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Ton Koopman
+  role: conductor
+- name: Caroline Stam
+  role: soprano
+- name: Paul Agnew
+  role: tenor
+- name: Elisabeth von Magnus
+  role: alto
+- name: Klaus Mertens
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1995]
+  place: Waalse Kerk
+released: 1996
+original_label: null
+works:
+- {bwv: '155', complete: true}
+- {bwv: '161', complete: true}
+- {bwv: '162', complete: true}
+- {bwv: '163', complete: true}
+- {bwv: '165', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5436599d-16f6-436d-8e59-4f0bf4b54da9
+  title: Complete Cantatas, Volume 3
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [071b0f83-d252-4105-a34c-d9f53a792e8f, 3d4d27b8-8a8c-4728-b875-739637e2f1d5, 65c48ea5-9191-42f5-ac6b-3ef7092a3341,
+    b0c4329e-dd54-4d4a-ae69-92d73ce5f3e7, fbddf909-84c6-4f84-ac05-42ef549a2fc3]

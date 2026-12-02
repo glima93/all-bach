@@ -1,0 +1,48 @@
+id: chamber-choir-of-europe-1999-10
+performers:
+- name: Chamber Choir of Europe
+  role: choir
+- name: Nicol Matt
+  role: conductor
+- name: Freiburger Barockorchester
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1999]
+  place: null
+released: 2000
+original_label: null
+works:
+- {bwv: '151', complete: false, movements: [V. Choral "Heut schleußt er wieder auf die Tür"]}
+- {bwv: '153', complete: false, movements: ['I. Choral "Schau lieber Gott, wie meine Feind"', V. Choral "Und ob
+      gleich alle Teufel", 'IX. Choral "Drum will ich, weil ich lebe noch"']}
+- {bwv: '155', complete: false, movements: ['V. Choral "Ob sichs anließ, als wollt er nicht"']}
+- {bwv: '156', complete: false, movements: ['VI. Choral "Herr, wie du willst, so schicks mir mit"']}
+- {bwv: '159', complete: false, movements: ['V. Choral "Jesu, deine Passion ist mir lauter Freude"']}
+- {bwv: '162', complete: false, movements: ['VI. Choral "Ach, ich habe schon erblicket"']}
+- {bwv: '164', complete: false, movements: [VI. Choral "Ertöt uns durch deine Güte"]}
+- {bwv: '168', complete: false, movements: [VI. Choral "Stärk mich mit deinem Freudengeist"]}
+- {bwv: '174', complete: false, movements: ['V. Choral „Herzlich lieb hab ich dich, O Herr“']}
+- {bwv: '176', complete: false, movements: [VI. Choral "Auf daß wir also allzugleich"]}
+- {bwv: '177', complete: false, movements: ['I. Coro "Ich ruf zu dir, Herr Jesu Christ"']}
+- {bwv: '183', complete: false, movements: ['V. Choral "Du bist ein Geist, der lehret"']}
+- {bwv: '188', complete: false, movements: [VI. Choral "Auf meinen lieben Gott"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/209df44d-1205-4506-8536-0a0f467fb7e7
+  title: 'Bach Edition, Volume 23: Chorale / Chorales'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3550ab78-4fa4-465d-9cd1-fba1543a949d
+  recordings: [173b8b0c-15d5-42e5-b396-6a8ea3c13c96, 1e475fe4-097f-4335-9042-de68d29c4f5d, 1e615e6d-8f9d-439d-9be3-443b6f865184,
+    47fc7428-545f-48e9-a74b-a9491b51b639, 499d41fa-77ad-43fa-9a10-eb663d73fc71, 4dac9f80-29f4-47b1-afdd-ee180ea8ffb1,
+    4e300690-ba0e-407a-872c-7c209fe975a3, 570cf8f9-5d4d-46eb-bfad-9fe50fcc6d96, 6feb5c97-9b02-4c54-999a-a550e1fe8408,
+    800bbab5-df54-456b-b7f9-c49508e325f6, af012dba-a620-45fa-bbcf-d875f78d54c4, c7197014-16db-45a4-9966-04773d91969c,
+    fc2f35db-48dc-422d-8878-12d7457f9962]

@@ -1,0 +1,38 @@
+id: amsterdam-baroque-orchestra-1998-12
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Ton Koopman
+  role: conductor
+- name: Caroline Stam
+  role: performer
+- name: Paul Agnew
+  role: tenor
+- name: Michael Chance
+  role: performer
+- name: Klaus Mertens
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1998]
+  place: Waalse Kerk
+released: 2005
+original_label: null
+works:
+- {bwv: '180', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b562d419-a407-40f8-93aa-9ddce641071d
+  title: Cantatas, Volume 10
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [461ecdb1-6dcf-42b2-bea0-69a6ae464251, db2daf63-614a-4a4f-85f8-cf464f0d73fd]

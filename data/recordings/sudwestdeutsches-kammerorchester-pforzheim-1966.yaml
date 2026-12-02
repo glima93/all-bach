@@ -1,0 +1,30 @@
+id: sudwestdeutsches-kammerorchester-pforzheim-1966
+performers:
+- name: Südwestdeutsches Kammerorchester Pforzheim
+  role: orchestra
+- name: Barbara Scherler
+  role: alto
+- name: Fritz Werner
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1966]
+  place: Johanneskirche
+released: 1999
+original_label: null
+works:
+- {bwv: '200', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/50a2f1ea-d3be-3ca8-8260-76052e32b911
+  title: 'Bach 2000: The Complete Bach Edition'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7728bbd6-1fd8-4027-9203-1e480fb56dbe
+  recordings: [5b836c5c-08a2-4437-8e3a-f2f56569e00e, c7171d0d-4dbe-4c69-9558-bb83dff0a1c2]

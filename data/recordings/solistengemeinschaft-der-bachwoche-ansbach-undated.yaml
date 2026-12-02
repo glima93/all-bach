@@ -1,0 +1,30 @@
+id: solistengemeinschaft-der-bachwoche-ansbach-undated
+performers:
+- name: Solistengemeinschaft der Bachwoche Ansbach
+  role: voice
+- name: Karl Richter
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1999
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/375baabf-f106-4cf6-ace5-77eff201492d
+  title: 100 Meisterwerke der Klassik
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: bbb60c31-586e-4ac7-818a-b9a6de19e4d2
+  recordings: [74a34dc8-2c31-4f28-be35-298432968c06]

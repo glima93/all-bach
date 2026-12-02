@@ -1,0 +1,35 @@
+id: kolner-kammerorchester-undated-4
+performers:
+- name: Kölner Kammerorchester
+  role: orchestra
+- name: Marianne Beate Kielland
+  role: voice
+- name: Helmut Müller‐Brühl
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2004
+original_label: null
+works:
+- {bwv: '169', complete: true}
+- {bwv: '170', complete: true}
+- {bwv: '200', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/03e1796a-a4d4-4ca7-9c10-756371cabeed
+  title: Sacred Cantatas for Alto
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b93816c3-b729-439c-95f3-d9976e0620cc
+  recordings: [85ee6106-bec4-4815-a6d8-83cee586f560, d8c18422-0f4d-4627-91cb-b492db4b2311, ed941c02-28f3-418d-b72d-a81435a78ec0]

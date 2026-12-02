@@ -26,6 +26,7 @@ released: 2004
 original_label: null
 works:
 - {bwv: '131', complete: true}
+- {bwv: '106', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -37,4 +38,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 7728bbd6-1fd8-4027-9203-1e480fb56dbe
-  recordings: [3cadceb8-0b3b-4bc5-a924-a9306edcd27e, d14604ed-280d-4373-912d-f2219d45abf1]
+  recordings: [3cadceb8-0b3b-4bc5-a924-a9306edcd27e, 44cb0835-a623-4d1a-abee-84798fb4e505, d14604ed-280d-4373-912d-f2219d45abf1,
+    d8cae04b-9a2f-4e86-a910-2ed8d9cd4eeb]

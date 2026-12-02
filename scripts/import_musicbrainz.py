@@ -356,12 +356,9 @@ JOIN_BY_RELEASE = {
 # same conductor (run 25: two Rilling missae on one undated disc).
 # Works in a snapshot that are not imported, per snapshot, with the reason (see main()).
 SKIP_WORKS_BY_SNAPSHOT: dict[str, dict[str, str]] = {
+    # Run 29 left out BWV 120 of the 30 Nov 2026 church-cantatas-3 snapshot (BWV³ 120.2); the 1 Dec snapshot has 120.1 (run 30).
     # Run 26 left out BWV 210 and 216 of the 26 Nov 2026 snapshot (the collector kept their BWV³ versions 210.1
     # and 216.2); the plan now pins them (`mb_works`) and the 27 Nov snapshot has the right works.
-    "church-cantatas-3": {
-        "120": "the 30 Nov 2026 snapshot took the BWV³ version 120.2 (Herr Gott, Beherrscher aller Dinge, the wedding "
-               "cantata formerly 120a) for BWV 120, Gott, man lobet dich in der Stille (120.1); the plan now pins 120.1 (run 29)",
-    },
 }
 NO_JOIN_BY_SNAPSHOT: dict[str, dict[str, str]] = {}
 # Recording ids that a snapshot row shares with a file of another collection, per snapshot, with the reason.
@@ -1583,7 +1580,7 @@ INSTRUMENTS = {
     "treble recorder": "recorder", "oboe": "oboe", "baroque oboe": "oboe",
     "bass viol": "viola-da-gamba", "treble recorder / alto recorder": "recorder",
 }
-SAME_PERSON = {"鈴木雅明": "Masaaki Suzuki", "Александр Титов": "Alexander Titov"}
+SAME_PERSON = {"鈴木雅明": "Masaaki Suzuki", "Александр Титов": "Alexander Titov", "정명훈": "Myung-Whun Chung", "寺神戸亮": "Ryo Terakado"}
 IMPLIED = {"1048": {1: [0, 2]},
            "127": {5: [0, 1, 2, 3, 4]},  # the appendix version of the opening chorus (run 29): a set with I–V is complete
            "811": {4: [3]}}  # the Double of English Suite No. 6 is usually on the Sarabande's track
@@ -1643,7 +1640,9 @@ PERIOD_ENSEMBLE = re.compile(
     # Run 26: period groups the Secular Cantatas turned up.
     r"collegium 1704|parley of instruments|m.sicos do tejo|cappella coloniensis|"
     # Run 27: period groups the first part of the Church Cantatas turned up.
-    r"banquet c.leste|alia mens|\bamarillis\b|aradia ensemble|ensemble correspondances|publick musick|i febiarmonici|orfeo 55", re.I)
+    r"banquet c.leste|alia mens|\bamarillis\b|aradia ensemble|ensemble correspondances|publick musick|i febiarmonici|orfeo 55|"
+    # Run 30: period groups the last parts of the Church Cantatas turned up.
+    r"clematis|ensemble matheus|la nuova musica", re.I)
 # Modern-instrument groups whose names would otherwise match PERIOD_ENSEMBLE or whose credits mention period instruments.
 MODERN_ENSEMBLE = re.compile(r"m.nchener bach|amsterdam chamber orchestra|kammerakademie potsdam|zurich baroque ensemble|^baroque chamber orchestra|"
                              r"hamburg symphony baroque|festival baroque orchestra|berliner barock solisten|french baroque orchestra|"
@@ -2046,6 +2045,169 @@ JOIN_BY_SNAPSHOT["church-cantatas-3"] = {
     "edd0e179-82f4-4a21-badb-5c482bb91eaf": ("a8190986-42e4-4ff7-930f-0e8217b54993", "Rotzsch's BWV 143: movements I-II (checker, run 29)"),
     "f0a57ada-5ff5-49af-b7e1-4cb4fa9c99b3": ("a8190986-42e4-4ff7-930f-0e8217b54993", "Rotzsch's BWV 143: movement VII (the choir credited as Thomaner Kreuzchor) (checker, run 29)"),
 }
+
+
+# Run 30: church-cantatas-3 collected again (BWV 101, 105, 106, 108, 120.1 and 147 added) and the fourth part (BWV 151–200, 217–222).
+OVERRIDE_BY_SNAPSHOT["church-cantatas-3"].update({
+    "03cbc35b-bad3-4d64-ac04-1258b297e2d9": ({"arrangement": True}, "Artur Żmijewski's Singing Lesson: a video artwork sung by a deaf choir (run 30)"),
+    "4bbe9c30-6505-4d73-bad0-a59a053cdb02": ({"arrangement": True}, "Bolt's Harmony Leech: a crossover album (run 30)"),
+    "965dfacf-d532-453d-be88-c3129e4d98d0": ({"arrangement": True}, "Choro das 3's Merry Christmas: a Brazilian choro group (run 30)"),
+    "67ed0ff5-4c7c-47e1-8580-9422ac5c79fa": ({"arrangement": True}, "Dan Schwartz's Classical Guitar: 'Tis the Season: solo guitar (run 30)"),
+    "e46e2d98-ebe1-4da9-9073-b3d320bd9018": ({"arrangement": True}, "Egbert Juffer and Hugo van Neck on Golden Christmas Classics: a Christmas instrumental (run 30)"),
+    "42c31159-a76b-446f-b2bb-818dbb4524fb": ({"arrangement": True}, "Knut Reiersrud Band's Heat: a blues band (run 30)"),
+    "0ada9606-758a-4a13-97d4-1e8544b04d12": ({"arrangement": True}, "Michele Nobler's Twilight: a solo crossover album (run 30)"),
+    "ce316563-bbf8-4dca-8064-335132eb168f": ({"arrangement": True}, "Reginald Dixon at the Blackpool Wurlitzer (run 30)"),
+    "dde070df-ba65-49ae-a944-3a588bfb7a74": ({"arrangement": True}, "Reginaldo Frazatto's As mais belas melodias de Natal: Christmas instrumentals (run 30)"),
+    "4071b232-d72f-426c-b005-e9a5f10c2415": ({"arrangement": True}, "Richard Clayderman's A Romantic Christmas: easy-listening piano (run 30)"),
+    "9859ba5c-29c4-4bac-9972-5ff5aea346ab": ({"arrangement": True}, "S.E.N.S.'s Asunaro Hakusho: a TV drama soundtrack (run 30)"),
+    "bf642db3-37a3-4119-b168-816941e3f067": ({"arrangement": True}, "Richard Crooks sings Jesu, Joy as a solo song (run 30)"),
+    "63d02d3c-305b-4cc0-9861-c763ad8af4ff": ({"arrangement": True}, "José Carreras on The Three Tenors at Christmas: a solo tenor arrangement (run 30)"),
+    "a94164a1-8f57-4604-82ce-dd92d99d8f60": ({"arrangement": True}, "Anne Sofie von Otter and Bengt Forsberg's Noël: voice and piano (run 30)"),
+    "e1f5fd0e-1514-4576-a7e2-79dc7f949912": ({"arrangement": True}, "the chorale of BWV 147 played by orchestra alone on a Classical Hits compilation (as BWV 140, run 29) (run 30)"),
+    "bbb3876a-4829-47d9-976c-42504c92d8d1": ({"arrangement": True}, "the chorale of BWV 147 played by orchestra alone on Favourite Collection (as BWV 140, run 29) (run 30)"),
+    "920aa3f5-50a2-4e1b-8a3f-27bf27de500d": ({"arrangement": True}, "the chorale of BWV 147 played by string orchestra alone on Zauber des Barock (as BWV 140, run 29) (run 30)"),
+    "804fe997-44ac-4c9b-8b61-df0fe6852101": ({"arrangement": True}, "the chorale of BWV 147 played by orchestra alone on a royal-wedding compilation (as BWV 140, run 29) (run 30)"),
+    "fa4cdb51-855f-428c-9a68-e2a1c19e5c1f": ({"arrangement": True}, "the chorale of BWV 147 played by strings and organ on Celebrated Baroque Pieces (as BWV 140, run 29) (run 30)"),
+    "c4d709d9-827a-4434-bf89-d25272e6904e": ({"arrangement": True}, "the chorale of BWV 147 played by orchestra alone as a Brandenburg filler (as BWV 140, run 29) (run 30)"),
+    "c0e44dc7-da21-4be5-8a9c-4e4095ac20a1": ({"arrangement": True}, "the chorale of BWV 147 played by Paillard's orchestra alone on a Canon/Adagio compilation (as BWV 140, run 29) (run 30)"),
+    "4493ac02-a500-468b-af38-f66682f25caf": ({"arrangement": True}, "the chorale of BWV 147 played by orchestra alone on a Japanese compilation (as BWV 140, run 29) (run 30)"),
+    "4766f5ba-e1dd-4881-9e09-bd9ae554a950": ({"arrangement": True}, "the chorale of BWV 147 played by orchestra alone on The Basic Bach (as BWV 140, run 29) (run 30)"),
+    "95e6eea4-a1fb-44ae-86cb-c4503109f3ca": ({"arrangement": True}, "the chorale of BWV 147 played by orchestra alone (as BWV 140, run 29) (run 30)"),
+    "9bc76d01-0d64-4b31-a2e0-0a34d59bf317": ({"arrangement": True}, "the opening chorus of BWV 147 played by orchestra alone as a Brandenburg filler (as BWV 140, run 29) (run 30)"),
+    "e4e41e94-9003-4ab7-8262-104cf51d6e69": ({"arrangement": True}, "Maurice André with a wind ensemble and organ on Best of Brass (run 30)"),
+})
+OVERRIDE_BY_SNAPSHOT["church-cantatas-4"] = {
+    "60a0a8db-4a7e-489b-87c4-f5f2ea0545ff": ({"arrangement": True}, "Freddy Quinn's Christmas album: a schlager singer (run 30)"),
+    "a7b86aa1-dc36-41e6-84e6-4e22e78f30cf": ({"arrangement": True}, "the aria of BWV 161 played by orchestra alone on Coffee Time Classics (run 30)"),
+    "6b469af6-8187-4834-88e6-3dd906451f0f": ({"arrangement": True}, "the chorale of BWV 167 played by Paillard's orchestra alone on a Canon/Adagio compilation (as BWV 140, run 29) (run 30)"),
+    "7ed35382-2417-4b72-9c70-68bde710aa8c": ({"arrangement": True}, "Ormandy's orchestral transcription of the BWV 156 aria (run 30)"),
+    "8bfcb817-cdd1-4e6a-997c-4b71dee6743a": ({"performers": [{"name": "Münchener Bach‐Orchester", "role": "orchestra"}, {"name": "Münchener Bach‐Chor", "role": "choir"}, {"name": "Karl Richter", "role": "conductor"}, {"name": "Edith Mathis", "role": "soprano"}, {"name": "Hertha Töpper", "role": "alto"}, {"name": "Peter Schreier", "role": "tenor"}, {"name": "Dietrich Fischer‐Dieskau", "role": "bass"}, {"name": "Trompetenensemble Edward H. Tarr", "role": "trumpet"}]}, "Richter's 1970 BWV 171: the trumpet ensemble led the credits; the orchestra, choir and soloists come first (run 30)"),
+}
+EXCLUDE_BY_SNAPSHOT["church-cantatas-4"] = {
+    "e7737a66-4cd6-4bc8-890e-fc11be0ff6a6": "Douglas E. Bush's Orgelbüchlein: the organ chorale Ich ruf zu dir, BWV 639, not a chorus of BWV 177 (run 30)",
+}
+
+# Run 30: the checker's findings.
+OVERRIDE_BY_SNAPSHOT.setdefault("church-cantatas-3", {}).update({
+    "865a7225-efc5-467a-9a09-7ffb3b068712": ({"arrangement": True}, "the chorale of BWV 147 played by orchestra, oboe and harpsichord without choir on The Academy - By Request (as BWV 140, run 29) (checker, run 30)"),
+    "a27e0474-ebab-44e0-a1fb-f16ca01c0259": ({"arrangement": True}, "the chorale of BWV 147 played by orchestra alone (as BWV 140, run 29) (checker, run 30)"),
+    "82f8abf9-0e39-4e0d-940b-1e157b4cb989": ({"arrangement": True}, "a drum corps championship album (checker, run 30)"),
+    "13229a4b-63a4-418e-baa3-829328ab1cff": ({"arrangement": True}, "a drum corps championship album (checker, run 30)"),
+    "6fa3026d-8ab3-4ab4-bfb7-860e8da9d19f": ({"performance_practice": "historical"}, "Rifkin's Bach Ensemble plays period instruments (as runs 26-29) (checker, run 30)"),
+    "c6cc339d-592a-4daf-8c04-4ece01b7899b": ({"performance_practice": "historical", "performers": [{"name": "The Sixteen", "role": "choir"}, {"name": "Harry Christophers", "role": "conductor"}, {"name": "Gillian Fisher", "role": "soprano"}, {"name": "Michael George", "role": "bass"}, {"name": "David James", "role": "countertenor"}, {"name": "Ian Partridge", "role": "tenor"}]}, "The Sixteen with its period orchestra; credited as an orchestra (checker, run 30)"),
+    "1742bc84-43d3-47c8-a2de-f16bde21d6bf": ({"performance_practice": "historical"}, "Amici Voices with viols, violone and recorders (checker, run 30)"),
+})
+JOIN_BY_SNAPSHOT.setdefault("church-cantatas-3", {}).update({
+    "c1c94b27-054e-469e-9e43-4634dc56551e": ("437c1efd-864e-4abd-97a1-dfaad7748b9a", "Koopman's Vol. 20: BWV 120 split between choir and orchestra rows (checker, run 30)"),
+    "5f8a448f-6a93-4eae-b165-408fd3dd45c9": ("437c1efd-864e-4abd-97a1-dfaad7748b9a", "Koopman's Vol. 20: BWV 120 split between choir and orchestra rows (checker, run 30)"),
+    "2d3747aa-efd1-431e-950c-862ed3f31443": ("064129de-b797-4e92-b4a1-18f3aa5049f4", "Koopman's Vol. 1: BWV 106 movements VI-VII (checker, run 30)"),
+    "361ee264-dced-4312-8fe8-dbe3aca2111c": ("064129de-b797-4e92-b4a1-18f3aa5049f4", "Koopman's Vol. 1: BWV 106 movements VI-VII (checker, run 30)"),
+    "78b5407f-cdc9-458a-b997-efef0eb67a44": ("064129de-b797-4e92-b4a1-18f3aa5049f4", "Koopman's Vol. 1: BWV 106 movements VI-VII (checker, run 30)"),
+    "81206e03-8929-4c81-84a5-4bdadf41fb28": ("064129de-b797-4e92-b4a1-18f3aa5049f4", "Koopman's Vol. 1: BWV 106 movements VI-VII (checker, run 30)"),
+    "d652a7d6-fd5a-4121-b5aa-60b5264d7726": ("064129de-b797-4e92-b4a1-18f3aa5049f4", "Koopman's Vol. 1: BWV 106 movements VI-VII (checker, run 30)"),
+    "01d0e994-ae0e-4c72-bb44-0ccac855a37d": ("064129de-b797-4e92-b4a1-18f3aa5049f4", "Koopman's Vol. 1: BWV 106 movements VI-VII (checker, run 30)"),
+    "adab2568-3dd6-4b2d-9d21-5d328b26676b": ("625039e4-ce5f-473e-ac8c-3cbc86cdf4b9", "Ansermet's BWV 101: movements VI-VII (checker, run 30)"),
+    "3f4c7f14-a023-4be7-8f47-751f83987afa": ("ffea2fa6-c21b-4ef6-a882-ee720af054cf", "Ansermet's 1966 BWV 105: movement V on Bach 333 (checker, run 30)"),
+    "c291f894-e656-4546-b0d8-a87ad793e380": ("887a24f1-1ea3-4ad9-a2e4-c01aedd045ae", "Richter's 1961 BWV 147: the closing chorale (checker, run 30)"),
+    "73ad7b35-3fa9-4d32-80fd-594a60e1bdba": ("887a24f1-1ea3-4ad9-a2e4-c01aedd045ae", "Richter's 1961 BWV 147: the closing chorale (checker, run 30)"),
+    "2735b5f5-9936-4718-a600-264f053fc9bd": ("070b872d-6917-45b0-8a81-2197d2d39e07", "Willcocks's 1970 BWV 147: the closing chorale (checker, run 30)"),
+    "faf30ae5-c90f-48c4-a98e-8667cf771aa4": ("e7d681fb-98c0-4819-a56d-2956120894b9", "Scherchen's recording again on a compilation (checker, run 30)"),
+    "440e2ae0-a3c0-47dc-b6bb-acc959c60955": ("e7d681fb-98c0-4819-a56d-2956120894b9", "Scherchen's recording again on a compilation (checker, run 30)"),
+})
+OVERRIDE_BY_SNAPSHOT.setdefault("church-cantatas-4", {}).update({
+    "f329f11f-e565-4041-9a3a-ff69d62f6ff8": ({"arrangement": True}, "the BWV 156 Sinfonia with a cello in place of the oboe (checker, run 30)"),
+    "28d4142a-6f94-426f-aac2-625f91a18f28": ({"arrangement": True}, "Batiashvili plays the oboe solo of the BWV 156 Sinfonia on the violin (checker, run 30)"),
+    "2224679d-8063-4177-99ba-3e27f5ae0bd3": ({"arrangement": True}, "Battle and Perlman's Arias: a violin replaces the oboe and oboe d'amore (as their BWV 140 duet, run 29) (checker, run 30)"),
+    "173b8b0c-15d5-42e5-b396-6a8ea3c13c96": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "1e475fe4-097f-4335-9042-de68d29c4f5d": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "1e615e6d-8f9d-439d-9be3-443b6f865184": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "47fc7428-545f-48e9-a74b-a9491b51b639": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "499d41fa-77ad-43fa-9a10-eb663d73fc71": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "4dac9f80-29f4-47b1-afdd-ee180ea8ffb1": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "4e300690-ba0e-407a-872c-7c209fe975a3": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "570cf8f9-5d4d-46eb-bfad-9fe50fcc6d96": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "6feb5c97-9b02-4c54-999a-a550e1fe8408": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "800bbab5-df54-456b-b7f9-c49508e325f6": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "af012dba-a620-45fa-bbcf-d875f78d54c4": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "c7197014-16db-45a4-9966-04773d91969c": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "fc2f35db-48dc-422d-8878-12d7457f9962": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "223c9acc-aec3-428f-8d06-7d961c9569ea": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "4415503a-f8e3-43e2-8b58-f8702ac47543": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "4bf442d8-8239-4427-9551-6afd00302e24": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "7fa8754a-0698-40df-96f6-1f43415aab5e": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "86fd3310-f8ee-4567-b54c-7da403433308": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "976473b3-786c-4316-a4e4-9a676277c12d": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "d93365fc-a40c-4d37-8884-e5754f5db582": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "e11560d8-0fe4-4be5-950c-8dd80a05e017": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "e57019d4-dee8-4fb3-8b56-642d8f581a1b": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "fbd47b79-3ef7-4dca-bbaf-a10231090672": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "38a56dd2-ef4d-459e-8583-56e8ff0cd25f": ({"performance_practice": "unknown"}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as run 25) (checker, run 30)"),
+    "6f106917-e7f4-4fb3-913f-a4647bc6923d": ({"performance_practice": "unknown", "performers": [{"name": "Netherlands Chamber Orchestra", "role": "orchestra"}, {"name": "De Nederlandse Bachvereniging", "role": "choir"}, {"name": "Anthon van der Horst", "role": "conductor"}, {"name": "Aafje Heynis", "role": "alto"}]}, "van der Horst's BWV 169 with the modern Netherlands Chamber Orchestra; the Bachvereniging is the choir, and two credits repeat it (checker, run 30)"),
+    "a072becf-a313-4d56-9818-4d4fcd6d1410": ({"performance_practice": "unknown", "performers": [{"name": "Netherlands Chamber Orchestra", "role": "orchestra"}, {"name": "De Nederlandse Bachvereniging", "role": "choir"}, {"name": "Anthon van der Horst", "role": "conductor"}, {"name": "Aafje Heynis", "role": "alto"}]}, "van der Horst's BWV 169 with the modern Netherlands Chamber Orchestra; the Bachvereniging is the choir, and two credits repeat it (checker, run 30)"),
+    "b902d0d6-4828-4fa4-9459-dddda0eca5ea": ({"performance_practice": "historical"}, "Rifkin's Bach Ensemble plays period instruments (as runs 26-29) (checker, run 30)"),
+    "69224155-01f1-4381-869d-5008502b6876": ({"performance_practice": "historical"}, "Bach Privat with Staier, Müllejans and Dieltiens: period instruments (checker, run 30)"),
+    "4f7b051b-2884-4f71-8ec1-d2a70a3e7c61": ({"performance_practice": "historical"}, "Amici Voices with viols, violone and recorders (checker, run 30)"),
+    "05888658-3d84-42cf-99fe-a03468e8ba21": ({"performance_practice": "historical"}, "Kammerorchester Basel under Julia Schröder plays period instruments in Baroque music (checker, run 30)"),
+    "60a95c31-6d29-497e-b93f-3f88a60f2dd2": ({"performance_practice": "historical"}, "Kammerorchester Basel under Julia Schröder plays period instruments in Baroque music (checker, run 30)"),
+    "8b0b7972-6aec-4a4d-a410-b779b6a78f15": ({"performance_practice": "historical"}, "Kammerorchester Basel under Julia Schröder plays period instruments in Baroque music (checker, run 30)"),
+    "1a5b1419-a33d-4aa9-a71d-bacafd0a4cb8": ({"performance_practice": "historical"}, "Kammerorchester Basel under Julia Schröder plays period instruments in Baroque music (checker, run 30)"),
+    "0e1ff0bf-ce5f-473b-9e48-3603484cf8cb": ({"performance_practice": "historical"}, "Kammerorchester Basel under Julia Schröder plays period instruments in Baroque music (checker, run 30)"),
+})
+EXCLUDE_BY_SNAPSHOT.setdefault("church-cantatas-4", {}).update({
+    "6f7b4eba-d0db-494a-9e60-51baa93ad2d4": "Stokowski's transcription of the Orgelbüchlein chorale Ich ruf zu dir, BWV 639, not BWV 177 (checker, run 30)",
+    "7c28afe7-0dc9-40a9-831d-daeb3d44ef4c": "Koopman's Organ Works Vol. 2: the choir sings the plain chorale between organ settings, not a cantata movement (as run 29) (checker, run 30)",
+    "4d2f6fd0-b060-443a-90a3-b2dbdae39c96": "a cappella Thomanerchor on Geistliche Chormusik von Thomaskantoren: the motet Ich lasse dich nicht (BWV Anh. 159), not BWV 157 (checker, run 30)",
+    "809ef0a6-6cb3-4e6b-8c11-a7c552d721ca": "organ Trio on Famous Organ Works: the Trio BWV 584, not the aria of BWV 166 (checker, run 30)",
+})
+JOIN_BY_SNAPSHOT.setdefault("church-cantatas-4", {}).update({
+    "a6b914f6-d89b-4ca1-a37b-ff437b72768a": ("2224679d-8063-4177-99ba-3e27f5ae0bd3", "Battle and Perlman's Arias, recorded 1989-90 (checker, run 30)"),
+    "c35fe5a3-fa48-4b25-9318-39fbb72b8363": ("2224679d-8063-4177-99ba-3e27f5ae0bd3", "Battle and Perlman's Arias, recorded 1989-90 (checker, run 30)"),
+    "becd406c-494f-4d77-a65b-bd919f87050b": ("2a81a84a-1951-47aa-9686-6656b99957f2", "Koopman's Vol. 21: BWV 177, 195 and 197 split between choir and orchestra rows (checker, run 30)"),
+    "cd8dc44a-d480-45a0-b545-2546dfa4e517": ("2a81a84a-1951-47aa-9686-6656b99957f2", "Koopman's Vol. 21: BWV 177, 195 and 197 split between choir and orchestra rows (checker, run 30)"),
+    "b3b3e735-8000-4c0e-bba3-c2705803840c": ("2a81a84a-1951-47aa-9686-6656b99957f2", "Koopman's Vol. 21: BWV 177, 195 and 197 split between choir and orchestra rows (checker, run 30)"),
+    "f40d93d4-ee84-4d3a-8e31-dbf259069cf6": ("2a81a84a-1951-47aa-9686-6656b99957f2", "Koopman's Vol. 21: BWV 177, 195 and 197 split between choir and orchestra rows (checker, run 30)"),
+    "f640c9ea-5722-4541-b8da-c138eedeb99f": ("2a81a84a-1951-47aa-9686-6656b99957f2", "Koopman's Vol. 21: BWV 177, 195 and 197 split between choir and orchestra rows (checker, run 30)"),
+    "e99d0459-917a-4f6f-9536-5588bc893f61": ("2a81a84a-1951-47aa-9686-6656b99957f2", "Koopman's Vol. 21: BWV 177, 195 and 197 split between choir and orchestra rows (checker, run 30)"),
+    "99b176a6-1d0c-4a7d-876e-4dc8abfdd397": ("2a81a84a-1951-47aa-9686-6656b99957f2", "Koopman's Vol. 21: BWV 177, 195 and 197 split between choir and orchestra rows (checker, run 30)"),
+    "9cdebc4c-9d61-4408-9f9e-ede7f104e1f0": ("9b0c1173-af4d-43bd-97f1-21fa0ff14dd5", "Koopman's Vol. 20: BWV 156 choruses (choir credited as soprano) (checker, run 30)"),
+    "c5522d82-fb1c-4719-af1d-4d2d271847c1": ("9b0c1173-af4d-43bd-97f1-21fa0ff14dd5", "Koopman's Vol. 20: BWV 156 choruses (choir credited as soprano) (checker, run 30)"),
+    "726edcb9-3714-4df5-ba13-650ffd5eda54": ("9b0c1173-af4d-43bd-97f1-21fa0ff14dd5", "Koopman's Vol. 20: BWV 156 choruses (choir credited as soprano) (checker, run 30)"),
+    "5cb9b014-23af-429a-bd04-704789df33a4": ("2d1441d6-e6be-44d4-babe-0c8ef8574f28", "Koopman's Vol. 19: BWV 171, 174 and 188 split (checker, run 30)"),
+    "cfd43982-fcd5-4530-95cd-ecd147e9950e": ("2d1441d6-e6be-44d4-babe-0c8ef8574f28", "Koopman's Vol. 19: BWV 171, 174 and 188 split (checker, run 30)"),
+    "d47f37fc-f08a-4fd4-a870-5a9025102293": ("2d1441d6-e6be-44d4-babe-0c8ef8574f28", "Koopman's Vol. 19: BWV 171, 174 and 188 split (checker, run 30)"),
+    "92827147-6458-4a68-b1b1-4f816132e3c9": ("2d1441d6-e6be-44d4-babe-0c8ef8574f28", "Koopman's Vol. 19: BWV 171, 174 and 188 split (checker, run 30)"),
+    "f0d18bdf-cf72-458f-8f56-889f8d51c1ac": ("2d1441d6-e6be-44d4-babe-0c8ef8574f28", "Koopman's Vol. 19: BWV 171, 174 and 188 split (checker, run 30)"),
+    "b140792a-ce25-4186-be62-70c57553bff6": ("2d1441d6-e6be-44d4-babe-0c8ef8574f28", "Koopman's Vol. 19: BWV 171, 174 and 188 split (checker, run 30)"),
+    "db4ea4fc-8db3-4b64-8e00-e109824f15db": ("2d1441d6-e6be-44d4-babe-0c8ef8574f28", "Koopman's Vol. 19: BWV 171, 174 and 188 split (checker, run 30)"),
+    "fd69e45d-666b-4bba-a1c6-4150ade20f84": ("c13c9b18-daa4-4f3a-9d75-3e730e0a40d7", "Koopman's Vol. 18: BWV 157 and 164 split (checker, run 30)"),
+    "1fce8417-8243-4368-8bd0-f49734b01d6e": ("c13c9b18-daa4-4f3a-9d75-3e730e0a40d7", "Koopman's Vol. 18: BWV 157 and 164 split (checker, run 30)"),
+    "73812bff-d016-47d5-9bdf-a9ef9b0de7f6": ("c13c9b18-daa4-4f3a-9d75-3e730e0a40d7", "Koopman's Vol. 18: BWV 157 and 164 split (checker, run 30)"),
+    "8b076790-d27c-4653-8a45-a6cf233cea39": ("c13c9b18-daa4-4f3a-9d75-3e730e0a40d7", "Koopman's Vol. 18: BWV 157 and 164 split (checker, run 30)"),
+    "9f48a3da-d69a-4921-a6e0-305fc9903883": ("c13c9b18-daa4-4f3a-9d75-3e730e0a40d7", "Koopman's Vol. 18: BWV 157 and 164 split (checker, run 30)"),
+    "bf5bc0f3-2083-4b29-801a-5885393e498e": ("c13c9b18-daa4-4f3a-9d75-3e730e0a40d7", "Koopman's Vol. 18: BWV 157 and 164 split (checker, run 30)"),
+    "1276e151-d5c5-44d9-b363-fb785c1b1bbc": ("c13c9b18-daa4-4f3a-9d75-3e730e0a40d7", "Koopman's Vol. 18: BWV 157 and 164 split (checker, run 30)"),
+    "1eb9ee33-f948-420f-b496-dc8074024fd6": ("a4aa86c4-e378-48e8-b278-051ee6881c88", "Koopman's BWV 198: the choruses on Funeral Cantatas (checker, run 30)"),
+    "89a63231-03e4-4832-8983-e177c809de55": ("6c63cc93-5b7d-4ac5-aa47-d1c8c060198f", "Werner's BWV 180: movements II-VI (1907 is a date typo) (checker, run 30)"),
+    "5b836c5c-08a2-4437-8e3a-f2f56569e00e": ("c7171d0d-4dbe-4c69-9558-bb83dff0a1c2", "Werner's 1966 BWV 200 with Scherler (checker, run 30)"),
+    "71074400-e277-4d6b-bc7f-d864d2e4c15b": ("71ad24ef-0c71-4276-8dfb-574bd4891507", "Rilling's BWV 179: movements II, IV and V on the same release, dated 1979 (checker, run 30)"),
+    "9f432969-4e4b-4b11-877a-da7334e83bb6": ("6bc3ac1e-c495-4ac3-a748-a704724bd9ec", "Linde Consort: same release and place (checker, run 30)"),
+    "a9a65042-e3ef-4aa7-ab33-4a98089e5086": ("6bc3ac1e-c495-4ac3-a748-a704724bd9ec", "Linde Consort: same release and place (checker, run 30)"),
+    "af12a9aa-4101-415b-8831-6e9044c7e534": ("6bc3ac1e-c495-4ac3-a748-a704724bd9ec", "Linde Consort: same release and place (checker, run 30)"),
+    "f2427622-4247-4cf1-b6e0-b6af5974cf14": ("6bc3ac1e-c495-4ac3-a748-a704724bd9ec", "Linde Consort: same release and place (checker, run 30)"),
+    "6396d473-ce6a-4554-a91b-46257b953b77": ("6bc3ac1e-c495-4ac3-a748-a704724bd9ec", "Linde Consort: same release and place (checker, run 30)"),
+    "85292ca5-be8c-4139-907d-26d32fa8d331": ("6bc3ac1e-c495-4ac3-a748-a704724bd9ec", "Linde Consort: same release and place (checker, run 30)"),
+    "0f4a11c3-4fe9-43b9-9b52-c7ae7991d782": ("bf236df2-0dc4-404b-bfeb-60380a86bc4a", "Deller and Leonhardt's 1954 BWV 170 again on Bach 333 (checker, run 30)"),
+    "edcf1f92-ebcd-427f-9030-cf2317d74c44": ("a8990433-fb0d-4bb0-833c-83b8def89353", "the same recording on a compilation (checker, run 30)"),
+    "7e0cfbb0-70d5-41b8-bd8a-411d3587db23": ("5d78bd60-130d-4f45-8ecd-ad51bd1ce77c", "the same recording on a compilation (checker, run 30)"),
+    "a14582be-eedb-4b28-bc5d-90748bf2eeaf": ("5d78bd60-130d-4f45-8ecd-ad51bd1ce77c", "the same recording on a compilation (checker, run 30)"),
+    "b3c56d26-f3d5-48a4-af2b-a4b1808c52fe": ("5d78bd60-130d-4f45-8ecd-ad51bd1ce77c", "the same recording on a compilation (checker, run 30)"),
+    "e3168173-a73e-414a-965a-891287be5324": ("5d78bd60-130d-4f45-8ecd-ad51bd1ce77c", "the same recording on a compilation (checker, run 30)"),
+    "f51f7cdd-531a-4774-8033-c5e7204d4fdc": ("5d78bd60-130d-4f45-8ecd-ad51bd1ce77c", "the same recording on a compilation (checker, run 30)"),
+    "0e931ab3-6417-43f7-8add-fb83dbb5f7c5": ("5d78bd60-130d-4f45-8ecd-ad51bd1ce77c", "the same recording on a compilation (checker, run 30)"),
+    "8ba9044c-3fc4-404c-9a1a-0aed78f86794": ("5d78bd60-130d-4f45-8ecd-ad51bd1ce77c", "the same recording on a compilation (checker, run 30)"),
+    "fcbd861e-9990-4d72-bf11-d3bf12db0f9c": ("5d78bd60-130d-4f45-8ecd-ad51bd1ce77c", "the same recording on a compilation (checker, run 30)"),
+    "74460683-a292-46bb-8e18-ca958ecb9b9a": ("8cc2fec2-88d1-4020-a79a-5c6aa70db272", "Neil Black and Leppard's recording again on a compilation (checker, run 30)"),
+})
 
 def _dumper():
     class D(yaml.SafeDumper):
@@ -2459,6 +2621,9 @@ def from_perf(perf: dict, bwvs: list[str], moves: dict[str, list[str]], native: 
         for k in spare:
             if roles[k] in ("choir", "orchestra", "conductor") and not any(name_key(p["name"]) == name_key(k) for p in performers):
                 performers.append({"name": k, "role": roles[k]})
+        # Run 30: the conductor credited only in the relationships, in another script (鈴木雅明), is added here,
+        # after the first same_person pass, so the pass runs again.
+        performers = same_person(performers)
     rec = {
         "id": "",
         "performers": performers,

@@ -1,0 +1,30 @@
+id: the-choir-of-seaford-college-chapel-undated-2
+performers:
+- name: The Choir of Seaford College Chapel
+  role: choir
+- name: Philip Hill
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1987
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3b977774-e752-4576-9915-5875a252d32f
+  title: 'Pie Jesu: Choral Favourites'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 49ba43ec-ebff-4ebb-952b-744dac47032f
+  recordings: [a227b636-5b0f-42ac-9585-5afc6a529d10]

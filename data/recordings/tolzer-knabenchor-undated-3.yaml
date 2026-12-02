@@ -1,0 +1,40 @@
+id: tolzer-knabenchor-undated-3
+performers:
+- name: Tölzer Knabenchor
+  role: choir
+- name: Concentus Musicus Wien
+  role: orchestra
+- name: Gerhard Schmidt‐Gaden
+  role: performer
+- name: Nikolaus Harnoncourt
+  role: conductor
+- name: Kurt Equiluz
+  role: tenor
+- name: Thomas Hampson
+  role: bass
+- name: Helmut Wittek
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1989
+original_label: null
+works:
+- {bwv: '196', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/61f85e57-07af-4aa9-be76-aa4b4c43b21d
+  title: Das Kantatenwerk, Vol. 45
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5d0be92a-f79e-4ea9-a61a-493b5573eece
+  recordings: [f038e99f-9744-4716-b620-b91579cec15e]

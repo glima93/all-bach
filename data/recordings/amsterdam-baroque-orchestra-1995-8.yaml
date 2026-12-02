@@ -1,0 +1,40 @@
+id: amsterdam-baroque-orchestra-1995-8
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Ton Koopman
+  role: conductor
+- name: Klaus Mertens
+  role: performer
+- name: Kai Wessel
+  role: performer
+- name: Christoph Prégardien
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1995]
+  place: Waalse Kerk
+released: 1996
+original_label: null
+works:
+- {bwv: '152', complete: true}
+- {bwv: '172', complete: true}
+- {bwv: '182', complete: true}
+- {bwv: '199', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1397ebf5-e02f-45e9-84a4-69f8e75ef812
+  title: Complete Cantatas, Volume 2
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [066df196-4baf-4e7b-8285-3f695f58c9be, 25957380-a177-4fae-9350-45f4d9d9a1a2, 87d73ca4-2201-4e3e-8fb0-94dc0fcebc8e,
+    af3189f2-c5c5-4d11-97e7-fe6f868912be, e0e73765-91b5-4fb7-a420-2d862ffe2aa8]

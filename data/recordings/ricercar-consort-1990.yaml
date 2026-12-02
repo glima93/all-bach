@@ -1,0 +1,34 @@
+id: ricercar-consort-1990
+performers:
+- name: Ricercar Consort
+  role: orchestra
+- name: James Bowman
+  role: performer
+- name: Max van Egmond
+  role: performer
+- name: Greta de Reyghere
+  role: performer
+- name: Guy de Mey
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1990]
+  place: Filosofisch en Theologisch College
+released: 1990
+original_label: null
+works:
+- {bwv: '106', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/240cfaa9-9924-4bec-af28-e29a60d7d099
+  title: Deutsche Barock Kantaten (VI)
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6264b98d-4ddc-4b96-a79d-18f53394a99e
+  recordings: [3ab9099f-fc7f-400d-9e35-89d48cf39f4a]

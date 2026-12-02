@@ -1,0 +1,34 @@
+id: orchestra-of-the-antipodes-2003-8
+performers:
+- name: Orchestra of the Antipodes
+  role: orchestra
+- name: Sally-Anne Russell
+  role: alto
+- name: Antony Walker
+  role: conductor
+- name: Sara Macliver
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2003]
+  place: Eugene Goossens Hall, ABC Centre
+released: 2003
+original_label: null
+works:
+- {bwv: '159', complete: false, movements: [II. Aria (Alt) con Choral (Sopran) "Ich folge dir nach"]}
+- {bwv: '170', complete: false, movements: [I. Aria (Alt) "Vergnügte Ruh! beliebte Seelenlust!"]}
+- {bwv: '186', complete: false, movements: ['X. Duetto (Sopran, Alt) "Laß, Seele, kein Leiden"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6f0c81d9-3006-41d7-b3bc-3bcb6fcd01b0
+  title: Arias & Duets
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: bb991732-f9ac-4396-bc66-e13793250056
+  recordings: [00de27bf-4e82-4021-a183-42ddae3b88da, 1ce7959c-33ca-4212-99b9-c984ef97eb96, 20c56984-7b22-4f1b-9a99-68f6f4dd1608]

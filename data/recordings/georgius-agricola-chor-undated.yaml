@@ -1,0 +1,28 @@
+id: georgius-agricola-chor-undated
+performers:
+- name: Georgius-Agricola-Chor
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2009
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil I, VI. Choral „Wohl mir, dass ich Jesum habe“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/93a77ffd-4f06-4f4a-a831-cc6b44a21454
+  title: 'Das Festkonzert: 20 Jahre'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c7a5c694-c9be-4653-abc9-b805a54f934d
+  recordings: [c68e5597-e04a-493d-aa2d-cd875d9b98bb]

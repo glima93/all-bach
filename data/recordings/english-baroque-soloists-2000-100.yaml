@@ -1,0 +1,30 @@
+id: english-baroque-soloists-2000-100
+performers:
+- name: English Baroque Soloists
+  role: orchestra
+- name: Sir John Eliot Gardiner
+  role: conductor
+- name: Stephan Loges
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: Southwell Minster
+released: 2009
+original_label: null
+works:
+- {bwv: '181', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/490a0cc2-d73e-4d30-9da1-00fb91a6a8e9
+  title: 'Cantatas, Volume 20: Naarden/Southwell'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: bae23557-5de4-4510-9234-caea078c34b4
+  recordings: [a95c45f7-b714-447c-b38a-419f6ccbf5dc]

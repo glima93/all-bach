@@ -1,0 +1,29 @@
+id: academy-of-st-martin-in-the-fields-1976-3
+performers:
+- name: Academy of St Martin in the Fields
+  role: orchestra
+- name: Sir Neville Marriner
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: [1976]
+  place: 'Abbey Road Studios: Studio 1'
+released: 2023
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f3876b87-d775-448e-9f8f-e4631085fa41
+  title: 'Pachelbel: Canon - Albinoni: Adagio - Bach: Air on G String - Mozart: Eine kleine Nachtmusik - Fauré:
+    Pavane - Handel: Hallelujah from the Messiah & Other Classical Hits'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f0ac992d-edd9-4672-ac23-ba0ca93f6539
+  recordings: [e1f5fd0e-1514-4576-a7e2-79dc7f949912]

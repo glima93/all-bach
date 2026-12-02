@@ -1,0 +1,30 @@
+id: musica-antiqua-koln-2003-2
+performers:
+- name: Musica Antiqua Köln
+  role: orchestra
+- name: Magdalena Kožená
+  role: mezzo-soprano
+- name: Reinhard Goebel
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2003]
+  place: Melanchthonkirche
+released: 2005
+original_label: null
+works:
+- {bwv: '200', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/41bba5ce-04f5-4af4-a4d3-6e502ba606ce
+  title: Lamento
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 16f26d89-eabf-46fd-9786-4b66bb9a2302
+  recordings: [b470c897-4569-4ac7-8f27-4105240a0389]

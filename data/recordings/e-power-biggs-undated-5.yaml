@@ -1,0 +1,29 @@
+id: e-power-biggs-undated-5
+performers:
+- name: E. Power Biggs
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 1989
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9f03c13b-bed8-49e8-bf3c-723eed2291fd
+  title: Les Plus Grands Moments classiques Vol. 2
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8be84470-71d4-42e7-8283-6d568b64abc7
+  recordings: [bf7d91d8-ffb8-4469-8b5a-21c7f03a6a5c]

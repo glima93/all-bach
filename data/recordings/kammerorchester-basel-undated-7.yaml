@@ -1,0 +1,32 @@
+id: kammerorchester-basel-undated-7
+performers:
+- name: Kammerorchester Basel
+  role: orchestra
+- name: Valer Barna-Sabadus
+  role: countertenor
+- name: Julia Schröder
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: Les Dominicains de Haute-Alsace
+released: 2021
+original_label: null
+works:
+- {bwv: '170', complete: false, movements: [I. Aria (Alt) "Vergnügte Ruh! beliebte Seelenlust!"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9cebd4b7-3b3c-467b-84c6-4803c58e7234
+  title: Arias
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 717795bb-cd5e-417f-b4c9-27181ad1e8a4
+  recordings: [1a5b1419-a33d-4aa9-a71d-bacafd0a4cb8]

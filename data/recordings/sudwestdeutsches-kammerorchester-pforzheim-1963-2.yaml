@@ -1,0 +1,44 @@
+id: sudwestdeutsches-kammerorchester-pforzheim-1963-2
+performers:
+- name: Südwestdeutsches Kammerorchester Pforzheim
+  role: orchestra
+- name: Heinrich-Schütz-Chor Heilbronn
+  role: choir
+- name: Fritz Werner
+  role: conductor
+- name: Maurice André
+  role: performer
+- name: Prof. Jakob Stämpfli
+  role: performer
+- name: Helmut Krebs
+  role: tenor
+- name: Claudia Hellmann
+  role: performer
+- name: Agnes Giebel
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1963]
+  place: Bartholomäuskirche
+released: 1989
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil I, I. Coro „Herz und Mund und Tat und Leben“', 'Teil I, II. Recitativo
+      (Tenore) „Gebenedeiter Mund!“', 'Teil I, III. Aria (Alto) „Schäme dich, o Seele, nicht“', 'Teil I, IV. Recitativo
+      (Basso) „Verstockung kann Gewaltige verblenden“', 'Teil I, VI. Choral „Wohl mir, dass ich Jesum habe“', 'Teil
+      II, VII. Aria (Tenore) „Hilf, Jesu, hilf, dass ich auch dich bekenne“', 'Teil II, VIII. Recitativo (Alto)
+      „Der höchsten Allmacht Wunderhand“', 'Teil II, IX. Aria (Basso) „Ich will von Jesu Wundern singen“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b155a569-2825-4b17-a407-5cc6ce93b077
+  title: 'Kantaten: BWV 4 / 21 / 90 / 140 / 147'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7728bbd6-1fd8-4027-9203-1e480fb56dbe
+  recordings: [a99c7997-0d89-41cc-b476-4b45e351f834, cba7e7a1-4a9f-4548-b28d-6459de9b8d4e]

@@ -1,0 +1,36 @@
+id: thomanerchor-leipzig-undated-11
+performers:
+- name: Thomanerchor Leipzig
+  role: choir
+- name: Rosemarie Lang
+  role: alto
+- name: Hermann Christian Polster
+  role: bass
+- name: Hans-Joachim Rotzsch
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2002
+original_label: null
+works:
+- {bwv: '106', complete: false, movements: ['IIIa. Aria (Alt, Bass) "In deine Hände befehle ich meinen Geist"',
+    'IIIb. Arioso (Bass, Coro Alt) "Heute wirst du mit mir"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9fc3f6af-8c24-4f7c-8f4d-3f4bfd63f52c
+  title: Musik Zur Osterzeit
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 995a8150-123b-4f04-8c2c-904a262dd607
+  recordings: [a4a4bbc0-5131-4fed-ad30-3d5ea1e755fc, c8af72d4-a5eb-41a9-b48d-86569a69b2ba]

@@ -1,0 +1,30 @@
+id: ama-deus-ensemble-undated-3
+performers:
+- name: Ama Deus Ensemble
+  role: ensemble
+- name: Valentin Radu
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2009
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/17c570a5-c167-4f45-8b43-48a42b2c34c6
+  title: The 99 Most Essential Christmas Masterpieces
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: ce2a99ec-da14-4213-a8eb-4931f48f6ba7
+  recordings: [e1494a7e-fbd4-4b8e-bf01-70a15627041a]

@@ -1,0 +1,36 @@
+id: le-banquet-celeste-2018-2
+performers:
+- name: Le Banquet Céleste
+  role: ensemble
+- name: Maude Gratton
+  role: organ
+- name: Damien Guillon
+  role: performer
+- name: Benoit Arnould
+  role: performer
+- name: Céline Scheen
+  role: performer
+- name: Nicholas Scott
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2018]
+  place: Église réformée du Bouclier
+released: 2019
+original_label: null
+works:
+- {bwv: '169', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/78701c2e-f2c1-446c-88ea-9b4baa8f37a0
+  title: Cantatas, BWV 169 & 82
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c2f7a882-83dc-47bc-a97b-591971885611
+  recordings: [28bfd899-a2c0-4cc1-ad59-cbd2f3f8091b]

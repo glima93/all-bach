@@ -1,0 +1,49 @@
+id: amsterdam-baroque-choir-2002-2
+performers:
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Ton Koopman
+  role: conductor
+- name: James Gilchrist
+  role: tenor
+- name: Annette Markert
+  role: alto
+- name: Klaus Mertens
+  role: bass
+- name: Johannette Zomer
+  role: soprano
+- name: Bogna Bartosz
+  role: alto
+- name: Sandrine Piau
+  role: performer
+- name: Christoph Prégardien
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2002, 2003]
+  place: Waalse Kerk
+released: 2006
+original_label: null
+works:
+- {bwv: '177', complete: true}
+- {bwv: '195', complete: true}
+- {bwv: '197', complete: true}
+- {bwv: '200', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/89b8bf27-06ff-4e31-acbf-f0a59f2fb6de
+  title: Cantatas, Volume 21
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7573ab88-b3ee-424a-84ec-3f8581385e5d
+  recordings: [2a81a84a-1951-47aa-9686-6656b99957f2, 99b176a6-1d0c-4a7d-876e-4dc8abfdd397, b3b3e735-8000-4c0e-bba3-c2705803840c,
+    becd406c-494f-4d77-a65b-bd919f87050b, cd8dc44a-d480-45a0-b545-2546dfa4e517, e99d0459-917a-4f6f-9536-5588bc893f61,
+    f40d93d4-ee84-4d3a-8e31-dbf259069cf6, f640c9ea-5722-4541-b8da-c138eedeb99f]

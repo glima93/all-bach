@@ -1,0 +1,38 @@
+id: chor-der-st-hedwigs-kathedrale-berlin-undated-2
+performers:
+- name: Chor der St.-Hedwigs‐Kathedrale Berlin
+  role: choir
+- name: Domkapelle Berlin
+  role: ensemble
+- name: Wolfgang Meyer
+  role: organ
+- name: Roland Bader
+  role: conductor
+- name: Chor der St. Hedwigs‐Kathedrale Berlin
+  role: choir
+- name: Berliner Domkapelle
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Grunewaldkirche
+released: 1987
+original_label: null
+works:
+- {bwv: '191', complete: false, movements: [I. Coro "Gloria in excelsis Deo"]}
+- {bwv: '192', complete: false, movements: [I. Coro "Nun danket alle Gott"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/32703c1a-11e6-4d5a-b0ba-2dd566fd3618
+  title: 'Halleluja: Festliche Chöre'
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 54c24b45-17a0-493b-a444-c20a65ed6ef5
+  recordings: [686b0f81-c492-49d9-b848-34ed6c6ed20b, 74359fb1-a69a-411c-9464-3137f8413c5a]

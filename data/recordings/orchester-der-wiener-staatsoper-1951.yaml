@@ -1,0 +1,36 @@
+id: orchester-der-wiener-staatsoper-1951
+performers:
+- name: Orchester der Wiener Staatsoper
+  role: orchestra
+- name: Hermann Scherchen
+  role: conductor
+- name: Hilde Rössel-Majdan
+  role: contralto
+- name: Alfred Poell
+  role: baritone
+- name: Wiener Kammerchor
+  role: choir
+- name: Waldemar Kmentt
+  role: tenor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1951]
+  place: 'Konzerthaus: Mozart‐Saal'
+released: 2018
+original_label: null
+works:
+- {bwv: '106', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8e51e756-93c1-4f64-b572-c32a5bb9cbe4
+  title: Hermann Scherchen dirige Bach
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 60cc7738-673d-45e3-8cdb-5412e09cb1c5
+  recordings: [440e2ae0-a3c0-47dc-b6bb-acc959c60955, e7d681fb-98c0-4819-a56d-2956120894b9, faf30ae5-c90f-48c4-a98e-8667cf771aa4]

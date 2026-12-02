@@ -1,0 +1,36 @@
+id: st-paul-s-cathedral-choir-undated-2
+performers:
+- name: St Paul’s Cathedral Choir
+  role: choir
+- name: English Chamber Orchestra
+  role: orchestra
+- name: Barry Rose
+  role: conductor
+- name: Neil Black
+  role: oboe
+- name: Kiri Te Kanawa
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1984
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/026058c7-f7ed-472b-b269-86a415fd9124
+  title: Ave Maria
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 60495c91-d736-4476-a442-86a3e6720f68
+  recordings: [62e46d30-541c-4d75-9504-f6e1afccb79c]

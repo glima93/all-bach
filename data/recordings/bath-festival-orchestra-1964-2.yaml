@@ -1,0 +1,32 @@
+id: bath-festival-orchestra-1964-2
+performers:
+- name: Bath Festival Orchestra
+  role: orchestra
+- name: Victoria de los Ángeles
+  role: soprano
+- name: Sir George Thomas Thalben-Ball
+  role: organ
+- name: Yehudi Menuhin
+  role: viola
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1964]
+  place: Temple Church
+released: 2009
+original_label: null
+works:
+- {bwv: '199', complete: false, movements: ['VI. Choral "Ich, dein betrübtes Kind"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/30f07729-2c56-4b67-b6a4-4dbad38db299
+  title: The Great EMI Recordings
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: bc6cebc8-6e51-464e-8589-6ae1c498f5d9
+  recordings: [e97b2b72-dee9-46e7-a11c-f0b8508f8c4b]

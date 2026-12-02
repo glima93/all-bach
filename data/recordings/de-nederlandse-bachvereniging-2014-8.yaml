@@ -1,0 +1,52 @@
+id: de-nederlandse-bachvereniging-2014-8
+performers:
+- name: De Nederlandse Bachvereniging
+  role: ensemble
+- name: Alfredo Bernardini
+  role: conductor
+- name: Benny Aghassi
+  role: bassoon
+- name: Cecilia Bernardi
+  role: violin
+- name: Leo van Doeselaar
+  role: pipe organ
+- name: Robert Franenberg
+  role: double bass
+- name: Siebe Henstra
+  role: harpsichord
+- name: Shunske Sato
+  role: violin
+- name: Lucia Swarts
+  role: cello
+- name: Staas Swierstra
+  role: viola
+- name: Julia Doyle
+  role: soprano
+- name: Jan Kobow
+  role: tenor
+- name: Tim Mead
+  role: alto
+- name: Dominik Wörner
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2014]
+  place: Waalse Kerk
+released: null
+original_label: null
+works:
+- {bwv: '185', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/c9a356d7-7217-41dc-9f2d-84898738639e
+  title: null
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: d7b94f52-d41b-4a01-9679-ceb4f23dba8e
+  recordings: [c9a356d7-7217-41dc-9f2d-84898738639e]

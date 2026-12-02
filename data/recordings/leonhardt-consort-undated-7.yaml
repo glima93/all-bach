@@ -1,0 +1,33 @@
+id: leonhardt-consort-undated-7
+performers:
+- name: Leonhardt-Consort
+  role: orchestra
+- name: Gustav Leonhardt
+  role: conductor
+- name: Sebastian Hennig
+  role: voice
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1998
+original_label: null
+works:
+- {bwv: '151', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b57cae67-4ebc-455b-bc30-46f57e91b6e1
+  title: 'Jauchzet, frohlocket: Famous Christmas Music'
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
+  recordings: [0b092f7a-efd2-4656-895f-8c15a5cffea7]

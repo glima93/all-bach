@@ -1,0 +1,34 @@
+id: i-solisti-di-zagreb-1964-4
+performers:
+- name: I Solisti di Zagreb
+  role: orchestra
+- name: Antonio Janigro
+  role: conductor
+- name: Maureen Forrester
+  role: alto
+- name: Zagrebački solisti
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1964]
+  place: 'Konzerthaus: Großer Saal'
+released: 2013
+original_label: null
+works:
+- {bwv: '169', complete: false, movements: [I. Sinfonia, II. Arioso (Alt) "Gott soll allein mein Herze haben", 'IV.
+      Recitativo (Alt) "Was ist die Liebe Gottes?"', 'V. Aria (Alt) "Stirb in mir, Welt"', VI. Recitativo (Alt)
+      "Doch meint es auch dabei", 'VII. Choral "Du süße Liebe, schenk uns deine Gunst"']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0824ea87-fd5d-431b-9ce0-9d9e9be33fe1
+  title: Bigger Bach Set
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e3573325-ec7c-43c9-8025-80895df6d043
+  recordings: [a8990433-fb0d-4bb0-833c-83b8def89353, edcf1f92-ebcd-427f-9030-cf2317d74c44]

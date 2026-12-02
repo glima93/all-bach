@@ -1,0 +1,34 @@
+id: munchener-bach-chor-undated
+performers:
+- name: Münchener Bach‐Chor
+  role: choir
+- name: Münchener Bach‐Orchester
+  role: orchestra
+- name: Karl Richter
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1978
+original_label: null
+works:
+- {bwv: '147', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/abe692b5-c803-4a94-9485-8d50291ad21d
+  title: Herz Und Mund Und Tat Und Leben (Kantate Am Feste Mariä Heimsuchung, BWV 147) O Ewigkeit, Du Donnerwort
+    (Kantate Am 24. Sonntag N. Trin., BWV 60) (Dialogus Zwischen Furcht Und Hoffnung)
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6257766f-1331-4a57-8009-763febe5dcc9
+  recordings: [0cdba4b5-73b0-4c52-8764-53a199ba5e6a]

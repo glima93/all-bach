@@ -1,0 +1,28 @@
+id: the-bach-ensemble-1976
+performers:
+- name: The Bach Ensemble
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1976]
+  place: Gedächtniskirche Stuttgart
+released: 2000
+original_label: null
+works:
+- {bwv: '152', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4bafabd8-684f-4e4b-ac22-04caf4429512
+  title: Cantatas, BWV 152–155
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8eea2dff-8c06-4a9b-b3f9-4acd0365522a
+  recordings: [1b8e70ad-b467-4b95-9196-df8b5c77eeae]

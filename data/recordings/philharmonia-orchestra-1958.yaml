@@ -1,0 +1,31 @@
+id: philharmonia-orchestra-1958
+performers:
+- name: Philharmonia Orchestra
+  role: orchestra
+- name: Elisabeth Schwarzkopf
+  role: soprano
+- name: Thurston Dart
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1958]
+  place: 'Abbey Road Studios: Studio 1'
+released: 1990
+original_label: null
+works:
+- {bwv: '199', complete: false, movements: ['II. Aria "Stumme Seufzer, stille Klagen"', IV. Aria "Tief gebückt und
+      voller Reue", VIII. Aria "Wie freudig ist mein Herz"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9ec9cd73-3455-41a7-ae06-931e949250fa
+  title: Unveröffentlichte Aufnahmen
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5610302e-bfd9-421c-80e2-03d790a0f5e5
+  recordings: [a0282f12-53dd-432f-b1ae-1558106066ae]

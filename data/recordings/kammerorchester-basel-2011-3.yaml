@@ -1,0 +1,32 @@
+id: kammerorchester-basel-2011-3
+performers:
+- name: Kammerorchester Basel
+  role: orchestra
+- name: Andreas Scholl
+  role: countertenor
+- name: Julia Schröder
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2011]
+  place: Les Dominicains de Haute-Alsace
+released: 2011
+original_label: null
+works:
+- {bwv: '161', complete: false, movements: [IV. Recitativo (Alt) "Der Schluß ist schon gemacht"]}
+- {bwv: '169', complete: true}
+- {bwv: '200', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0f30646d-60d5-4672-a8de-b1e9246493b1
+  title: Bach Cantatas
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 717795bb-cd5e-417f-b4c9-27181ad1e8a4
+  recordings: [05888658-3d84-42cf-99fe-a03468e8ba21, 60a95c31-6d29-497e-b93f-3f88a60f2dd2, 8b0b7972-6aec-4a4d-a410-b779b6a78f15]

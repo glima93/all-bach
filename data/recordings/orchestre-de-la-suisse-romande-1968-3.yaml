@@ -1,0 +1,37 @@
+id: orchestre-de-la-suisse-romande-1968-3
+performers:
+- name: Orchestre de la Suisse Romande
+  role: orchestra
+- name: Tom Krause
+  role: baritone
+- name: Ian Partridge
+  role: tenor
+- name: Helen Watts
+  role: contralto
+- name: Ernest Ansermet
+  role: conductor
+- name: Elly Ameling
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1968]
+  place: Victoria Hall
+released: 2023
+original_label: null
+works:
+- {bwv: '101', complete: false, movements: ['I. Coro "Nimm von uns, Herr, du treuer Gott"', 'VI. Aria (Sopran, Alt)
+      "Gedenk an Jesu bittern Tod"', VII. Choral "Leit uns mit deiner rechten Hand"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a500975b-984b-420d-9efc-310bb275a0ab
+  title: The Stereo Years
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9914f9f9-36c0-4156-8799-6544c60ab08c
+  recordings: [625039e4-ce5f-473e-ac8c-3cbc86cdf4b9, adab2568-3dd6-4b2d-9d21-5d328b26676b]

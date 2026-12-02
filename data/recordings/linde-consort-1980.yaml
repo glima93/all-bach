@@ -1,0 +1,42 @@
+id: linde-consort-1980
+performers:
+- name: Linde Consort
+  role: orchestra
+- name: René Jacobs
+  role: countertenor
+- name: Hans-Martin Linde
+  role: conductor
+- name: Barbara Schlick
+  role: soprano
+- name: Nigel Rogers
+  role: performer
+- name: Basel Boys Choir
+  role: choir
+- name: Knabenkantorei Basel
+  role: choir
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1980]
+  place: Evangelische Kirche
+released: 1997
+original_label: null
+works:
+- {bwv: '161', complete: true}
+- {bwv: '170', complete: true}
+- {bwv: '177', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a5a6fba0-5474-4814-a722-c76a163f8d00
+  title: Cantates, BWV 161, 170 & 177
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 10eb2e67-ebab-4306-8bcf-4447bbfef714
+  recordings: [6396d473-ce6a-4554-a91b-46257b953b77, 6bc3ac1e-c495-4ac3-a748-a704724bd9ec, 85292ca5-be8c-4139-907d-26d32fa8d331,
+    9f432969-4e4b-4b11-877a-da7334e83bb6, a9a65042-e3ef-4aa7-ab33-4a98089e5086, af12a9aa-4101-415b-8831-6e9044c7e534,
+    f2427622-4247-4cf1-b6e0-b6af5974cf14]

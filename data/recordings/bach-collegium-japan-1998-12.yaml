@@ -1,0 +1,37 @@
+id: bach-collegium-japan-1998-12
+performers:
+- name: Bach Collegium Japan
+  role: ensemble
+- name: Masaaki Suzuki
+  role: conductor
+- name: Chiyuki Urano
+  role: performer
+- name: Gerd Türk
+  role: performer
+- name: Midori Suzuki
+  role: performer
+- name: Robin Blaze
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1998]
+  place: 神戸松蔭女子学院大学チャペル
+released: 1999
+original_label: null
+works:
+- {bwv: '179', complete: true}
+- {bwv: '186', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9eca4af4-31c2-4f96-bc22-64e5bc6f9776
+  title: Cantatas, Volume 10
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e64ad5ad-9bdf-4ef1-a943-e1121aca8eef
+  recordings: [14cc7ca3-5f9a-474f-a482-8ab4e99b1996, d4d96f82-82e8-4fb6-b499-1bfbdf7f9908]

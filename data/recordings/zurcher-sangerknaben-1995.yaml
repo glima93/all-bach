@@ -1,0 +1,29 @@
+id: zurcher-sangerknaben-1995
+performers:
+- name: Zürcher Sängerknaben
+  role: choir
+- name: Alphons von Aarburg
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1995]
+  place: null
+released: 1995
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fbb157dc-051e-4280-a9c2-3c361c32b91e
+  title: Ave Maria
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 0d23b3e5-075d-4572-ba7a-d4250a10cfa3
+  recordings: [617d1fba-e6d3-4f03-9d80-f0248142e35a]

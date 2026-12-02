@@ -1,0 +1,32 @@
+id: de-nederlandse-bachvereniging-undated-23
+performers:
+- name: De Nederlandse Bachvereniging
+  role: ensemble
+- name: Matthew Brook
+  role: performer
+- name: Hans-Christoph Rademann
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: Grote Kerk
+released: null
+original_label: null
+works:
+- {bwv: '158', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/6ad4b966-f856-4eee-93c1-dc75065249b3
+  title: null
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: d7b94f52-d41b-4a01-9679-ceb4f23dba8e
+  recordings: [6ad4b966-f856-4eee-93c1-dc75065249b3]

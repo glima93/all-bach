@@ -1,0 +1,28 @@
+id: gloria-undated
+performers:
+- name: Glória
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2011
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/10bf22ab-7475-4e73-b84f-1dcfe096b807
+  title: Classical Gloria
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 96459233-54af-4123-8c1a-2ad0ee430a44
+  recordings: [3ba868e9-9510-4e3f-abcd-b65e9f177bcd]

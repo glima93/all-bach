@@ -1,0 +1,28 @@
+id: mandarins-undated
+performers:
+- name: Mandarins
+  role: ensemble
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2009
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d7690abb-a01b-47a3-8cc2-efa2b890e9b8
+  title: 2009 Drum Corps International World Championships
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9d247019-eea4-416e-96fd-dd2674e8fc69
+  recordings: [13229a4b-63a4-418e-baa3-829328ab1cff]

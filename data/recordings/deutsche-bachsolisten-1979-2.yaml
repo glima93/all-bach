@@ -1,0 +1,34 @@
+id: deutsche-bachsolisten-1979-2
+performers:
+- name: Deutsche Bachsolisten
+  role: orchestra
+- name: Helmut Winschermann
+  role: conductor
+- name: Edita Gruberová
+  role: soprano
+- name: Elly Ameling
+  role: performer
+- name: Gernot Schmalfuss
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1979]
+  place: Wiener Konzerthaus
+released: 1993
+original_label: null
+works:
+- {bwv: '199', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/23b42ba3-927d-4c8a-908c-f15c5f17a34a
+  title: Bach Masterpieces, Volume 5
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 3bf5a484-6a6a-40a2-bbd4-95129f53fbc3
+  recordings: [a86c465b-c3a5-4468-8feb-c440caf2d917]

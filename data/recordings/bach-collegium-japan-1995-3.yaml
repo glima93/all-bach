@@ -24,6 +24,7 @@ works:
 - {bwv: '131', complete: false, movements: ['I. Sinfonia und Chor „Aus der Tiefen rufe ich, Herr, zu dir“', 'III.
       Chor „Ich harre des Herrn, meine Seele harret“', IV. Arie (Tenor) und Choral „Meine Seele wartet auf den Herrn“,
     V. Chor „Israel hoffe auf den Herrn“]}
+- {bwv: '106', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -35,4 +36,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: e64ad5ad-9bdf-4ef1-a943-e1121aca8eef
-  recordings: [3a7e8bd5-0abc-411d-bd5e-85a9329c2bcd]
+  recordings: [3704091b-73e7-4be6-ad68-8c17d3c5d170, 3a7e8bd5-0abc-411d-bd5e-85a9329c2bcd]

@@ -1,0 +1,36 @@
+id: gewandhausorchester-leipzig-1974
+performers:
+- name: Gewandhausorchester Leipzig
+  role: orchestra
+- name: Thomanerchor Leipzig
+  role: choir
+- name: Hans-Joachim Rotzsch
+  role: conductor
+- name: Regina Werner
+  role: performer
+- name: Heidi Riess
+  role: performer
+- name: Hermann Christian Polster
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1974]
+  place: Versöhnungskirche
+released: 1999
+original_label: null
+works:
+- {bwv: '173', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/35962e75-b01e-4d20-8c83-7f994b2c24de
+  title: 'Cantatas V: BWV 173a, 173, 26'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c51f9557-009f-420b-a933-47889780aad3
+  recordings: [86bc46ad-31d8-4812-b8fb-a6f429447685, 97feec58-cca7-4441-b6ad-ea70ac2f9ea3]

@@ -1,0 +1,29 @@
+id: boston-crusaders-undated-2
+performers:
+- name: Boston Crusaders
+  role: ensemble
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2005
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e18ccd1c-f14a-464b-acd3-541b5b60b839
+  title: 2005 Drum Corps International World Championships
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 980e2510-6e65-4c65-8bca-6c27b5643c37
+  recordings: [aa952111-032f-487b-afaf-579fd7ac2f6a]

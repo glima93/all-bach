@@ -1,0 +1,57 @@
+id: concentus-musicus-wien-undated-6
+performers:
+- name: Concentus Musicus Wien
+  role: orchestra
+- name: Tölzer Knabenchor
+  role: choir
+- name: Nikolaus Harnoncourt
+  role: conductor
+- name: Kurt Equiluz
+  role: tenor
+- name: Gerhard Schmidt‐Gaden
+  role: performer
+- name: Robert Holl
+  role: bass
+- name: Helmut Wittek
+  role: performer
+- name: Panito Iconomou
+  role: performer
+- name: Paul Esswood
+  role: performer
+- name: Christian Immler
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1994
+original_label: null
+works:
+- {bwv: '167', complete: true}
+- {bwv: '168', complete: true}
+- {bwv: '169', complete: true}
+- {bwv: '177', complete: true}
+- {bwv: '178', complete: true}
+- {bwv: '179', complete: true}
+- {bwv: '182', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8145396b-7ab3-46ff-a108-7211d145b737
+  title: 'Das Kantatenwerk/Sacred Cantatas, Volume 9: BWV 163-182'
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9b891046-35af-4eb0-a058-eba4c9b8d01f
+  recordings: [057eb396-20ad-47cc-bb2f-5ea41ed66864, 1507e835-01eb-48d7-a5b9-0484a42a27a0, 2718dd30-119e-413f-bc70-7f66a54e26c4,
+    28c010ef-7dfb-4d39-a7d9-29e67597d79b, 57ce697d-f93d-4e99-892d-910712697a43, 5d15e7ee-5c74-4320-b4fb-dc4bd1bae181,
+    736591b9-8a9d-4824-9f7b-6b64fb0d3a3b, 947d8488-9b10-4f4d-8a80-e6a4d698dfe5, ac1bc5f4-e993-4eeb-855b-072c07e5014b,
+    ae073ef3-fd00-4784-ba34-50696c75a50e, aed8afcf-c34b-4913-bf06-b72b354295ff, c6d5e9f1-e3f5-413e-accd-c01ff7ead220,
+    d394f1e5-2e9f-4ba0-96da-696355bd97cf, f9660de0-fb8f-4204-b8b2-258e25d28837]

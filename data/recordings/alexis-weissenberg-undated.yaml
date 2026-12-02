@@ -1,0 +1,28 @@
+id: alexis-weissenberg-undated
+performers:
+- name: Alexis Weissenberg
+  role: piano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: Chiesa di San Francesco d'Assisi
+released: 1995
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a17e2de1-76f6-4ae4-b751-742c29dd8d8e
+  title: Bach / Haydn / Schumann
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With piano, piano.
+musicbrainz:
+  artist: 3853264a-83d9-4197-9de3-c0157a9f7266
+  recordings: [72cbcb72-e04c-44b4-aecf-644b96b1b117]

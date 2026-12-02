@@ -1,0 +1,28 @@
+id: il-gardellino-2002-2
+performers:
+- name: Il Gardellino
+  role: orchestra
+- name: Marcel Ponseele
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2002]
+  place: Église Saint-Apollinaire
+released: 2004
+original_label: null
+works:
+- {bwv: '156', complete: false, movements: [I. Sinfonia]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ce024683-c7da-4336-a8ca-69890dd755f9
+  title: Baroque Oboe Concertos
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d0f2aa72-20bd-4ab9-b47c-0256fd01d2c6
+  recordings: [e18c59b8-7fe6-4ae8-a929-8893b71f1a27]

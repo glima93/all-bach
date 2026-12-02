@@ -1,0 +1,38 @@
+id: orchestre-de-chambre-de-lausanne-1976-3
+performers:
+- name: Orchestre de Chambre de Lausanne
+  role: orchestra
+- name: Ensemble Vocal de Lausanne
+  role: choir
+- name: Michel Corboz
+  role: conductor
+- name: Uta Spreckelsen
+  role: soprano
+- name: Naoko Ihara
+  role: performer
+- name: John Elwes
+  role: performer
+- name: Philippe Huttenlocher
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1976]
+  place: Salle de spectacles de Chisaz
+released: 2022
+original_label: null
+works:
+- {bwv: '198', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/52fbba97-bbaf-4e5e-be21-20abd43aa2b9
+  title: 'The Complete Erato Recordings: Baroque & Renaissance Eras'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d9cf920f-3b1d-4577-a104-5a3d462cefa6
+  recordings: [22923bb3-86c6-4420-97b4-3ec3f414ab06, ca06d282-1981-4ed7-8b5a-e9850c5c047c]

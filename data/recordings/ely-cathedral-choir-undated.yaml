@@ -1,0 +1,28 @@
+id: ely-cathedral-choir-undated
+performers:
+- name: Ely Cathedral Choir
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1991
+original_label: null
+works:
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/40fb6f3d-bd26-44fb-98f0-d6e5add6ec3f
+  title: Sacred Choruses
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9439b8e7-1dd8-4b33-a2ed-eb84a1cfe089
+  recordings: [c60ab0f6-7f6f-476a-a2ee-6927bc1b3411]
