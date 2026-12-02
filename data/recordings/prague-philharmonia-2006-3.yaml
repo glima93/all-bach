@@ -6,8 +6,6 @@ performers:
   role: soprano
 - name: Shuntaro Sato
   role: conductor
-- name: Pražská komorní filharmonie
-  role: orchestra
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
@@ -18,6 +16,7 @@ released: 2007
 original_label: null
 works:
 - {bwv: '32', complete: false, movements: ['I. Aria (Soprano) "Liebster Jesu, mein Verlangen"']}
+- {bwv: '151', complete: false, movements: ['I. Aria (Sopran) "Süßer Trost, mein Jesus kömmt"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -30,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: ee5f17c2-2067-4c2d-b2f5-14719d889014
-  recordings: [78659b17-b04a-483d-b02c-c1017881b427]
+  recordings: [78659b17-b04a-483d-b02c-c1017881b427, c16e7219-53c3-45d9-8430-f25720b20785]

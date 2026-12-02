@@ -13,6 +13,7 @@ released: null
 original_label: null
 works:
 - {bwv: '51', complete: false, movements: [I. Aria "Jauchzet Gott in allen Landen"]}
+- {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
 links:
 - platform: musicbrainz
   kind: release
@@ -26,4 +27,4 @@ help_wanted:
 notes: With synthesizer.
 musicbrainz:
   artist: ed099a02-4dd1-4920-97a5-8fd780e330d7
-  recordings: [4235772a-00a7-46dd-86cb-36b881aa127f]
+  recordings: [14b7a12e-b465-4e5d-bf7c-8a1e84ec83b0, 4235772a-00a7-46dd-86cb-36b881aa127f]

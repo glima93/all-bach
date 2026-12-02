@@ -3,7 +3,7 @@ performers:
 - name: Kammerorchester Basel
   role: orchestra
 instrument: voices-and-instruments
-performance_practice: unknown
+performance_practice: historical
 arrangement: false
 recorded:
   years: [2011]
@@ -12,6 +12,9 @@ released: 2011
 original_label: null
 works:
 - {bwv: '150', complete: false, movements: [I. Sinfonia]}
+- {bwv: '161', complete: false, movements: [IV. Recitativo (Alt) "Der Schluß ist schon gemacht"]}
+- {bwv: '169', complete: true}
+- {bwv: '200', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -23,4 +26,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 717795bb-cd5e-417f-b4c9-27181ad1e8a4
-  recordings: [aa0f74a3-0a70-42e4-bc9c-2e443fe34e17]
+  recordings: [05888658-3d84-42cf-99fe-a03468e8ba21, 60a95c31-6d29-497e-b93f-3f88a60f2dd2, 8b0b7972-6aec-4a4d-a410-b779b6a78f15,
+    aa0f74a3-0a70-42e4-bc9c-2e443fe34e17]

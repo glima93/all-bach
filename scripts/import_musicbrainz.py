@@ -1581,6 +1581,41 @@ INSTRUMENTS = {
     "bass viol": "viola-da-gamba", "treble recorder / alto recorder": "recorder",
 }
 SAME_PERSON = {"鈴木雅明": "Masaaki Suzuki", "Александр Титов": "Alexander Titov", "정명훈": "Myung-Whun Chung", "寺神戸亮": "Ryo Terakado"}
+# One group credited under two or more names on one recording (local-language names, old and new names, an
+# umbrella credit next to the group's own), run 30. The first one credited stays.
+GROUP_ALIASES = [
+    ("Chamber Orchestra of the Warsaw Philharmonic", "Orkiestra Kameralna Filharmonii Narodowej"),
+    ("Failoni Chamber Orchestra", "Failoni Kamarazenekar", "Budapest Failoni Chamber Orchestr", "Budapest Failoni Chamber Orchestra"),
+    ("Hungarian Radio Choir", "Magyar Rádió énekkara", "Magyar Rádió és Televízió énekkara"),
+    ("I Solisti di Zagreb", "Zagrebački solisti"),
+    ("Ostrobothnian Chamber Orchestra", "Keski‐Pohjanmaan Kamariorkesteri", "Keski-Pohjanmaan Kamariorkesteri"),
+    ("Prague Philharmonia", "Pražská komorní filharmonie"),
+    ("Netherlands Chamber Orchestra", "Nederlands Kamerorkest"),
+    ("Klaipėda Chamber Orchestra", "Klaipėdos kamerinis orkestras"),
+    ("Swedish Radio Choir", "Radiokören"),
+    ("Orchestre de Chambre de la Sarre", "Kammerorchester des Saarländischen Rundfunks"),
+    ("Ensemble vocal Yves Rudelle", "Yves Rudelle Vocal Ensemble"),
+    ("Camerata Academica of Salzburg", "Camerata Academica Salzburg", "Camerata Salzburg"),
+    ("Chor der St.-Hedwigs‐Kathedrale Berlin", "Chor der St. Hedwigs‐Kathedrale Berlin"),
+    ("Domkapelle Berlin", "Berliner Domkapelle"),
+    ("BBC Welsh Chorus", "BBC National Chorus of Wales"),
+    ("The Choir of St John’s College, Cambridge", "Choir of St John’s College, Cambridge", "Choir of St John's College, Cambridge"),
+    ("Thomanerchor Leipzig", "Thomanerchor"),
+    ("Gewandhausorchester Leipzig", "The Gewandhaus Orchestra of Leipzig"),
+    ("The New Symphony Orchestra mit Chor", "New Symphony Orchestra of London"),
+    ("The Orchestra of Emmanuel Music", "The Orchestra and Chorus of Emmanuel Music"),
+    ("Publick Musick", "Publick Musick Orchestra and Choir"),
+    ("Pulcinella", "Pulcinella Orchestra"),
+    ("Pygmalion", "Ensemble Pygmalion"),
+    ("Pforzheimer Kammerorchester", "Pforzheim Chamber Orchestra", "Südwestdeutsches Kammerorchester Pforzheim"),
+    ("Les petits chanteurs de Versailles", "Les petits chanteurs de Saint-François de Versailles"),
+    ("Sinfonie Saint-Julien", "Les Musiciens de Saint-Julien"),
+    ("Deutsche Bachsolisten", "German Bach Orchestra"),
+    ("Wandsworth School Choir", "Wandsworth School Boys’ Choir", "Wandsworth School Boys' Choir"),
+    ("Gabrieli Players", "Gabrieli Consort & Players"),
+    ("Gaechinger Cantorey", "Gächinger Kantorei Stuttgart"),
+    ("Basel Boys Choir", "Knabenkantorei Basel"),
+]
 IMPLIED = {"1048": {1: [0, 2]},
            "127": {5: [0, 1, 2, 3, 4]},  # the appendix version of the opening chorus (run 29): a set with I–V is complete
            "811": {4: [3]}}  # the Double of English Suite No. 6 is usually on the Sarabande's track
@@ -1677,6 +1712,7 @@ CHAMBER_OTHER_SOLO = re.compile(r"\bharp\b|pardessus|bandone|bassoon|fagott|pan 
 NOT_INSTRUMENTS = {"solo"}
 # Performer names that are groups even when MusicBrainz gives no artist type.
 SCORINGS: dict[str, str] = {}  # scoring of each work, set in main()
+WORK_COLLECTION: dict[str, str] = {}
 SNAPSHOT_BWVS: set[str] = set()  # the works of the snapshot being imported, set in main()
 GROUP_NAME = re.compile(r"\bensemble\b|orchest|consort|collegium|camerata|soloists|sinfonia", re.I)
 # Release titles that mean an arrangement (film and game soundtracks, lessons, nursery and relaxation albums).
@@ -2207,6 +2243,45 @@ JOIN_BY_SNAPSHOT.setdefault("church-cantatas-4", {}).update({
     "8ba9044c-3fc4-404c-9a1a-0aed78f86794": ("5d78bd60-130d-4f45-8ecd-ad51bd1ce77c", "the same recording on a compilation (checker, run 30)"),
     "fcbd861e-9990-4d72-bf11-d3bf12db0f9c": ("5d78bd60-130d-4f45-8ecd-ad51bd1ce77c", "the same recording on a compilation (checker, run 30)"),
     "74460683-a292-46bb-8e18-ca958ecb9b9a": ("8cc2fec2-88d1-4020-a79a-5c6aa70db272", "Neil Black and Leppard's recording again on a compilation (checker, run 30)"),
+})
+
+# Run 30: the open findings, settled (decided with Gonçalo).
+OVERRIDE_BY_SNAPSHOT.setdefault("church-cantatas-3", {}).update({
+    "1a896577-9f3c-4956-817b-7c98f618b844": ({'performers': [{'name': 'English Baroque Soloists', 'role': 'orchestra'}, {'name': 'Monteverdi Choir', 'role': 'choir'}, {'name': 'Sir John Eliot Gardiner', 'role': 'conductor'}, {'name': 'Nancy Argenta', 'role': 'soprano'}, {'name': 'Michael Chance', 'role': 'countertenor'}, {'name': 'Anthony Rolfe Johnson', 'role': 'tenor'}, {'name': 'Stephen Varcoe', 'role': 'bass'}], 'place': 'St John’s, Smith Square'}, "the 1989 performers; the Cadogan Hall reissue's later singers dropped (run 30, decided with Gonçalo)"),
+    "c4161b5d-94d9-4d6d-b796-484682f55354": ({'notes': "MusicBrainz credits E. Power Biggs (organ) with Rotzsch and the Gewandhaus orchestra on this NPR compilation; probably Rotzsch's recording with the Thomanerchor. Not checked."}, "mixed credits on a compilation (run 30, decided with Gonçalo)"),
+})
+JOIN_BY_SNAPSHOT.setdefault("church-cantatas-3", {}).update({
+    "13b51bcf-3a33-4204-adb9-78e7ea669a95": ("74257b7c-c8b8-43a4-8492-5f9d50276f84", "Antal's Naxos BWV 147 chorale again on Life and Works (run 30, decided with Gonçalo)"),
+    "002cc650-165c-4e9f-8686-7572cf899edb": ("138e38aa-4be9-4fe0-848e-b2f8b4704e10", "Rilling's 1976-77 BWV 147 chorale again on a compilation (run 30, decided with Gonçalo)"),
+    "66c9f408-62fa-40e6-8738-185c32685ee7": ("372ffd48-d4de-408e-b2c5-6cebb6fc3b66", "Harnoncourt's BWV 147 chorale again on compilations (run 30, decided with Gonçalo)"),
+    "91567bf6-a252-4bdb-aea9-e66e0af3ada2": ("372ffd48-d4de-408e-b2c5-6cebb6fc3b66", "Harnoncourt's BWV 147 chorale again on compilations (run 30, decided with Gonçalo)"),
+    "5613b6ce-d856-4b83-9f93-7b191d1878e5": ("81129931-6847-4683-9a38-c81b771ce272", "Herreweghe's 2012 BWV 105 aria again on Klara Serveert 3 (run 30, decided with Gonçalo)"),
+    "906d0895-36f7-4531-a3e6-829104c65392": ("56904245-f730-493d-818c-a82740b82f41", "Parrott's BWV 106 Sonatina on the same release as his BWV 147 chorale (run 30, decided with Gonçalo)"),
+    "0cdba4b5-73b0-4c52-8764-53a199ba5e6a": ("887a24f1-1ea3-4ad9-a2e4-c01aedd045ae", "Richter's 1961 BWV 147 on a 1978 coupling with BWV 60 and on a compilation (run 30, decided with Gonçalo)"),
+    "1fd6187c-53f8-4514-a2d8-d5fe806d7cfb": ("887a24f1-1ea3-4ad9-a2e4-c01aedd045ae", "Richter's 1961 BWV 147 on a 1978 coupling with BWV 60 and on a compilation (run 30, decided with Gonçalo)"),
+    "02d87164-3f7e-4f0c-b42f-33e7050f76de": ("1a896577-9f3c-4956-817b-7c98f618b844", "Gardiner's 1989 BWV 106 again on Easter Oratorio / Actus Tragicus (1997); its later singers' credits are the album's (run 30, decided with Gonçalo)"),
+    "22ff216a-87dd-42d5-8da2-b0e180ad9083": ("941148cb-5b3e-445b-8395-cc4d531da65d", "Suzuki's BWV 105 soprano aria again on Bach for Japan (2012) (run 30, decided with Gonçalo)"),
+})
+OVERRIDE_BY_SNAPSHOT.setdefault("church-cantatas-4", {}).update({
+    "bf236df2-0dc4-404b-bfeb-60380a86bc4a": ({'performers': [{'name': 'Leonhardt‐Consort', 'role': 'orchestra'}, {'name': 'Alfred Deller', 'role': 'countertenor'}, {'name': 'Gustav Leonhardt', 'role': 'conductor'}, {'name': 'Nikolaus Harnoncourt', 'role': 'viola da gamba'}]}, "the Vanguard reissue credits the Deller Consort, who do not sing in BWV 170 (run 30, decided with Gonçalo)"),
+    "0c8b17ec-f5c8-44d2-bac9-c45f293dfac5": ({'performers': [{'name': 'Leonhardt‐Consort', 'role': 'orchestra'}, {'name': 'Collegium Vocale Gent', 'role': 'choir'}, {'name': 'Knabenchor Hannover', 'role': 'choir'}, {'name': 'Gustav Leonhardt', 'role': 'conductor'}, {'name': 'Heinz Hennig', 'role': 'chorus master'}, {'name': 'Philippe Herreweghe', 'role': 'chorus master'}, {'name': "Jan Patrick O'Farrell", 'role': 'soprano'}, {'name': 'René Jacobs', 'role': 'alto'}, {'name': 'John Elwes', 'role': 'tenor'}, {'name': 'Harry van der Kamp', 'role': 'bass'}, {'name': 'Max van Egmond', 'role': 'bass'}, {'name': 'Siebe Henstra', 'role': 'harpsichord'}], 'years': [1988], 'place': 'Lutherse Kerk, Haarlem'}, "Leonhardt's Vol. 45 credits (Teldec); the Bach 333 row's Harnoncourt credits dropped (run 30, decided with Gonçalo)"),
+    "2eefdf13-9de8-40c2-bfa6-9a9ce4b9c906": ({'years': [1983]}, "Rilling's BWV 198 with its closing chorus: 1983 (run 30, decided with Gonçalo)"),
+    "fca18d9a-3332-4f8e-80ed-d7e869d330e8": ({'arrangement': True}, "Hilary Hahn's violin takes the obbligato of the BWV 197 aria on Violin and Voice (run 30, decided with Gonçalo)"),
+    "4460ee0d-df05-4d43-b53f-6b6663f8c3c1": ({'arrangement': True}, "the soprano aria of BWV 151 sung by a choir (run 30, decided with Gonçalo)"),
+    "872a351d-b801-48fa-8436-b968fa4633c3": ({'performance_practice': 'historical'}, "the Netherlands Bach Society's Young Bach Fellows play period instruments (run 30, decided with Gonçalo)"),
+    "e74e3911-c224-499b-928e-ab00505d23a7": ({'performers': [{'name': 'Orchestre de Collegium Vocale Gent', 'role': 'orchestra'}, {'name': 'Collegium Vocale Gent', 'role': 'choir'}, {'name': 'Philippe Herreweghe', 'role': 'conductor'}, {'name': 'Andreas Scholl', 'role': 'alto'}]}, "Collegium Vocale Gent is the choir, not a second orchestra (run 30, decided with Gonçalo)"),
+})
+EXCLUDE_BY_SNAPSHOT.setdefault("church-cantatas-4", {}).update({
+    "18e7bca8-a64c-4d1f-954c-17f13ecf1da6": "Biller's Matthäus-Passion release: a Passion chorale mislinked to the closing chorale of BWV 194 (run 30, decided with Gonçalo)",
+})
+JOIN_BY_SNAPSHOT.setdefault("church-cantatas-4", {}).update({
+    "cebab6f5-427a-4d1a-a616-e3335595febd": ("0ef67afd-5059-4d0e-be41-2fa706209308", "van Veldhoven's BWV 196 again on Aangenaam Klassiek 2008 (run 30, decided with Gonçalo)"),
+    "51a3a04e-eca8-4470-890d-00aaa305a27e": ("a0282f12-53dd-432f-b1ae-1558106066ae", "Schwarzkopf and Dart's 1958 BWV 199 again on Twenty Masterpieces (run 30, decided with Gonçalo)"),
+    "e4bd521f-de01-4e56-ac21-418d4d7e51af": ("bf236df2-0dc4-404b-bfeb-60380a86bc4a", "Deller and Leonhardt's 1954 BWV 170 on The Complete Vanguard Recordings (run 30, decided with Gonçalo)"),
+    "72ce5afb-1820-40a9-a3fa-e959ddfd0980": ("0c8b17ec-f5c8-44d2-bac9-c45f293dfac5", "Leonhardt's BWV 197 and 198 (Das Kantatenwerk Vol. 45, Haarlem 1988): the arias on Vol. 10 and the reissue on Bach 333, which credits Harnoncourt by mistake (run 30, decided with Gonçalo)"),
+    "c1f3ef5d-c8e1-4a3a-b84b-6a814be25f2d": ("0c8b17ec-f5c8-44d2-bac9-c45f293dfac5", "Leonhardt's BWV 197 and 198 (Das Kantatenwerk Vol. 45, Haarlem 1988): the arias on Vol. 10 and the reissue on Bach 333, which credits Harnoncourt by mistake (run 30, decided with Gonçalo)"),
+    "f650bed5-5368-477c-82d4-c834de31ce0a": ("0c8b17ec-f5c8-44d2-bac9-c45f293dfac5", "Leonhardt's BWV 197 and 198 (Das Kantatenwerk Vol. 45, Haarlem 1988): the arias on Vol. 10 and the reissue on Bach 333, which credits Harnoncourt by mistake (run 30, decided with Gonçalo)"),
+    "5db9ad1f-afbc-4e9b-b06d-a8a391afda7b": ("2eefdf13-9de8-40c2-bfa6-9a9ce4b9c906", "Rilling's BWV 198: the closing chorus, dated 1976, on the same release as I-IX (1983) (run 30, decided with Gonçalo)"),
 })
 
 def _dumper():
@@ -2741,7 +2816,9 @@ def from_perf(perf: dict, bwvs: list[str], moves: dict[str, list[str]], native: 
 
 
 def same_person(performers: list) -> list:
-    """Drop the second credit of one person named in two scripts (SAME_PERSON), keeping the more specific role."""
+    """Drop the second credit of one person named in two scripts (SAME_PERSON), keeping the more specific role,
+    and the later credits of one group named in two ways (GROUP_ALIASES): the first one credited stays, so no
+    file changes its name."""
     out = [dict(p) for p in performers]
     for alias, canon in SAME_PERSON.items():
         a = next((p for p in out if p["name"] == alias), None)
@@ -2750,10 +2827,17 @@ def same_person(performers: list) -> list:
             if c["role"] == "performer":
                 c["role"] = a["role"]
             out.remove(a)
+    for names in GROUP_ALIASES:
+        keys = {name_key(n) for n in names}
+        hits = [p for p in out if name_key(p["name"]) in keys]
+        for p in hits[1:]:
+            if hits[0]["role"] == "performer":
+                hits[0]["role"] = p["role"]
+            out.remove(p)
     return out
 
 
-def merge(old: dict, new: dict) -> dict:
+def merge(old: dict, new: dict, sibling: bool = False) -> dict:
     """Fill gaps in an existing file from MusicBrainz without overwriting anything."""
     out = dict(old)
     if old.get("performers"):
@@ -2774,7 +2858,7 @@ def merge(old: dict, new: dict) -> dict:
     # collected a day after the other secular cantatas, on discs already filed); the works it lists are left
     # as they are, and a file of another collection that a recording matched keeps its works.
     have = {w["bwv"] for w in old["works"]}
-    if have & SNAPSHOT_BWVS:
+    if have & SNAPSHOT_BWVS or sibling:  # run 30: or a file of another part of the same collection (main())
         out["works"] += [w for w in new["works"] if w["bwv"] not in have]
     elif dropped := [w["bwv"] for w in new["works"] if w["bwv"] not in have]:
         # Run 29: a row whose recording is filed under another collection loses these works; say so.
@@ -2908,6 +2992,8 @@ def main(snapshot: str) -> int:
     # Scoring of the works, for telling soloists from transcriptions in orchestral works. Snapshots from the
     # browser collector (no "mode" key) keep their original rules, so re-importing them changes nothing.
     scorings = {w["bwv"]: w.get("scoring") or "" for _, w in load("works")}
+    WORK_COLLECTION.clear()
+    WORK_COLLECTION.update({w["bwv"]: w.get("collection") for _, w in load("works")})
     SCORINGS.clear()
     SCORINGS.update(scorings)
     scoring = " ".join(scorings.get(b, "") for b in bwvs) if data.get("mode") == "ensemble" else None
@@ -3043,8 +3129,36 @@ def main(snapshot: str) -> int:
                     target = path
                 if target:
                     break
+        # Run 30: a collection imported in parts (the Church Cantatas) has discs with cantatas of two parts. A row
+        # that matches no file goes into a file of another part of the same collection with the same release, the
+        # same recording years and the same lead performer, as join_by_release() does within one part.
+        sibling = False
+        if target is None and perf["releases"] and Path(snapshot).stem.removeprefix("musicbrainz-") in JOIN_BY_RELEASE:
+            colls = {WORK_COLLECTION.get(b) for b in bwvs}
+            url = f"https://musicbrainz.org/release/{perf['releases'][0]['id']}"
+            for path, r in existing.items():
+                works = {w["bwv"] for w in r["works"]}
+                if (path in used_paths or not r.get("musicbrainz") or not works or works & set(bwvs)
+                        or {WORK_COLLECTION.get(b) for b in works} != colls
+                        or url not in {l["url"] for l in r["links"]}
+                        or sorted((r.get("recorded") or {}).get("years") or []) != sorted(perf["years"])
+                        or norm(r["performers"][0]["name"]) != main_name):
+                    continue
+                target, sibling = path, True
+                break
         if target is not None:
-            results.append((target, merge(existing[target], new)))
+            merged_rec = merge(existing[target], new, sibling)
+            # Run 30: what an override sets also holds for a file already on disk (merge() fills gaps only), so a
+            # fix for a file of an earlier run takes effect when its snapshot is imported again.
+            if key in overrides:
+                fix = overrides[key][0]
+                for k in ("performers", "performance_practice", "arrangement", "notes", "released"):
+                    if k in fix:
+                        merged_rec[k] = [dict(p) for p in fix[k]] if k == "performers" else fix[k]
+                for k in ("years", "place"):
+                    if k in fix:
+                        merged_rec["recorded"] = {**merged_rec["recorded"], k: Flow(fix[k]) if k == "years" else fix[k]}
+            results.append((target, merged_rec))
             used_paths.add(target)
         else:
             results.append((None, new))

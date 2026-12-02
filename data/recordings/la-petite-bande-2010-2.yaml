@@ -22,6 +22,7 @@ released: 2017
 original_label: null
 works:
 - {bwv: '122', complete: true}
+- {bwv: '151', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -34,4 +35,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 1ce79c93-e3c5-42c7-b09e-6b43a2d1fdd2
-  recordings: [28b44871-f790-4b16-9f7a-9ccfbc80712a]
+  recordings: [02378602-2bc8-4222-b0fb-0661f245df69, 28b44871-f790-4b16-9f7a-9ccfbc80712a]

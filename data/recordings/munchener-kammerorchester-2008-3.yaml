@@ -27,6 +27,7 @@ original_label: null
 works:
 - {bwv: '58', complete: false, movements: [III. Aria (Soprano) "Ich bin vergnügt in meinem Leiden"]}
 - {bwv: '59', complete: false, movements: [IV. Aria (Basso) "Die Welt mit allen Königreichen"]}
+- {bwv: '158', complete: false, movements: ['II. Aria (Bass) con Choral (Sop) "Welt, ade, ich bin dein müde"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -38,4 +39,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 6cd8706c-2bf1-4406-8377-187136acb110
-  recordings: [7e3e14d5-2dab-45ba-9c6e-d35b5d848e52, cd353445-2006-4319-9ef9-24efa01ae465]
+  recordings: [4ebe016b-a197-4d3f-8431-adc9f023ceb7, 7e3e14d5-2dab-45ba-9c6e-d35b5d848e52, cd353445-2006-4319-9ef9-24efa01ae465]

@@ -18,6 +18,8 @@ works:
 - {bwv: '52', complete: false, movements: [I. Sinfonia]}
 - {bwv: '54', complete: true}
 - {bwv: '82', complete: true}
+- {bwv: '170', complete: true}
+- {bwv: '174', complete: false, movements: [I. Sinfonia]}
 links:
 - platform: musicbrainz
   kind: release
@@ -29,4 +31,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 93f71f5a-9fad-48de-bd4a-25ffd625b3d6
-  recordings: [4fb31de9-3915-4af2-a388-a3af28887442, 56c1f36b-4fe1-4595-a7fa-5bf4ff2b7bb4, f2dab816-741b-4825-bfa5-7e3c4641492d]
+  recordings: [4fb31de9-3915-4af2-a388-a3af28887442, 56c1f36b-4fe1-4595-a7fa-5bf4ff2b7bb4, 5c43b651-4ac9-422f-b45a-46a2fb043428,
+    8c203772-3368-4fbd-bf68-4d23fc48059f, f2dab816-741b-4825-bfa5-7e3c4641492d]

@@ -10,8 +10,6 @@ performers:
   role: oboe
 - name: Salzburger Bachchor
   role: choir
-- name: Camerata Salzburg
-  role: orchestra
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
@@ -23,6 +21,7 @@ original_label: null
 works:
 - {bwv: '56', complete: true}
 - {bwv: '82', complete: true}
+- {bwv: '158', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -34,4 +33,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: f83945a5-1612-4eb3-b529-5236c6e6755e
-  recordings: [09dac57d-ebda-434e-bd23-6fdd2276b9ef, 2c160d1f-1a81-43b3-bbfd-c5d93d79ff21]
+  recordings: [09dac57d-ebda-434e-bd23-6fdd2276b9ef, 2c160d1f-1a81-43b3-bbfd-c5d93d79ff21, 494b6042-c121-41fb-815d-762866e9084e]

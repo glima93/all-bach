@@ -18,10 +18,11 @@ arrangement: false
 recorded:
   years: [1994]
   place: St. Stephen’s Church
-released: null
+released: 2007
 original_label: null
 works:
 - {bwv: '131', complete: true}
+- {bwv: '182', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -33,4 +34,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: cfc35bbe-7855-4674-a8f9-9d5e2cb31ff9
-  recordings: [19250b4a-48c8-4baa-af00-1416fcac3d48]
+  recordings: [19250b4a-48c8-4baa-af00-1416fcac3d48, d8addad8-f12c-4c50-b2b9-94957671c077]

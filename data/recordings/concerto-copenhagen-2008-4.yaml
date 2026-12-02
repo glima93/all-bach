@@ -17,6 +17,7 @@ original_label: null
 works:
 - {bwv: '12', complete: false, movements: [I. Sinfonia]}
 - {bwv: '30', complete: false, movements: ['Teil I, V. Aria (Alto) "Kommt, ihr angefochtnen Sünder"']}
+- {bwv: '197', complete: false, movements: [III. Aria (Alt) "Schläfert allen Sorgenkummer"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -29,4 +30,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 7dfcbf3a-84c1-4fcd-8428-03589244b125
-  recordings: [2352d11d-c2d3-40c2-a44c-9a5cc70b2669, 52375387-7af8-408c-b06a-2a80cbda7ed7]
+  recordings: [2352d11d-c2d3-40c2-a44c-9a5cc70b2669, 52375387-7af8-408c-b06a-2a80cbda7ed7, 93467660-791e-433e-b130-a49af40fdc5d]

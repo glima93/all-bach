@@ -16,6 +16,7 @@ released: 2018
 original_label: null
 works:
 - {bwv: '55', complete: true}
+- {bwv: '189', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -29,4 +30,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: f461b350-a814-4341-b427-c8fd59430d1f
-  recordings: [5f52035a-ec1b-4a87-90fb-af50a3422992]
+  recordings: [5f0cf789-acc8-49ad-9711-39089335df6e, 5f52035a-ec1b-4a87-90fb-af50a3422992]

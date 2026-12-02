@@ -16,6 +16,8 @@ released: 2007
 original_label: null
 works:
 - {bwv: '35', complete: true}
+- {bwv: '169', complete: true}
+- {bwv: '200', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: e64ad5ad-9bdf-4ef1-a943-e1121aca8eef
-  recordings: [d5a05317-9e7d-4173-bf8d-c82c1ab2ca59]
+  recordings: [320be266-72b1-4d6b-bf52-2f453b455daf, d5a05317-9e7d-4173-bf8d-c82c1ab2ca59, fcdd3d9d-ca6f-4248-802b-ccedf41665e8]

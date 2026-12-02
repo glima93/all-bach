@@ -6,14 +6,14 @@ performers:
   role: choir
 - name: Sir John Eliot Gardiner
   role: conductor
-- name: Michael Chance
-  role: performer
-- name: Stephen Varcoe
-  role: bass
 - name: Nancy Argenta
   role: soprano
+- name: Michael Chance
+  role: countertenor
 - name: Anthony Rolfe Johnson
   role: tenor
+- name: Stephen Varcoe
+  role: bass
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false
@@ -24,6 +24,7 @@ released: 1990
 original_label: null
 works:
 - {bwv: '106', complete: true}
+- {bwv: '198', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -35,4 +36,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: bae23557-5de4-4510-9234-caea078c34b4
-  recordings: [1a896577-9f3c-4956-817b-7c98f618b844, c9ed99b3-b2c4-433e-941d-eabe0df3dc0b]
+  recordings: [02d87164-3f7e-4f0c-b42f-33e7050f76de, 1a896577-9f3c-4956-817b-7c98f618b844, c9ed99b3-b2c4-433e-941d-eabe0df3dc0b,
+    e270f516-04a4-4ea4-baf0-0c57a4a65fb8]

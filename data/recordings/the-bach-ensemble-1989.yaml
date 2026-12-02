@@ -12,11 +12,12 @@ arrangement: false
 recorded:
   years: [1989]
   place: Methuen Memorial Music Hall
-released: null
+released: 1998
 original_label: null
 works:
 - {bwv: '56', complete: true}
 - {bwv: '82', complete: true}
+- {bwv: '158', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -28,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 8eea2dff-8c06-4a9b-b3f9-4acd0365522a
-  recordings: [1007e436-774a-43c8-8d72-e6299c60ef3f, ecb06a85-b6dd-48df-9a70-9d18e01a5b63]
+  recordings: [1007e436-774a-43c8-8d72-e6299c60ef3f, b902d0d6-4828-4fa4-9459-dddda0eca5ea, ecb06a85-b6dd-48df-9a70-9d18e01a5b63]

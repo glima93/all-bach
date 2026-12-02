@@ -24,6 +24,11 @@ released: 1989
 original_label: null
 works:
 - {bwv: '90', complete: true}
+- {bwv: '147', complete: false, movements: ['Teil I, I. Coro „Herz und Mund und Tat und Leben“', 'Teil I, II. Recitativo
+      (Tenore) „Gebenedeiter Mund!“', 'Teil I, III. Aria (Alto) „Schäme dich, o Seele, nicht“', 'Teil I, IV. Recitativo
+      (Basso) „Verstockung kann Gewaltige verblenden“', 'Teil I, VI. Choral „Wohl mir, dass ich Jesum habe“', 'Teil
+      II, VII. Aria (Tenore) „Hilf, Jesu, hilf, dass ich auch dich bekenne“', 'Teil II, VIII. Recitativo (Alto)
+      „Der höchsten Allmacht Wunderhand“', 'Teil II, IX. Aria (Basso) „Ich will von Jesu Wundern singen“']}
 links:
 - platform: musicbrainz
   kind: release
@@ -35,4 +40,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 7728bbd6-1fd8-4027-9203-1e480fb56dbe
-  recordings: [8472da33-4fc0-4ac7-9639-3d836387dd1e, 8f7e5b76-2c63-44be-988f-c5c4806e78c7]
+  recordings: [8472da33-4fc0-4ac7-9639-3d836387dd1e, 8f7e5b76-2c63-44be-988f-c5c4806e78c7, a99c7997-0d89-41cc-b476-4b45e351f834,
+    cba7e7a1-4a9f-4548-b28d-6459de9b8d4e]

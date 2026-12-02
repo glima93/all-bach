@@ -17,6 +17,10 @@ works:
 - {bwv: '30', complete: false, movements: ['Teil I, V. Aria (Alto) "Kommt, ihr angefochtnen Sünder"']}
 - {bwv: '33', complete: false, movements: [III. Aria (Alto) "Wie furchtsam wankten meine Schritte"]}
 - {bwv: '42', complete: false, movements: [I. Sinfonia]}
+- {bwv: '169', complete: false, movements: ['V. Aria (Alt) "Stirb in mir, Welt"']}
+- {bwv: '174', complete: false, movements: [II. Aria (Alt) „Ich liebe den Höchsten von ganzem Gemüte“]}
+- {bwv: '182', complete: false, movements: [I. Sonata]}
+- {bwv: '191', complete: false, movements: [I. Coro "Gloria in excelsis Deo"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -30,5 +34,6 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 59b09f23-02cd-4ed1-8aa3-65ac810ce142
-  recordings: [48c6b340-b0ae-4c5b-9e86-91fc8480c064, 58adad4f-451e-456b-9519-641a942e652c, cf3c8c89-7380-4964-b687-b0083a45e232,
-    d589a3ce-5238-4b59-b806-7b2e4e162fc8]
+  recordings: [323d9149-ec5d-4a5a-8d31-3b6aea030dbf, 48c6b340-b0ae-4c5b-9e86-91fc8480c064, 58adad4f-451e-456b-9519-641a942e652c,
+    59ad997e-7bd3-4f0c-ae6a-80babdd68a3b, a40702a6-854f-482c-b45b-182607f306de, c5a0fdaf-f1d1-4a31-b76c-737366000d22,
+    cf3c8c89-7380-4964-b687-b0083a45e232, d589a3ce-5238-4b59-b806-7b2e4e162fc8]

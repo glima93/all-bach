@@ -8,8 +8,6 @@ performers:
   role: soprano
 - name: Emiliano Gonzalez‐Toro
   role: tenor
-- name: Pulcinella Orchestra
-  role: orchestra
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false
@@ -22,6 +20,9 @@ works:
 - {bwv: '6', complete: false, movements: ['III. Choral (Soprano) "Ach bleib bei uns, Herr Jesu Christ"']}
 - {bwv: '41', complete: false, movements: [IV. Aria (Tenore) "Woferne du den edlen Frieden"]}
 - {bwv: '49', complete: false, movements: ['IV. Aria (Soprano) "Ich bin herrlich, ich bin schön"']}
+- {bwv: '175', complete: false, movements: ['IV. Aria (Tenor) "Es dünket mich, ich seh dich kommen"']}
+- {bwv: '183', complete: false, movements: [II. Aria (Tenor) "Ich fürchte nicht des Todes Schrecken"]}
+- {bwv: '199', complete: false, movements: ['VI. Choral "Ich, dein betrübtes Kind"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -33,4 +34,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: b47800cd-8e9b-4476-959b-a62c12588672
-  recordings: [aed945f6-2268-4c65-860d-460cacea04f6, b05ff0db-7b0f-4f17-9796-2217fcf83b1c, d3eee8b0-7cfc-4dde-973c-0be6e012fa52]
+  recordings: [5f082cfe-0953-42d3-882a-92b73ba90b94, 9bc5007b-cff3-4211-a6e2-e34b95481fd0, aed945f6-2268-4c65-860d-460cacea04f6,
+    b05ff0db-7b0f-4f17-9796-2217fcf83b1c, d3eee8b0-7cfc-4dde-973c-0be6e012fa52, fae92ca4-e819-4deb-b8d0-ea1afc2d4b56]

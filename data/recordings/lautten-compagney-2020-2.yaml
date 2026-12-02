@@ -62,6 +62,7 @@ works:
 - {bwv: '25', complete: false, movements: [I. Coro "Es ist nichts Gesundes an meinem Leibe"]}
 - {bwv: '31', complete: false, movements: ['VIII. Aria (Soprano) e Choral "Letzte Stunde, brich herein"']}
 - {bwv: '44', complete: false, movements: [VI. Aria (Soprano) "Es ist und bleibt der Christen Trost"]}
+- {bwv: '179', complete: false, movements: ['V. Aria (Sopran) "Liebster Gott, erbarme dich"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -73,4 +74,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 61e6953a-1b1c-40fe-8b72-fdf86ce718ec
-  recordings: [9a11d7ef-c593-4332-8fe6-1cf7aba05fc0, b47d9143-38ab-4b7d-8226-dff1f889b5fa, db39acc4-a77c-4fe2-a06f-bf2f2b1b505a]
+  recordings: [29f740ed-ebe0-405e-bd78-4da7685eb6d6, 9a11d7ef-c593-4332-8fe6-1cf7aba05fc0, b47d9143-38ab-4b7d-8226-dff1f889b5fa,
+    db39acc4-a77c-4fe2-a06f-bf2f2b1b505a]

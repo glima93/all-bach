@@ -20,6 +20,8 @@ released: 2002
 original_label: null
 works:
 - {bwv: '42', complete: false, movements: [III. Aria (Alto) "Wo zwei und drei versammelt sind"]}
+- {bwv: '156', complete: false, movements: ['IV. Aria (Alt) "Herr, was du willst, soll mir gefallen"']}
+- {bwv: '170', complete: false, movements: [I. Aria (Alt) "Vergnügte Ruh! beliebte Seelenlust!"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -33,4 +35,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 457ef80d-96a3-4b22-903e-70e2ef45a1f9
-  recordings: [2a1f2ba5-a22e-4a2c-a311-9700d2fb7fe4]
+  recordings: [2a1f2ba5-a22e-4a2c-a311-9700d2fb7fe4, 3c3f9a7b-89cd-45cb-b3b8-ea32151e32da, 68eb5cb5-3356-4cdc-b9ac-6f1481bb9cf7]

@@ -17,6 +17,12 @@ original_label: null
 works:
 - {bwv: '104', complete: true}
 - {bwv: '109', complete: true}
+- {bwv: '162', complete: false, movements: ['I. Aria (Bass) "Ach! ich sehe, itzt, da ich zur Hochzeit gehe"', II.
+      Recitativo (Tenor) "O großes Hochzeitsfest", 'III. Aria (Sopran) "Jesu, Brunnquell aller Gnaden"', 'IV. Recitativo
+      (Alt) "Mein Jesu, laß mich nicht"', 'V. Aria (Duetto Alt, Tenor) "In meinem Gott bin ich erfreut"', 'VI. Choral
+      "Ach, ich habe schon erblicket"']}
+- {bwv: '183', complete: true}
+- {bwv: '195', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -28,4 +34,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 4a422d36-6a96-47fa-90c8-7a0a3413f3c7
-  recordings: [ad5f8de4-9810-4ffc-9dbf-ca3a0481661a, ccad483d-4b42-4e7e-9317-70304bbc568b]
+  recordings: [033f3342-6ae7-45e9-9052-7dc6b8115730, 4a90191a-d21d-4575-bfab-0b0084542c99, a141ca30-03b4-4ddb-a547-7ebdbb373411,
+    ad5f8de4-9810-4ffc-9dbf-ca3a0481661a, ccad483d-4b42-4e7e-9317-70304bbc568b]

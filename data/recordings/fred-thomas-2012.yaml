@@ -14,6 +14,8 @@ original_label: null
 works:
 - {bwv: '105', complete: false, movements: ['I. Coro (+ Sopran, Alt, Tenor, Bass) "Herr, gehe nicht ins Gericht
       mit deinem Knecht"']}
+- {bwv: '165', complete: false, movements: ['V. Aria (Tenor) "Jesu, meines Todes Tod"']}
+- {bwv: '196', complete: false, movements: [I. Sinfonia]}
 links:
 - platform: musicbrainz
   kind: release
@@ -25,4 +27,4 @@ help_wanted:
 notes: With piano, piano.
 musicbrainz:
   artist: 6e6745a0-c4ea-4d1f-ae8c-53eb0b2c9de1
-  recordings: [65532a36-cb61-4879-9151-269e0944cfdc]
+  recordings: [65532a36-cb61-4879-9151-269e0944cfdc, 973e69fd-b8d3-43e2-be76-3bf2fd4d0535, e77aab6f-e661-4696-832b-d45105423a50]

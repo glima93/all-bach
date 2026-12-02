@@ -16,6 +16,8 @@ released: 2017
 original_label: null
 works:
 - {bwv: '81', complete: false, movements: ['I. Aria (Alt) "Jesus schläft, was soll ich hoffen?"']}
+- {bwv: '170', complete: true}
+- {bwv: '182', complete: false, movements: [I. Sonata, V. Aria (Alt) „Leget euch dem Heiland unter“]}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 64d2599b-6c33-45ba-ab16-ee8877ab2245
-  recordings: [9ec13d6e-2b58-434b-a906-783084bc1c23]
+  recordings: [8740d2d0-925e-49ad-89b7-938efedaf22f, 9ec13d6e-2b58-434b-a906-783084bc1c23, f65a5a53-1327-4b05-bd7d-3405eee02e79]

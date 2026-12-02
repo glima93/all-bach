@@ -14,6 +14,7 @@ released: null
 original_label: null
 works:
 - {bwv: '35', complete: true}
+- {bwv: '170', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -26,4 +27,4 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: 2c422cb3-2c82-483d-8815-d38b388d1ee5
-  recordings: [b4124aac-56b1-4998-a33e-235bfafb4965]
+  recordings: [59f68684-cf04-44c0-971c-c17f1d595caf, b4124aac-56b1-4998-a33e-235bfafb4965]

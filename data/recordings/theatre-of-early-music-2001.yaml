@@ -20,6 +20,8 @@ released: 2002
 original_label: null
 works:
 - {bwv: '131', complete: true}
+- {bwv: '152', complete: true}
+- {bwv: '161', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -31,4 +33,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 5fdce434-6c5e-42fe-a8a3-2f6b650cc290
-  recordings: [3827ecd5-cf79-484f-aea5-ecb8f9ca54ac]
+  recordings: [04869e68-9614-450c-9ca6-3955c669c696, 1c486cfb-81bf-4960-b1fb-c4bdad397457, 3827ecd5-cf79-484f-aea5-ecb8f9ca54ac]

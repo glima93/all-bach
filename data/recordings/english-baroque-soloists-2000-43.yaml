@@ -16,6 +16,7 @@ released: 2006
 original_label: null
 works:
 - {bwv: '81', complete: true}
+- {bwv: '155', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: Live recording.
 musicbrainz:
   artist: bae23557-5de4-4510-9234-caea078c34b4
-  recordings: [fd019010-17b7-4075-ae8a-00c60c5a4987]
+  recordings: [3fc0bb8e-9157-4e18-beda-03581499c037, fd019010-17b7-4075-ae8a-00c60c5a4987]

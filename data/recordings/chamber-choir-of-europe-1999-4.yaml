@@ -31,6 +31,20 @@ works:
 - {bwv: '42', complete: false, movements: [VII. Choral "Verleih uns Frieden gnädiglich"]}
 - {bwv: '43', complete: false, movements: ['Teil II, XI. Choral "Du Lebensfürst, Herr Jesu Christ"']}
 - {bwv: '48', complete: false, movements: ['VII. Choral "Herr Jesu Christ, einiger Trost"']}
+- {bwv: '151', complete: false, movements: [V. Choral "Heut schleußt er wieder auf die Tür"]}
+- {bwv: '153', complete: false, movements: ['I. Choral "Schau lieber Gott, wie meine Feind"', V. Choral "Und ob
+      gleich alle Teufel", 'IX. Choral "Drum will ich, weil ich lebe noch"']}
+- {bwv: '155', complete: false, movements: ['V. Choral "Ob sichs anließ, als wollt er nicht"']}
+- {bwv: '156', complete: false, movements: ['VI. Choral "Herr, wie du willst, so schicks mir mit"']}
+- {bwv: '159', complete: false, movements: ['V. Choral "Jesu, deine Passion ist mir lauter Freude"']}
+- {bwv: '162', complete: false, movements: ['VI. Choral "Ach, ich habe schon erblicket"']}
+- {bwv: '164', complete: false, movements: [VI. Choral "Ertöt uns durch deine Güte"]}
+- {bwv: '168', complete: false, movements: [VI. Choral "Stärk mich mit deinem Freudengeist"]}
+- {bwv: '174', complete: false, movements: ['V. Choral „Herzlich lieb hab ich dich, O Herr“']}
+- {bwv: '176', complete: false, movements: [VI. Choral "Auf daß wir also allzugleich"]}
+- {bwv: '177', complete: false, movements: ['I. Coro "Ich ruf zu dir, Herr Jesu Christ"']}
+- {bwv: '183', complete: false, movements: ['V. Choral "Du bist ein Geist, der lehret"']}
+- {bwv: '188', complete: false, movements: [VI. Choral "Auf meinen lieben Gott"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -43,8 +57,13 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 3550ab78-4fa4-465d-9cd1-fba1543a949d
-  recordings: [0ff983dc-1628-491c-a399-009e8f0ba428, 352cbd31-052c-44ac-9820-9b6d359625ea, 6160795c-eb7e-4b9f-b193-6e84474f28ae,
-    63347767-8bd5-4f11-9c1a-42ee65125b00, 6bf4eb56-55e7-410a-8c8d-a6ec8bcf0e04, 82b49b79-a454-47ca-a046-44f7e0be374b,
-    a00f298f-a50d-45c9-83d8-4f21c81b3f30, a42213af-2341-43f8-bc0f-b6645c15f916, babc1494-bd37-4804-829f-119924029d87,
-    bbede569-c519-4d47-a8a5-7b38d9d42bb2, d2803e59-cf70-4f0c-9195-09ff94be1057, d33456e0-c43d-458d-99d0-804b0be530b0,
-    e0ad7af6-5f1a-45ca-babd-05bc10a1e5e5, f6d143e1-cee3-4145-9798-c2a041bd3855, fb1ba6df-cbb7-4605-be04-85d7a3b4089b]
+  recordings: [0ff983dc-1628-491c-a399-009e8f0ba428, 173b8b0c-15d5-42e5-b396-6a8ea3c13c96, 1e475fe4-097f-4335-9042-de68d29c4f5d,
+    1e615e6d-8f9d-439d-9be3-443b6f865184, 352cbd31-052c-44ac-9820-9b6d359625ea, 47fc7428-545f-48e9-a74b-a9491b51b639,
+    499d41fa-77ad-43fa-9a10-eb663d73fc71, 4dac9f80-29f4-47b1-afdd-ee180ea8ffb1, 4e300690-ba0e-407a-872c-7c209fe975a3,
+    570cf8f9-5d4d-46eb-bfad-9fe50fcc6d96, 6160795c-eb7e-4b9f-b193-6e84474f28ae, 63347767-8bd5-4f11-9c1a-42ee65125b00,
+    6bf4eb56-55e7-410a-8c8d-a6ec8bcf0e04, 6feb5c97-9b02-4c54-999a-a550e1fe8408, 800bbab5-df54-456b-b7f9-c49508e325f6,
+    82b49b79-a454-47ca-a046-44f7e0be374b, a00f298f-a50d-45c9-83d8-4f21c81b3f30, a42213af-2341-43f8-bc0f-b6645c15f916,
+    af012dba-a620-45fa-bbcf-d875f78d54c4, babc1494-bd37-4804-829f-119924029d87, bbede569-c519-4d47-a8a5-7b38d9d42bb2,
+    c7197014-16db-45a4-9966-04773d91969c, d2803e59-cf70-4f0c-9195-09ff94be1057, d33456e0-c43d-458d-99d0-804b0be530b0,
+    e0ad7af6-5f1a-45ca-babd-05bc10a1e5e5, f6d143e1-cee3-4145-9798-c2a041bd3855, fb1ba6df-cbb7-4605-be04-85d7a3b4089b,
+    fc2f35db-48dc-422d-8878-12d7457f9962]

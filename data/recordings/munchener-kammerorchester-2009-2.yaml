@@ -24,6 +24,7 @@ released: 2010
 original_label: null
 works:
 - {bwv: '32', complete: false, movements: ['III. Aria (Basso) "Hier, in meines Vaters Stätte"']}
+- {bwv: '157', complete: false, movements: ['IV. Aria, Recitativo ed Arioso (Bass) "Ja, ja, ich halte Jesum feste"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -35,4 +36,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 6cd8706c-2bf1-4406-8377-187136acb110
-  recordings: [d06e7a50-f2e8-4b96-95a1-e15e72c9c487]
+  recordings: [4fc235ea-159b-46f5-b8b2-a9acddca0adb, d06e7a50-f2e8-4b96-95a1-e15e72c9c487]

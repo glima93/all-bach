@@ -24,6 +24,9 @@ released: 1995
 original_label: null
 works:
 - {bwv: '85', complete: true}
+- {bwv: '175', complete: true}
+- {bwv: '183', complete: true}
+- {bwv: '199', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -35,4 +38,6 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: b872d226-e1e1-4783-b8e4-d15f69b1f5ff
-  recordings: [2ba8a9cb-fc88-4441-9d72-c4586e95de9e, 86f6892b-edbf-4cc5-8878-7ebeaad22e0b]
+  recordings: [00515814-44ed-4574-a457-e7b9e1d48e07, 2ba8a9cb-fc88-4441-9d72-c4586e95de9e, 2e9f3387-5b24-463f-992d-cf0f03daba3b,
+    560101ef-63f0-481b-b8d5-533cfe87b301, 5ed3f869-f2b5-40e5-ae22-db451e415b9f, 6b030d94-5d79-495a-8ed6-382e28a899e4,
+    86f6892b-edbf-4cc5-8878-7ebeaad22e0b, dc3dc6d5-5d55-45e2-a92a-7ee943bc4d9a]

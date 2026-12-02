@@ -15,6 +15,7 @@ original_label: null
 works:
 - {bwv: '77', complete: false, movements: ['VI. Choral "Herr, durch den Glauben wohn in mir"']}
 - {bwv: '83', complete: false, movements: [V. Choral (Coro) "Er ist das heil und selig Licht"]}
+- {bwv: '153', complete: false, movements: ['I. Choral "Schau lieber Gott, wie meine Feind"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -28,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 393ec3fa-66f4-4f34-b181-0e3e84232f41
-  recordings: [1609a635-cfa6-4c63-8f60-eb33a2c248bc, b9edca08-53cd-4624-9372-68eb08767e73]
+  recordings: [1609a635-cfa6-4c63-8f60-eb33a2c248bc, b9edca08-53cd-4624-9372-68eb08767e73, d52457d6-9926-486c-9eac-deb656b66fa7]

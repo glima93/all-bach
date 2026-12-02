@@ -14,6 +14,7 @@ released: 1979
 original_label: null
 works:
 - {bwv: '29', complete: false, movements: [I. Sinfonia]}
+- {bwv: '156', complete: false, movements: [I. Sinfonia]}
 links:
 - platform: musicbrainz
   kind: release
@@ -26,4 +27,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 3bf5a484-6a6a-40a2-bbd4-95129f53fbc3
-  recordings: [b1b01cf9-4ddc-40a5-8347-ca3590e19d30]
+  recordings: [b1b01cf9-4ddc-40a5-8347-ca3590e19d30, ff4a26ee-9d5b-4033-886e-27bdef851f54]

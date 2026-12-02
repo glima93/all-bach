@@ -16,6 +16,14 @@ released: 2008
 original_label: null
 works:
 - {bwv: '129', complete: true}
+- {bwv: '165', complete: true}
+- {bwv: '175', complete: true}
+- {bwv: '176', complete: true}
+- {bwv: '184', complete: true}
+- {bwv: '194', complete: false, movements: [I. Coro "Höchsterwünschtes Freudenfest", II. Recitativo (Bass) "Unendlich
+      großer Gott", III. Aria (Bass) "Was des Höchsten Glanz erfüllt", 'IV. Recitativo (Sopran) "Wie könnte dir,
+      du höchstes Angesicht"', 'V. Aria (Sopran) "Hilf, Gott, daß es uns gelingt"', VI. Choral "Heilger Geist ins
+      Himmels Throne"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +35,5 @@ help_wanted:
 notes: Live recording.
 musicbrainz:
   artist: bae23557-5de4-4510-9234-caea078c34b4
-  recordings: [b9df8109-51c7-4011-8c52-c52d49df78af]
+  recordings: [2629e10f-9be0-4955-bd60-8cde70d36e17, 398963f5-2e45-4b28-aa83-e43f749939b6, 7ffd3bed-8097-4da0-b021-4bc4a134d25f,
+    9748119d-afe7-4111-9107-83b18282f4ad, b9df8109-51c7-4011-8c52-c52d49df78af, eda64086-dcb9-49b3-843e-adc5dd54fb71]

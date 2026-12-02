@@ -23,6 +23,11 @@ original_label: null
 works:
 - {bwv: '22', complete: true}
 - {bwv: '23', complete: true}
+- {bwv: '155', complete: true}
+- {bwv: '161', complete: true}
+- {bwv: '162', complete: true}
+- {bwv: '163', complete: true}
+- {bwv: '165', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -34,4 +39,6 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: fed3aea9-0069-4970-9344-522066f0b0c1
-  recordings: [825ea9d6-9d6b-4565-9283-6834c2b0e8e7, e851168a-cd48-4311-897d-3261462e3272]
+  recordings: [071b0f83-d252-4105-a34c-d9f53a792e8f, 3d4d27b8-8a8c-4728-b875-739637e2f1d5, 65c48ea5-9191-42f5-ac6b-3ef7092a3341,
+    825ea9d6-9d6b-4565-9283-6834c2b0e8e7, b0c4329e-dd54-4d4a-ae69-92d73ce5f3e7, e851168a-cd48-4311-897d-3261462e3272,
+    fbddf909-84c6-4f84-ac05-42ef549a2fc3]

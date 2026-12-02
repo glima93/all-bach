@@ -8,8 +8,6 @@ performers:
   role: organ
 - name: Helmut Winschermann
   role: conductor
-- name: Deutsche Bachsolisten
-  role: orchestra
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
@@ -20,6 +18,7 @@ released: null
 original_label: null
 works:
 - {bwv: '29', complete: false, movements: [I. Sinfonia]}
+- {bwv: '147', complete: false, movements: ['Teil I, VI. Choral „Wohl mir, dass ich Jesum habe“']}
 links:
 - platform: musicbrainz
   kind: release
@@ -33,4 +32,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: a5b18f6f-f4b6-452a-abd7-2f834f431d6b
-  recordings: [abaf422d-acf5-4a11-ac8a-c06fff402dc8]
+  recordings: [16d51d69-4024-438c-abb9-379bf0e40894, abaf422d-acf5-4a11-ac8a-c06fff402dc8]

@@ -20,6 +20,7 @@ works:
       dargetan", IV. Aria (Tenore) "Des Vaters Stimme ließ sich hören"]}
 - {bwv: '43', complete: false, movements: ['Teil I, II. Recitativo (Tenore) "Es will der Höchste sich ein Siegsgepräng
       bereiten"', 'Teil I, III. Aria (Tenore) "Ja tausend mal tausend begleiten den Wagen"']}
+- {bwv: '198', complete: false, movements: [VIII. Aria (Tenor) "Der Ewigkeit saphirnes Haus"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -31,4 +32,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 5d8c90ca-e09c-4c66-984b-3897361a54a8
-  recordings: [01028735-eeda-4090-ac9f-665cda6db622, 177b3d0b-4250-4f68-8206-47bfce494c05, a114478a-0648-4be3-8282-8cea90336842]
+  recordings: [01028735-eeda-4090-ac9f-665cda6db622, 177b3d0b-4250-4f68-8206-47bfce494c05, 19d1af5f-80f6-4507-a742-8a3deb73088f,
+    a114478a-0648-4be3-8282-8cea90336842]

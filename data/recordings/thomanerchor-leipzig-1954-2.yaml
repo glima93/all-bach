@@ -26,6 +26,7 @@ released: 1972
 original_label: null
 works:
 - {bwv: '92', complete: true}
+- {bwv: '177', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -37,4 +38,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 995a8150-123b-4f04-8c2c-904a262dd607
-  recordings: [3933636a-3dd1-42b5-8291-561803ec6072]
+  recordings: [3933636a-3dd1-42b5-8291-561803ec6072, b61868bf-f370-47a6-8c91-d6c2cc511fe6]

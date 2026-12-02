@@ -15,11 +15,7 @@ recorded:
 released: 2000
 original_label: null
 works:
-- {bwv: '198', complete: false, movements: ['I. Coro "Laß, Fürstin, laß noch einen Strahl"', 'II. Recitativo (Sopran)
-      "Dein Sachsen, dein bestürztes Meißen"', 'III. Aria (Sopran) "Verstummt, verstummt, ihr holden Saiten"', IV.
-      Recitativo (Alt) "Der Glocken bebendes Getön", V. Aria (Alt) "Wie starb die Heldin so vergnügt", VI. Recitativo
-      (Tenor) "Ihr Leben ließ die Kunst zu sterben", 'VII. Coro "An dir, du Fürbild großer Frauen"', VIII. Aria
-      (Tenor) "Der Ewigkeit saphirnes Haus", 'IX. Recitativo (Bass) "Was Wunder ists? Du bist es wert"']}
+- {bwv: '198', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -31,4 +27,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 556a5295-5b20-4da7-a9d1-49833162cb73
-  recordings: [2eefdf13-9de8-40c2-bfa6-9a9ce4b9c906]
+  recordings: [2eefdf13-9de8-40c2-bfa6-9a9ce4b9c906, 5db9ad1f-afbc-4e9b-b06d-a8a391afda7b]

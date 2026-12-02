@@ -15,8 +15,7 @@ recorded:
 released: 1990
 original_label: null
 works:
-- {bwv: '199', complete: false, movements: ['II. Aria "Stumme Seufzer, stille Klagen"', IV. Aria "Tief gebückt und
-      voller Reue", VIII. Aria "Wie freudig ist mein Herz"]}
+- {bwv: '199', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -25,7 +24,7 @@ links:
 status: draft
 help_wanted:
 - Streaming links (Spotify, Apple Music, YouTube …)
-notes: null
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: 5610302e-bfd9-421c-80e2-03d790a0f5e5
-  recordings: [a0282f12-53dd-432f-b1ae-1558106066ae]
+  recordings: [51a3a04e-eca8-4470-890d-00aaa305a27e, a0282f12-53dd-432f-b1ae-1558106066ae]

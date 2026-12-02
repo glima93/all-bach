@@ -6,28 +6,42 @@ performers:
   role: conductor
 - name: Klaus Mertens
   role: bass
+- name: Bogna Bartosz
+  role: alto
+- name: James Gilchrist
+  role: tenor
 - name: Amsterdam Baroque Choir
-  role: choir
+  role: soprano
+- name: Christoph Prégardien
+  role: tenor
+- name: Sandrine Piau
+  role: performer
+- name: Sibylla Rubens
+  role: performer
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false
 recorded:
-  years: [2001]
+  years: [2001, 2002, 2003]
   place: Waalse Kerk
-released: 2004
+released: 2005
 original_label: null
 works:
-- {bwv: '176', complete: true}
-- {bwv: '183', complete: true}
+- {bwv: '159', complete: true}
+- {bwv: '171', complete: true}
+- {bwv: '174', complete: true}
+- {bwv: '188', complete: true}
 links:
 - platform: musicbrainz
   kind: release
-  url: https://musicbrainz.org/release/c9a1236d-3cbc-4923-8899-d6d0c0b5d0ca
-  title: Cantatas, Volume 15
+  url: https://musicbrainz.org/release/20831f06-362c-4527-a3ce-313fbabdf94d
+  title: Cantatas, Volume 19
 status: draft
 help_wanted:
 - Streaming links (Spotify, Apple Music, YouTube …)
 notes: null
 musicbrainz:
   artist: fed3aea9-0069-4970-9344-522066f0b0c1
-  recordings: [009ee0ad-3e99-489c-bf81-97d6fee76b8c, 8048e896-7ee5-4875-9fb6-5c212271fbb3]
+  recordings: [2d1441d6-e6be-44d4-babe-0c8ef8574f28, 5cb9b014-23af-429a-bd04-704789df33a4, 92827147-6458-4a68-b1b1-4f816132e3c9,
+    b140792a-ce25-4186-be62-70c57553bff6, cfd43982-fcd5-4530-95cd-ecd147e9950e, d47f37fc-f08a-4fd4-a870-5a9025102293,
+    db4ea4fc-8db3-4b64-8e00-e109824f15db, f0d18bdf-cf72-458f-8f56-889f8d51c1ac]

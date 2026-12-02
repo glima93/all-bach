@@ -16,6 +16,7 @@ released: 1996
 original_label: null
 works:
 - {bwv: '54', complete: true}
+- {bwv: '170', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: cb9ff699-5edd-4931-8904-fdcb06f1293a
-  recordings: [be382824-129a-48cc-ae91-1e8b2f15881e]
+  recordings: [babbef0f-994c-456f-acd5-b651dd9abb7e, be382824-129a-48cc-ae91-1e8b2f15881e]

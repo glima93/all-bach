@@ -10,10 +10,12 @@ arrangement: false
 recorded:
   years: [1992]
   place: St. Stephen’s Church
-released: null
+released: 2007
 original_label: null
 works:
 - {bwv: '8', complete: true}
+- {bwv: '156', complete: true}
+- {bwv: '198', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -25,4 +27,4 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: cfc35bbe-7855-4674-a8f9-9d5e2cb31ff9
-  recordings: [2ed15906-972c-4716-8ca1-46244efd8f8a]
+  recordings: [11cbd878-c32e-49d7-8b1c-f04aa0c80fb7, 2ed15906-972c-4716-8ca1-46244efd8f8a, 58acc5d5-fc72-43f2-be22-a4536f56ed98]

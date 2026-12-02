@@ -16,6 +16,8 @@ released: 1989
 original_label: null
 works:
 - {bwv: '54', complete: true}
+- {bwv: '169', complete: true}
+- {bwv: '170', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: a5bc84d6-e1d2-4780-9d30-ad04a3e61c87
-  recordings: [3046d749-e2c3-475e-87b8-d33c9ca10c8d]
+  recordings: [3046d749-e2c3-475e-87b8-d33c9ca10c8d, 32e8f0dd-a5c1-4862-a7b4-89fe37501588, abcff7fb-4b9b-4e3f-8cf4-76da8c148553]

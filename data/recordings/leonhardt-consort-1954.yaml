@@ -6,8 +6,6 @@ performers:
   role: countertenor
 - name: Gustav Leonhardt
   role: conductor
-- name: Deller Consort
-  role: ensemble
 - name: Nikolaus Harnoncourt
   role: viola da gamba
 instrument: voices-and-instruments
@@ -20,6 +18,7 @@ released: 1993
 original_label: null
 works:
 - {bwv: '54', complete: true}
+- {bwv: '170', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -31,4 +30,5 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
-  recordings: [080f4b9b-7cfe-4fce-9c13-73745ef05e64, a07ee280-a995-430c-8ee4-7e7ed34874ff]
+  recordings: [080f4b9b-7cfe-4fce-9c13-73745ef05e64, 0f4a11c3-4fe9-43b9-9b52-c7ae7991d782, a07ee280-a995-430c-8ee4-7e7ed34874ff,
+    bf236df2-0dc4-404b-bfeb-60380a86bc4a, e4bd521f-de01-4e56-ac21-418d4d7e51af]

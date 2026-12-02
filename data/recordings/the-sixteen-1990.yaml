@@ -1,15 +1,17 @@
 id: the-sixteen-1990
 performers:
 - name: The Sixteen
-  role: orchestra
+  role: choir
 - name: Harry Christophers
   role: conductor
-- name: Ian Partridge
-  role: performer
-- name: David James
-  role: performer
+- name: Gillian Fisher
+  role: soprano
 - name: Michael George
-  role: performer
+  role: bass
+- name: David James
+  role: countertenor
+- name: Ian Partridge
+  role: tenor
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false
@@ -20,6 +22,7 @@ released: 1992
 original_label: null
 works:
 - {bwv: '34', complete: true}
+- {bwv: '147', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -32,4 +35,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: c3881c54-a782-478b-a242-80cb3fa287b1
-  recordings: [531f9427-7459-4412-a152-021041293f1e]
+  recordings: [531f9427-7459-4412-a152-021041293f1e, c6cc339d-592a-4daf-8c04-4ece01b7899b]

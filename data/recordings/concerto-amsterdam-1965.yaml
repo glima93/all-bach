@@ -24,6 +24,7 @@ released: 2008
 original_label: null
 works:
 - {bwv: '90', complete: true}
+- {bwv: '161', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -35,4 +36,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: c512571f-512d-4acf-9e9e-d196918f901a
-  recordings: [80099482-7115-4193-b663-cdae106b2928, a194d131-0d30-49dd-a598-3a6d65262ae9]
+  recordings: [2bfd821a-08ee-4442-a09f-deb8fbfe1215, 352fad04-ee89-4693-ab30-591d4ba14bd3, 80099482-7115-4193-b663-cdae106b2928,
+    a194d131-0d30-49dd-a598-3a6d65262ae9]

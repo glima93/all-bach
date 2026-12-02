@@ -8,16 +8,6 @@ performers:
   role: choir
 - name: Gustav Leonhardt
   role: conductor
-- name: Siebe Henstra
-  role: harpsichord
-- name: Jan Patrick O'Farrell
-  role: treble
-- name: René Jacobs
-  role: performer
-- name: Harry van der Kamp
-  role: bass
-- name: John Elwes
-  role: performer
 - name: Max van Egmond
   role: bass
 - name: Michael Emmermann
@@ -38,14 +28,6 @@ released: 1994
 original_label: null
 works:
 - {bwv: '187', complete: true}
-- {bwv: '197', complete: false, movements: [II. Recitativo (Bass) "Gott ist und bleibt der beste Sorger", III. Aria
-      (Alt) "Schläfert allen Sorgenkummer", IV. Recitativo (Bass) "Drum folget Gott und seinem Triebe", VI. Aria
-      (Bass) "O du angenehmes Paar", VII. Recitativo (Sopran) "So wie es Gott mit dir", VIII. Aria (Sopran) "Vergnügen
-      und Lust", IX. Recitativo (Bass) "Und dieser frohe Lebenslauf"]}
-- {bwv: '198', complete: false, movements: ['II. Recitativo (Sopran) "Dein Sachsen, dein bestürztes Meißen"', 'III.
-      Aria (Sopran) "Verstummt, verstummt, ihr holden Saiten"', IV. Recitativo (Alt) "Der Glocken bebendes Getön",
-    V. Aria (Alt) "Wie starb die Heldin so vergnügt", VI. Recitativo (Tenor) "Ihr Leben ließ die Kunst zu sterben",
-    VIII. Aria (Tenor) "Der Ewigkeit saphirnes Haus", 'IX. Recitativo (Bass) "Was Wunder ists? Du bist es wert"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -60,5 +42,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: fdcb74c4-2c5f-4d57-a052-b9ae935a3302
-  recordings: [3ac8ba2e-60f3-4b25-b98e-3027e12cdf01, 4f00ea80-7c44-464b-9413-1182a54e09fb, 72ce5afb-1820-40a9-a3fa-e959ddfd0980,
-    c1f3ef5d-c8e1-4a3a-b84b-6a814be25f2d]
+  recordings: [3ac8ba2e-60f3-4b25-b98e-3027e12cdf01, 4f00ea80-7c44-464b-9413-1182a54e09fb]

@@ -15,6 +15,7 @@ recorded:
 released: 1988
 original_label: null
 works:
+- {bwv: '106', complete: false, movements: [I. Sonatina]}
 - {bwv: '147', complete: false, movements: ['Teil II, X. Choral „Jesus bleibet meine Freude“']}
 links:
 - platform: musicbrainz
@@ -28,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 8d37a750-4b6f-4aa9-aefa-796edc82eb31
-  recordings: [56904245-f730-493d-818c-a82740b82f41]
+  recordings: [56904245-f730-493d-818c-a82740b82f41, 906d0895-36f7-4531-a3e6-829104c65392]

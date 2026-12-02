@@ -10,10 +10,6 @@ performers:
   role: performer
 - name: Jean-Louis Serre
   role: performer
-- name: Les Musiciens de Saint-Julien
-  role: orchestra
-- name: Les petits chanteurs de Saint-François de Versailles
-  role: choir
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
@@ -24,6 +20,7 @@ released: 1994
 original_label: null
 works:
 - {bwv: '4', complete: true}
+- {bwv: '106', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -35,4 +32,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: e4640c4b-3aa3-43a5-9209-6f4d1e08936a
-  recordings: [025e5ea6-88c3-41e0-8c59-70f674b2852b, 96993641-b777-4efb-889c-abad7de9da31]
+  recordings: [025e5ea6-88c3-41e0-8c59-70f674b2852b, 3f08b2a3-abf2-494a-b3f6-eb6179479b19, 96993641-b777-4efb-889c-abad7de9da31,
+    c65c01a2-ed47-4590-ab19-9aa10332f22d]

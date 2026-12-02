@@ -6,8 +6,6 @@ performers:
   role: alto
 - name: Antonio Janigro
   role: conductor
-- name: Zagrebački solisti
-  role: orchestra
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
@@ -20,6 +18,9 @@ works:
 - {bwv: '53', complete: true}
 - {bwv: '54', complete: true}
 - {bwv: '55', complete: false, movements: [III. Aria (Tenore) "Erbarme dich!"]}
+- {bwv: '169', complete: false, movements: [I. Sinfonia, II. Arioso (Alt) "Gott soll allein mein Herze haben", 'IV.
+      Recitativo (Alt) "Was ist die Liebe Gottes?"', 'V. Aria (Alt) "Stirb in mir, Welt"', VI. Recitativo (Alt)
+      "Doch meint es auch dabei", 'VII. Choral "Du süße Liebe, schenk uns deine Gunst"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -31,4 +32,5 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: e3573325-ec7c-43c9-8025-80895df6d043
-  recordings: [5b6faf8b-77aa-48dc-bd42-81b60b622d70, 98065316-8b9e-4209-9c79-2b40b4ad8064, e8442357-b24e-4b83-b658-2ddfd61ce756]
+  recordings: [5b6faf8b-77aa-48dc-bd42-81b60b622d70, 98065316-8b9e-4209-9c79-2b40b4ad8064, a8990433-fb0d-4bb0-833c-83b8def89353,
+    e8442357-b24e-4b83-b658-2ddfd61ce756, edcf1f92-ebcd-427f-9030-cf2317d74c44]

@@ -14,6 +14,10 @@ released: 1996
 original_label: null
 works:
 - {bwv: '12', complete: true}
+- {bwv: '152', complete: true}
+- {bwv: '172', complete: true}
+- {bwv: '182', complete: true}
+- {bwv: '199', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -25,4 +29,5 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: fed3aea9-0069-4970-9344-522066f0b0c1
-  recordings: [b5765076-e63d-412c-b325-9d31c0451147]
+  recordings: [066df196-4baf-4e7b-8285-3f695f58c9be, 25957380-a177-4fae-9350-45f4d9d9a1a2, 87d73ca4-2201-4e3e-8fb0-94dc0fcebc8e,
+    af3189f2-c5c5-4d11-97e7-fe6f868912be, b5765076-e63d-412c-b325-9d31c0451147, e0e73765-91b5-4fb7-a420-2d862ffe2aa8]

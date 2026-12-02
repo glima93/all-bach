@@ -4,6 +4,10 @@ performers:
   role: orchestra
 - name: Jos van Veldhoven
   role: conductor
+- name: Harry van der Kamp
+  role: performer
+- name: Marcel Beekman
+  role: performer
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false
@@ -25,4 +29,4 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: d7b94f52-d41b-4a01-9679-ceb4f23dba8e
-  recordings: [0ef67afd-5059-4d0e-be41-2fa706209308]
+  recordings: [0ef67afd-5059-4d0e-be41-2fa706209308, cebab6f5-427a-4d1a-a616-e3335595febd]

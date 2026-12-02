@@ -4,8 +4,6 @@ performers:
   role: orchestra
 - name: Thomas J. Folan
   role: conductor
-- name: Publick Musick Orchestra and Choir
-  role: orchestra
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false
@@ -16,6 +14,7 @@ released: 2007
 original_label: null
 works:
 - {bwv: '62', complete: true}
+- {bwv: '192', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +26,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: a6962444-0a28-418d-8901-b24d8281b794
-  recordings: [8c2f973b-fc32-4655-aa1e-ebda20769c9d]
+  recordings: [8c2f973b-fc32-4655-aa1e-ebda20769c9d, ac96da68-d986-4a2d-8b0b-d066e8f6ee9f]

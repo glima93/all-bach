@@ -15,6 +15,7 @@ original_label: null
 works:
 - {bwv: '35', complete: true}
 - {bwv: '49', complete: false, movements: [I. Sinfonia]}
+- {bwv: '169', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -26,4 +27,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 49abd8a6-b063-477e-a27c-661fb0a5feb3
-  recordings: [11d85545-fc01-4e3a-82d6-e5c0a1a32d7a, 2dbc0ad6-c3c8-4c45-9197-2426aa983b3a]
+  recordings: [11d85545-fc01-4e3a-82d6-e5c0a1a32d7a, 2dbc0ad6-c3c8-4c45-9197-2426aa983b3a, b01a193f-d8af-4ddb-a54a-3a2db7214533]

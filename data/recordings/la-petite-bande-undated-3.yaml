@@ -22,6 +22,7 @@ released: 2012
 original_label: null
 works:
 - {bwv: '94', complete: true}
+- {bwv: '187', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -36,4 +37,4 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: 1ce79c93-e3c5-42c7-b09e-6b43a2d1fdd2
-  recordings: [5035731f-db45-4eb1-8239-abd1f41c684b]
+  recordings: [5035731f-db45-4eb1-8239-abd1f41c684b, f377d442-3396-49be-8bab-669382c102e8]

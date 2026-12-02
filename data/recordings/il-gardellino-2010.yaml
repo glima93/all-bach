@@ -18,6 +18,7 @@ released: 2010
 original_label: null
 works:
 - {bwv: '131', complete: true}
+- {bwv: '177', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -29,4 +30,4 @@ help_wanted:
 notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: d0f2aa72-20bd-4ab9-b47c-0256fd01d2c6
-  recordings: [a4f1da79-f6c5-44dc-a2a5-1c229c0f5690]
+  recordings: [8d1c6998-f893-414f-ad58-316c605c78d0, a4f1da79-f6c5-44dc-a2a5-1c229c0f5690]

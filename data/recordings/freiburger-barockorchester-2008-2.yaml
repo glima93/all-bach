@@ -5,6 +5,8 @@ performers:
 - name: Petra Müllejans
   role: conductor
 - name: Bernarda Fink
+  role: voice
+- name: Philippe Jaroussky
   role: performer
 instrument: voices-and-instruments
 performance_practice: historical
@@ -15,17 +17,17 @@ recorded:
 released: 2009
 original_label: null
 works:
-- {bwv: '169', complete: true}
+- {bwv: '170', complete: true}
 links:
 - platform: musicbrainz
   kind: release
-  url: https://musicbrainz.org/release/d8bcee76-df93-43e6-b240-5cb9491ce3fb
-  title: Solo Cantatas
+  url: https://musicbrainz.org/release/db476163-0f69-40e2-9ac5-dfb9f50f8b80
+  title: The Essentials
 status: draft
 help_wanted:
 - Recording place
 - Streaming links (Spotify, Apple Music, YouTube …)
-notes: null
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
 musicbrainz:
   artist: 21a558f0-22b1-4959-aa24-df7b0d7a571d
-  recordings: [d1dda3c5-4dd8-498a-9380-f94e3e83cc67]
+  recordings: [2823bf19-6951-4feb-b1e0-4199e7fed8af]

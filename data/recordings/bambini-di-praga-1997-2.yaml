@@ -21,6 +21,9 @@ works:
 - {bwv: '65', complete: false, movements: [II. Choral "Die Kön'ge aus Saba kamen dar"]}
 - {bwv: '85', complete: false, movements: [III. Choral (Sop) "Der Herr ist mein getreuer Hirt"]}
 - {bwv: '87', complete: false, movements: [VII. Choral "Muß ich sein betrübet"]}
+- {bwv: '151', complete: false, movements: [V. Choral "Heut schleußt er wieder auf die Tür"]}
+- {bwv: '164', complete: false, movements: [VI. Choral "Ertöt uns durch deine Güte"]}
+- {bwv: '180', complete: false, movements: ['VII. Choral "Jesu, wahres Brot des Lebens"']}
 links:
 - platform: musicbrainz
   kind: release
@@ -32,5 +35,6 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 403d0055-8939-40f3-8fd5-8f7c47440fa6
-  recordings: [30500163-a190-4aea-8780-5d2d819dcbb9, 32030ca3-5b6a-4dec-9b81-81b7b7077b7e, b5b70128-650b-4768-aa15-e5937b2e76c5,
+  recordings: [30500163-a190-4aea-8780-5d2d819dcbb9, 32030ca3-5b6a-4dec-9b81-81b7b7077b7e, 67592c4b-cdff-49ca-838c-5e68fe9ca8eb,
+    a16b3348-26fb-4ed1-b121-1678a06e13cb, b5b70128-650b-4768-aa15-e5937b2e76c5, bb194a97-7955-4502-b0c4-6a60e22e54a5,
     e471bf8f-333f-434f-82cf-cc3480fa5de2]

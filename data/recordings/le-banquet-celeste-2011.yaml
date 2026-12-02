@@ -16,6 +16,7 @@ released: 2012
 original_label: null
 works:
 - {bwv: '35', complete: true}
+- {bwv: '170', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: c2f7a882-83dc-47bc-a97b-591971885611
-  recordings: [69c10dde-e0b8-4d7c-824f-8028aa45e91c]
+  recordings: [4910988e-e7c1-43ba-bb34-7ce9d0e8f0c2, 69c10dde-e0b8-4d7c-824f-8028aa45e91c]

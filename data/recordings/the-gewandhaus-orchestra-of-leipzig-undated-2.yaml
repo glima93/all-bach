@@ -8,8 +8,6 @@ performers:
   role: harpsichord
 - name: Hans-Joachim Rotzsch
   role: conductor
-- name: Gewandhausorchester Leipzig
-  role: orchestra
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
@@ -20,6 +18,7 @@ released: 2019
 original_label: null
 works:
 - {bwv: '146', complete: false, movements: [I. Sinfonia]}
+- {bwv: '169', complete: false, movements: [I. Sinfonia]}
 links:
 - platform: musicbrainz
   kind: release
@@ -33,4 +32,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: c51f9557-009f-420b-a933-47889780aad3
-  recordings: [54356e90-5172-4bea-83df-974070e97ade]
+  recordings: [54356e90-5172-4bea-83df-974070e97ade, df2e5e3e-c740-4521-b0d9-aae21eff9891]

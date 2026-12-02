@@ -14,6 +14,8 @@ released: 1988
 original_label: null
 works:
 - {bwv: '31', complete: false, movements: [I. Sonata]}
+- {bwv: '156', complete: false, movements: [I. Sinfonia]}
+- {bwv: '174', complete: false, movements: [I. Sinfonia]}
 links:
 - platform: musicbrainz
   kind: release
@@ -28,4 +30,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 64c537f4-fea4-477f-b360-ce81552f7ad6
-  recordings: [02e9e6dc-6f0a-4fa4-869b-b3b131bead8b]
+  recordings: [02e9e6dc-6f0a-4fa4-869b-b3b131bead8b, a46a51f6-3e6a-4590-a3f5-29e6ef068c45, bcf4824f-4e3b-45a4-af9e-2d9192318a39]

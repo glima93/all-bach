@@ -16,6 +16,7 @@ released: 2000
 original_label: null
 works:
 - {bwv: '61', complete: false, movements: ['V. Aria (Soprano) “Öffne dich, mein ganzes Herze”']}
+- {bwv: '147', complete: false, movements: ['Teil I, V. Aria (Soprano) „Bereite dir, Jesu, noch itzo die Bahn“']}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 07a23662-947c-45ef-b9a3-789392e24932
-  recordings: [722f1776-36d1-4ed3-980b-5665569a7c08]
+  recordings: [223453ff-18ee-4dfa-97af-465c53947583, 722f1776-36d1-4ed3-980b-5665569a7c08]

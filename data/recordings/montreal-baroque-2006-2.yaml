@@ -16,6 +16,7 @@ released: 2006
 original_label: null
 works:
 - {bwv: '82', complete: true}
+- {bwv: '147', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +28,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 962f5e29-593f-4d24-8dbd-8df425b8e9df
-  recordings: [b4aef814-cccc-45bf-91a2-9cc9e671db46]
+  recordings: [a54ff814-bf0e-4d6c-80c9-dda0dc5742e0, b4aef814-cccc-45bf-91a2-9cc9e671db46]

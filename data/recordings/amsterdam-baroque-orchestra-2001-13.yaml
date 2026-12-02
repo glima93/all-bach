@@ -16,6 +16,8 @@ released: 2004
 original_label: null
 works:
 - {bwv: '85', complete: true}
+- {bwv: '176', complete: true}
+- {bwv: '183', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: fed3aea9-0069-4970-9344-522066f0b0c1
-  recordings: [47e9a33f-6f1d-4fef-b9d8-7bcaeaf778fc]
+  recordings: [009ee0ad-3e99-489c-bf81-97d6fee76b8c, 47e9a33f-6f1d-4fef-b9d8-7bcaeaf778fc, 8048e896-7ee5-4875-9fb6-5c212271fbb3]

@@ -18,6 +18,7 @@ released: 1994
 original_label: null
 works:
 - {bwv: '122', complete: false, movements: [I. Coro "Das neugeborne Kindelein"]}
+- {bwv: '191', complete: false, movements: [I. Coro "Gloria in excelsis Deo"]}
 links:
 - platform: musicbrainz
   kind: release
@@ -30,4 +31,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: dd161f86-d631-48a7-8bcd-eec8a1c6cf49
-  recordings: [7bbdf9a2-d758-401b-973d-bc8681b66319, ca7d5a0b-8429-4fb9-bec5-c456c6207861]
+  recordings: [7bbdf9a2-d758-401b-973d-bc8681b66319, ca7d5a0b-8429-4fb9-bec5-c456c6207861, e12dba55-62ef-4018-9ee7-bfd983398d8a]

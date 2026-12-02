@@ -16,6 +16,8 @@ released: 2026
 original_label: null
 works:
 - {bwv: '35', complete: true}
+- {bwv: '169', complete: true}
+- {bwv: '170', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -27,4 +29,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 5c42d3fc-0a30-4fd0-9617-0ea14b165c4c
-  recordings: [c6a56d47-a2fa-4763-b988-73326bc299f3]
+  recordings: [08d90aed-5259-483e-a6a0-c8e2f3220959, 51ddf1e8-c211-41ec-8d1c-0986e0348afd, c6a56d47-a2fa-4763-b988-73326bc299f3]

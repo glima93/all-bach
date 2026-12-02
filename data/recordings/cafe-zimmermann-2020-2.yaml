@@ -12,6 +12,7 @@ released: 2021
 original_label: null
 works:
 - {bwv: '29', complete: false, movements: [I. Sinfonia]}
+- {bwv: '182', complete: false, movements: [I. Sonata]}
 links:
 - platform: musicbrainz
   kind: release
@@ -23,4 +24,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 287b6163-2115-42c1-90fd-217d667b9d96
-  recordings: [76f4bbad-6a1d-4552-9455-679dbb2e6482]
+  recordings: [47ade92b-910a-4ee1-b40f-c1d3471dd278, 76f4bbad-6a1d-4552-9455-679dbb2e6482]
