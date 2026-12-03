@@ -108,7 +108,7 @@ collections:
 
 # ── Wave 3: the long tail ────────────────────────────────────────────────────────────────
 - {id: kirnberger, title: "Kirnberger Chorale Preludes", chapter: Organ, bwv: ["690-713"], mode: organ, wave: 3, run: 31, status: collected}
-- {id: chorale-partitas, title: "Chorale Partitas and Variations", chapter: Organ, bwv: ["766-771"], mode: organ, wave: 3, run: 31, status: queued,
+- {id: chorale-partitas, title: "Chorale Partitas and Variations", chapter: Organ, bwv: ["766-771"], mode: organ, wave: 3, run: 31, status: collected,
    note: "Canonic Variations on Vom Himmel hoch (769)"}
 - {id: organ-chorale-preludes, title: "Other Chorale Preludes for organ", chapter: Organ, bwv: ["714-765", "1085", "1128"], mode: organ, wave: 3, run: 32, status: todo}
 - {id: neumeister, title: "Neumeister Chorales", chapter: Organ, bwv: ["1090-1120"], mode: organ, wave: 3, run: 33, status: todo}
