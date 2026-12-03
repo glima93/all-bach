@@ -1,0 +1,1439 @@
+{
+ "collection": "organ-chorale-preludes",
+ "collector": 8,
+ "taken": "2026-12-03",
+ "recordings": 1451,
+ "performances": 286,
+ "works": [
+  {
+   "bwv": "714",
+   "id": "6d830628-b998-3b7d-93ce-1f592e901b54",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "6d830628-b998-3b7d-93ce-1f592e901b54",
+     "title": "Ach Gott und Herr, BWV 714"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Ach Gott und Herr, BWV 714",
+   "key": "B minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "6d830628-b998-3b7d-93ce-1f592e901b54",
+     "title": "Ach Gott und Herr, BWV 714"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "715",
+   "id": "2487d07a-0c84-3010-a49a-e8e631f58277",
+   "also": [],
+   "skipped": {
+    "c8a5bec5-b5b4-4ea8-82e7-689851a7da8d": "arrangement of Allein Gott in der Höh sei Ehr, BWV 715",
+    "b5512fed-58ef-4cae-9ca7-15a1bda902b5": "arrangement of Allein Gott in der Höh sei Ehr, BWV 715"
+   },
+   "candidates": [
+    {
+     "id": "2487d07a-0c84-3010-a49a-e8e631f58277",
+     "title": "Allein Gott in der Höh sei Ehr, BWV 715"
+    },
+    {
+     "id": "c8a5bec5-b5b4-4ea8-82e7-689851a7da8d",
+     "title": "Allein Gott in der Höh sei Ehr, BWV 715"
+    },
+    {
+     "id": "b5512fed-58ef-4cae-9ca7-15a1bda902b5",
+     "title": "Allein Gott in der Höh sei Ehr, BWV 715"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Allein Gott in der Höh sei Ehr, BWV 715",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "2487d07a-0c84-3010-a49a-e8e631f58277",
+     "title": "Allein Gott in der Höh sei Ehr, BWV 715"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "716",
+   "id": "7d93c3d3-e9b0-3a51-806a-cb2d78b22297",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "7d93c3d3-e9b0-3a51-806a-cb2d78b22297",
+     "title": "Fuga super \"Allein Gott in der Höh sei Ehr\", BWV 716"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Fuga super \"Allein Gott in der Höh sei Ehr\", BWV 716",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "7d93c3d3-e9b0-3a51-806a-cb2d78b22297",
+     "title": "Fuga super \"Allein Gott in der Höh sei Ehr\", BWV 716"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "717",
+   "id": "3bb42ad9-99ba-39a3-9200-b0404dc8b120",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "3bb42ad9-99ba-39a3-9200-b0404dc8b120",
+     "title": "Allein Gott in der Höh sei Ehr, BWV 717"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Allein Gott in der Höh sei Ehr, BWV 717",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "3bb42ad9-99ba-39a3-9200-b0404dc8b120",
+     "title": "Allein Gott in der Höh sei Ehr, BWV 717"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "718",
+   "id": "72b91279-e16f-3a8f-8dd5-2d069ec512c1",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "72b91279-e16f-3a8f-8dd5-2d069ec512c1",
+     "title": "Christ lag in Todes Banden, BWV 718"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Christ lag in Todes Banden, BWV 718",
+   "key": "E minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "72b91279-e16f-3a8f-8dd5-2d069ec512c1",
+     "title": "Christ lag in Todes Banden, BWV 718"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "719",
+   "id": "70550fc8-8948-39d9-ac2e-7132ebcb6856",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "70550fc8-8948-39d9-ac2e-7132ebcb6856",
+     "title": "Der Tag, der ist so freudenreich, BWV 719"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Der Tag, der ist so freudenreich, BWV 719",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "70550fc8-8948-39d9-ac2e-7132ebcb6856",
+     "title": "Der Tag, der ist so freudenreich, BWV 719"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "720",
+   "id": "8d6c0451-8f4e-3c6a-aabf-bf03f2e8277e",
+   "also": [
+    "16d99de2-148a-3150-aadb-a023e62ec76f"
+   ],
+   "skipped": {
+    "d8bfbc68-8ad0-4f7e-a1b4-cf54bd5582d3": "arrangement of Ein feste Burg ist unser Gott, BWV 720",
+    "43c91c46-a837-4af7-abf6-dfaf71f7fc36": "arrangement of Ein feste Burg ist unser Gott, BWV 720"
+   },
+   "candidates": [
+    {
+     "id": "8d6c0451-8f4e-3c6a-aabf-bf03f2e8277e",
+     "title": "Ein feste Burg ist unser Gott, BWV 720"
+    },
+    {
+     "id": "d8bfbc68-8ad0-4f7e-a1b4-cf54bd5582d3",
+     "title": "Ein feste Burg ist unser Gott, BWV 720"
+    },
+    {
+     "id": "16d99de2-148a-3150-aadb-a023e62ec76f",
+     "title": "Ein feste Burg ist unser Gott, BWV 720"
+    },
+    {
+     "id": "43c91c46-a837-4af7-abf6-dfaf71f7fc36",
+     "title": "Ein feste Burg ist unser Gott, BWV 720"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Ein feste Burg ist unser Gott, BWV 720",
+   "key": "D major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "8d6c0451-8f4e-3c6a-aabf-bf03f2e8277e",
+     "title": "Ein feste Burg ist unser Gott, BWV 720",
+     "also": [
+      "16d99de2-148a-3150-aadb-a023e62ec76f"
+     ]
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "721",
+   "id": "f71e7eae-add0-3bf8-97ec-6968a90f8e56",
+   "also": [],
+   "skipped": {
+    "5cd962a4-5947-4033-bdd3-dc0fe0533512": "arrangement of Erbarm' dich mein, o Herre Gott, BWV 721",
+    "53318dec-ea37-42dc-bb19-e791899cda62": "arrangement of Erbarm' dich mein, o Herre Gott, BWV 721"
+   },
+   "candidates": [
+    {
+     "id": "f71e7eae-add0-3bf8-97ec-6968a90f8e56",
+     "title": "Erbarm' dich mein, o Herre Gott, BWV 721"
+    },
+    {
+     "id": "5cd962a4-5947-4033-bdd3-dc0fe0533512",
+     "title": "Erbarm' dich mein, o Herre Gott, BWV 721"
+    },
+    {
+     "id": "53318dec-ea37-42dc-bb19-e791899cda62",
+     "title": "Erbarm' dich mein, o Herre Gott, BWV 721"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Erbarm' dich mein, o Herre Gott, BWV 721",
+   "key": "F-sharp minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "f71e7eae-add0-3bf8-97ec-6968a90f8e56",
+     "title": "Erbarm' dich mein, o Herre Gott, BWV 721"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "722",
+   "id": "a5f8c790-7b65-3dc2-a6cc-9a3769e0e676",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "a5f8c790-7b65-3dc2-a6cc-9a3769e0e676",
+     "title": "Gelobet seist du Jesu Christ, BWV 722"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Gelobet seist du Jesu Christ, BWV 722",
+   "key": "A Dorian",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "a5f8c790-7b65-3dc2-a6cc-9a3769e0e676",
+     "title": "Gelobet seist du Jesu Christ, BWV 722"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "723",
+   "id": "1e6c38b4-3d3a-3f59-82c5-e3912e5d3211",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "1e6c38b4-3d3a-3f59-82c5-e3912e5d3211",
+     "title": "Gelobet seist du, Jesu Christ, BWV 723"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Gelobet seist du, Jesu Christ, BWV 723",
+   "key": "A Dorian",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1e6c38b4-3d3a-3f59-82c5-e3912e5d3211",
+     "title": "Gelobet seist du, Jesu Christ, BWV 723"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "724",
+   "id": "67e78c4f-a5f6-337d-b656-b173de3a502a",
+   "also": [],
+   "skipped": {
+    "a2c5c5cb-2762-468b-adfc-50af1e61d644": "arrangement of Gott, durch deine Güte (Gottes Sohn ist kommen), BWV 724"
+   },
+   "candidates": [
+    {
+     "id": "67e78c4f-a5f6-337d-b656-b173de3a502a",
+     "title": "Gott, durch deine Güte (Gottes Sohn ist kommen), BWV 724"
+    },
+    {
+     "id": "a2c5c5cb-2762-468b-adfc-50af1e61d644",
+     "title": "Gottes Sohn ist kommen, BWV 724"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Gott, durch deine Güte (Gottes Sohn ist kommen), BWV 724",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "67e78c4f-a5f6-337d-b656-b173de3a502a",
+     "title": "Gott, durch deine Güte (Gottes Sohn ist kommen), BWV 724"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "725",
+   "id": "bf634c38-df3e-393b-b5e1-8c8f5802b1f1",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "bf634c38-df3e-393b-b5e1-8c8f5802b1f1",
+     "title": "Herr Gott, dich loben wir, BWV 725"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Herr Gott, dich loben wir, BWV 725",
+   "key": "D Dorian",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "bf634c38-df3e-393b-b5e1-8c8f5802b1f1",
+     "title": "Herr Gott, dich loben wir, BWV 725"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "726",
+   "id": "b49ceaf2-add3-3059-bd96-2e9dfae85a12",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b49ceaf2-add3-3059-bd96-2e9dfae85a12",
+     "title": "Herr Jesu Christ, dich zu uns wend, BWV 726"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Herr Jesu Christ, dich zu uns wend, BWV 726",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b49ceaf2-add3-3059-bd96-2e9dfae85a12",
+     "title": "Herr Jesu Christ, dich zu uns wend, BWV 726"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "727",
+   "id": "65701ea3-8044-3b4c-98e4-c6e46e63d97e",
+   "also": [
+    "fe205872-45d7-3c6d-9264-0ea5c674edcc"
+   ],
+   "skipped": {
+    "eaeee4a0-5798-4a43-b4c7-cfe9fdad9a3b": "arrangement of Herzlich tut mich verlangen, BWV 727",
+    "b5ba615e-fc5c-42c0-8223-1879bf042a92": "arrangement of Herzlich tut mich verlangen, BWV 727",
+    "7327df3d-9022-41e5-9034-cf69ed7c60fa": "arrangement of Herzlich tut mich verlangen, BWV 727",
+    "c5ad9d1e-8fbc-4780-8b5c-fe78691d9883": "arrangement of Herzlich tut mich verlangen, BWV 727"
+   },
+   "candidates": [
+    {
+     "id": "65701ea3-8044-3b4c-98e4-c6e46e63d97e",
+     "title": "Herzlich tut mich verlangen, BWV 727"
+    },
+    {
+     "id": "eaeee4a0-5798-4a43-b4c7-cfe9fdad9a3b",
+     "title": "Herzlich tut mich verlangen, BWV 727"
+    },
+    {
+     "id": "b5ba615e-fc5c-42c0-8223-1879bf042a92",
+     "title": "Herzlich tut mich verlangen, BWV 727"
+    },
+    {
+     "id": "7327df3d-9022-41e5-9034-cf69ed7c60fa",
+     "title": "Herzlich tut mich verlangen, BWV 727"
+    },
+    {
+     "id": "fe205872-45d7-3c6d-9264-0ea5c674edcc",
+     "title": "Herzlich tut mich verlangen, BWV 727"
+    },
+    {
+     "id": "c5ad9d1e-8fbc-4780-8b5c-fe78691d9883",
+     "title": "Herzlich tut mich verlangen, BWV 727"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Herzlich tut mich verlangen, BWV 727",
+   "key": "B minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "65701ea3-8044-3b4c-98e4-c6e46e63d97e",
+     "title": "Herzlich tut mich verlangen, BWV 727",
+     "also": [
+      "fe205872-45d7-3c6d-9264-0ea5c674edcc"
+     ]
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "728",
+   "id": "3a56e722-ab0e-3983-9278-2f6ca03ec4f0",
+   "also": [],
+   "skipped": {
+    "229d4f4c-66d5-4bb2-9f5a-361eb2b86a40": "arrangement of Jesus, meine Zuversicht, BWV 728"
+   },
+   "candidates": [
+    {
+     "id": "3a56e722-ab0e-3983-9278-2f6ca03ec4f0",
+     "title": "Jesus, meine Zuversicht, BWV 728"
+    },
+    {
+     "id": "229d4f4c-66d5-4bb2-9f5a-361eb2b86a40",
+     "title": "Jesus, meine Zuversicht, BWV 728"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Jesus, meine Zuversicht, BWV 728",
+   "key": "C major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "3a56e722-ab0e-3983-9278-2f6ca03ec4f0",
+     "title": "Jesus, meine Zuversicht, BWV 728"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "729",
+   "id": "3710a4fc-a269-3276-8e6f-c843ed38af32",
+   "also": [],
+   "skipped": {
+    "6ca02c7e-ccf9-44b2-8dbb-6f71e48aca81": "arrangement of In dulci jubilo, BWV 729",
+    "b46745ca-8289-36a2-aa01-79a59d4a730b": "arrangement of In dulci jubilo, BWV 729",
+    "67739905-e8ef-4fc2-8683-e122b74c27f3": "arrangement of In dulci jubilo, BWV 729"
+   },
+   "candidates": [
+    {
+     "id": "3710a4fc-a269-3276-8e6f-c843ed38af32",
+     "title": "In dulci jubilo, BWV 729"
+    },
+    {
+     "id": "6ca02c7e-ccf9-44b2-8dbb-6f71e48aca81",
+     "title": "In dulci jubilo, BWV 729"
+    },
+    {
+     "id": "b46745ca-8289-36a2-aa01-79a59d4a730b",
+     "title": "In dulci jubilo, BWV 729"
+    },
+    {
+     "id": "67739905-e8ef-4fc2-8683-e122b74c27f3",
+     "title": "In dulci jubilo, BWV 729"
+    }
+   ],
+   "ambiguous": false,
+   "title": "In dulci jubilo, BWV 729",
+   "key": "A major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "3710a4fc-a269-3276-8e6f-c843ed38af32",
+     "title": "In dulci jubilo, BWV 729"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "730",
+   "id": "6b891031-4f39-38a7-8ba1-cc89c17e449b",
+   "also": [],
+   "skipped": {
+    "2dec628c-cf88-4426-9cfe-0ef1414d378a": "arrangement of Choräle, BWV 730 \"Liebster Jesu, wir sind hier\""
+   },
+   "candidates": [
+    {
+     "id": "6b891031-4f39-38a7-8ba1-cc89c17e449b",
+     "title": "Choräle, BWV 730 \"Liebster Jesu, wir sind hier\""
+    },
+    {
+     "id": "2dec628c-cf88-4426-9cfe-0ef1414d378a",
+     "title": "Liebster Jesu, wir sind hier, BWV 730"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choräle, BWV 730 \"Liebster Jesu, wir sind hier\"",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "6b891031-4f39-38a7-8ba1-cc89c17e449b",
+     "title": "Choräle, BWV 730 \"Liebster Jesu, wir sind hier\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "731",
+   "id": "a5aa481d-09fb-3328-882b-8cc0470039bd",
+   "also": [],
+   "skipped": {
+    "71849dcb-2aa4-4b37-a7fe-65516209d36b": "arrangement of Liebster Jesu, wir sind hier, BWV 731",
+    "015674ee-e6ff-4c43-9b33-113446e563f3": "arrangement of Liebster Jesu, wir sind hier, BWV 731",
+    "ed33e807-0543-4c80-9063-a6824d2b559a": "arrangement of Liebster Jesu, wir sind hier, BWV 731"
+   },
+   "candidates": [
+    {
+     "id": "a5aa481d-09fb-3328-882b-8cc0470039bd",
+     "title": "Liebster Jesu, wir sind hier, BWV 731"
+    },
+    {
+     "id": "71849dcb-2aa4-4b37-a7fe-65516209d36b",
+     "title": "Liebster Jesu, wir sind hier, BWV 731"
+    },
+    {
+     "id": "015674ee-e6ff-4c43-9b33-113446e563f3",
+     "title": "Liebster Jesu, wir sind hier, BWV 731"
+    },
+    {
+     "id": "ed33e807-0543-4c80-9063-a6824d2b559a",
+     "title": "Liebster Jesu, wir sind hier, BWV 731"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Liebster Jesu, wir sind hier, BWV 731",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "a5aa481d-09fb-3328-882b-8cc0470039bd",
+     "title": "Liebster Jesu, wir sind hier, BWV 731"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "732",
+   "id": "d5726f30-10e4-3d86-bee5-1a70d649e31d",
+   "also": [],
+   "skipped": {
+    "e084b871-c0c5-49d8-8cb1-8e3c4879d282": "earlier version (732.1)"
+   },
+   "candidates": [
+    {
+     "id": "d5726f30-10e4-3d86-bee5-1a70d649e31d",
+     "title": "Lobt Gott, ihr Christen, allzugleich, BWV 732.2"
+    },
+    {
+     "id": "e084b871-c0c5-49d8-8cb1-8e3c4879d282",
+     "title": "Lobt Gott, ihr Christen, allzugleich, BWV 732.1"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Lobt Gott, ihr Christen, allzugleich, BWV 732.2",
+   "key": "E major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d5726f30-10e4-3d86-bee5-1a70d649e31d",
+     "title": "Lobt Gott, ihr Christen, allzugleich, BWV 732.2"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "733",
+   "id": "8d4cefe0-6733-32da-928a-e30b9b096203",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "8d4cefe0-6733-32da-928a-e30b9b096203",
+     "title": "Meine Seele erhebet den Herren (Fuga sopra il Magnificat), BWV 733"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Meine Seele erhebet den Herren (Fuga sopra il Magnificat), BWV 733",
+   "key": "D Dorian",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "8d4cefe0-6733-32da-928a-e30b9b096203",
+     "title": "Meine Seele erhebet den Herren (Fuga sopra il Magnificat), BWV 733"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "734",
+   "id": "bef341f9-1c37-3142-9231-65067e8b2df7",
+   "also": [],
+   "skipped": {
+    "9b09ddff-0b2a-4a7b-afaf-ab29b4f1eec3": "arrangement of Nun freut euch, lieben Christen g’mein, BWV 734",
+    "f3660bab-6b76-4d6a-a6b9-998f833f4415": "arrangement of Nun freut euch, lieben Christen g’mein, BWV 734",
+    "eb40090b-bc85-32be-80fc-578bb0cf6667": "arrangement of Nun freut euch, lieben Christen g’mein, BWV 734"
+   },
+   "candidates": [
+    {
+     "id": "bef341f9-1c37-3142-9231-65067e8b2df7",
+     "title": "Nun freut euch, lieben Christen g’mein, BWV 734"
+    },
+    {
+     "id": "9b09ddff-0b2a-4a7b-afaf-ab29b4f1eec3",
+     "title": "Nun freut euch, lieben Christen g'mein, BWV 734"
+    },
+    {
+     "id": "f3660bab-6b76-4d6a-a6b9-998f833f4415",
+     "title": "Chorale Prelude 'Nun freut euch, lieben Christen g'mein', BWV 734"
+    },
+    {
+     "id": "eb40090b-bc85-32be-80fc-578bb0cf6667",
+     "title": "Nun freut euch lieben Christen, BWV 734, BV B 27/4"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Nun freut euch, lieben Christen g’mein, BWV 734",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "bef341f9-1c37-3142-9231-65067e8b2df7",
+     "title": "Nun freut euch, lieben Christen g’mein, BWV 734"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "735",
+   "id": "4b381e10-450e-3199-ace0-8e446ffc5a1a",
+   "also": [],
+   "skipped": {
+    "9d03192e-4066-4fb0-bff2-b93886a47cef": "arrangement of Valet will ich dir geben (fantasia super), BWV 735.2",
+    "aff4cb13-5d47-4aa3-811a-e65cdec246b5": "arrangement of Valet will ich dir geben (fantasia super), BWV 735.2",
+    "4f00e2c1-6de2-4919-8ff6-edf34fd0f59b": "earlier version (735.1)"
+   },
+   "candidates": [
+    {
+     "id": "9d03192e-4066-4fb0-bff2-b93886a47cef",
+     "title": "Valet will ich dir geben (fantasia super), BWV 735"
+    },
+    {
+     "id": "aff4cb13-5d47-4aa3-811a-e65cdec246b5",
+     "title": "Fantasia super Valet will ich dir geben, BWV 735"
+    },
+    {
+     "id": "4f00e2c1-6de2-4919-8ff6-edf34fd0f59b",
+     "title": "Fantasia super 'Valet will ich dir geben', BWV 735.1"
+    },
+    {
+     "id": "4b381e10-450e-3199-ace0-8e446ffc5a1a",
+     "title": "Valet will ich dir geben (fantasia super), BWV 735.2"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Valet will ich dir geben (fantasia super), BWV 735.2",
+   "key": "B-flat major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "4b381e10-450e-3199-ace0-8e446ffc5a1a",
+     "title": "Valet will ich dir geben (fantasia super), BWV 735.2"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "736",
+   "id": "e1ec7419-eae4-3619-b13f-0fed1c4c7434",
+   "also": [],
+   "skipped": {
+    "64fd50dc-effa-4074-b81a-33bb1af72ec0": "arrangement of Valet will ich dir geben, BWV 736"
+   },
+   "candidates": [
+    {
+     "id": "e1ec7419-eae4-3619-b13f-0fed1c4c7434",
+     "title": "Valet will ich dir geben, BWV 736"
+    },
+    {
+     "id": "64fd50dc-effa-4074-b81a-33bb1af72ec0",
+     "title": "Valet will ich dir geben, BWV 736"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Valet will ich dir geben, BWV 736",
+   "key": "D major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e1ec7419-eae4-3619-b13f-0fed1c4c7434",
+     "title": "Valet will ich dir geben, BWV 736"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "737",
+   "id": "017633ff-587c-3079-afe9-484a35ae6c27",
+   "also": [],
+   "skipped": {
+    "1a441a4c-a8b4-4dcf-8e8e-8c245222f617": "arrangement of Vater unser im Himmelreich, BWV 737",
+    "500784a3-74d1-4f4b-8b9a-22d8cbebbb9b": "arrangement of Vater unser im Himmelreich, BWV 737"
+   },
+   "candidates": [
+    {
+     "id": "017633ff-587c-3079-afe9-484a35ae6c27",
+     "title": "Vater unser im Himmelreich, BWV 737"
+    },
+    {
+     "id": "1a441a4c-a8b4-4dcf-8e8e-8c245222f617",
+     "title": "Vater unser im Himmelreich, BWV 737"
+    },
+    {
+     "id": "500784a3-74d1-4f4b-8b9a-22d8cbebbb9b",
+     "title": "Vater unser im Himmelreich, BWV 737"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Vater unser im Himmelreich, BWV 737",
+   "key": "D Dorian",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "017633ff-587c-3079-afe9-484a35ae6c27",
+     "title": "Vater unser im Himmelreich, BWV 737"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "738",
+   "id": "bdcd611e-c04b-3fe1-bfbe-c0779194cd29",
+   "also": [],
+   "skipped": {
+    "7a042e52-9090-41dc-9f0b-7ba0e840e62f": "arrangement of Vom Himmel hoch, da komm ich her, BWV 738"
+   },
+   "candidates": [
+    {
+     "id": "bdcd611e-c04b-3fe1-bfbe-c0779194cd29",
+     "title": "Vom Himmel hoch, da komm ich her, BWV 738"
+    },
+    {
+     "id": "7a042e52-9090-41dc-9f0b-7ba0e840e62f",
+     "title": "Vom Himmel hoch, da komm ich her, BWV 738"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Vom Himmel hoch, da komm ich her, BWV 738",
+   "key": "D major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "bdcd611e-c04b-3fe1-bfbe-c0779194cd29",
+     "title": "Vom Himmel hoch, da komm ich her, BWV 738"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "739",
+   "id": "1fbbe4b9-1b14-3d86-8a0c-4968a00b8e1d",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "1fbbe4b9-1b14-3d86-8a0c-4968a00b8e1d",
+     "title": "Wie schön leuchtet der Morgenstern, BWV 739"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Wie schön leuchtet der Morgenstern, BWV 739",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1fbbe4b9-1b14-3d86-8a0c-4968a00b8e1d",
+     "title": "Wie schön leuchtet der Morgenstern, BWV 739"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "740",
+   "id": "27d90eee-bb15-3c61-b4f1-bffa01363902",
+   "also": [],
+   "skipped": {
+    "6a8615b4-55f1-456f-900c-0476a38e01fc": "arrangement of Wir glauben all' an einen Gott, BWV 740"
+   },
+   "candidates": [
+    {
+     "id": "27d90eee-bb15-3c61-b4f1-bffa01363902",
+     "title": "Wir glauben all' an einen Gott, BWV 740"
+    },
+    {
+     "id": "6a8615b4-55f1-456f-900c-0476a38e01fc",
+     "title": "Wir glauben all' an einen Gott, BWV 740"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Wir glauben all' an einen Gott, BWV 740",
+   "key": "F major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "27d90eee-bb15-3c61-b4f1-bffa01363902",
+     "title": "Wir glauben all' an einen Gott, BWV 740"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "741",
+   "id": "9d60b703-d70e-38da-892c-09f99850e1a7",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "9d60b703-d70e-38da-892c-09f99850e1a7",
+     "title": "Ach Gott, vom Himmel sieh' darein, BWV 741"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Ach Gott, vom Himmel sieh' darein, BWV 741",
+   "key": "D minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "9d60b703-d70e-38da-892c-09f99850e1a7",
+     "title": "Ach Gott, vom Himmel sieh' darein, BWV 741"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "742",
+   "id": "42fc5947-2928-363e-a3bc-839bd666d6f6",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "42fc5947-2928-363e-a3bc-839bd666d6f6",
+     "title": "Ach Herr, mich armen Sünder, BWV 742"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Ach Herr, mich armen Sünder, BWV 742",
+   "key": "B minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "42fc5947-2928-363e-a3bc-839bd666d6f6",
+     "title": "Ach Herr, mich armen Sünder, BWV 742"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "743",
+   "id": "8a1809bf-df7a-39b7-9c08-2ded1d44ff6f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "8a1809bf-df7a-39b7-9c08-2ded1d44ff6f",
+     "title": "Ach, was ist doch unser Leben, BWV 743"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Ach, was ist doch unser Leben, BWV 743",
+   "key": "A minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "8a1809bf-df7a-39b7-9c08-2ded1d44ff6f",
+     "title": "Ach, was ist doch unser Leben, BWV 743"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "744",
+   "id": "c319aa6c-1888-3336-aaa4-a088c1999fa1",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "c319aa6c-1888-3336-aaa4-a088c1999fa1",
+     "title": "Auf meinen lieben Gott, BWV 744"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Auf meinen lieben Gott, BWV 744",
+   "key": "A minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "c319aa6c-1888-3336-aaa4-a088c1999fa1",
+     "title": "Auf meinen lieben Gott, BWV 744"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "745",
+   "id": "bcca8243-0d72-30fe-a266-81181d80b6f3",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "bcca8243-0d72-30fe-a266-81181d80b6f3",
+     "title": "Aus der Tiefe rufe ich, BWV 745"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Aus der Tiefe rufe ich, BWV 745",
+   "key": "E minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "bcca8243-0d72-30fe-a266-81181d80b6f3",
+     "title": "Aus der Tiefe rufe ich, BWV 745"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "746",
+   "id": "a768aa83-3c38-35f5-a49e-36876c17caca",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "a768aa83-3c38-35f5-a49e-36876c17caca",
+     "title": "Christ ist erstanden, BWV 746"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Christ ist erstanden, BWV 746",
+   "key": "D Dorian",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "a768aa83-3c38-35f5-a49e-36876c17caca",
+     "title": "Christ ist erstanden, BWV 746"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "747",
+   "id": "81466481-d692-3bd5-8ebf-7464b2bc5c08",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "81466481-d692-3bd5-8ebf-7464b2bc5c08",
+     "title": "Christus, der uns selig macht, BWV 747"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Christus, der uns selig macht, BWV 747",
+   "key": "G minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "81466481-d692-3bd5-8ebf-7464b2bc5c08",
+     "title": "Christus, der uns selig macht, BWV 747"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "748",
+   "id": "1cac7689-87dd-3c3c-842c-17ff5afa7470",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "1cac7689-87dd-3c3c-842c-17ff5afa7470",
+     "title": "Gott der Vater wohn' uns bei, BWV 748"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Gott der Vater wohn' uns bei, BWV 748",
+   "key": "D major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1cac7689-87dd-3c3c-842c-17ff5afa7470",
+     "title": "Gott der Vater wohn' uns bei, BWV 748"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "749",
+   "id": "cd620e4f-cd89-3b43-9c33-3bea5f53d5aa",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "cd620e4f-cd89-3b43-9c33-3bea5f53d5aa",
+     "title": "Herr Jesu Christ, dich zu uns wend, BWV 749"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Herr Jesu Christ, dich zu uns wend, BWV 749",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "cd620e4f-cd89-3b43-9c33-3bea5f53d5aa",
+     "title": "Herr Jesu Christ, dich zu uns wend, BWV 749"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "750",
+   "id": "06c2685a-c1d3-36e8-9a1c-fe693d1f2304",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "06c2685a-c1d3-36e8-9a1c-fe693d1f2304",
+     "title": "Herr Jesu Christ, meins Lebens Licht, BWV 750"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Herr Jesu Christ, meins Lebens Licht, BWV 750",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "06c2685a-c1d3-36e8-9a1c-fe693d1f2304",
+     "title": "Herr Jesu Christ, meins Lebens Licht, BWV 750"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "752",
+   "id": "71c44d1c-b760-3888-aa1c-8772eba1c8a9",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "71c44d1c-b760-3888-aa1c-8772eba1c8a9",
+     "title": "Jesu, der du meine Seele, BWV 752"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Jesu, der du meine Seele, BWV 752",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "71c44d1c-b760-3888-aa1c-8772eba1c8a9",
+     "title": "Jesu, der du meine Seele, BWV 752"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "753",
+   "id": "6114181c-de20-3b2c-938d-3af0a593f7c8",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "6114181c-de20-3b2c-938d-3af0a593f7c8",
+     "title": "Jesu, meine Freude, BWV 753"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Jesu, meine Freude, BWV 753",
+   "key": "D minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "6114181c-de20-3b2c-938d-3af0a593f7c8",
+     "title": "Jesu, meine Freude, BWV 753"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "754",
+   "id": "0171daa7-9830-3f9c-a42a-40a1bffd5f60",
+   "also": [],
+   "skipped": {
+    "105a025a-b43c-4b56-bf91-4eadbd87efbe": "arrangement of Liebster Jesu, wir sind hier, BWV 754"
+   },
+   "candidates": [
+    {
+     "id": "0171daa7-9830-3f9c-a42a-40a1bffd5f60",
+     "title": "Liebster Jesu, wir sind hier, BWV 754"
+    },
+    {
+     "id": "105a025a-b43c-4b56-bf91-4eadbd87efbe",
+     "title": "Liebster Jesu, wir sind hier, BWV 754"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Liebster Jesu, wir sind hier, BWV 754",
+   "key": "B-flat major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "0171daa7-9830-3f9c-a42a-40a1bffd5f60",
+     "title": "Liebster Jesu, wir sind hier, BWV 754"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "755",
+   "id": "35396060-3627-367a-8887-e89fd561d0d2",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "35396060-3627-367a-8887-e89fd561d0d2",
+     "title": "Nun freut euch, lieben Christengmein, BWV 755"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Nun freut euch, lieben Christengmein, BWV 755",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "35396060-3627-367a-8887-e89fd561d0d2",
+     "title": "Nun freut euch, lieben Christengmein, BWV 755"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "756",
+   "id": "6d157372-4e30-3dc0-9af1-55c504952c6c",
+   "also": [],
+   "skipped": {
+    "e1bb3e79-252a-4aaa-9798-c4de549f8408": "arrangement of Nun ruhen alle Wälder, BWV 756"
+   },
+   "candidates": [
+    {
+     "id": "6d157372-4e30-3dc0-9af1-55c504952c6c",
+     "title": "Nun ruhen alle Wälder, BWV 756"
+    },
+    {
+     "id": "e1bb3e79-252a-4aaa-9798-c4de549f8408",
+     "title": "Nun ruhen alle Wälder, BWV 756"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Nun ruhen alle Wälder, BWV 756",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "6d157372-4e30-3dc0-9af1-55c504952c6c",
+     "title": "Nun ruhen alle Wälder, BWV 756"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "757",
+   "id": "1de8f180-3baa-3eca-9994-83fc24d497c1",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "1de8f180-3baa-3eca-9994-83fc24d497c1",
+     "title": "O Herre Gott, dein göttlichs Wort, BWV 757"
+    }
+   ],
+   "ambiguous": false,
+   "title": "O Herre Gott, dein göttlichs Wort, BWV 757",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1de8f180-3baa-3eca-9994-83fc24d497c1",
+     "title": "O Herre Gott, dein göttlichs Wort, BWV 757"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "758",
+   "id": "b7370498-f5f2-3aa6-a0b7-6534ae4859bc",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b7370498-f5f2-3aa6-a0b7-6534ae4859bc",
+     "title": "O Vater, allmächtiger Gott, BWV 758"
+    }
+   ],
+   "ambiguous": false,
+   "title": "O Vater, allmächtiger Gott, BWV 758",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b7370498-f5f2-3aa6-a0b7-6534ae4859bc",
+     "title": "O Vater, allmächtiger Gott, BWV 758"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "759",
+   "id": "51def024-c913-312f-9676-30ba1524eae1",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "51def024-c913-312f-9676-30ba1524eae1",
+     "title": "Schmücke dich, o liebe Seele, BWV 759"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Schmücke dich, o liebe Seele, BWV 759",
+   "key": "A minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "51def024-c913-312f-9676-30ba1524eae1",
+     "title": "Schmücke dich, o liebe Seele, BWV 759"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "760",
+   "id": "18551e02-b396-31f7-8e61-67caf217c883",
+   "also": [],
+   "skipped": {
+    "45be8444-0719-45de-8a9a-e91c6b1270a6": "arrangement of Vater unser im Himmelreich, BWV 760"
+   },
+   "candidates": [
+    {
+     "id": "18551e02-b396-31f7-8e61-67caf217c883",
+     "title": "Vater unser im Himmelreich, BWV 760"
+    },
+    {
+     "id": "45be8444-0719-45de-8a9a-e91c6b1270a6",
+     "title": "Vater unser im Himmelreich, BWV 760"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Vater unser im Himmelreich, BWV 760",
+   "key": "D Dorian",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "18551e02-b396-31f7-8e61-67caf217c883",
+     "title": "Vater unser im Himmelreich, BWV 760"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "761",
+   "id": "c67239cc-5759-3876-9c6f-c3ae45b62d86",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "c67239cc-5759-3876-9c6f-c3ae45b62d86",
+     "title": "Vater unser im Himmelreich, BWV 761"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Vater unser im Himmelreich, BWV 761",
+   "key": "D Dorian",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "c67239cc-5759-3876-9c6f-c3ae45b62d86",
+     "title": "Vater unser im Himmelreich, BWV 761"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "762",
+   "id": "46f97bbd-24c5-336d-8702-a695f669946b",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "46f97bbd-24c5-336d-8702-a695f669946b",
+     "title": "Vater unser im Himmelreich, BWV 762"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Vater unser im Himmelreich, BWV 762",
+   "key": "D Dorian",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "46f97bbd-24c5-336d-8702-a695f669946b",
+     "title": "Vater unser im Himmelreich, BWV 762"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "763",
+   "id": "fe30f131-1283-39d6-89c4-0e38b809a97c",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "fe30f131-1283-39d6-89c4-0e38b809a97c",
+     "title": "Wie schön leuchtet der Morgenstern, BWV 763"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Wie schön leuchtet der Morgenstern, BWV 763",
+   "key": "D major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "fe30f131-1283-39d6-89c4-0e38b809a97c",
+     "title": "Wie schön leuchtet der Morgenstern, BWV 763"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "764",
+   "id": "e253797a-d614-384a-962e-0f473ec67ae2",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "e253797a-d614-384a-962e-0f473ec67ae2",
+     "title": "Wie schön leuchtet der Morgenstern, BWV 764"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Wie schön leuchtet der Morgenstern, BWV 764",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e253797a-d614-384a-962e-0f473ec67ae2",
+     "title": "Wie schön leuchtet der Morgenstern, BWV 764"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "765",
+   "id": "2e914619-44dc-3ac2-996f-4b14b4208978",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "2e914619-44dc-3ac2-996f-4b14b4208978",
+     "title": "Wir glauben all an einen Gott, BWV 765"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Wir glauben all an einen Gott, BWV 765",
+   "key": "D Dorian",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "2e914619-44dc-3ac2-996f-4b14b4208978",
+     "title": "Wir glauben all an einen Gott, BWV 765"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1085",
+   "id": "177d7a11-fcd0-398e-af85-ae211b429b65",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "177d7a11-fcd0-398e-af85-ae211b429b65",
+     "title": "O Lamm Gottes, unschuldig, BWV 1085"
+    }
+   ],
+   "ambiguous": false,
+   "title": "O Lamm Gottes, unschuldig, BWV 1085",
+   "key": null,
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "5e248175-004d-493d-9a38-2426db465cff",
+     "title": "O Lamm Gottes, unschuldig, Vorspiel, BWV 1085/a"
+    },
+    {
+     "id": "d9a3bc16-0210-421a-886f-2ed9f4bc31cf",
+     "title": "O Lamm Gottes, unschuldig, Choral, BWV 1085/b"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1128",
+   "id": "37043dac-5863-4b00-88e5-ccf85f59d772",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "37043dac-5863-4b00-88e5-ccf85f59d772",
+     "title": "Fantasia sur « Wo Gott der Herr nicht bei uns halt », BWV 1128"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Fantasia sur « Wo Gott der Herr nicht bei uns halt », BWV 1128",
+   "key": "B-flat major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "37043dac-5863-4b00-88e5-ccf85f59d772",
+     "title": "Fantasia sur « Wo Gott der Herr nicht bei uns halt », BWV 1128"
+    }
+   ],
+   "sections": []
+  }
+ ]
+}
