@@ -1,0 +1,26 @@
+id: lionel-rogg-1961-7
+performers:
+- name: Lionel Rogg
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1961, 1964]
+  place: Grossmünster
+released: null
+original_label: null
+works:
+- {bwv: '769', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/16dc36df-8908-4fb7-86ee-df38fc6e7901
+  title: Intégrale De L'Œuvre D'Orgue 17
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 90e17964-b04a-4c37-b952-3c9dfc16c430
+  recordings: [1fcd65a5-92a3-4169-9bd0-79ca9977277e]

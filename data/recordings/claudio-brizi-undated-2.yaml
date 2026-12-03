@@ -1,0 +1,28 @@
+id: claudio-brizi-undated-2
+performers:
+- name: Claudio Brizi
+  role: claviorganum
+instrument: other
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2003
+original_label: null
+works:
+- {bwv: '766', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b8485465-ea8d-4bf4-8c65-aecddb788a80
+  title: Claviorgan Fireworks
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Played on claviorganum.
+musicbrainz:
+  artist: 9e117f18-df72-4124-aed0-0b5267ea9cc9
+  recordings: [933855c9-75db-4d67-9dbc-fac5bf291561]

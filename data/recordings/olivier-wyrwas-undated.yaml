@@ -1,0 +1,28 @@
+id: olivier-wyrwas-undated
+performers:
+- name: Olivier Wyrwas
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2013
+original_label: null
+works:
+- {bwv: '767', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7cc15d5f-7088-479e-a3c5-985e344acf0b
+  title: Les Orgues de Jean-André Silbermann Volume 2
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 856ff3c7-6dba-407a-af91-3684fc2b64b5
+  recordings: [05dfc898-fc15-44b9-a846-1a045c1f0343]

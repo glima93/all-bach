@@ -1,0 +1,30 @@
+id: andre-isoir-1988-7
+performers:
+- name: André Isoir
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1988, 1990, 1991]
+  place: Kloster Weingarten
+released: 1989
+original_label: null
+works:
+- {bwv: '766', complete: true}
+- {bwv: '767', complete: true}
+- {bwv: '768', complete: true}
+- {bwv: '769', complete: true}
+- {bwv: '770', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1b411e9b-81bf-4ff3-b6e2-36cec3165213
+  title: 'L''oeuvre pour orgue intégrale vol. 8: Les chorals Schübler, passacaille et fugue'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f06a4379-1bbf-41a2-b2aa-4818d67605d7
+  recordings: [be67188e-fa32-424c-aa73-fe09b58f0353]

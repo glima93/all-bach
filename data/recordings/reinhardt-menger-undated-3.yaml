@@ -1,0 +1,30 @@
+id: reinhardt-menger-undated-3
+performers:
+- name: Reinhardt Menger
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '690', complete: true}
+- {bwv: '691', complete: true}
+- {bwv: '695', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/126e08cd-dc35-48bb-8790-f20769eb8225
+  title: Die Contius-Orgel in Abbenrode
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 44e87f0a-e9b2-4485-aa4c-38b0a11412c3
+  recordings: [f3ecbb51-d2db-4b2c-8c18-d7dd271018ed]

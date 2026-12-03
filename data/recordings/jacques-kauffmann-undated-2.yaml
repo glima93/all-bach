@@ -1,0 +1,27 @@
+id: jacques-kauffmann-undated-2
+performers:
+- name: Jacques Kauffmann
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Couvent de l'Annonciation
+released: 1997
+original_label: null
+works:
+- {bwv: '700', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ed30ee1d-72b3-4429-848a-d8c08a94814b
+  title: 21 Noëls pour orgue
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8c2a69ef-e0a7-4797-bd2f-8b32519f7503
+  recordings: [d7823227-284b-4a1c-ba92-db540bdd6b85]

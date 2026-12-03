@@ -1,0 +1,28 @@
+id: gerhard-gnann-1999-3
+performers:
+- name: Gerhard Gnann
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1999]
+  place: Église Saint-Jean-Baptiste de Saessolsheim
+released: 2000
+original_label: null
+works:
+- {bwv: '690', complete: true}
+- {bwv: '709', complete: true}
+- {bwv: '711', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/999bf1c3-c2d4-4793-a7ff-73c68cf45c72
+  title: 'A Book of Chorale‐Settings: German Mass'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [48b12680-c221-44c8-801b-bb184e0e9e0f, b31de7fe-bef4-4268-bc15-d815242654ca]

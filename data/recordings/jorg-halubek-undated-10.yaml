@@ -1,0 +1,31 @@
+id: jorg-halubek-undated-10
+performers:
+- name: Jörg Halubek
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: St. Johanniskirche
+released: 2020
+original_label: null
+works:
+- {bwv: '766', complete: true}
+- {bwv: '767', complete: false, movements: [I., II., IV., V., VI., VII., VIII., IX.]}
+- {bwv: '768', complete: true}
+- {bwv: '769', complete: true}
+- {bwv: '770', complete: false, movements: [I., II., III., IV., V., VI., VII., VIII., IX., X.]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/747c6776-4737-4abe-b09a-affdb97b3a89
+  title: 53°14′52.7″N 10°24′47.8″E (Lüneburg, Altenbruch)
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 415f6600-2290-4c6c-997b-acb5c3a53281
+  recordings: [81c25d7f-173f-436f-bf7f-c71e01c05ae5]

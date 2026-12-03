@@ -1,0 +1,26 @@
+id: robert-quinney-1999
+performers:
+- name: Robert Quinney
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1999]
+  place: Wardour Chapel
+released: 2001
+original_label: null
+works:
+- {bwv: '713', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5b9d915a-7583-43f0-93c8-cfecd8fe1a34
+  title: The 6 Motets, BWV 225-230 / Jesu, Meine Freude (fantasia)
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: cbbf72ac-18fd-42fb-a85b-5190c475ce57
+  recordings: [b729cddf-7e88-4631-b526-46c06a76a476]

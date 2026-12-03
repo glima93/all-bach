@@ -1,0 +1,28 @@
+id: julian-gembalski-undated
+performers:
+- name: Julian Gembalski
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1991
+original_label: null
+works:
+- {bwv: '766', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c1abe47e-3bf5-4948-98b4-7ffe29957fde
+  title: Sound of Silesian Organs
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7e73d885-76d4-43b9-9c54-33c142e26b65
+  recordings: [b1d17753-2c16-4503-9826-e2e492718e8f]

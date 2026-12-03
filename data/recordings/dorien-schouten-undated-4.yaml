@@ -1,0 +1,27 @@
+id: dorien-schouten-undated-4
+performers:
+- name: Dorien Schouten
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Bovenkerk
+released: null
+original_label: null
+works:
+- {bwv: '691', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/18d26df9-a80d-43a4-994d-6490aefb213f
+  title: null
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f7d1dbf5-7005-408f-8bdf-e22340ffd6df
+  recordings: [18d26df9-a80d-43a4-994d-6490aefb213f]

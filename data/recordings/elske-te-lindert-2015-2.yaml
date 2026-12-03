@@ -1,0 +1,27 @@
+id: elske-te-lindert-2015-2
+performers:
+- name: Elske Te Lindert
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2015]
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '770', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/adfb8a63-bd13-45f2-8fd3-6bc8ed4f735f
+  title: null
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4ff8f703-66e3-4177-9a0b-c7b2fd29e1e3
+  recordings: [adfb8a63-bd13-45f2-8fd3-6bc8ed4f735f]

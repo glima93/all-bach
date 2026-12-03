@@ -1,0 +1,30 @@
+id: walter-kraft-1961-10
+performers:
+- name: Walter Kraft
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1961, 1967]
+  place: Kloster Einsiedeln
+released: 2001
+original_label: null
+works:
+- {bwv: '766', complete: true}
+- {bwv: '767', complete: true}
+- {bwv: '768', complete: true}
+- {bwv: '769', complete: true}
+- {bwv: '770', complete: false, movements: [X.]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6f9c02bb-2baa-41a1-be21-e5c946ab1df9
+  title: Complete Organ Music
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a254810e-ff5a-4ddb-8c32-a076fbcb3236
+  recordings: [6cca0880-c57a-4e29-bf9a-b760486420a2]

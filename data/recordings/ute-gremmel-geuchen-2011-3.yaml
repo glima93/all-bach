@@ -1,0 +1,26 @@
+id: ute-gremmel-geuchen-2011-3
+performers:
+- name: Ute Gremmel-Geuchen
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2011]
+  place: Benediktinerkirche
+released: 2012
+original_label: null
+works:
+- {bwv: '769', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ce7f7b74-aa35-4e18-82d1-f7a403cadf5a
+  title: Complete Organ Works played on Silbermann organs Vol. 12
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 14620af3-d24c-492d-bd05-ba4aae4cab69
+  recordings: [5344edfb-d565-4ed7-9a24-da719cefa8fe]

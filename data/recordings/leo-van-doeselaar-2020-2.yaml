@@ -1,0 +1,26 @@
+id: leo-van-doeselaar-2020-2
+performers:
+- name: Leo van Doeselaar
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2020]
+  place: Lutherse Kerk
+released: 2020
+original_label: null
+works:
+- {bwv: '713', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a32911e9-1855-48f5-ad44-2d7c434adbc7
+  title: Stille Klagen
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 92cf381b-ec74-442f-92c5-73ec60ecd44a
+  recordings: [984de54d-e44e-44d7-adb5-e2aff7ef933b]

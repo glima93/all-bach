@@ -1,0 +1,29 @@
+id: peter-van-dijk-undated-2
+performers:
+- name: Peter van Dijk
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '692', complete: true}
+- {bwv: '700', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c6514c61-bc1c-45c1-9f1e-e830f7a833cd
+  title: Historische Orgeln in Vorpommern
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4f9c23d4-a07f-4156-857a-ef4395a5a2cb
+  recordings: [e5a2589f-600e-4638-a19e-ee5c9adeb8f0]

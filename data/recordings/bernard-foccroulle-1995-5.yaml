@@ -1,0 +1,28 @@
+id: bernard-foccroulle-1995-5
+performers:
+- name: Bernard Foccroulle
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1995, 1996, 1997]
+  place: Stadtkirche St. Petri
+released: 2009
+original_label: null
+works:
+- {bwv: '766', complete: true}
+- {bwv: '767', complete: true}
+- {bwv: '770', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f80ba219-a4d4-4c90-a891-2b0c7347e4b8
+  title: Gesamte Orgelwerke
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 38e9fcc8-c04e-46a1-babf-8606719eb2f9
+  recordings: [e71ca553-aa1d-4114-a4a0-05c4939c31a2]

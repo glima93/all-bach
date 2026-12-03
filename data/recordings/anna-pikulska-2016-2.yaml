@@ -1,0 +1,31 @@
+id: anna-pikulska-2016-2
+performers:
+- name: Anna Pikulska
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2016]
+  place: Freiberger Dom St. Marien
+released: 2017
+original_label: null
+works:
+- {bwv: '766', complete: true}
+- {bwv: '767', complete: true}
+- {bwv: '768', complete: false, movements: [I. Choral, II. Variatio I, III. Variatio II, IV. Variatio III, V. Variatio
+      IV, VI. Variatio V, VII. Variatio VI, 'VIII. Variatio VII, à 2 Clav. e Ped.', IX. Variatio VIII, 'X. Variatio
+      IX, à 2 Clav. e Ped.', 'XII. Variatio XI, à 5 voci, in Organo pleno']}
+- {bwv: '770', complete: false, movements: [I., II., III., IV., V., VI., VIII., IX., X.]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1f3cd6e6-344f-4810-b04c-00b2ba09c927
+  title: Choralpartiten / Präludien und Fugen
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: cdfdd923-c88e-467f-8633-b986ee73ec76
+  recordings: [e044e9ae-fe5a-42eb-8edd-1839e9ec033b]

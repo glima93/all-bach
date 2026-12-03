@@ -1,0 +1,27 @@
+id: kay-johannsen-1998-3
+performers:
+- name: Kay Johannsen
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1998, 1999]
+  place: Stiftskirche St. Georg
+released: 1999
+original_label: null
+works:
+- {bwv: '690', complete: true}
+- {bwv: '706', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7ee22b54-8c19-414e-942b-45677d95ddc7
+  title: 'Orgelwerke: Meisterwerke der Weimarer Zeit'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5d34c349-035b-4fc5-ac10-dfdbe58c7875
+  recordings: [a1d748d7-9669-4d33-989a-991a1454f578]

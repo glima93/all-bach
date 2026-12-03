@@ -1,0 +1,26 @@
+id: stephane-bois-2022-4
+performers:
+- name: Stéphane Bois
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2022]
+  place: Chapelle Sainte-Claire du Salin
+released: 2023
+original_label: null
+works:
+- {bwv: '701', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ee64cbfc-e096-4c71-a8fc-ccf17aa221ec
+  title: 'Bach à Leipzig: L’Apogée d’une pensée créatrice'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 33851478-c589-4267-8618-9139338235b4
+  recordings: [608716bc-85e7-4a89-b845-4440e00513ae]

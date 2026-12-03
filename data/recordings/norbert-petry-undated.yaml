@@ -1,0 +1,30 @@
+id: norbert-petry-undated
+performers:
+- name: Norbert Pétry
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1995
+original_label: null
+works:
+- {bwv: '698', complete: true}
+- {bwv: '703', complete: true}
+- {bwv: '713', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1a453890-a7c8-4cf7-abf2-63de7ba8ddf2
+  title: L'orgue en Lorraine
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: aea662e3-b7af-4670-8612-a6e4275bc9a9
+  recordings: [6d00c7cc-fffe-4a6b-b2f8-6238c094ef3c]

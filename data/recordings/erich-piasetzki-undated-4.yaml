@@ -1,0 +1,27 @@
+id: erich-piasetzki-undated-4
+performers:
+- name: Erich Piasetzki
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Dorfkirche zu Nassau
+released: 2007
+original_label: null
+works:
+- {bwv: '770', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fccb1159-0c24-4e71-b63e-e02e98888d92
+  title: Orgelwerke auf Silbermann-Orgeln
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5d898459-b2ae-494f-bd59-0b8c0400964e
+  recordings: [0cb9c888-4e65-437b-80fa-6dc57b0c9da5]

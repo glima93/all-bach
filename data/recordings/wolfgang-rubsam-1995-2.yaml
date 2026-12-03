@@ -1,0 +1,37 @@
+id: wolfgang-rubsam-1995-2
+performers:
+- name: Wolfgang Rübsam
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1995]
+  place: null
+released: 1995
+original_label: null
+works:
+- {bwv: '702', complete: true}
+- {bwv: '703', complete: true}
+- {bwv: '704', complete: true}
+- {bwv: '705', complete: true}
+- {bwv: '706', complete: true}
+- {bwv: '708', complete: true}
+- {bwv: '709', complete: true}
+- {bwv: '710', complete: true}
+- {bwv: '711', complete: true}
+- {bwv: '712', complete: true}
+- {bwv: '713', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b42327c2-f348-4e66-a6cc-5a092f844c9f
+  title: Kirnberger Chorales, Vol. 2 and Other Organ Works
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 100b939f-8b65-4e57-9568-854f7ab44027
+  recordings: [3878aee5-d6ad-4809-9d63-6a1e1f4e9f3c]
