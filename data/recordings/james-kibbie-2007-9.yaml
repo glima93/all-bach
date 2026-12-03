@@ -1,0 +1,29 @@
+id: james-kibbie-2007-9
+performers:
+- name: James Kibbie
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2007, 2009]
+  place: St. Georgenkirche
+released: 2010
+original_label: null
+works:
+- {bwv: '766', complete: true}
+- {bwv: '767', complete: true}
+- {bwv: '768', complete: true}
+- {bwv: '770', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/59c084c8-1dc8-4a3c-89bc-6bc601766751
+  title: Chorale Variations
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 437c5876-f406-45be-a3cc-e76d244ee497
+  recordings: [3cdb00ee-208a-4362-b357-e850bb09cd4d]

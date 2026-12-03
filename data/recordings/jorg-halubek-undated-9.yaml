@@ -1,0 +1,41 @@
+id: jorg-halubek-undated-9
+performers:
+- name: Jörg Halubek
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Freiberger Dom St. Marien
+released: 2022
+original_label: null
+works:
+- {bwv: '694', complete: true}
+- {bwv: '695', complete: true}
+- {bwv: '696', complete: true}
+- {bwv: '697', complete: true}
+- {bwv: '698', complete: true}
+- {bwv: '699', complete: true}
+- {bwv: '700', complete: true}
+- {bwv: '701', complete: true}
+- {bwv: '702', complete: true}
+- {bwv: '703', complete: true}
+- {bwv: '704', complete: true}
+- {bwv: '706', complete: true}
+- {bwv: '709', complete: true}
+- {bwv: '711', complete: true}
+- {bwv: '713', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/930fdba5-6b57-40d4-bcd0-50cff6412f76
+  title: 50°55′12.4″N 13°20′36.7″E (Freiberg)
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 415f6600-2290-4c6c-997b-acb5c3a53281
+  recordings: [4641155b-daaa-4c9c-b369-a86e19a18d05]

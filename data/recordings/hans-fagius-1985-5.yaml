@@ -1,0 +1,30 @@
+id: hans-fagius-1985-5
+performers:
+- name: Hans Fagius
+  role: pipe organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1985, 1986, 1988, 1989]
+  place: Lövstabruks kyrka
+released: 1986
+original_label: null
+works:
+- {bwv: '766', complete: true}
+- {bwv: '767', complete: true}
+- {bwv: '768', complete: true}
+- {bwv: '769', complete: true}
+- {bwv: '770', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2e23d4fa-b3ad-4a24-9a8b-e2b0ad103394
+  title: The Complete Organ Music, Volume 2
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 1326ea97-4cae-428c-bbc2-f7aaf5354ec1
+  recordings: [68edbb70-663b-4302-a3b7-8f0e1f6cc56b]

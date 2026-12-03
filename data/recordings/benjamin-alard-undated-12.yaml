@@ -1,0 +1,36 @@
+id: benjamin-alard-undated-12
+performers:
+- name: Benjamin Alard
+  role: clavichord
+instrument: clavichord
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2021
+original_label: null
+works:
+- {bwv: '696', complete: true}
+- {bwv: '697', complete: true}
+- {bwv: '698', complete: true}
+- {bwv: '699', complete: true}
+- {bwv: '701', complete: true}
+- {bwv: '702', complete: true}
+- {bwv: '703', complete: true}
+- {bwv: '704', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4cf44d84-3351-460d-a7b2-015277a54025
+  title: 'The Complete Works for Keyboard 5: Weimar 1708–1717, Toccatas & Fugues'
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9f777ee2-77ea-44be-854f-d3b2cfaf4eda
+  recordings: [26532c1d-f0e9-423a-ab90-a2f53a2e6ac7]

@@ -1,0 +1,41 @@
+id: lionel-rogg-1961-6
+performers:
+- name: Lionel Rogg
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1961, 1964]
+  place: Grossmünster
+released: 1965
+original_label: null
+works:
+- {bwv: '690', complete: true}
+- {bwv: '691', complete: true}
+- {bwv: '695', complete: true}
+- {bwv: '696', complete: true}
+- {bwv: '697', complete: true}
+- {bwv: '698', complete: true}
+- {bwv: '699', complete: true}
+- {bwv: '701', complete: true}
+- {bwv: '703', complete: true}
+- {bwv: '704', complete: true}
+- {bwv: '706', complete: true}
+- {bwv: '709', complete: true}
+- {bwv: '710', complete: true}
+- {bwv: '711', complete: true}
+- {bwv: '712', complete: true}
+- {bwv: '713', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f54e6b1e-c813-45b9-810f-7dc0ea72e18b
+  title: Orgelwerke
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 90e17964-b04a-4c37-b952-3c9dfc16c430
+  recordings: [27424673-067f-4f72-8d92-f58d84817f52]

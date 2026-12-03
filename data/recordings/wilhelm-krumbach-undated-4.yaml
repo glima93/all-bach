@@ -1,0 +1,28 @@
+id: wilhelm-krumbach-undated-4
+performers:
+- name: Wilhelm Krumbach
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1995
+original_label: null
+works:
+- {bwv: '771', complete: false, movements: [Variation 8]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1e14928e-277b-4001-a723-4c8a7e2d4648
+  title: 'Chorale Preludes, Vol. 3: Rinck-Collection / Leipzig Manuscript'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b8bd1b7d-7396-4b71-a755-9828d49c2c87
+  recordings: [135203b8-0d19-4bb1-9ea2-398942e2a33b]

@@ -1,0 +1,46 @@
+id: gerhard-weinberger-1997
+performers:
+- name: Gerhard Weinberger
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1997, 2008]
+  place: Freiberger Dom St. Marien
+released: 2006
+original_label: null
+works:
+- {bwv: '690', complete: true}
+- {bwv: '691', complete: true}
+- {bwv: '694', complete: true}
+- {bwv: '695', complete: true}
+- {bwv: '696', complete: true}
+- {bwv: '697', complete: true}
+- {bwv: '698', complete: true}
+- {bwv: '700', complete: true}
+- {bwv: '701', complete: true}
+- {bwv: '702', complete: true}
+- {bwv: '703', complete: true}
+- {bwv: '704', complete: true}
+- {bwv: '705', complete: true}
+- {bwv: '706', complete: true}
+- {bwv: '707', complete: true}
+- {bwv: '708', complete: true}
+- {bwv: '709', complete: true}
+- {bwv: '710', complete: true}
+- {bwv: '711', complete: true}
+- {bwv: '712', complete: true}
+- {bwv: '713', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7c8a3822-8e80-441a-8a26-c695fb543494
+  title: Complete Organ Works
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7e26bf27-1a85-4570-8fb0-ab101310bc14
+  recordings: [42eb13a5-8696-46ae-ac07-eb7a0e0b8d85]

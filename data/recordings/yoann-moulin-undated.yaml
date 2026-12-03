@@ -1,0 +1,27 @@
+id: yoann-moulin-undated
+performers:
+- name: Yoann Moulin
+  role: harpsichord
+instrument: harpsichord
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2025
+original_label: null
+works:
+- {bwv: '691', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0ea40348-72f6-4b97-9122-a4bff077cbd6
+  title: Ein Klavierbüchlein
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  recordings: [b23b85c9-9e71-4ca2-98d2-7505d4d84fff]

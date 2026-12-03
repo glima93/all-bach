@@ -1,0 +1,51 @@
+id: marie-claire-alain-undated-6
+performers:
+- name: Marie‐Claire Alain
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: St. Georgenkirche
+released: 1994
+original_label: null
+works:
+- {bwv: '690', complete: true}
+- {bwv: '691', complete: true}
+- {bwv: '692', complete: true}
+- {bwv: '693', complete: true}
+- {bwv: '694', complete: true}
+- {bwv: '695', complete: true}
+- {bwv: '696', complete: true}
+- {bwv: '697', complete: true}
+- {bwv: '698', complete: true}
+- {bwv: '699', complete: true}
+- {bwv: '700', complete: true}
+- {bwv: '701', complete: true}
+- {bwv: '702', complete: true}
+- {bwv: '703', complete: true}
+- {bwv: '704', complete: true}
+- {bwv: '705', complete: true}
+- {bwv: '706', complete: true}
+- {bwv: '707', complete: true}
+- {bwv: '708', complete: true}
+- {bwv: '709', complete: true}
+- {bwv: '710', complete: true}
+- {bwv: '711', complete: true}
+- {bwv: '712', complete: true}
+- {bwv: '713', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/94a254f1-440d-4bc3-9914-e305cb894131
+  title: L'Œuvre pour orgue
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 17246659-e5fc-4a1e-b29c-10f8a3f6bdfb
+  recordings: [41e83340-84b1-40ae-9e35-2ddc086c47cf]

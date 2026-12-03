@@ -1,0 +1,29 @@
+id: ton-koopman-1998-4
+performers:
+- name: Ton Koopman
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1998]
+  place: Kloster Ottobeuren
+released: 1999
+original_label: null
+works:
+- {bwv: '766', complete: true}
+- {bwv: '767', complete: true}
+- {bwv: '768', complete: true}
+- {bwv: '770', complete: false, movements: [I., II., III., IV., V., VI., VII., VIII., IX., X.]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7d8729bf-35e7-4a0a-a0a2-f3549f8461bf
+  title: Organ Works, Volume 9
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 448da1b1-43a3-4239-b2c1-f7e46463439e
+  recordings: [6f6c1fd2-5c28-4f8f-b96e-a12e125b4d24]

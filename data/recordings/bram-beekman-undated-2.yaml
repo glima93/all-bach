@@ -1,0 +1,28 @@
+id: bram-beekman-undated-2
+performers:
+- name: Bram Beekman
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1989
+original_label: null
+works:
+- {bwv: '709', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b3267836-1183-4b86-8854-8193fd0c38c3
+  title: Te Deum Laudamus
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5e7822c4-22bb-49b5-9f43-9c8ac977d6db
+  recordings: [6b4f9d93-5065-4705-9ba6-b9cc6451b13b]

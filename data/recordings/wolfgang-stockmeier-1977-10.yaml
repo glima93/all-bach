@@ -1,0 +1,31 @@
+id: wolfgang-stockmeier-1977-10
+performers:
+- name: Wolfgang Stockmeier
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1977, 1981]
+  place: Sankt Martinus in Hagen
+released: 2004
+original_label: null
+works:
+- {bwv: '766', complete: true}
+- {bwv: '767', complete: true}
+- {bwv: '768', complete: true}
+- {bwv: '769', complete: true}
+- {bwv: '770', complete: true}
+- {bwv: '771', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/542ca3db-b1dd-4bfc-9694-1e3601e95306
+  title: Das Orgelwerk
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7d03eee6-60c1-4c32-bb5c-2c62e2b4f0d7
+  recordings: [98e9f03a-1d00-486b-a0b2-a310ec23d36f]

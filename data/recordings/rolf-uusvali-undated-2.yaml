@@ -1,0 +1,28 @@
+id: rolf-uusvali-undated-2
+performers:
+- name: Rolf Uusväli
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1976
+original_label: null
+works:
+- {bwv: '768', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c11ae209-acbe-4f20-891f-0f63f4c1645a
+  title: Eesti orelid 2
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 0c04b8a8-b620-489b-9cee-e0ef662b248d
+  recordings: [1bf76f5b-63c4-4072-bc5a-3b7936f2ab25]

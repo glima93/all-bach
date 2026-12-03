@@ -1,0 +1,26 @@
+id: gilles-desrochers-1982
+performers:
+- name: Gilles Desrochers
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1982]
+  place: Chapelle des Augustines
+released: 1982
+original_label: null
+works:
+- {bwv: '767', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d54727a1-c93a-4752-8f6e-1ace51f84db1
+  title: Gilles Desrochers à l'orgue Yves Sévère de Malestroit (Morbihan)
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8548b53b-f463-4734-a9d0-75f92726f56c
+  recordings: [0545d3cc-9608-4606-8cbd-f6defd26d319]

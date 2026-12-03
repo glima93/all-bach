@@ -1,0 +1,48 @@
+id: johannes-schafer-undated
+performers:
+- name: Johannes Schäfer
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Stadtkirche St. Petri
+released: 1981
+original_label: null
+works:
+- {bwv: '690', complete: true}
+- {bwv: '691', complete: true}
+- {bwv: '694', complete: true}
+- {bwv: '695', complete: true}
+- {bwv: '696', complete: true}
+- {bwv: '697', complete: true}
+- {bwv: '698', complete: true}
+- {bwv: '699', complete: true}
+- {bwv: '700', complete: true}
+- {bwv: '701', complete: true}
+- {bwv: '702', complete: true}
+- {bwv: '703', complete: true}
+- {bwv: '704', complete: true}
+- {bwv: '705', complete: true}
+- {bwv: '706', complete: true}
+- {bwv: '707', complete: true}
+- {bwv: '708', complete: true}
+- {bwv: '709', complete: true}
+- {bwv: '710', complete: true}
+- {bwv: '711', complete: true}
+- {bwv: '712', complete: true}
+- {bwv: '713', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9cd86ea2-1ba4-4425-a3ff-5f4d0d3590c6
+  title: Das Orgelwerk auf Silbermann-Orgeln Vol. V
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 15cfd1b5-aadc-42b3-b310-ae5931c6b773
+  recordings: [de773800-f32e-4c13-a239-ed6bdb0a5d26]

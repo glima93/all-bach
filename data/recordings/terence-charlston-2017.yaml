@@ -1,0 +1,27 @@
+id: terence-charlston-2017
+performers:
+- name: Terence Charlston
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2017]
+  place: St Michael’s Church
+released: 2019
+original_label: null
+works:
+- {bwv: '767', complete: false, movements: [VIII.]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/72f029d2-35dd-4957-af58-c2f0b22ecd48
+  title: Gottes Zeit ist die allerbeste Zeit "Actus tragicus", BWV 106 / Himmelskönig, sei willkommen, BWV 182 /
+    Komm, Jesu, komm, BWV 229
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 46cd9386-d861-46cf-8968-fe2744dd9bcc
+  recordings: [e0f26a88-312e-4381-8e84-1624313049bf]

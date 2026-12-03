@@ -1,0 +1,28 @@
+id: maurizio-abeni-undated
+performers:
+- name: Maurizio Abeni
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2006
+original_label: null
+works:
+- {bwv: '768', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/952a5d44-c372-466e-9cd2-36456ccd259b
+  title: La Terra
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: bf479e8e-97b1-40bd-9aeb-aca2a27bb159
+  recordings: [14a25f4c-afd2-4fe7-bd91-0aaa2396f196]

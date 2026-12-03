@@ -1,0 +1,28 @@
+id: wolfgang-zerer-1999-4
+performers:
+- name: Wolfgang Zerer
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1999]
+  place: Petruskerk
+released: 2004
+original_label: null
+works:
+- {bwv: '766', complete: true}
+- {bwv: '767', complete: true}
+- {bwv: '770', complete: false, movements: [I., II., III., IV., V., VI., VII., VIII., IX., X.]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/213ddade-18e4-46dc-92ba-49ecef07b431
+  title: 'Orgelwerke: Einflüsse durch Böhm & Buxtehude'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: ec03230f-7a06-432d-9db8-0bb94e72083c
+  recordings: [ca263afa-bf20-42be-be28-5db4ef96e655]

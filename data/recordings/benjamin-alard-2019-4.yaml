@@ -1,0 +1,32 @@
+id: benjamin-alard-2019-4
+performers:
+- name: Benjamin Alard
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2019, 2021]
+  place: Abbaye Saint-Étienne de Marmoutier
+released: 2020
+original_label: null
+works:
+- {bwv: '691', complete: true}
+- {bwv: '694', complete: true}
+- {bwv: '695', complete: true}
+- {bwv: '706', complete: true}
+- {bwv: '709', complete: true}
+- {bwv: '711', complete: true}
+- {bwv: '713', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e6c7e9c2-3a81-4d14-ab25-7c10c491a949
+  title: The Complete Works for Keyboard 4 "Alla Veneziana"
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9f777ee2-77ea-44be-854f-d3b2cfaf4eda
+  recordings: [be19938d-8b04-43e2-83e3-01a7d3843f34]

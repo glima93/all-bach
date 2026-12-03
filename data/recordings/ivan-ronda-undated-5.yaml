@@ -1,0 +1,30 @@
+id: ivan-ronda-undated-5
+performers:
+- name: Ivan Ronda
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2025
+original_label: null
+works:
+- {bwv: '768', complete: false, movements: [I. Choral, II. Variatio I, III. Variatio II, IV. Variatio III, V. Variatio
+      IV, VI. Variatio V, VII. Variatio VI, 'VIII. Variatio VII, à 2 Clav. e Ped.', 'X. Variatio IX, à 2 Clav. e
+      Ped.', 'XI. Variatio X, à 2 Clav. e Ped.', 'XII. Variatio XI, à 5 voci, in Organo pleno']}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/290aaeed-6c48-443e-9afc-2ceeda21cea6
+  title: At Arlesheim
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: bf17c1ee-6820-4afd-a8fc-c6465755ffcf
+  recordings: [180de56d-8aa3-4bb2-844d-7791f39d654b]

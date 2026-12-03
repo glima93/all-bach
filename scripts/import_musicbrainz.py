@@ -2281,7 +2281,82 @@ JOIN_BY_SNAPSHOT.setdefault("church-cantatas-4", {}).update({
     "72ce5afb-1820-40a9-a3fa-e959ddfd0980": ("0c8b17ec-f5c8-44d2-bac9-c45f293dfac5", "Leonhardt's BWV 197 and 198 (Das Kantatenwerk Vol. 45, Haarlem 1988): the arias on Vol. 10 and the reissue on Bach 333, which credits Harnoncourt by mistake (run 30, decided with Gonçalo)"),
     "c1f3ef5d-c8e1-4a3a-b84b-6a814be25f2d": ("0c8b17ec-f5c8-44d2-bac9-c45f293dfac5", "Leonhardt's BWV 197 and 198 (Das Kantatenwerk Vol. 45, Haarlem 1988): the arias on Vol. 10 and the reissue on Bach 333, which credits Harnoncourt by mistake (run 30, decided with Gonçalo)"),
     "f650bed5-5368-477c-82d4-c834de31ce0a": ("0c8b17ec-f5c8-44d2-bac9-c45f293dfac5", "Leonhardt's BWV 197 and 198 (Das Kantatenwerk Vol. 45, Haarlem 1988): the arias on Vol. 10 and the reissue on Bach 333, which credits Harnoncourt by mistake (run 30, decided with Gonçalo)"),
-    "5db9ad1f-afbc-4e9b-b06d-a8a391afda7b": ("2eefdf13-9de8-40c2-bfa6-9a9ce4b9c906", "Rilling's BWV 198: the closing chorus, dated 1976, on the same release as I-IX (1983) (run 30, decided with Gonçalo)"),
+    "5db9ad1f-afbc-4e9b-b06d-a8a391afda7b": ("2eefdf13-9de8-40c2-bfa6-9a9ce4b9c906", "Rilling's BWV 198: the closing chorus, dated 1976, on the same release asI-IX (1983) (run 30, decided with Gonçalo)"),
+})
+
+# Run 31 (Kirnberger Chorale Preludes, Chorale Partitas). Organ-chapter works for manuals alone, per snapshot:
+# played on a Clavier with Bach's text unchanged they are not arrangements (as BWV 1121 in run 17 and the
+# manualiter chorales of Clavier-Übung III in run 21). Only works whose manualiter scoring a source confirms.
+CLAVIER_NATIVE_BY_SNAPSHOT: dict[str, tuple[set[str], str]] = {
+    "kirnberger": ({"691", "695", "696", "697", "698", "699", "701", "702", "703", "704", "711", "712", "713"},
+                   "manualiter in the sources (list of Bach's organ works; Bach Digital for BWV 702); BWV 691 is in the Clavier-Büchlein for "
+                   "Wilhelm Friedemann Bach and the 1725 Notebook for Anna Magdalena Bach"),
+    "chorale-partitas": ({"766", "767", "770"},
+                         "the early partitas are for manuals alone and are commonly played on harpsichord or clavichord"),
+}
+EXCLUDE_BY_SNAPSHOT.setdefault("kirnberger", {}).update({
+    "e3ea0a2f-6965-4654-ae69-5de2e359efad": "the King's College choir sings the hymns on Best Hymns 100 (1967); the chorale melody, "
+        "not Bach's organ fughetta BWV 700 (as in run 19)",
+})
+EXCLUDE_BY_SNAPSHOT.setdefault("chorale-partitas", {}).update({
+    "e5ac96bd-4e4e-41cc-add4-7d4c4b021959": "Leontyne Price's Christmas album with Karajan and the Vienna Philharmonic (1961): a sung "
+        "'Vom Himmel hoch' with the children's choir; the carol, not the Canonic Variations BWV 769 (as in run 19)",
+})
+JOIN_BY_SNAPSHOT.setdefault("kirnberger", {}).update({
+    "48b12680-c221-44c8-801b-bb184e0e9e0f": ("b31de7fe-bef4-4268-bc15-d815242654ca", "Rilling's A Book of Chorale-Settings (Hänssler): "
+        "the organ preludes on every volume are Gerhard Gnann's, recorded 1998-99 (as in runs 19-21)"),
+})
+JOIN_BY_SNAPSHOT.setdefault("chorale-partitas", {}).update({
+    "87473c7f-fe67-4c29-9919-feb9621aa16c": ("73da66b9-eef7-45db-b4d0-5584917581f9", "Rilling's A Book of Chorale-Settings (Hänssler): "
+        "the organ preludes on every volume are Gerhard Gnann's, recorded 1998-99; the Passion volume's row credits only the album (as in runs 19-21)"),
+})
+OVERRIDE_BY_SNAPSHOT.setdefault("kirnberger", {}).update({
+    "b31de7fe-bef4-4268-bc15-d815242654ca": ({"performers": [{"name": "Gerhard Gnann", "role": "organ"}], "place": "Église Saint-Jean-Baptiste de Saessolsheim"},
+        "Rilling's A Book of Chorale-Settings: the organ preludes are Gnann's, at Saessolsheim; the Bach-Collegium, the Gächinger Kantorei "
+        "and Rilling belong to the sung chorales (as in runs 19-21)"),
+    "fbfbfb22-ac15-4ddc-9704-c0dba8d82434": ({"performers": [{"name": "Ton Koopman", "role": "organ"}]},
+        "Koopman's organ solos on Geistliche Lieder (Michaëlskerk, 2023); Klaus Mertens sings only the songs (as in runs 17 and 21)"),
+    "b729cddf-7e88-4631-b526-46c06a76a476": ({"performers": [{"name": "Robert Quinney", "role": "organ"}]},
+        "the Sarum Consort's motets album: the chorale prelude BWV 713 is Quinney's organ solo (the role credit); the voices and Mackay belong to the motets"),
+    "c1f5c0f0-5b77-41d8-b1b6-e67b3817c896": ({"performers": [{"name": "Benjamin Alard", "role": "organ"}, {"name": "Gerlinde Sämann", "role": "soprano"}]},
+        "Alard's Complete Works for Keyboard 1: the chorales are Alard's, on organ; the soprano sings the chorale melody (as BWV 957 in run 15)"),
+    "e8db5f4a-29a3-4bca-a07a-790eaf97521e": ({"performers": [{"name": "Benjamin Alard", "role": "clavichord"}]},
+        "Alard's Complete Works for Keyboard 10 (Notebook for Anna Magdalena Bach): BWV 691 is Alard's, on clavichord; Sämann sings the songs"),
+    "c6e6cafd-8aa4-4f33-b6d4-6147759c7109": ({"instrument": "ensemble", "arrangement": True, "performance_practice": "historical"},
+        "Tragicomedia's Notebook for Anna Magdalena Bach: BWV 691 played by gamba, organ and plucked continuo, an instrumental arrangement; "
+        "a period-instrument ensemble (as in run 28; checker, run 31)"),
+    "ff7077bf-5d32-45ae-8e55-de2a2988e23f": ({"instrument": "piano", "arrangement": False},
+        "Claudio Colombo is a pianist (bach-cantatas.com lists only his piano work); his Notebook for Anna Magdalena Bach & Inventions "
+        "album is a piano record; no instrument credit (checker, run 31)"),
+    "0dfc9b53-c5ca-42f2-85c9-cb7ff0155e5a": ({"performance_practice": "historical"},
+        "D!ssonanti's Bach (Incises, 2024): period strings and winds with harpsichord; the soprano sings the cantus firmus over Bach's "
+        "prelude (checker, run 31)"),
+    "81d546ad-cba7-4848-83a8-24ab4499fa1a": ({"performers": [{"name": "Capricornus Consort Basel", "role": "ensemble"}, {"name": "Péter Barczi", "role": "violin"}],
+                                              "performance_practice": "historical"},
+        "Ich bin vergnügt (cantatas 51, 82, 84): BWV 709 played as an instrumental piece by the period group (as BWV 655 in run 20)"),
+    "873c2a03-a30a-423e-a9d7-035d59286d90": ({"performance_practice": "historical"},
+        "Capella Fidicinia (Leipzig Musikinstrumenten-Museum) plays historical instruments; organ mode does not run the PERIOD_ENSEMBLE check"),
+    "7af9b80c-e1fa-47f4-90a2-7d931072bfad": ({"performance_practice": "historical"},
+        "Capella Fidicinia (Leipzig Musikinstrumenten-Museum) plays historical instruments; organ mode does not run the PERIOD_ENSEMBLE check"),
+    "d500e7c2-6216-43a0-b491-1114a529e7bd": ({"performance_practice": "historical"},
+        "Les Basses Réunies (Bruno Cocset) is a period-instrument group; organ mode does not run the PERIOD_ENSEMBLE check"),
+})
+OVERRIDE_BY_SNAPSHOT.setdefault("chorale-partitas", {}).update({
+    "c2a05313-3f21-47f5-bcb2-9d2b2ae0b9fa": ({"performers": [{"name": "Benjamin Alard", "role": "organ"}], "instrument": "organ", "arrangement": False},
+        "Alard's Complete Works for Keyboard 5: the booklet lists BWV 768 under the Blumenroeder organ of the Temple du Foyer de l'Âme, "
+        "Paris; the harpsichord credit is the album's (checker, run 31)"),
+    "ea70e330-3054-4dfd-8215-221925d6c406": ({"instrument": "ensemble", "arrangement": True},
+        "Three or One: BWV 767 arranged for violin, cello and piano (Orazbayeva, Railton, Thomas); the piano is one of three"),
+    "73da66b9-eef7-45db-b4d0-5584917581f9": ({"performers": [{"name": "Gerhard Gnann", "role": "organ"}], "place": "Église Saint-Jean-Baptiste de Saessolsheim"},
+        "Rilling's A Book of Chorale-Settings: the organ preludes are Gnann's, at Saessolsheim; the Gächinger Kantorei, the Bach-Collegium "
+        "and Rilling belong to the sung chorales (as in runs 19-21)"),
+    "98454f8e-78ed-40dd-a63f-c00e07a34646": ({"performers": [{"name": "Benjamin Alard", "role": "claviorganum"}], "arrangement": False},
+        "Alard's Complete Works for Keyboard 2: BWV 766 is Alard's alone; the claviorganum (harpsichord and organ in one) is a historical "
+        "keyboard, native to a manualiter partita; Sämann sings elsewhere on the album"),
+    "933855c9-75db-4d67-9dbc-fac5bf291561": ({"arrangement": False},
+        "the claviorganum (harpsichord and organ in one) is a historical keyboard, native to a manualiter partita"),
+    "aa68a8e3-706a-4e94-a327-3d5a30619a36": ({"instrument": "ensemble", "arrangement": True},
+        "BWV 768 arranged for trumpet and organ (Gräber and de Pastel) on the budget box 1000 Meisterwerke"),
 })
 
 def _dumper():
@@ -3080,8 +3155,9 @@ def main(snapshot: str) -> int:
         # Organ-chapter works for manuals alone that name no organ (the four Duets BWV 802–805 in Clavier-Übung
         # III, scored "keyboard" in data/works/): any Clavier is native, as for the keyboard works.
         played = {m.split(":")[0] for m in perf["mv"]}
+        manualiter = CLAVIER_NATIVE_BY_SNAPSHOT.get(Path(snapshot).stem.removeprefix("musicbrainz-"), (set(), ""))[0]
         own_native = native | set(KEYBOARD) if mode == "organ" and played and all(
-            SCORINGS.get(b, "").lower().startswith("keyboard") for b in played) else native
+            SCORINGS.get(b, "").lower().startswith("keyboard") or b in manualiter for b in played) else native
         new = from_perf(perf, bwvs, moves, own_native, per_performer[main_name], mode, lead, scoring)
         key = perf["repId"] if perf["repId"] in overrides or Path(snapshot).stem.removeprefix("musicbrainz-") not in JOIN_BY_RELEASE \
             else next((r for r in perf["recIds"] if r in overrides), perf["repId"])  # a joined set: any of its rows

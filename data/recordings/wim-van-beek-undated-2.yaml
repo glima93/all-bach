@@ -1,0 +1,28 @@
+id: wim-van-beek-undated-2
+performers:
+- name: Wim Van Beek
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '706', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0f5783dd-6fcc-4556-9b32-b38f1010c074
+  title: Famous Dutch Organs
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9478b306-d220-44eb-a940-4fb0de14a227
+  recordings: [b06f4898-5069-464b-8ffd-3879f7446f7c]

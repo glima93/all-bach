@@ -1,0 +1,46 @@
+id: david-goode-2015-6
+performers:
+- name: David Goode
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2015, 2016]
+  place: Trinity College Chapel
+released: 2015
+original_label: null
+works:
+- {bwv: '690', complete: true}
+- {bwv: '691', complete: true}
+- {bwv: '694', complete: true}
+- {bwv: '695', complete: true}
+- {bwv: '696', complete: true}
+- {bwv: '697', complete: true}
+- {bwv: '698', complete: true}
+- {bwv: '699', complete: true}
+- {bwv: '700', complete: true}
+- {bwv: '701', complete: true}
+- {bwv: '702', complete: true}
+- {bwv: '703', complete: true}
+- {bwv: '704', complete: true}
+- {bwv: '705', complete: true}
+- {bwv: '706', complete: true}
+- {bwv: '707', complete: true}
+- {bwv: '709', complete: true}
+- {bwv: '710', complete: true}
+- {bwv: '711', complete: true}
+- {bwv: '712', complete: true}
+- {bwv: '713', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6a6da168-7410-4595-a7e4-a4b3f503b3ab
+  title: The Complete Organ Works, Vol. 2
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 57b04643-6432-4dda-993a-8bcf623dde09
+  recordings: [b4b2a703-81db-4df1-858a-5f2f85c85711]

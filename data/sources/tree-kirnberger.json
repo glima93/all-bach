@@ -1,0 +1,628 @@
+{
+ "collection": "kirnberger",
+ "collector": 8,
+ "taken": "2026-12-02",
+ "recordings": 782,
+ "performances": 123,
+ "works": [
+  {
+   "bwv": "690",
+   "id": "6c257254-5452-3788-b25b-c511a1a74f7f",
+   "also": [],
+   "skipped": {
+    "955b937f-0afd-41e5-a4c7-a34107cff357": "arrangement of Wer nur den Lieben Gott läßt walten, BWV 690"
+   },
+   "candidates": [
+    {
+     "id": "6c257254-5452-3788-b25b-c511a1a74f7f",
+     "title": "Wer nur den Lieben Gott läßt walten, BWV 690"
+    },
+    {
+     "id": "955b937f-0afd-41e5-a4c7-a34107cff357",
+     "title": "Wer nur den lieben Gott lässt walten, BWV 690"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Wer nur den Lieben Gott läßt walten, BWV 690",
+   "key": "A minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "6c257254-5452-3788-b25b-c511a1a74f7f",
+     "title": "Wer nur den Lieben Gott läßt walten, BWV 690"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "691",
+   "id": "12aeb003-a143-37ef-a26c-c49fe0cc66ea",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "12aeb003-a143-37ef-a26c-c49fe0cc66ea",
+     "title": "Wer nur den lieben Gott läßt walten, BWV 691"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Wer nur den lieben Gott läßt walten, BWV 691",
+   "key": "A minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "12aeb003-a143-37ef-a26c-c49fe0cc66ea",
+     "title": "Wer nur den lieben Gott läßt walten, BWV 691"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "692",
+   "id": "ddcfea7e-30ec-38f2-9ed2-7431614b83b9",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "ddcfea7e-30ec-38f2-9ed2-7431614b83b9",
+     "title": "Ach Gott und Herr, BWV 692"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Ach Gott und Herr, BWV 692",
+   "key": "C major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "ddcfea7e-30ec-38f2-9ed2-7431614b83b9",
+     "title": "Ach Gott und Herr, BWV 692"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "693",
+   "id": "7f87465a-4dcd-39b9-95f4-7e6842bb832f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "7f87465a-4dcd-39b9-95f4-7e6842bb832f",
+     "title": "Ach Gott und Herr, BWV 693"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Ach Gott und Herr, BWV 693",
+   "key": "C major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "7f87465a-4dcd-39b9-95f4-7e6842bb832f",
+     "title": "Ach Gott und Herr, BWV 693"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "694",
+   "id": "a634022c-591e-3d16-9d23-bac79fea72fd",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "a634022c-591e-3d16-9d23-bac79fea72fd",
+     "title": "Wo soll ich fliehen hin, BWV 694"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Wo soll ich fliehen hin, BWV 694",
+   "key": "G minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "a634022c-591e-3d16-9d23-bac79fea72fd",
+     "title": "Wo soll ich fliehen hin, BWV 694"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "695",
+   "id": "7880d4a3-13e8-37cc-96ca-8695cc46fe80",
+   "also": [],
+   "skipped": {
+    "d885b335-469a-49a8-994a-23119d7dcddb": "arrangement of Fantasia super: Christ lag in Todesbanden, BWV 695"
+   },
+   "candidates": [
+    {
+     "id": "7880d4a3-13e8-37cc-96ca-8695cc46fe80",
+     "title": "Fantasia super: Christ lag in Todesbanden, BWV 695"
+    },
+    {
+     "id": "d885b335-469a-49a8-994a-23119d7dcddb",
+     "title": "Christ lag in Todesbanden, BWV 695"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Fantasia super: Christ lag in Todesbanden, BWV 695",
+   "key": "A minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "7880d4a3-13e8-37cc-96ca-8695cc46fe80",
+     "title": "Fantasia super: Christ lag in Todesbanden, BWV 695"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "696",
+   "id": "49887f3d-479b-3420-b1d7-72fa9bfd0c45",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "49887f3d-479b-3420-b1d7-72fa9bfd0c45",
+     "title": "Christum sollen wir loben schon, BWV 696"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Christum sollen wir loben schon, BWV 696",
+   "key": "D Dorian",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "49887f3d-479b-3420-b1d7-72fa9bfd0c45",
+     "title": "Christum sollen wir loben schon, BWV 696"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "697",
+   "id": "a6f28c2a-4ce3-39fb-ac64-25bb5add1956",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "a6f28c2a-4ce3-39fb-ac64-25bb5add1956",
+     "title": "Gelobet seist du, Jesu Christ, BWV 697"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Gelobet seist du, Jesu Christ, BWV 697",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "a6f28c2a-4ce3-39fb-ac64-25bb5add1956",
+     "title": "Gelobet seist du, Jesu Christ, BWV 697"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "698",
+   "id": "de00a1b2-65a5-3693-b1d5-d7e6eff74d79",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "de00a1b2-65a5-3693-b1d5-d7e6eff74d79",
+     "title": "Herr Christ, der einig Gottes Sohn, BWV 698"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Herr Christ, der einig Gottes Sohn, BWV 698",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "de00a1b2-65a5-3693-b1d5-d7e6eff74d79",
+     "title": "Herr Christ, der einig Gottes Sohn, BWV 698"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "699",
+   "id": "4de203e3-6de1-3be9-96e4-63bb75ea9826",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "4de203e3-6de1-3be9-96e4-63bb75ea9826",
+     "title": "Nun komm, der Heiden Heiland, BWV 699"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Nun komm, der Heiden Heiland, BWV 699",
+   "key": "F major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "4de203e3-6de1-3be9-96e4-63bb75ea9826",
+     "title": "Nun komm, der Heiden Heiland, BWV 699"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "700",
+   "id": "3a703ad3-8653-35b4-8953-ef64faee6a6d",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "3a703ad3-8653-35b4-8953-ef64faee6a6d",
+     "title": "Vom Himmel hoch, da komm ich her, BWV 700"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Vom Himmel hoch, da komm ich her, BWV 700",
+   "key": "C major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "3a703ad3-8653-35b4-8953-ef64faee6a6d",
+     "title": "Vom Himmel hoch, da komm ich her, BWV 700"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "701",
+   "id": "ee1b650b-0aa7-3f22-bd9b-a6deb256af30",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "ee1b650b-0aa7-3f22-bd9b-a6deb256af30",
+     "title": "Vom Himmel hoch, da komm ich her, BWV 701"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Vom Himmel hoch, da komm ich her, BWV 701",
+   "key": "C major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "ee1b650b-0aa7-3f22-bd9b-a6deb256af30",
+     "title": "Vom Himmel hoch, da komm ich her, BWV 701"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "702",
+   "id": "ef22b0a9-bd5d-337e-91ee-f13a5a8f24c6",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "ef22b0a9-bd5d-337e-91ee-f13a5a8f24c6",
+     "title": "Das Jesulein soll doch mein Trost, BWV 702"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Das Jesulein soll doch mein Trost, BWV 702",
+   "key": "B-flat major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "ef22b0a9-bd5d-337e-91ee-f13a5a8f24c6",
+     "title": "Das Jesulein soll doch mein Trost, BWV 702"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "703",
+   "id": "7ded9856-63b7-30bf-ac57-9ff4d50e8f8f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "7ded9856-63b7-30bf-ac57-9ff4d50e8f8f",
+     "title": "Gottes Sohn ist kommen, BWV 703"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Gottes Sohn ist kommen, BWV 703",
+   "key": "F major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "7ded9856-63b7-30bf-ac57-9ff4d50e8f8f",
+     "title": "Gottes Sohn ist kommen, BWV 703"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "704",
+   "id": "d96f98f5-7dd2-3e2c-a4f6-863ac55e1eeb",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d96f98f5-7dd2-3e2c-a4f6-863ac55e1eeb",
+     "title": "Lob sei dem allmächtigen Gott, BWV 704"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Lob sei dem allmächtigen Gott, BWV 704",
+   "key": "F major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d96f98f5-7dd2-3e2c-a4f6-863ac55e1eeb",
+     "title": "Lob sei dem allmächtigen Gott, BWV 704"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "705",
+   "id": "39cfd535-d746-3a16-b364-d0d1f3c87984",
+   "also": [],
+   "skipped": {
+    "d90d0c2a-34cb-4dc6-bb9f-fd859c96a1f4": "arrangement of Durch Adams Fall ist ganz verderbt, BWV 705"
+   },
+   "candidates": [
+    {
+     "id": "39cfd535-d746-3a16-b364-d0d1f3c87984",
+     "title": "Durch Adams Fall ist ganz verderbt, BWV 705"
+    },
+    {
+     "id": "d90d0c2a-34cb-4dc6-bb9f-fd859c96a1f4",
+     "title": "Das Orgelbüchlein: Durch Adams Fall ist ganz verderbt, BWV 705, BV B 27/7b"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Durch Adams Fall ist ganz verderbt, BWV 705",
+   "key": "D minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "39cfd535-d746-3a16-b364-d0d1f3c87984",
+     "title": "Durch Adams Fall ist ganz verderbt, BWV 705"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "706",
+   "id": "db48f909-0e04-37c7-82f1-9b2c4d7df168",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "db48f909-0e04-37c7-82f1-9b2c4d7df168",
+     "title": "Liebster Jesu, wir sind hier, BWV 706"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Liebster Jesu, wir sind hier, BWV 706",
+   "key": "A major",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "788c1a42-24b1-3e1c-ace7-cb0691e72ca6",
+     "title": "Orgelchoral, BWV 706 \"Liebster Jesu, wir sind hier\": I. Choral"
+    },
+    {
+     "id": "16f46cd9-cd10-32a4-a395-e5d411a5cbb7",
+     "title": "Orgelchoral, BWV 706 \"Liebster Jesu, wir sind hier\": II. Alio modo"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "707",
+   "id": "fd56c611-4384-302c-a1ac-43e3dc6f071f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "fd56c611-4384-302c-a1ac-43e3dc6f071f",
+     "title": "Ich hab mein Sach Gott heimgestellt, BWV 707"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Ich hab mein Sach Gott heimgestellt, BWV 707",
+   "key": "A minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "fd56c611-4384-302c-a1ac-43e3dc6f071f",
+     "title": "Ich hab mein Sach Gott heimgestellt, BWV 707"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "708",
+   "id": "d9a4a5c2-4ebb-3f4b-be1e-f501c404256a",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d9a4a5c2-4ebb-3f4b-be1e-f501c404256a",
+     "title": "Ich hab mein Sach Gott heimgestellt, BWV 708"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Ich hab mein Sach Gott heimgestellt, BWV 708",
+   "key": "A minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d9a4a5c2-4ebb-3f4b-be1e-f501c404256a",
+     "title": "Ich hab mein Sach Gott heimgestellt, BWV 708"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "709",
+   "id": "a021124d-ced8-36f4-ad0f-38a3b6fb0125",
+   "also": [],
+   "skipped": {
+    "4cee918b-d6a5-4cbc-b4c4-57130bfd1266": "arrangement of Herr Jesu Christ, dich zu uns wend, BWV 709"
+   },
+   "candidates": [
+    {
+     "id": "a021124d-ced8-36f4-ad0f-38a3b6fb0125",
+     "title": "Herr Jesu Christ, dich zu uns wend, BWV 709"
+    },
+    {
+     "id": "4cee918b-d6a5-4cbc-b4c4-57130bfd1266",
+     "title": "Herr Jesu Christ, dich zu uns wend, BWV 709"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Herr Jesu Christ, dich zu uns wend, BWV 709",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "a021124d-ced8-36f4-ad0f-38a3b6fb0125",
+     "title": "Herr Jesu Christ, dich zu uns wend, BWV 709"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "710",
+   "id": "436dd519-3ab1-3ba1-b20c-8aa870e9bb8f",
+   "also": [],
+   "skipped": {
+    "d383168d-9559-4f0a-91aa-c5f83a9f7cc3": "arrangement of Wir Christenleut habn jetzund Freud, BWV 710"
+   },
+   "candidates": [
+    {
+     "id": "436dd519-3ab1-3ba1-b20c-8aa870e9bb8f",
+     "title": "Wir Christenleut habn jetzund Freud, BWV 710"
+    },
+    {
+     "id": "d383168d-9559-4f0a-91aa-c5f83a9f7cc3",
+     "title": "Wir Christenleut habn jetzund Freud, BWV 710"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Wir Christenleut habn jetzund Freud, BWV 710",
+   "key": "G minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "436dd519-3ab1-3ba1-b20c-8aa870e9bb8f",
+     "title": "Wir Christenleut habn jetzund Freud, BWV 710"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "711",
+   "id": "320d6eea-7b08-37a2-95fe-04adde47831e",
+   "also": [],
+   "skipped": {
+    "e8833fcc-e2c7-4461-9093-5014fa862107": "arrangement of Allein Gott in der Höh sei Ehr, BWV 711",
+    "0e38ebfc-aa6b-4482-9cc8-73c98f9ec89f": "arrangement of Allein Gott in der Höh sei Ehr, BWV 711",
+    "378ebd6e-d15b-4fa8-9634-1a90f2d65067": "arrangement of Allein Gott in der Höh sei Ehr, BWV 711",
+    "39ed5934-7d26-4a0b-ba45-612a8fc95c9a": "arrangement of Allein Gott in der Höh sei Ehr, BWV 711"
+   },
+   "candidates": [
+    {
+     "id": "320d6eea-7b08-37a2-95fe-04adde47831e",
+     "title": "Allein Gott in der Höh sei Ehr, BWV 711"
+    },
+    {
+     "id": "e8833fcc-e2c7-4461-9093-5014fa862107",
+     "title": "Allein Gott in der Höh sei Ehr, BWV 711"
+    },
+    {
+     "id": "0e38ebfc-aa6b-4482-9cc8-73c98f9ec89f",
+     "title": "Allein Gott in der Höh sei Ehr, BWV 711"
+    },
+    {
+     "id": "378ebd6e-d15b-4fa8-9634-1a90f2d65067",
+     "title": "Allein Gott in der Höh sei Ehr, BWV 711"
+    },
+    {
+     "id": "39ed5934-7d26-4a0b-ba45-612a8fc95c9a",
+     "title": "Allein Gott in der Höh sei Ehr, BWV 711"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Allein Gott in der Höh sei Ehr, BWV 711",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "320d6eea-7b08-37a2-95fe-04adde47831e",
+     "title": "Allein Gott in der Höh sei Ehr, BWV 711"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "712",
+   "id": "d7660136-5b30-3645-bbe4-fd8a142232c6",
+   "also": [],
+   "skipped": {
+    "c53c3782-30d0-420e-96c7-1b2a2aa96872": "arrangement of In dich hab ich gehoffet, Herr, BWV 712"
+   },
+   "candidates": [
+    {
+     "id": "d7660136-5b30-3645-bbe4-fd8a142232c6",
+     "title": "In dich hab ich gehoffet, Herr, BWV 712"
+    },
+    {
+     "id": "c53c3782-30d0-420e-96c7-1b2a2aa96872",
+     "title": "In dich hab ich gehoffet, Herr, BWV 712"
+    }
+   ],
+   "ambiguous": false,
+   "title": "In dich hab ich gehoffet, Herr, BWV 712",
+   "key": "A major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d7660136-5b30-3645-bbe4-fd8a142232c6",
+     "title": "In dich hab ich gehoffet, Herr, BWV 712"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "713",
+   "id": "40003498-54e1-316a-95e6-99e2ef224309",
+   "also": [],
+   "skipped": {
+    "aacd2145-82a5-4048-834c-8b21580eb651": "arrangement of Fantasia super \"Jesu, meine Freude\", BWV 713"
+   },
+   "candidates": [
+    {
+     "id": "40003498-54e1-316a-95e6-99e2ef224309",
+     "title": "Fantasia super \"Jesu, meine Freude\", BWV 713"
+    },
+    {
+     "id": "aacd2145-82a5-4048-834c-8b21580eb651",
+     "title": "Jesu, meine Freude, BWV 713"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Fantasia super \"Jesu, meine Freude\", BWV 713",
+   "key": "E minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "40003498-54e1-316a-95e6-99e2ef224309",
+     "title": "Fantasia super \"Jesu, meine Freude\", BWV 713"
+    }
+   ],
+   "sections": []
+  }
+ ]
+}

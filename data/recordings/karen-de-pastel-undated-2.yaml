@@ -1,0 +1,29 @@
+id: karen-de-pastel-undated-2
+performers:
+- name: Karen de Pastel
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1990
+original_label: null
+works:
+- {bwv: '768', complete: true}
+- {bwv: '769', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/53152983-065e-4479-a07a-ec64c2e85e45
+  title: Barock-Festival, Vol. 1 & 2
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 047f0861-01c0-41d9-94f7-caeea6d76025
+  recordings: [ef612083-0709-439c-893f-f589f8117438]
