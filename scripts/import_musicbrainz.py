@@ -2376,6 +2376,11 @@ EXCLUDE_BY_SNAPSHOT.setdefault("organ-chorale-preludes", {}).update({
         "Bach's harmonisation, not the organ prelude BWV 756 (checker, run 32)",
     "86adb565-0fef-4741-a612-5e97c2772ffa": "the King's College choir sings the hymns on Best Hymns 100 (1967); the carol 'In dulci "
         "jubilo', not Bach's organ prelude BWV 729 (as in runs 19 and 31)",
+    "eb2eb983-267f-4db4-be72-930f2bb80461": "Die Macht der Musik (Harnoncourt sampler, Teldec 1993): the Bach track is the opening "
+        "chorus of cantata BWV 1, 'Wie schön leuchtet der Morgenstern' (1:31), not the organ prelude BWV 739 (track list; run 32)",
+    "5fa2b0ac-9b7f-4e03-8777-1eb0ba84da25": "Blessed Morn (Choir of Holy Cross, Crediton): only the choir is credited on a Christmas "
+        "carol album, so the track is the sung carol 'In dulci jubilo' or an organ voluntary by an uncredited organist; neither can "
+        "be filed as BWV 729 (run 32, decided with Gonçalo)",
 })
 JOIN_BY_SNAPSHOT.setdefault("organ-chorale-preludes", {}).update({
     "51fe7a19-1ab1-4756-9554-a3d849e0a37b": ("dbee1c33-168e-4bde-a536-95467bfb998a", "Rilling's A Book of Chorale-Settings (Hänssler): "
@@ -2388,8 +2393,6 @@ OVERRIDE_BY_SNAPSHOT.setdefault("organ-chorale-preludes", {}).update({
                                               "instrument": "organ", "arrangement": False},
         "Alard's Complete Works for Keyboard 1: the chorales are Alard's, on the Silbermann organ of Sainte-Aurélie; the soprano sings "
         "the chorale melody; the harpsichord credit is the album's (as in runs 15 and 31)"),
-    "eb2eb983-267f-4db4-be72-930f2bb80461": ({"performance_practice": "historical"},
-        "Concentus Musicus Wien is a period-instrument orchestra; organ mode does not run the PERIOD_ENSEMBLE check"),
     "133b870f-a9ab-4ffd-9c32-99435a67d7fd": ({"performance_practice": "historical"},
         "Phantasm is a viol consort; organ mode does not run the PERIOD_ENSEMBLE check"),
     "ea02f00e-8c47-4340-ac58-e629bdb16fdc": ({"performance_practice": "historical"},
@@ -2397,6 +2400,12 @@ OVERRIDE_BY_SNAPSHOT.setdefault("organ-chorale-preludes", {}).update({
     "dbee1c33-168e-4bde-a536-95467bfb998a": ({"performers": [{"name": "Gerhard Gnann", "role": "organ"}], "place": "Église Saint-Jean-Baptiste de Saessolsheim"},
         "Rilling's A Book of Chorale-Settings: the organ preludes are Gnann's, at Saessolsheim; the Bach-Collegium, the Gächinger Kantorei "
         "and Rilling belong to the sung chorales (as in runs 19-21, 31)"),
+    "cd70a0d6-5c4a-4b1d-a568-82f2e77e21ba": ({"performers": [{"name": "Arno Schönstedt", "role": "organ"}]},
+        "Bach 333: BWV 729 between Winschermann's Christmas chorales is Schönstedt's organ prelude, the row's only instrument credit; "
+        "the Westfälische Kantorei, the Deutsche Bachsolisten and Winschermann belong to the sung chorales (run 32, decided with Gonçalo)"),
+    "85b79644-8b36-4529-9397-a5b103f50e99": ({"arrangement": True},
+        "Tord Gustavsen Trio, Seeing (ECM 2024): a jazz trio's version of the chorale, kept as an arrangement under the organ "
+        "prelude as the album's 'Christ lag in Todesbanden' is under BWV 625 (run 32, decided with Gonçalo)"),
     "a6693c6c-fe69-495d-94dc-e3d1983bfe5e": ({"performance_practice": "historical"},
         "The Royal Wind Music is a consort of Renaissance recorders (checker, run 32)"),
     "b05e0952-a507-4621-bbde-565af6cc4595": ({"performers": [{"name": "Ludwig Güttler", "role": "trumpet"}], "arrangement": True},

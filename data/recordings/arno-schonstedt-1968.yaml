@@ -1,13 +1,7 @@
-id: westfalische-kantorei-1968
+id: arno-schonstedt-1968
 performers:
-- name: Westfälische Kantorei
-  role: choir
-- name: German Bach Orchestra
-  role: orchestra
 - name: Arno Schönstedt
   role: organ
-- name: Helmut Winschermann
-  role: conductor
 instrument: organ
 performance_practice: unknown
 arrangement: false
