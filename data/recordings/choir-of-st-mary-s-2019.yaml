@@ -1,0 +1,27 @@
+id: choir-of-st-mary-s-2019
+performers:
+- name: Choir of St Mary’s, Fishponds
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2019]
+  place: null
+released: 2019
+original_label: null
+works:
+- {bwv: '727', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4bade0ec-7bf6-4075-a4ed-81aad7708e70
+  title: Music for Passiontide 2019
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 29feeffc-cc18-475b-a09b-612a06757141
+  recordings: [9c2864a2-4ad3-4864-8a3c-b639742ec60a]

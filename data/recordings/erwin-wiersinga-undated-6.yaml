@@ -1,0 +1,30 @@
+id: erwin-wiersinga-undated-6
+performers:
+- name: Erwin Wiersinga
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Stiftskirche St. Georg
+released: null
+original_label: null
+works:
+- {bwv: '731', complete: true}
+- {bwv: '734', complete: true}
+- {bwv: '735', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/2b6d8598-eb82-4f6b-9470-70e84c859569
+  title: null
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e4621c97-e70d-441c-9365-6619365bab5c
+  recordings: [2b6d8598-eb82-4f6b-9470-70e84c859569]

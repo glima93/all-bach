@@ -1,0 +1,31 @@
+id: nicholas-danby-undated-7
+performers:
+- name: Nicholas Danby
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Dom zu Lübeck
+released: 1990
+original_label: null
+works:
+- {bwv: '721', complete: true}
+- {bwv: '727', complete: true}
+- {bwv: '737', complete: true}
+- {bwv: '745', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b6dde64a-f478-4c53-bcdd-b9e110ae7d0d
+  title: Toccata & Fugue In D Minor / Organ Favorites
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c89b83ac-7e47-4456-b3b1-e8f3b6b123bd
+  recordings: [837465c5-71d7-4b3b-ac40-b8632b797fdc]

@@ -1,0 +1,29 @@
+id: jean-claude-zehnder-undated
+performers:
+- name: Jean-Claude Zehnder
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2006
+original_label: null
+works:
+- {bwv: '731', complete: true}
+- {bwv: '764', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/451353a5-f779-429e-880b-2508af85d43a
+  title: J.S. Bachs Frühsten Notenhandschriften
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 0f740db4-3b7e-4117-b502-ce007c385eaf
+  recordings: [6e6cf6d2-75b5-4be0-96dd-2fc14c8e6d1a]

@@ -1,0 +1,29 @@
+id: james-welch-undated-3
+performers:
+- name: James Welch
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: All Saints' Episcopal Church
+released: 1988
+original_label: null
+works:
+- {bwv: '727', complete: true}
+- {bwv: '731', complete: true}
+- {bwv: '734', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/af23b410-2bf1-4aab-af74-0e560696eafa
+  title: Recital
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c48241b8-a48f-4e55-901c-60156e720c01
+  recordings: [8e6abd82-e5a6-433e-92fb-c399611a130f]

@@ -1,0 +1,26 @@
+id: martin-schellenberg-1993
+performers:
+- name: Martin Schellenberg
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1993]
+  place: Salisbury Cathedral
+released: null
+original_label: null
+works:
+- {bwv: '731', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/53768347-e905-4210-8229-6ec4428a910e
+  title: Marches and Melodies
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a91e37ca-dc37-46e0-939b-a647221b2761
+  recordings: [8cc5d306-26a2-4c4b-9731-d3c530980d88]

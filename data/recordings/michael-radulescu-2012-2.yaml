@@ -1,0 +1,29 @@
+id: michael-radulescu-2012-2
+performers:
+- name: Michael Radulescu
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2012]
+  place: Église des Jésuites
+released: 2019
+original_label: null
+works:
+- {bwv: '714', complete: true}
+- {bwv: '719', complete: true}
+- {bwv: '742', complete: true}
+- {bwv: '1128', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3b76b110-848a-4ad5-aacf-79d4510bcc0f
+  title: Bach / Bruhns / Buxtehude / de Grigny / Vivaldi
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6e86c28e-114d-4f42-85ca-91cfe5cc9f55
+  recordings: [a0345eea-e95d-4533-bc38-3a57377a473f]

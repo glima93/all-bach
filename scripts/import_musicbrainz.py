@@ -2359,6 +2359,65 @@ OVERRIDE_BY_SNAPSHOT.setdefault("chorale-partitas", {}).update({
         "BWV 768 arranged for trumpet and organ (Gräber and de Pastel) on the budget box 1000 Meisterwerke"),
 })
 
+# Run 32 (Other Chorale Preludes for organ, BWV 714-765, 1085, 1128). Two of these works are in Bach's
+# keyboard notebooks, so on a Clavier with Bach's text unchanged they are the work itself (as BWV 691 in run 31).
+CLAVIER_NATIVE_BY_SNAPSHOT["organ-chorale-preludes"] = (
+    {"728", "753"},
+    "BWV 728 is in the 1722 Notebook for Anna Magdalena Bach and BWV 753 (a fragment) in the Clavier-Büchlein for "
+    "Wilhelm Friedemann Bach (Wikipedia and IMSLP contents of both notebooks)")
+EXCLUDE_BY_SNAPSHOT.setdefault("organ-chorale-preludes", {}).update({
+    "9961063c-c245-417a-a2f5-00378f6b58c0": "Masters of the German Baroque (Ricercar Consort, 1990): an 18-minute vocal work for four "
+        "soloists and strings, reissued on a Buxtehude volume of Deutsche Barock Kantaten; Buxtehude's 'Erbarm dich mein', not BWV 721 (checker, run 32)",
+    "6752ea75-019d-4c9a-bb74-eaa3a6e6f7b5": "Une cantate imaginaire (Orfeo 55, Stutzmann): the track is the Sinfonia of cantata BWV 4, "
+        "'Christ lag in Todes Banden', not the organ prelude BWV 718 (checker, run 32)",
+    "aebcdbee-ad84-4605-8913-a4bd888b7db6": "Rilling's A Book of Chorale-Settings, vol. 85: the sung chorale 'Nun ruhet alle Wälder' "
+        "BWV 392; BWV 756 is not among Gnann's organ preludes in the series (bach-cantatas.com; checker, run 32)",
+    "9c36823f-71b7-4990-88cb-7d43e12e8c9e": "Morgenlicht (Rundfunkchor Berlin, 2012): Isaac's hymn 'Nun ruhen alle Wälder' sung in "
+        "Bach's harmonisation, not the organ prelude BWV 756 (checker, run 32)",
+    "86adb565-0fef-4741-a612-5e97c2772ffa": "the King's College choir sings the hymns on Best Hymns 100 (1967); the carol 'In dulci "
+        "jubilo', not Bach's organ prelude BWV 729 (as in runs 19 and 31)",
+    "eb2eb983-267f-4db4-be72-930f2bb80461": "Die Macht der Musik (Harnoncourt sampler, Teldec 1993): the Bach track is the opening "
+        "chorus of cantata BWV 1, 'Wie schön leuchtet der Morgenstern' (1:31), not the organ prelude BWV 739 (track list; run 32)",
+    "5fa2b0ac-9b7f-4e03-8777-1eb0ba84da25": "Blessed Morn (Choir of Holy Cross, Crediton): only the choir is credited on a Christmas "
+        "carol album, so the track is the sung carol 'In dulci jubilo' or an organ voluntary by an uncredited organist; neither can "
+        "be filed as BWV 729 (run 32, decided with Gonçalo)",
+})
+JOIN_BY_SNAPSHOT.setdefault("organ-chorale-preludes", {}).update({
+    "51fe7a19-1ab1-4756-9554-a3d849e0a37b": ("dbee1c33-168e-4bde-a536-95467bfb998a", "Rilling's A Book of Chorale-Settings (Hänssler): "
+        "the organ preludes on every volume are Gerhard Gnann's, recorded 1998-99; this volume's row credits the album (as in runs 19-21, 31)"),
+    "d0e0381d-5354-4e2e-9f56-fd8b34b2915b": ("dbee1c33-168e-4bde-a536-95467bfb998a", "Rilling's A Book of Chorale-Settings (Hänssler): "
+        "the organ preludes on every volume are Gerhard Gnann's, recorded 1998-99; this volume's row credits the album (as in runs 19-21, 31)"),
+})
+OVERRIDE_BY_SNAPSHOT.setdefault("organ-chorale-preludes", {}).update({
+    "d329cd8a-b898-4481-8b40-85d4f843d2fc": ({"performers": [{"name": "Benjamin Alard", "role": "organ"}, {"name": "Gerlinde Sämann", "role": "soprano"}],
+                                              "instrument": "organ", "arrangement": False},
+        "Alard's Complete Works for Keyboard 1: the chorales are Alard's, on the Silbermann organ of Sainte-Aurélie; the soprano sings "
+        "the chorale melody; the harpsichord credit is the album's (as in runs 15 and 31)"),
+    "133b870f-a9ab-4ffd-9c32-99435a67d7fd": ({"performance_practice": "historical"},
+        "Phantasm is a viol consort; organ mode does not run the PERIOD_ENSEMBLE check"),
+    "ea02f00e-8c47-4340-ac58-e629bdb16fdc": ({"performance_practice": "historical"},
+        "D!ssonanti plays period strings and winds (checker, run 31)"),
+    "dbee1c33-168e-4bde-a536-95467bfb998a": ({"performers": [{"name": "Gerhard Gnann", "role": "organ"}], "place": "Église Saint-Jean-Baptiste de Saessolsheim"},
+        "Rilling's A Book of Chorale-Settings: the organ preludes are Gnann's, at Saessolsheim; the Bach-Collegium, the Gächinger Kantorei "
+        "and Rilling belong to the sung chorales (as in runs 19-21, 31)"),
+    "cd70a0d6-5c4a-4b1d-a568-82f2e77e21ba": ({"performers": [{"name": "Arno Schönstedt", "role": "organ"}]},
+        "Bach 333: BWV 729 between Winschermann's Christmas chorales is Schönstedt's organ prelude, the row's only instrument credit; "
+        "the Westfälische Kantorei, the Deutsche Bachsolisten and Winschermann belong to the sung chorales (run 32, decided with Gonçalo)"),
+    "85b79644-8b36-4529-9397-a5b103f50e99": ({"arrangement": True},
+        "Tord Gustavsen Trio, Seeing (ECM 2024): a jazz trio's version of the chorale, kept as an arrangement under the organ "
+        "prelude as the album's 'Christ lag in Todesbanden' is under BWV 625 (run 32, decided with Gonçalo)"),
+    "a6693c6c-fe69-495d-94dc-e3d1983bfe5e": ({"performance_practice": "historical"},
+        "The Royal Wind Music is a consort of Renaissance recorders (checker, run 32)"),
+    "b05e0952-a507-4621-bbde-565af6cc4595": ({"performers": [{"name": "Ludwig Güttler", "role": "trumpet"}], "arrangement": True},
+        "Ludwig Güttler is a trumpeter; his chorales on Kuschelrock Christmas are for trumpet and organ (with Friedrich Kircheis), "
+        "an arrangement as Balsom's Schübler chorales (checker, run 32)"),
+    "30d7941c-3d03-41df-8c0e-812ec55d4eac": ({"arrangement": True},
+        "Music for Brass & Organ: BWV 739 played by the Thompson Brass Ensemble with Barbara Bruns, organ (checker, run 32)"),
+    "49ecbf5d-af13-40fb-b8c4-fde68f75ec1a": ({"performers": [{"name": "Benjamin Alard", "role": "organ"}]},
+        "Erbarme dich (Alpha, A Nocte Temporis): BWV 721 is Alard's organ solo on the Silbermann organ; the tenor, flute and cello "
+        "belong to the arias (as BWV 680 in run 21; checker, run 32)"),
+})
+
 def _dumper():
     class D(yaml.SafeDumper):
         pass

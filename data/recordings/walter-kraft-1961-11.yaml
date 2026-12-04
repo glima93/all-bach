@@ -1,0 +1,49 @@
+id: walter-kraft-1961-11
+performers:
+- name: Walter Kraft
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1961, 1967]
+  place: Domkirche Arlesheim
+released: 1988
+original_label: null
+works:
+- {bwv: '714', complete: true}
+- {bwv: '715', complete: true}
+- {bwv: '716', complete: true}
+- {bwv: '717', complete: true}
+- {bwv: '718', complete: true}
+- {bwv: '720', complete: true}
+- {bwv: '722', complete: true}
+- {bwv: '723', complete: true}
+- {bwv: '724', complete: true}
+- {bwv: '725', complete: true}
+- {bwv: '726', complete: true}
+- {bwv: '727', complete: true}
+- {bwv: '728', complete: true}
+- {bwv: '729', complete: true}
+- {bwv: '732', complete: true}
+- {bwv: '733', complete: true}
+- {bwv: '734', complete: true}
+- {bwv: '735', complete: true}
+- {bwv: '736', complete: true}
+- {bwv: '737', complete: true}
+- {bwv: '738', complete: true}
+- {bwv: '740', complete: true}
+- {bwv: '741', complete: true}
+- {bwv: '765', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6f9c02bb-2baa-41a1-be21-e5c946ab1df9
+  title: Complete Organ Music
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a254810e-ff5a-4ddb-8c32-a076fbcb3236
+  recordings: [93421ae0-6220-4765-8054-6a227fbe6bad]

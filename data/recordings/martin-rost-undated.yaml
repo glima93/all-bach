@@ -1,0 +1,28 @@
+id: martin-rost-undated
+performers:
+- name: Martin Rost
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2004
+original_label: null
+works:
+- {bwv: '745', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/461693d3-03ae-4291-b894-328d47223ef2
+  title: Orgellandschaft Pommern
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 97f3a414-3397-48ee-a79a-b211d825cd90
+  recordings: [c41a8962-96ce-46f5-b07f-1bf72d18d935]

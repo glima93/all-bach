@@ -1,0 +1,27 @@
+id: piret-aidulo-2005
+performers:
+- name: Piret Aidulo
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2005]
+  place: null
+released: 2005
+original_label: null
+works:
+- {bwv: '738', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f172019a-09b5-4514-9bef-8f5ee1320893
+  title: Ma tulen Taevast ülevelt
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e68c6e8d-b9f3-44ee-9bd3-3bf04f78224d
+  recordings: [ce696b35-7ce8-427a-8080-4b1359cc44b0]

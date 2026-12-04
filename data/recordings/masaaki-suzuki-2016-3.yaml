@@ -1,0 +1,30 @@
+id: masaaki-suzuki-2016-3
+performers:
+- name: Masaaki Suzuki
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2016, 2018]
+  place: 神戸松蔭女子学院大学チャペル
+released: 2017
+original_label: null
+works:
+- {bwv: '715', complete: true}
+- {bwv: '717', complete: true}
+- {bwv: '726', complete: true}
+- {bwv: '730', complete: true}
+- {bwv: '731', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/317dbfbb-cc98-43f9-9f52-befa8e667638
+  title: 'Bach: Organ Works, Vol. 2'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d41e5072-3a8e-4f1f-97ab-3b0820de74c1
+  recordings: [2c9328bf-6313-484d-88a9-34fd8d7ae307]

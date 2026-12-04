@@ -1,0 +1,29 @@
+id: bart-jacobs-undated
+performers:
+- name: Bart Jacobs
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2020
+original_label: null
+works:
+- {bwv: '723', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/329e6c47-7736-4dd4-9d15-766807d2b3ce
+  title: Masters of the German Baroque
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a4484f39-bd41-45e2-b213-33d6d278be46
+  recordings: [ad8f0d6d-ace4-4ca6-8752-62c8223f4d05]

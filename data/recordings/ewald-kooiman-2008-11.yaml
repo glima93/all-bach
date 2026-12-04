@@ -1,0 +1,40 @@
+id: ewald-kooiman-2008-11
+performers:
+- name: Ewald Kooiman
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2008]
+  place: Abbatiale Saint-Maurice d'Ebersmunster
+released: 2012
+original_label: null
+works:
+- {bwv: '714', complete: true}
+- {bwv: '715', complete: true}
+- {bwv: '717', complete: true}
+- {bwv: '719', complete: true}
+- {bwv: '721', complete: true}
+- {bwv: '726', complete: true}
+- {bwv: '727', complete: true}
+- {bwv: '728', complete: true}
+- {bwv: '729', complete: true}
+- {bwv: '730', complete: true}
+- {bwv: '731', complete: true}
+- {bwv: '733', complete: true}
+- {bwv: '737', complete: true}
+- {bwv: '742', complete: true}
+- {bwv: '755', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fe8df7b7-9f5b-43d9-8fb3-a29f6d5129df
+  title: Complete Organ Works played on Silbermann organs Vol. 3
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c83a81e1-2544-4662-9726-00615372c8c4
+  recordings: [4fca4e83-dde1-483b-a238-7007deb55e5b]

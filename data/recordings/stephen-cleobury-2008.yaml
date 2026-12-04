@@ -1,0 +1,27 @@
+id: stephen-cleobury-2008
+performers:
+- name: Stephen Cleobury
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2008]
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '729', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/325a9926-eef9-49e8-85b0-9ba4be8e37ad
+  title: '2008-12-24: A Festival of Nine Lessons and Carols, King''s College Chapel, Cambridge, England, UK'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 4161e7ab-43d6-4de4-bfd0-3fb950258360
+  recordings: [285dca88-32cb-49c8-9581-ce01e7716fc6]

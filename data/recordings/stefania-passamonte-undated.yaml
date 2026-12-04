@@ -1,0 +1,29 @@
+id: stefania-passamonte-undated
+performers:
+- name: Stefania Passamonte
+  role: piano
+instrument: piano
+performance_practice: modern
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2009
+original_label: null
+works:
+- {bwv: '734', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6fa3cdb5-0309-46d6-9909-28a45b784c77
+  title: Bach / Mozart / Beethoven / Chopin
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5cd3b899-e750-49b9-8867-abc2f9558e94
+  recordings: [ac712bf2-d1ef-4d61-a1b2-8eef24d9733c]

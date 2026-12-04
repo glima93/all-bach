@@ -1,0 +1,28 @@
+id: david-butcher-undated
+performers:
+- name: David Butcher
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '733', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/03c82078-cd85-49b8-bc94-4bed2e22bc62
+  title: Salve Regina
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 28181b3e-1364-4136-860d-55d3b19aa078
+  recordings: [394d9d10-c03c-45c6-92ed-9a4fbf0ccc1b]

@@ -1,0 +1,26 @@
+id: felix-friedrich-1984-5
+performers:
+- name: Felix Friedrich
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1984]
+  place: Schlosskirche zu Altenburg
+released: 1984
+original_label: null
+works:
+- {bwv: '739', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8dd9905b-9e39-4f3d-984f-b42ae0bd3f37
+  title: Orgelwerke
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 715ac553-ac1a-44a3-88f2-d17806457b32
+  recordings: [dc975a77-9ec7-4a09-9f0d-73e8ae1b6e47]

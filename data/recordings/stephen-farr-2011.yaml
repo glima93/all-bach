@@ -1,0 +1,27 @@
+id: stephen-farr-2011
+performers:
+- name: Stephen Farr
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2011]
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '721', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c2f66192-a326-4371-b265-11ffad0dbb02
+  title: '2011-07-17: BBC Proms 2011: Prom 3: Royal Albert Hall, City of Westminster, London, England, UK'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 577e7000-1604-4287-8742-17a46c50feec
+  recordings: [9bb9360f-f931-4bd1-8711-e045803b2135]

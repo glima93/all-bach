@@ -1,0 +1,51 @@
+id: bernard-foccroulle-1995-6
+performers:
+- name: Bernard Foccroulle
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1995, 1996, 1997]
+  place: Dorfkirche Pfaffroda
+released: 2009
+original_label: null
+works:
+- {bwv: '714', complete: true}
+- {bwv: '715', complete: true}
+- {bwv: '716', complete: true}
+- {bwv: '719', complete: true}
+- {bwv: '722', complete: true}
+- {bwv: '723', complete: true}
+- {bwv: '724', complete: true}
+- {bwv: '725', complete: true}
+- {bwv: '726', complete: true}
+- {bwv: '729', complete: true}
+- {bwv: '732', complete: true}
+- {bwv: '733', complete: true}
+- {bwv: '736', complete: true}
+- {bwv: '737', complete: true}
+- {bwv: '738', complete: true}
+- {bwv: '739', complete: true}
+- {bwv: '740', complete: true}
+- {bwv: '742', complete: true}
+- {bwv: '743', complete: true}
+- {bwv: '744', complete: true}
+- {bwv: '745', complete: true}
+- {bwv: '747', complete: true}
+- {bwv: '758', complete: true}
+- {bwv: '762', complete: true}
+- {bwv: '765', complete: true}
+- {bwv: '1128', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f80ba219-a4d4-4c90-a891-2b0c7347e4b8
+  title: Gesamte Orgelwerke
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 38e9fcc8-c04e-46a1-babf-8606719eb2f9
+  recordings: [ab71d7fc-c425-4c7b-9c40-95cc3d1376c3]

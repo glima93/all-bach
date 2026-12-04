@@ -1,0 +1,28 @@
+id: rune-engso-undated-4
+performers:
+- name: Rune Engsö
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Västra Eneby kyrka
+released: 1996
+original_label: null
+works:
+- {bwv: '729', complete: true}
+- {bwv: '731', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3025aaaf-3bb6-492a-8116-74108a658ee0
+  title: Gamla svenska orglar
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: aab845d2-795c-4890-a15d-95160a060e4f
+  recordings: [0a3fa79a-a21c-44a8-abd4-3c9ab4af5167]

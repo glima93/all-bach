@@ -1,0 +1,30 @@
+id: philip-brunelle-undated-5
+performers:
+- name: Philip Brunelle
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1984
+original_label: null
+works:
+- {bwv: '720', complete: true}
+- {bwv: '729', complete: true}
+- {bwv: '735', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3bc950c0-32cb-478b-aeee-222ab1d66a1e
+  title: Great Organ Works
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a407ba27-ff7b-42c9-b008-38d79c879d24
+  recordings: [afac297c-d6a6-4660-b080-1b7074a2cfd1]

@@ -1,0 +1,28 @@
+id: bugge-wesseltoft-undated
+performers:
+- name: Bugge Wesseltoft
+  role: piano
+instrument: piano
+performance_practice: modern
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: Rainbow Studio
+released: 1997
+original_label: null
+works:
+- {bwv: '729', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/915de163-31ab-4c0b-8166-1abb44fda134
+  title: It's Snowing on My Piano
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a7835277-ab17-4506-a033-60f018757b84
+  recordings: [48740841-d973-4f62-ab33-c7ab7cf99481]

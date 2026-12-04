@@ -1,0 +1,27 @@
+id: arno-schonstedt-1968
+performers:
+- name: Arno Schönstedt
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1968]
+  place: null
+released: 2018
+original_label: null
+works:
+- {bwv: '729', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d996abaa-ce14-45c7-944a-9c62adee19fe
+  title: Bach 333 - J.S. Bach The New Complete Edition
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a5b18f6f-f4b6-452a-abd7-2f834f431d6b
+  recordings: [cd70a0d6-5c4a-4b1d-a568-82f2e77e21ba]

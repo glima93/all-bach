@@ -1,0 +1,28 @@
+id: ton-koopman-1989
+performers:
+- name: Ton Koopman
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1989]
+  place: Dreifaltigkeitsorgel, Kloster Ottobeuren; Kloster Ottobeuren
+released: 1990
+original_label: null
+works:
+- {bwv: '730', complete: true}
+- {bwv: '731', complete: true}
+- {bwv: '740', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2b8a88ee-ea7b-4ccc-8436-ef2ede4ae6d5
+  title: Orgelwerke IV
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 448da1b1-43a3-4239-b2c1-f7e46463439e
+  recordings: [27545855-91d0-4dbf-8bce-51caa9f99cd8]

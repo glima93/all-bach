@@ -1,0 +1,29 @@
+id: janine-johnson-undated-3
+performers:
+- name: Janine Johnson
+  role: harpsichord
+instrument: harpsichord
+performance_practice: historical
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2006
+original_label: null
+works:
+- {bwv: '748', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d0867e9b-a831-4dad-8779-95df96ff3b45
+  title: Works For Harpsichord
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d7410075-82b6-466e-8a0c-14ca6f8f670b
+  recordings: [993718b2-a31b-44e3-9aa9-5ab7cedb945d]

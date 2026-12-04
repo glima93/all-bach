@@ -1,0 +1,30 @@
+id: egbert-lewark-undated
+performers:
+- name: Egbert Lewark
+  role: performer
+instrument: unknown
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2009
+original_label: null
+works:
+- {bwv: '729', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e87b69c6-9353-4ece-a97a-c1f9cdbe7f7c
+  title: The Most Relaxing Christmas Album in the Universe
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Instrument (MusicBrainz has no instrument credit)
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 176fe723-3243-4cdc-95ba-f72141e52947
+  recordings: [d7f1e380-8bff-4f87-b524-90734bcbcfe6]

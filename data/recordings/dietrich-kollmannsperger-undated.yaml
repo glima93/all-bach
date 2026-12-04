@@ -1,0 +1,28 @@
+id: dietrich-kollmannsperger-undated
+performers:
+- name: Dietrich Kollmannsperger
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '737', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c28c28de-de26-498b-8240-ab8417af5c32
+  title: Christmas Meditation, Volume 2
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 08fb164f-e7b9-4765-8a61-e75d4e11efd3
+  recordings: [b3add031-b779-4251-935b-0de8d5a0eef3]

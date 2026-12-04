@@ -1,0 +1,27 @@
+id: friedhelm-flamme-2009
+performers:
+- name: Friedhelm Flamme
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2009]
+  place: St. Cyriakus
+released: 2011
+original_label: null
+works:
+- {bwv: '760', complete: true}
+- {bwv: '761', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/eec6972c-50ef-4f3a-b10d-deab438480f4
+  title: Complete Organ Works
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6aa47798-7ec2-4961-a48f-777031ed2478
+  recordings: [c165ae95-bece-47a6-9038-d215f14c99fe]

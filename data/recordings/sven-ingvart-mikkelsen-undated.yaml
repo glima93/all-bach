@@ -1,0 +1,28 @@
+id: sven-ingvart-mikkelsen-undated
+performers:
+- name: Sven-Ingvart Mikkelsen
+  role: pipe organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1995
+original_label: null
+works:
+- {bwv: '760', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f33a1b8c-5175-4075-85e7-3093c51002cf
+  title: Complete Organ Works, Volume I
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d5f427eb-4009-4ba5-b412-ad165fa1aeb3
+  recordings: [cd29cf2d-9abd-4820-96c5-052381ef1516]

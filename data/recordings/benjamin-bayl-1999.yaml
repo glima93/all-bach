@@ -1,0 +1,27 @@
+id: benjamin-bayl-1999
+performers:
+- name: Benjamin Bayl
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1999]
+  place: null
+released: 1999
+original_label: null
+works:
+- {bwv: '729', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/dfbbfbb3-0f41-4ea5-959e-488d261c46b4
+  title: A Festival of Nine Lessons & Carols
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 955e550b-e2e0-4075-a57b-e385c4bafad8
+  recordings: [611b9c31-a319-475a-9a1b-369344d55184]

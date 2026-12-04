@@ -1,0 +1,28 @@
+id: wolfgang-zerer-undated-5
+performers:
+- name: Wolfgang Zerer
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Hauptkirche Sankt Katharinen
+released: null
+original_label: null
+works:
+- {bwv: '736', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/ed4734ae-bd36-42ef-9b99-c8cd179a2f6b
+  title: null
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: ec03230f-7a06-432d-9db8-0bb94e72083c
+  recordings: [ed4734ae-bd36-42ef-9b99-c8cd179a2f6b]

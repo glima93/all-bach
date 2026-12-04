@@ -1,0 +1,27 @@
+id: matthias-havinga-2016-3
+performers:
+- name: Matthias Havinga
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2016]
+  place: Grote Kerk
+released: null
+original_label: null
+works:
+- {bwv: '727', complete: true}
+- {bwv: '733', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/398b5dfd-16e9-486f-9995-5a21c81fa1dc
+  title: null
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 2b9504a9-76bf-4274-8c24-88c7246b768b
+  recordings: [398b5dfd-16e9-486f-9995-5a21c81fa1dc]

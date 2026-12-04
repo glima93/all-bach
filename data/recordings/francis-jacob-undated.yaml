@@ -1,0 +1,29 @@
+id: francis-jacob-undated
+performers:
+- name: Francis Jacob
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2007
+original_label: null
+works:
+- {bwv: '727', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ba752905-2cfb-492d-950a-0c2686df2eb6
+  title: Tombeau de Sa Majesté la Reine de Pologne
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3815c66d-3168-4346-ae34-c540177d9604
+  recordings: [016e07d0-e1b8-4415-83d6-41d4556f6e27]

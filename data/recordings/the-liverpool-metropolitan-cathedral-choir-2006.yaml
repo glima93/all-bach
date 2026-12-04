@@ -1,0 +1,30 @@
+id: the-liverpool-metropolitan-cathedral-choir-2006
+performers:
+- name: The Liverpool Metropolitan Cathedral Choir
+  role: choir
+- name: Richard Lea
+  role: organ
+- name: Terence Duffy
+  role: performer
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2006]
+  place: Liverpool Metropolitan Cathedral
+released: 2006
+original_label: null
+works:
+- {bwv: '729', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/04d2842e-7fab-4d33-b91d-2b7593e387fa
+  title: Music from Midnight Mass at Liverpool Metropolitan Cathedral
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 950fec59-0321-4f6e-8291-bcb756001617
+  recordings: [b4a9d31f-9516-485c-b71d-6a645e07043b]

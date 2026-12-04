@@ -1,0 +1,42 @@
+id: benjamin-alard-2017-9
+performers:
+- name: Benjamin Alard
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2017, 2018, 2019, 2021]
+  place: Église Sainte-Aurélie
+released: 2018
+original_label: null
+works:
+- {bwv: '715', complete: true}
+- {bwv: '717', complete: true}
+- {bwv: '720', complete: true}
+- {bwv: '726', complete: true}
+- {bwv: '727', complete: true}
+- {bwv: '730', complete: true}
+- {bwv: '731', complete: true}
+- {bwv: '733', complete: true}
+- {bwv: '734', complete: true}
+- {bwv: '736', complete: true}
+- {bwv: '739', complete: true}
+- {bwv: '741', complete: true}
+- {bwv: '747', complete: true}
+- {bwv: '753', complete: true}
+- {bwv: '754', complete: true}
+- {bwv: '1085', complete: true}
+- {bwv: '1128', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a57538fc-ad76-46df-a855-f0f1c55ab1ab
+  title: 'The Complete Work for Keyboard 1: The Young Heir'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9f777ee2-77ea-44be-854f-d3b2cfaf4eda
+  recordings: [a8c3d430-fb33-42d2-b5c7-4e9d947c9bea]

@@ -1,0 +1,28 @@
+id: wilfried-rombach-2010
+performers:
+- name: Wilfried Rombach
+  role: tenor
+- name: Martin Neu
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2010]
+  place: Pfarrkirche St. Franziskus
+released: 2011
+original_label: null
+works:
+- {bwv: '733', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d523a666-0c5a-4806-af84-f510759d3463
+  title: Bach and the South German Tradition
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 40b8699b-3a60-49fb-b44d-c4811fa0e420
+  recordings: [c6f3e5fc-e07c-4227-a150-d744496d96fa]

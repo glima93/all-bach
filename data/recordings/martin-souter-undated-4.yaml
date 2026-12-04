@@ -1,0 +1,29 @@
+id: martin-souter-undated-4
+performers:
+- name: Martin Souter
+  role: piano
+instrument: piano
+performance_practice: modern
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 1997
+original_label: null
+works:
+- {bwv: '729', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2a587ac5-a368-4062-b666-e7bbf7062a17
+  title: Sing Choirs of Angels
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9796e8fd-9f4d-4ef1-ac06-30bd4a830bfe
+  recordings: [601a7163-1c3f-488f-a453-73e8edcf0a5a]

@@ -1,0 +1,28 @@
+id: agnes-luchterhandt-undated-3
+performers:
+- name: Agnes Luchterhandt
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2008
+original_label: null
+works:
+- {bwv: '732', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/35c48779-f37b-47e0-9719-50c80f67552a
+  title: Arp-Schnitger-Orgel Norden Vol. 2
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f6025691-8b8c-4297-a0d9-57361f4955c5
+  recordings: [295da740-64ee-4ff2-a981-4f52a519d551]

@@ -1,0 +1,48 @@
+id: michel-chapuis-1969-3
+performers:
+- name: Michel Chapuis
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1969, 1970]
+  place: St.-Nicolai-Kirche
+released: 1988
+original_label: null
+works:
+- {bwv: '714', complete: true}
+- {bwv: '715', complete: true}
+- {bwv: '717', complete: true}
+- {bwv: '718', complete: true}
+- {bwv: '720', complete: true}
+- {bwv: '721', complete: true}
+- {bwv: '722', complete: true}
+- {bwv: '724', complete: true}
+- {bwv: '725', complete: true}
+- {bwv: '726', complete: true}
+- {bwv: '727', complete: true}
+- {bwv: '728', complete: true}
+- {bwv: '729', complete: true}
+- {bwv: '730', complete: true}
+- {bwv: '731', complete: true}
+- {bwv: '732', complete: true}
+- {bwv: '733', complete: true}
+- {bwv: '734', complete: true}
+- {bwv: '735', complete: true}
+- {bwv: '736', complete: true}
+- {bwv: '737', complete: true}
+- {bwv: '738', complete: true}
+- {bwv: '741', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/90819b00-26e9-4ad4-834b-94fa3a3513ce
+  title: L'oeuvre d'orgue
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: adb29a70-1a5a-40dc-b92d-8acfd3c481f6
+  recordings: [2a1fe2da-af55-498d-9f1b-544344770c95]

@@ -1,0 +1,29 @@
+id: tord-gustavsen-trio-undated-2
+performers:
+- name: Tord Gustavsen Trio
+  role: ensemble
+instrument: ensemble
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2024
+original_label: null
+works:
+- {bwv: '744', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a34c1400-3cf2-40a3-834d-9d5ed1037565
+  title: Seeing
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 02811c5c-3cfc-4354-a116-8a254581ef6e
+  recordings: [85b79644-8b36-4529-9397-a5b103f50e99]

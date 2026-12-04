@@ -1,0 +1,29 @@
+id: susanne-doll-undated-2
+performers:
+- name: Susanne Doll
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2009
+original_label: null
+works:
+- {bwv: '730', complete: true}
+- {bwv: '731', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/17c570a5-c167-4f45-8b43-48a42b2c34c6
+  title: The 99 Most Essential Christmas Masterpieces
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 11229ba8-cf9a-49b9-907f-8cea3d308ab0
+  recordings: [99ff4bf2-a142-472b-b25c-1446adea553b]

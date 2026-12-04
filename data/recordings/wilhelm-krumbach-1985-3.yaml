@@ -1,0 +1,29 @@
+id: wilhelm-krumbach-1985-3
+performers:
+- name: Wilhelm Krumbach
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1985]
+  place: Abbaye Saint-Étienne de Marmoutier
+released: 1995
+original_label: null
+works:
+- {bwv: '714', complete: true}
+- {bwv: '719', complete: true}
+- {bwv: '737', complete: true}
+- {bwv: '742', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b511d0c6-380f-44f8-86ec-1975672ce8de
+  title: 'Chorale Preludes, Vol. 1: Neumeister-Collection'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b8bd1b7d-7396-4b71-a755-9828d49c2c87
+  recordings: [f4b2fb9c-79ee-428d-bceb-a7a99f1aefb5]
