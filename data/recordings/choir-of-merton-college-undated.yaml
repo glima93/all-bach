@@ -1,0 +1,27 @@
+id: choir-of-merton-college-undated
+performers:
+- name: Choir of Merton College, Oxford
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Chapel of Merton College
+released: 2014
+original_label: null
+works:
+- {bwv: '729', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/33a7040f-09cf-475c-8c78-5b649d2d546f
+  title: 'BBC Music, Volume 23, Number 3: On Christmas Night'
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9687a789-e860-43cc-8d7a-61c910a714c4
+  recordings: [eacc89eb-c11d-4c59-b99b-a855a7c5b3fc]

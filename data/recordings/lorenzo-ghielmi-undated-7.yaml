@@ -1,0 +1,28 @@
+id: lorenzo-ghielmi-undated-7
+performers:
+- name: Lorenzo Ghielmi
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2014
+original_label: null
+works:
+- {bwv: '727', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3a45835f-392a-49b2-91ef-a76064b88968
+  title: Bach and the Romanticist
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 398f9067-ff97-4743-82f3-16dcb68c3654
+  recordings: [7327465c-45c1-4b47-ad6d-ee06970023ae]

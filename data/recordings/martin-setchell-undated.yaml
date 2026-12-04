@@ -1,0 +1,27 @@
+id: martin-setchell-undated
+performers:
+- name: Martin Setchell
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Cardboard Cathedral
+released: null
+original_label: null
+works:
+- {bwv: '734', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/640ef099-b1fe-488e-b645-47e8230326be
+  title: Organ Capers
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c34110a6-3446-41b8-9906-dce5ccbf1d49
+  recordings: [315d20cd-d5a6-4faf-942e-121d0c4af028]

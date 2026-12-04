@@ -1,0 +1,28 @@
+id: colin-walsh-undated-2
+performers:
+- name: Colin Walsh
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1994
+original_label: null
+works:
+- {bwv: '731', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/47262e36-1182-43f2-a95d-b3c67f9bbaba
+  title: Popular Organ Music
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e2e5c2d8-75ef-4d35-9c68-e5b8f53dc997
+  recordings: [1bc61695-4612-4005-bca8-c337564c09d4]

@@ -1,0 +1,27 @@
+id: choir-of-st-mary-s-2015
+performers:
+- name: Choir of St Mary’s, Fishponds
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2015]
+  place: null
+released: 2015
+original_label: null
+works:
+- {bwv: '727', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/af3cfcea-1122-4872-bf1e-94b74e07d3fa
+  title: Passion Sunday 2015
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 29feeffc-cc18-475b-a09b-612a06757141
+  recordings: [88eac106-a772-4e49-a8e3-b3af5bca423f]

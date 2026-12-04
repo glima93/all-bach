@@ -1,0 +1,27 @@
+id: douglas-major-undated-4
+performers:
+- name: Douglas Major
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Washington Cathedral
+released: 1986
+original_label: null
+works:
+- {bwv: '729', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/96c3dd97-c047-4086-bcf3-43276248b751
+  title: A Bach Festival
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f0a78fbd-b65f-4109-afa5-c4c8b0bd74e9
+  recordings: [e3216ae5-70e3-4d1d-b014-8bcaaea0bb47]

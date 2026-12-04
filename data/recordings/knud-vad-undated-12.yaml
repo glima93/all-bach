@@ -1,0 +1,68 @@
+id: knud-vad-undated-12
+performers:
+- name: Knud Vad
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2005
+original_label: null
+works:
+- {bwv: '714', complete: true}
+- {bwv: '715', complete: true}
+- {bwv: '716', complete: true}
+- {bwv: '717', complete: true}
+- {bwv: '718', complete: true}
+- {bwv: '719', complete: true}
+- {bwv: '720', complete: true}
+- {bwv: '721', complete: true}
+- {bwv: '722', complete: true}
+- {bwv: '723', complete: true}
+- {bwv: '724', complete: true}
+- {bwv: '726', complete: true}
+- {bwv: '727', complete: true}
+- {bwv: '728', complete: true}
+- {bwv: '729', complete: true}
+- {bwv: '730', complete: true}
+- {bwv: '731', complete: true}
+- {bwv: '732', complete: true}
+- {bwv: '733', complete: true}
+- {bwv: '734', complete: true}
+- {bwv: '735', complete: true}
+- {bwv: '736', complete: true}
+- {bwv: '737', complete: true}
+- {bwv: '738', complete: true}
+- {bwv: '739', complete: true}
+- {bwv: '740', complete: true}
+- {bwv: '741', complete: true}
+- {bwv: '742', complete: true}
+- {bwv: '743', complete: true}
+- {bwv: '744', complete: true}
+- {bwv: '745', complete: true}
+- {bwv: '747', complete: true}
+- {bwv: '748', complete: true}
+- {bwv: '752', complete: true}
+- {bwv: '754', complete: true}
+- {bwv: '755', complete: true}
+- {bwv: '757', complete: true}
+- {bwv: '762', complete: true}
+- {bwv: '763', complete: true}
+- {bwv: '765', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/db62266e-1ac4-45c2-9415-48414b7d3431
+  title: The Organ Works
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5829afec-9133-46c9-89fc-de5b14180f71
+  recordings: [cb7f841e-1dbf-462d-9009-a9cf92351a56]

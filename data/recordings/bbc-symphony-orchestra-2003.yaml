@@ -1,0 +1,30 @@
+id: bbc-symphony-orchestra-2003
+performers:
+- name: BBC Symphony Orchestra
+  role: orchestra
+- name: Leonard Slatkin
+  role: conductor
+instrument: ensemble
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: [2003]
+  place: All Saints Church
+released: 2004
+original_label: null
+works:
+- {bwv: '720', complete: true}
+- {bwv: '727', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2e210d74-6f0a-4787-b59c-b79bc5680e4c
+  title: The Conductors' Transcriptions
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5b13c665-88eb-4e80-9a06-218a660fcf6b
+  recordings: [026b853c-4851-46ed-91f4-d102855de99a]

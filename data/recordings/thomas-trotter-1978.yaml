@@ -1,0 +1,27 @@
+id: thomas-trotter-1978
+performers:
+- name: Thomas Trotter
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1978]
+  place: null
+released: 1996
+original_label: null
+works:
+- {bwv: '729', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8d78a316-0b1f-4a71-b621-bc3d49195d9a
+  title: A Festival of Lessons & Carols from King's
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 8e11cfd2-1d63-4054-9c24-cfe0acfa1747
+  recordings: [0de7963f-c2aa-4e02-931b-84ea85e4d7d1]

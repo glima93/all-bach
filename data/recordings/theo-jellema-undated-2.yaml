@@ -1,0 +1,28 @@
+id: theo-jellema-undated-2
+performers:
+- name: Theo Jellema
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Stiftskirche St. Georg
+released: null
+original_label: null
+works:
+- {bwv: '720', complete: true}
+- {bwv: '740', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/79dddbae-4616-4022-9e2b-3499fb17c69d
+  title: null
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 336f7c9d-31ef-4146-a425-7df5121028f5
+  recordings: [79dddbae-4616-4022-9e2b-3499fb17c69d]

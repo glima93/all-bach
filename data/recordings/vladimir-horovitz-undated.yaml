@@ -1,0 +1,29 @@
+id: vladimir-horovitz-undated
+performers:
+- name: Vladimir Horovitz
+  role: piano
+instrument: piano
+performance_practice: modern
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 1999
+original_label: null
+works:
+- {bwv: '734', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e20e89ac-058e-4e66-9df2-7d294d3c5d66
+  title: The Piano Masters
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 81269a28-c616-4e87-8942-a6f8e59b68e4
+  recordings: [17e880cb-9cd2-4bb3-b27e-65d7e89bc90b]

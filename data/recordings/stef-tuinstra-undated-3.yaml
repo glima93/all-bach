@@ -1,0 +1,28 @@
+id: stef-tuinstra-undated-3
+performers:
+- name: Stef Tuinstra
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '719', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b2cc70ec-2aca-4487-8121-732ee835104b
+  title: Arp Schnitger in Groningen
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e129d18e-e39d-4ca5-9528-d0d2fb6f89a6
+  recordings: [dbea344c-c4f5-4e39-91f8-92fa6a40a578]

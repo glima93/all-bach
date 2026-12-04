@@ -1,0 +1,26 @@
+id: claus-bantzer-1997
+performers:
+- name: Claus Bantzer
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1997]
+  place: St. Johannis-Harvestehude
+released: 1998
+original_label: null
+works:
+- {bwv: '721', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e0c30826-1e19-4638-a4fb-594be5db54cf
+  title: 'Samsara: Improvisations for Organ'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 742538c9-0774-4585-8bb0-3c519130e09f
+  recordings: [80c81819-0a27-4eb2-9a4d-dba00d8584d3]

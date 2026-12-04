@@ -1,0 +1,27 @@
+id: geoffrey-coffin-undated
+performers:
+- name: Geoffrey Coffin
+  role: pipe organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: York Minster Chapter House
+released: 1979
+original_label: null
+works:
+- {bwv: '738', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/21802e96-c646-4cb1-968f-3739c3ccc886
+  title: Carols by Candlelight
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e4961cfc-b782-49ce-b3a7-72f9d5e81ca9
+  recordings: [2356bf8a-61e5-415d-80c6-a7a622b4df76]

@@ -1,0 +1,27 @@
+id: dan-miller-undated
+performers:
+- name: Dan Miller
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Calvary Church
+released: null
+original_label: null
+works:
+- {bwv: '731', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/518fb8f5-a495-4962-b8aa-878237b56bc4
+  title: The Power and the Glory
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 240cacc5-4875-4810-beb1-678371139da3
+  recordings: [623a4040-6ee8-4b2e-bc09-ee90da6bdf7a]

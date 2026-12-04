@@ -1,0 +1,28 @@
+id: eberhard-folster-undated-3
+performers:
+- name: Eberhard Fölster
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1971
+original_label: null
+works:
+- {bwv: '727', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/48090179-7729-42e4-aab0-f10002c038f1
+  title: Récital d'orgue
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4e8a8bef-d090-47ad-975d-d0f3ef94b2fe
+  recordings: [c0d7fc9e-5faa-4a72-9b06-9bbc4c8c660d]

@@ -1,0 +1,26 @@
+id: leo-van-doeselaar-2014
+performers:
+- name: Leo van Doeselaar
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2014]
+  place: Martinikerk
+released: null
+original_label: null
+works:
+- {bwv: '718', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/4c237339-cf7a-4fc8-bc1d-87bcf3342ff7
+  title: null
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 92cf381b-ec74-442f-92c5-73ec60ecd44a
+  recordings: [4c237339-cf7a-4fc8-bc1d-87bcf3342ff7]

@@ -1,0 +1,27 @@
+id: bertalan-hock-undated
+performers:
+- name: Bertalan Hock
+  role: pipe organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Mátyás-Templom
+released: 1993
+original_label: null
+works:
+- {bwv: '729', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9a314558-76aa-4c27-b3cb-f13509428c36
+  title: Wedding Music
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 61ed7709-d4db-4a2d-9c43-04e20e9c0453
+  recordings: [a44a0347-2880-43f2-b0d4-5b1ce0541ca4]

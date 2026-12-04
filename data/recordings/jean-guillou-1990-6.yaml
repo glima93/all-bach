@@ -1,0 +1,29 @@
+id: jean-guillou-1990-6
+performers:
+- name: Jean Guillou
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1990]
+  place: Tonhalle
+released: 1992
+original_label: null
+works:
+- {bwv: '714', complete: true}
+- {bwv: '715', complete: true}
+- {bwv: '716', complete: true}
+- {bwv: '717', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/879af340-a2bd-442e-8863-1851a0d8466c
+  title: The Organ Works of J.S. Bach, Volume 5
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 65542956-ed7d-4ef3-b653-4a729c94ad8d
+  recordings: [bda45ede-56a5-4308-9f7f-1a990f681c5d]

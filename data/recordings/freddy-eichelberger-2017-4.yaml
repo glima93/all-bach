@@ -1,0 +1,26 @@
+id: freddy-eichelberger-2017-4
+performers:
+- name: Freddy Eichelberger
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2017]
+  place: Temple du Foyer de l'Âme
+released: 2020
+original_label: null
+works:
+- {bwv: '731', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7f2de328-371d-48e0-a019-f8dcb5f1f3ac
+  title: Trios pour clavier et violon (Sechs Trios fürs Clavier und die Violine)
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5f76815a-fc2e-4f79-969e-428a9e61aab9
+  recordings: [8da7c716-9087-4b7b-9576-aaa81ae253bc]

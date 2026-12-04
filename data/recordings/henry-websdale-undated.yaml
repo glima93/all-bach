@@ -1,0 +1,28 @@
+id: henry-websdale-undated
+performers:
+- name: Henry Websdale
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2019
+original_label: null
+works:
+- {bwv: '729', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9eff4577-314e-47a9-9140-657cc1977c4d
+  title: 'A Festival of Nine Lessons & Carols: The Centenary Service'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 20dd3479-8677-4967-90e1-be32d39ab2e3
+  recordings: [f68cf8db-ad51-484d-8536-d7621bbb17b4]

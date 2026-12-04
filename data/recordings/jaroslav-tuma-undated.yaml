@@ -1,0 +1,28 @@
+id: jaroslav-tuma-undated
+performers:
+- name: Jaroslav Tůma
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2020
+original_label: null
+works:
+- {bwv: '733', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/06de67eb-0b0c-4fdc-9d65-7f6d9a49c333
+  title: Magnificat (Horní Police)
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3ed244a8-e69f-4335-a8c8-df8dffde97b1
+  recordings: [8b8490d7-cbb0-45eb-8244-e58438aa9a68]

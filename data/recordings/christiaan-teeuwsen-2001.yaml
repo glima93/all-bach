@@ -1,0 +1,27 @@
+id: christiaan-teeuwsen-2001
+performers:
+- name: Christiaan Teeuwsen
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2001]
+  place: null
+released: 2002
+original_label: null
+works:
+- {bwv: '761', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/bae7ecb2-2885-429f-b238-92c66a15ec5f
+  title: 'Works for Organ, Volume 1: Chorale Partitas / Prelude, Fugue and Postlude in G minor'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 276102ac-030d-4315-9de0-7191caa3c562
+  recordings: [3e6438f5-7d4c-4680-9d95-3b1b1acbe223]

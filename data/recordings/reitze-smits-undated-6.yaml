@@ -1,0 +1,28 @@
+id: reitze-smits-undated-6
+performers:
+- name: Reitze Smits
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Heilig Hartkerk
+released: 1999
+original_label: null
+works:
+- {bwv: '730', complete: true}
+- {bwv: '731', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0d4e67be-5771-400a-84e7-b64b574b0451
+  title: Het Historische Orgel in Nederland
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 59760d42-459c-4080-829b-bddec1fe3828
+  recordings: [ccc8e7ee-c219-418f-b6f6-ec1b18f5d2c6]

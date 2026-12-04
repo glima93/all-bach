@@ -1,0 +1,28 @@
+id: jeanne-demessieux-undated-3
+performers:
+- name: Jeanne Demessieux
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1970
+original_label: null
+works:
+- {bwv: '731', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c397c7ad-c8c0-4d1c-bc45-f6d49fd89461
+  title: The Organ of Liverpool Metropolitan Cathedral of Christ the King, Liverpool
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 17d50980-fe09-4bba-84f0-2da65c611862
+  recordings: [533dd8fa-06b7-4622-98f4-784c30ab0ee3]

@@ -1,0 +1,28 @@
+id: robert-grogan-undated
+performers:
+- name: Robert Grogan
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '729', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/dba46e48-24f2-43f5-a60e-52001c982ff8
+  title: 'In Dulci Jubilo: Christmas Music for the Organ'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 094ec88b-c5da-44bf-8537-b9267dfd59c6
+  recordings: [e33d48b7-0864-4f54-83e6-3a290570ff56]

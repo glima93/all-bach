@@ -1,0 +1,27 @@
+id: graham-barber-undated-2
+performers:
+- name: Graham Barber
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: St Peter Mancroft
+released: 2018
+original_label: null
+works:
+- {bwv: '714', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d996abaa-ce14-45c7-944a-9c62adee19fe
+  title: Bach 333 - J.S. Bach The New Complete Edition
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 39bdd1d7-7cde-46a8-8131-f16fb1a12c87
+  recordings: [e2878099-fe5a-480c-931a-9b51294b1bf0]

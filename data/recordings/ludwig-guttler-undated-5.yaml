@@ -1,0 +1,28 @@
+id: ludwig-guttler-undated-5
+performers:
+- name: Ludwig Güttler
+  role: trumpet
+instrument: organ
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2010
+original_label: null
+works:
+- {bwv: '739', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6c945481-d266-446f-9f07-5a5e96e61bcb
+  title: 'Kuschelrock: Christmas'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6217e9fd-3029-499b-b574-0c4aaaf17ee8
+  recordings: [b05e0952-a507-4621-bbde-565af6cc4595]

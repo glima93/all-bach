@@ -1,0 +1,29 @@
+id: carlo-curley-undated-2
+performers:
+- name: Carlo Curley
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1998
+original_label: null
+works:
+- {bwv: '721', complete: true}
+- {bwv: '734', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7bdcbec0-c5c7-45d4-afeb-1123170cd3e7
+  title: Concert Favorites
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 64c68abf-0b15-4cbb-ad82-50dd095d4b5c
+  recordings: [1ef95577-7cea-47a4-8fb3-9feb1a6b738e]

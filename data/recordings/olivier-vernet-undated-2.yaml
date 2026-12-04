@@ -1,0 +1,34 @@
+id: olivier-vernet-undated-2
+performers:
+- name: Olivier Vernet
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Église Notre-Dame-Saint-Vincent
+released: 2008
+original_label: null
+works:
+- {bwv: '715', complete: true}
+- {bwv: '718', complete: true}
+- {bwv: '721', complete: true}
+- {bwv: '722', complete: true}
+- {bwv: '724', complete: true}
+- {bwv: '735', complete: true}
+- {bwv: '741', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b06245df-a444-4474-8e5c-7871c2a11b05
+  title: 'Johann Sebastian Bach: Intégrale pour orgue'
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 215d92b3-630f-46b3-bdc9-5995333efcbb
+  recordings: [3e1db59e-8e89-4ba6-afe3-14a3603bc91d]

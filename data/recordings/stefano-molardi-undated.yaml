@@ -1,0 +1,30 @@
+id: stefano-molardi-undated
+performers:
+- name: Stefano Molardi
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2020
+original_label: null
+works:
+- {bwv: '747', complete: true}
+- {bwv: '754', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/166d0e62-0d78-44ef-8348-427b81775a24
+  title: 500 Years of Organ Music Vol. 2
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 911b08e9-752e-4cc4-b24e-72ebe39e36f1
+  recordings: [fb929f66-35b9-4ced-9b86-6a2e380d20aa]

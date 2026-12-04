@@ -1,0 +1,38 @@
+id: wolfgang-rubsam-1995-3
+performers:
+- name: Wolfgang Rübsam
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1995]
+  place: Lawrence University Memorial Chapel
+released: 1996
+original_label: null
+works:
+- {bwv: '714', complete: true}
+- {bwv: '717', complete: true}
+- {bwv: '718', complete: true}
+- {bwv: '720', complete: true}
+- {bwv: '722', complete: true}
+- {bwv: '724', complete: true}
+- {bwv: '725', complete: true}
+- {bwv: '733', complete: true}
+- {bwv: '734', complete: true}
+- {bwv: '735', complete: true}
+- {bwv: '737', complete: true}
+- {bwv: '738', complete: true}
+- {bwv: '741', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/64ac8b43-4f85-4078-b1dc-38083d075414
+  title: Organ Chorales / Preludes and Fugues / Fantasia
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 100b939f-8b65-4e57-9568-854f7ab44027
+  recordings: [7f9d4365-57b5-4092-971c-20af91b89b84]

@@ -1,0 +1,77 @@
+id: wolfgang-stockmeier-1977-11
+performers:
+- name: Wolfgang Stockmeier
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1977, 1981]
+  place: null
+released: 2004
+original_label: null
+works:
+- {bwv: '714', complete: true}
+- {bwv: '715', complete: true}
+- {bwv: '716', complete: true}
+- {bwv: '717', complete: true}
+- {bwv: '718', complete: true}
+- {bwv: '719', complete: true}
+- {bwv: '720', complete: true}
+- {bwv: '721', complete: true}
+- {bwv: '722', complete: true}
+- {bwv: '723', complete: true}
+- {bwv: '724', complete: true}
+- {bwv: '725', complete: true}
+- {bwv: '726', complete: true}
+- {bwv: '727', complete: true}
+- {bwv: '728', complete: true}
+- {bwv: '729', complete: true}
+- {bwv: '730', complete: true}
+- {bwv: '731', complete: true}
+- {bwv: '732', complete: true}
+- {bwv: '733', complete: true}
+- {bwv: '734', complete: true}
+- {bwv: '735', complete: true}
+- {bwv: '736', complete: true}
+- {bwv: '737', complete: true}
+- {bwv: '738', complete: true}
+- {bwv: '739', complete: true}
+- {bwv: '740', complete: true}
+- {bwv: '741', complete: true}
+- {bwv: '742', complete: true}
+- {bwv: '743', complete: true}
+- {bwv: '744', complete: true}
+- {bwv: '745', complete: true}
+- {bwv: '746', complete: true}
+- {bwv: '747', complete: true}
+- {bwv: '748', complete: true}
+- {bwv: '749', complete: true}
+- {bwv: '750', complete: true}
+- {bwv: '752', complete: true}
+- {bwv: '753', complete: true}
+- {bwv: '754', complete: true}
+- {bwv: '755', complete: true}
+- {bwv: '756', complete: true}
+- {bwv: '757', complete: true}
+- {bwv: '758', complete: true}
+- {bwv: '759', complete: true}
+- {bwv: '760', complete: true}
+- {bwv: '761', complete: true}
+- {bwv: '762', complete: true}
+- {bwv: '763', complete: true}
+- {bwv: '764', complete: true}
+- {bwv: '765', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/542ca3db-b1dd-4bfc-9694-1e3601e95306
+  title: Das Orgelwerk
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7d03eee6-60c1-4c32-bb5c-2c62e2b4f0d7
+  recordings: [678ac6ac-977f-4f9c-aef0-1e30dc574234]

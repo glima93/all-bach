@@ -1,0 +1,53 @@
+id: stefano-molardi-2013-12
+performers:
+- name: Stefano Molardi
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2013]
+  place: Dreifaltigkeitskirche
+released: 2014
+original_label: null
+works:
+- {bwv: '714', complete: true}
+- {bwv: '715', complete: true}
+- {bwv: '717', complete: true}
+- {bwv: '718', complete: true}
+- {bwv: '719', complete: true}
+- {bwv: '720', complete: true}
+- {bwv: '721', complete: true}
+- {bwv: '722', complete: true}
+- {bwv: '724', complete: true}
+- {bwv: '726', complete: true}
+- {bwv: '727', complete: true}
+- {bwv: '728', complete: true}
+- {bwv: '729', complete: true}
+- {bwv: '730', complete: true}
+- {bwv: '731', complete: true}
+- {bwv: '732', complete: true}
+- {bwv: '733', complete: true}
+- {bwv: '734', complete: true}
+- {bwv: '735', complete: true}
+- {bwv: '736', complete: true}
+- {bwv: '737', complete: true}
+- {bwv: '738', complete: true}
+- {bwv: '739', complete: true}
+- {bwv: '741', complete: true}
+- {bwv: '742', complete: true}
+- {bwv: '749', complete: true}
+- {bwv: '765', complete: true}
+- {bwv: '1128', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5582b212-aea7-4355-8c4c-531ed438e5fc
+  title: Complete Edition
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 911b08e9-752e-4cc4-b24e-72ebe39e36f1
+  recordings: [f46bbfd1-a3ae-4c7c-b7f3-18d9c2553d80]

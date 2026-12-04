@@ -1,0 +1,39 @@
+id: gerhard-gnann-1999-5
+performers:
+- name: Gerhard Gnann
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1999]
+  place: Église Saint-Jean-Baptiste de Saessolsheim
+released: 2000
+original_label: null
+works:
+- {bwv: '715', complete: true}
+- {bwv: '716', complete: true}
+- {bwv: '718', complete: true}
+- {bwv: '720', complete: true}
+- {bwv: '721', complete: true}
+- {bwv: '722', complete: true}
+- {bwv: '725', complete: true}
+- {bwv: '728', complete: true}
+- {bwv: '732', complete: true}
+- {bwv: '733', complete: true}
+- {bwv: '736', complete: true}
+- {bwv: '739', complete: true}
+- {bwv: '744', complete: true}
+- {bwv: '1085', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7afb1c73-6af3-477d-9288-71141e41ed3e
+  title: 'A Book of Chorale‐Settings: Morning / Thanks & Praise / Christian Life'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 65c46ec6-5958-49c4-b301-ca59f11b5f53
+  recordings: [51fe7a19-1ab1-4756-9554-a3d849e0a37b, d0e0381d-5354-4e2e-9f56-fd8b34b2915b, dbee1c33-168e-4bde-a536-95467bfb998a]

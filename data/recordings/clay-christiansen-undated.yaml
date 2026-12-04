@@ -1,0 +1,28 @@
+id: clay-christiansen-undated
+performers:
+- name: Clay Christiansen
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2006
+original_label: null
+works:
+- {bwv: '727', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4075a276-351b-4fd6-908c-19fc8a7cfc03
+  title: 'Now Let Us Rejoice: Organ Hymns for the Sabbath'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a953722d-d3f2-47e7-aadf-89468b03843d
+  recordings: [0eab4ea0-52b1-4fe3-abf5-723a509d07a2]
