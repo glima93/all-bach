@@ -1,0 +1,734 @@
+{
+ "collection": "neumeister",
+ "collector": 8,
+ "taken": "2026-12-04",
+ "recordings": 680,
+ "performances": 50,
+ "works": [
+  {
+   "bwv": "1090",
+   "id": "26ba7db7-702a-3b78-bbc0-dcf021a28e71",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "26ba7db7-702a-3b78-bbc0-dcf021a28e71",
+     "title": "Wir Christenleut, BWV 1090"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Wir Christenleut, BWV 1090",
+   "key": "G minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "26ba7db7-702a-3b78-bbc0-dcf021a28e71",
+     "title": "Wir Christenleut, BWV 1090"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1091",
+   "id": "18eaa441-1196-38ad-9162-b40524da7617",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "18eaa441-1196-38ad-9162-b40524da7617",
+     "title": "Das alte Jahr vergangen ist, BWV 1091"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Das alte Jahr vergangen ist, BWV 1091",
+   "key": "D minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "18eaa441-1196-38ad-9162-b40524da7617",
+     "title": "Das alte Jahr vergangen ist, BWV 1091"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1092",
+   "id": "723915f0-f269-3dc4-a829-40b3385c1619",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "723915f0-f269-3dc4-a829-40b3385c1619",
+     "title": "Herr Gott, nun schleuß den Himmel auf, BWV 1092"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Herr Gott, nun schleuß den Himmel auf, BWV 1092",
+   "key": "A minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "723915f0-f269-3dc4-a829-40b3385c1619",
+     "title": "Herr Gott, nun schleuß den Himmel auf, BWV 1092"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1093",
+   "id": "81f81c20-7570-38cd-87f6-b7e4a0005de9",
+   "also": [],
+   "skipped": {
+    "5f48e886-2b1d-4ca2-910e-2e8f9a7da2d6": "arrangement of Herzliebster Jesu, was hast du verbrochen, BWV 1093"
+   },
+   "candidates": [
+    {
+     "id": "81f81c20-7570-38cd-87f6-b7e4a0005de9",
+     "title": "Herzliebster Jesu, was hast du verbrochen, BWV 1093"
+    },
+    {
+     "id": "5f48e886-2b1d-4ca2-910e-2e8f9a7da2d6",
+     "title": "Herzliebster Jesu, was hast du verbrochen, BWV 1093"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Herzliebster Jesu, was hast du verbrochen, BWV 1093",
+   "key": "G minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "81f81c20-7570-38cd-87f6-b7e4a0005de9",
+     "title": "Herzliebster Jesu, was hast du verbrochen, BWV 1093"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1094",
+   "id": "27c0bc22-b4db-3ae4-a8f1-338d8e53b387",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "27c0bc22-b4db-3ae4-a8f1-338d8e53b387",
+     "title": "O Jesu, wie ist dein Gestalt, BWV 1094"
+    }
+   ],
+   "ambiguous": false,
+   "title": "O Jesu, wie ist dein Gestalt, BWV 1094",
+   "key": "G minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "27c0bc22-b4db-3ae4-a8f1-338d8e53b387",
+     "title": "O Jesu, wie ist dein Gestalt, BWV 1094"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1095",
+   "id": "1f0c44d8-45cf-39ae-a24c-da1adbd11f7f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "1f0c44d8-45cf-39ae-a24c-da1adbd11f7f",
+     "title": "O Lamm Gottes unschuldig, BWV 1095"
+    }
+   ],
+   "ambiguous": false,
+   "title": "O Lamm Gottes unschuldig, BWV 1095",
+   "key": "F major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1f0c44d8-45cf-39ae-a24c-da1adbd11f7f",
+     "title": "O Lamm Gottes unschuldig, BWV 1095"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1096",
+   "id": "4690a10d-93e0-3c8e-b754-989d45322400",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "4690a10d-93e0-3c8e-b754-989d45322400",
+     "title": "Christe, der du bist Tag und Licht, BWV 1096, P. 63"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Christe, der du bist Tag und Licht, BWV 1096, P. 63",
+   "key": "A minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "4690a10d-93e0-3c8e-b754-989d45322400",
+     "title": "Christe, der du bist Tag und Licht, BWV 1096, P. 63"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1097",
+   "id": "8d8136bd-798e-3f17-bf84-5fbf54933ba7",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "8d8136bd-798e-3f17-bf84-5fbf54933ba7",
+     "title": "Ehre sei dir, Christe, der du leidest Not, BWV 1097"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Ehre sei dir, Christe, der du leidest Not, BWV 1097",
+   "key": "D major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "8d8136bd-798e-3f17-bf84-5fbf54933ba7",
+     "title": "Ehre sei dir, Christe, der du leidest Not, BWV 1097"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1098",
+   "id": "74f22705-b003-383e-9dd0-96e384c4c245",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "74f22705-b003-383e-9dd0-96e384c4c245",
+     "title": "Wir glauben all' an einen Gott, BWV 1098"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Wir glauben all' an einen Gott, BWV 1098",
+   "key": "D minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "74f22705-b003-383e-9dd0-96e384c4c245",
+     "title": "Wir glauben all' an einen Gott, BWV 1098"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1099",
+   "id": "dde2e17d-8aa0-3efa-abf6-2da0f3ff4f19",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "dde2e17d-8aa0-3efa-abf6-2da0f3ff4f19",
+     "title": "Aus tiefster Not schrei ich zu dir, BWV 1099"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Aus tiefster Not schrei ich zu dir, BWV 1099",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "dde2e17d-8aa0-3efa-abf6-2da0f3ff4f19",
+     "title": "Aus tiefster Not schrei ich zu dir, BWV 1099"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1100",
+   "id": "e7247ba1-8587-38a6-a27b-f89f71257836",
+   "also": [],
+   "skipped": {
+    "98d97259-c92c-4571-9a52-25e674b74e7b": "arrangement of Allein zu dir, Herr Jesu Christ, BWV 1100"
+   },
+   "candidates": [
+    {
+     "id": "e7247ba1-8587-38a6-a27b-f89f71257836",
+     "title": "Allein zu dir, Herr Jesu Christ, BWV 1100"
+    },
+    {
+     "id": "98d97259-c92c-4571-9a52-25e674b74e7b",
+     "title": "Allein zu dir, Herr Jesu Christ, BWV 1100"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Allein zu dir, Herr Jesu Christ, BWV 1100",
+   "key": "C major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e7247ba1-8587-38a6-a27b-f89f71257836",
+     "title": "Allein zu dir, Herr Jesu Christ, BWV 1100"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1101",
+   "id": "5db9d46e-ca1a-3181-bb46-23714540ddee",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "5db9d46e-ca1a-3181-bb46-23714540ddee",
+     "title": "Durch Adams Fall ist ganz verderbt, BWV 1101"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Durch Adams Fall ist ganz verderbt, BWV 1101",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "5db9d46e-ca1a-3181-bb46-23714540ddee",
+     "title": "Durch Adams Fall ist ganz verderbt, BWV 1101"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1102",
+   "id": "b9f9107d-3b5f-3720-ab5f-2a8b419a855f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b9f9107d-3b5f-3720-ab5f-2a8b419a855f",
+     "title": "Du Friedenfürst, Herr Jesu Christ, BWV 1102"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Du Friedenfürst, Herr Jesu Christ, BWV 1102",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b9f9107d-3b5f-3720-ab5f-2a8b419a855f",
+     "title": "Du Friedenfürst, Herr Jesu Christ, BWV 1102"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1103",
+   "id": "3ee513a3-736a-34ab-855e-22c6850637c2",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "3ee513a3-736a-34ab-855e-22c6850637c2",
+     "title": "Erhalt uns, Herr, bei deinem Wort, BWV 1103"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Erhalt uns, Herr, bei deinem Wort, BWV 1103",
+   "key": "G minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "3ee513a3-736a-34ab-855e-22c6850637c2",
+     "title": "Erhalt uns, Herr, bei deinem Wort, BWV 1103"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1104",
+   "id": "2e609821-7714-3b7e-b30c-0a33619332fc",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "2e609821-7714-3b7e-b30c-0a33619332fc",
+     "title": "Wenn dich Unglück tut greifen an, BWV 1104"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Wenn dich Unglück tut greifen an, BWV 1104",
+   "key": "E minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "2e609821-7714-3b7e-b30c-0a33619332fc",
+     "title": "Wenn dich Unglück tut greifen an, BWV 1104"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1105",
+   "id": "b36078f6-38e2-3d43-bc9b-b3d3238135ee",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b36078f6-38e2-3d43-bc9b-b3d3238135ee",
+     "title": "Chorale Prelude, Jesu, meine Freude, BWV 1105"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Chorale Prelude, Jesu, meine Freude, BWV 1105",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b36078f6-38e2-3d43-bc9b-b3d3238135ee",
+     "title": "Chorale Prelude, Jesu, meine Freude, BWV 1105"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1106",
+   "id": "eefbb8e7-1890-3b19-8a7e-7bf2707f0661",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "eefbb8e7-1890-3b19-8a7e-7bf2707f0661",
+     "title": "Gott ist mein Heil, mein Hilf und Trost, BWV 1106"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Gott ist mein Heil, mein Hilf und Trost, BWV 1106",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "eefbb8e7-1890-3b19-8a7e-7bf2707f0661",
+     "title": "Gott ist mein Heil, mein Hilf und Trost, BWV 1106"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1107",
+   "id": "b9fa09a3-95b5-3342-9496-1ab48a6b716f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b9fa09a3-95b5-3342-9496-1ab48a6b716f",
+     "title": "Jesu, meines Lebens Leben, BWV 1107"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Jesu, meines Lebens Leben, BWV 1107",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b9fa09a3-95b5-3342-9496-1ab48a6b716f",
+     "title": "Jesu, meines Lebens Leben, BWV 1107"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1108",
+   "id": "ae85574a-2a84-3894-8929-216016b47f1d",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "ae85574a-2a84-3894-8929-216016b47f1d",
+     "title": "Als Jesus Christus in der Nacht, BWV 1108"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Als Jesus Christus in der Nacht, BWV 1108",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "ae85574a-2a84-3894-8929-216016b47f1d",
+     "title": "Als Jesus Christus in der Nacht, BWV 1108"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1109",
+   "id": "615b82ef-1f04-30bd-97e9-54bd53a20be0",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "615b82ef-1f04-30bd-97e9-54bd53a20be0",
+     "title": "Ach Gott, tu dich erbarmen, BWV 1109"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Ach Gott, tu dich erbarmen, BWV 1109",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "615b82ef-1f04-30bd-97e9-54bd53a20be0",
+     "title": "Ach Gott, tu dich erbarmen, BWV 1109"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1110",
+   "id": "78e4fb8f-c26e-38d6-b371-6b6edf298b60",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "78e4fb8f-c26e-38d6-b371-6b6edf298b60",
+     "title": "O Herre Gott, dein göttlich Wort, BWV 1110"
+    }
+   ],
+   "ambiguous": false,
+   "title": "O Herre Gott, dein göttlich Wort, BWV 1110",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "78e4fb8f-c26e-38d6-b371-6b6edf298b60",
+     "title": "O Herre Gott, dein göttlich Wort, BWV 1110"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1111",
+   "id": "9c3ae36b-16c5-32f5-9810-673e0588f25a",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "9c3ae36b-16c5-32f5-9810-673e0588f25a",
+     "title": "Nun laßt uns den Leib begraben, BWV 1111"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Nun laßt uns den Leib begraben, BWV 1111",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "9c3ae36b-16c5-32f5-9810-673e0588f25a",
+     "title": "Nun laßt uns den Leib begraben, BWV 1111"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1112",
+   "id": "a51eab21-6315-30bd-bd38-f42c3830af98",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "a51eab21-6315-30bd-bd38-f42c3830af98",
+     "title": "Christus, der ist mein Leben, BWV 1112"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Christus, der ist mein Leben, BWV 1112",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "a51eab21-6315-30bd-bd38-f42c3830af98",
+     "title": "Christus, der ist mein Leben, BWV 1112"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1113",
+   "id": "a42124f6-660c-3cf7-83d7-553cb53267e1",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "a42124f6-660c-3cf7-83d7-553cb53267e1",
+     "title": "Ich hab mein Sach Gott heimgstellt, BWV 1113"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Ich hab mein Sach Gott heimgstellt, BWV 1113",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "a42124f6-660c-3cf7-83d7-553cb53267e1",
+     "title": "Ich hab mein Sach Gott heimgstellt, BWV 1113"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1114",
+   "id": "e2cd1ded-2731-37ff-99c0-00b9004b3439",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "e2cd1ded-2731-37ff-99c0-00b9004b3439",
+     "title": "Herr Jesu Christ, du höchstes Gut, BWV 1114"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Herr Jesu Christ, du höchstes Gut, BWV 1114",
+   "key": "F minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e2cd1ded-2731-37ff-99c0-00b9004b3439",
+     "title": "Herr Jesu Christ, du höchstes Gut, BWV 1114"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1115",
+   "id": "b004c6b4-57b3-3923-aa4c-e8003a951365",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b004c6b4-57b3-3923-aa4c-e8003a951365",
+     "title": "Herzlich lieb hab ich dich, o Herr, BWV 1115"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Herzlich lieb hab ich dich, o Herr, BWV 1115",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b004c6b4-57b3-3923-aa4c-e8003a951365",
+     "title": "Herzlich lieb hab ich dich, o Herr, BWV 1115"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1116",
+   "id": "6920ac6a-058d-3666-b1e2-afc9ff45318f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "6920ac6a-058d-3666-b1e2-afc9ff45318f",
+     "title": "Was Gott tut, das ist wohlgetan, BWV 1116"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Was Gott tut, das ist wohlgetan, BWV 1116",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "6920ac6a-058d-3666-b1e2-afc9ff45318f",
+     "title": "Was Gott tut, das ist wohlgetan, BWV 1116"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1117",
+   "id": "28328832-3d78-3f22-8185-c59e8c407cca",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "28328832-3d78-3f22-8185-c59e8c407cca",
+     "title": "Alle Menschen müssen sterben, BWV 1117"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Alle Menschen müssen sterben, BWV 1117",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "28328832-3d78-3f22-8185-c59e8c407cca",
+     "title": "Alle Menschen müssen sterben, BWV 1117"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1118",
+   "id": "454bb54d-8b7f-3cf1-ad88-7d5bf095e788",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "454bb54d-8b7f-3cf1-ad88-7d5bf095e788",
+     "title": "Werde munster, mein Gemüte, BWV 1118"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Werde munster, mein Gemüte, BWV 1118",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "454bb54d-8b7f-3cf1-ad88-7d5bf095e788",
+     "title": "Werde munster, mein Gemüte, BWV 1118"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1119",
+   "id": "76698205-5753-3527-9354-ae60b3e93490",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "76698205-5753-3527-9354-ae60b3e93490",
+     "title": "Wie nach einer Wasserquelle, BWV 1119"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Wie nach einer Wasserquelle, BWV 1119",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "76698205-5753-3527-9354-ae60b3e93490",
+     "title": "Wie nach einer Wasserquelle, BWV 1119"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1120",
+   "id": "45ae19e9-584b-3c2e-bb63-e0e89438c8d1",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "45ae19e9-584b-3c2e-bb63-e0e89438c8d1",
+     "title": "Christ, der du bist der helle Tag, BWV 1120"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Christ, der du bist der helle Tag, BWV 1120",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "45ae19e9-584b-3c2e-bb63-e0e89438c8d1",
+     "title": "Christ, der du bist der helle Tag, BWV 1120"
+    }
+   ],
+   "sections": []
+  }
+ ]
+}
