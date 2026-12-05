@@ -1,0 +1,27 @@
+id: christian-friese-1999
+performers:
+- name: Christian Friese
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1999]
+  place: Winterkirche St Stephan
+released: 2005
+original_label: null
+works:
+- {bwv: '1112', complete: true}
+- {bwv: '1116', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/849f4cef-ed78-4cc8-bb90-ce52c23132fa
+  title: Eine Spanierin in Bayern
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3c6edcdf-21f5-43eb-a338-e4cf1505e107
+  recordings: [45af69f2-20c7-4496-b22f-805b8e518cab]

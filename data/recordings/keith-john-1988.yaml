@@ -1,0 +1,34 @@
+id: keith-john-1988
+performers:
+- name: Keith John
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1988]
+  place: Église Notre-Dame-des-Neiges d'Alpe d'Huez
+released: 1988
+original_label: null
+works:
+- {bwv: '553', complete: true}
+- {bwv: '554', complete: true}
+- {bwv: '555', complete: true}
+- {bwv: '556', complete: true}
+- {bwv: '557', complete: true}
+- {bwv: '558', complete: true}
+- {bwv: '559', complete: true}
+- {bwv: '560', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4e313e41-cd3b-4210-a671-696939776982
+  title: 'Great European Organs, No. 6: Keith John Plays the Organ of L''Eglise Notre Dame des Neiges a L''Alpe
+    D''Huez'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: cbe34f97-8699-4afa-9dd7-5c7aca4f3251
+  recordings: [bc8c54a6-df82-4931-a621-dbc83ee46641]

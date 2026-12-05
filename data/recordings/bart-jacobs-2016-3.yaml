@@ -1,0 +1,27 @@
+id: bart-jacobs-2016-3
+performers:
+- name: Bart Jacobs
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2016]
+  place: Grote Kerk
+released: null
+original_label: null
+works:
+- {bwv: '1092', complete: true}
+- {bwv: '1114', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/c50bcaf3-b4fe-4739-9747-0cb58aff78fe
+  title: null
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a4484f39-bd41-45e2-b213-33d6d278be46
+  recordings: [c50bcaf3-b4fe-4739-9747-0cb58aff78fe]

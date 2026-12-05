@@ -1,0 +1,57 @@
+id: joseph-payne-undated-3
+performers:
+- name: Joseph Payne
+  role: pipe organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: St. Paul's Church
+released: 1985
+original_label: null
+works:
+- {bwv: '1090', complete: true}
+- {bwv: '1091', complete: true}
+- {bwv: '1092', complete: true}
+- {bwv: '1093', complete: true}
+- {bwv: '1094', complete: true}
+- {bwv: '1095', complete: true}
+- {bwv: '1096', complete: true}
+- {bwv: '1097', complete: true}
+- {bwv: '1098', complete: true}
+- {bwv: '1099', complete: true}
+- {bwv: '1100', complete: true}
+- {bwv: '1101', complete: true}
+- {bwv: '1102', complete: true}
+- {bwv: '1103', complete: true}
+- {bwv: '1104', complete: true}
+- {bwv: '1105', complete: true}
+- {bwv: '1106', complete: true}
+- {bwv: '1107', complete: true}
+- {bwv: '1108', complete: true}
+- {bwv: '1109', complete: true}
+- {bwv: '1110', complete: true}
+- {bwv: '1111', complete: true}
+- {bwv: '1112', complete: true}
+- {bwv: '1113', complete: true}
+- {bwv: '1114', complete: true}
+- {bwv: '1115', complete: true}
+- {bwv: '1116', complete: true}
+- {bwv: '1117', complete: true}
+- {bwv: '1118', complete: true}
+- {bwv: '1119', complete: true}
+- {bwv: '1120', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b1d05a3b-b0aa-4b1c-98f5-aeb023500024
+  title: Chorale Preludes (Yale Manuscript)
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a719dafb-b59a-49ef-85c8-a0caffba63b2
+  recordings: [961166eb-514c-4966-98ab-4cdaa24d632d]

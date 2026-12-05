@@ -1,0 +1,28 @@
+id: german-brass-1977
+performers:
+- name: German Brass
+  role: orchestra
+instrument: ensemble
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: [1977]
+  place: null
+released: 1986
+original_label: null
+works:
+- {bwv: '555', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2673fba7-0e4e-42a0-9dfe-c3e86ba836b7
+  title: Das deutsche Blechbläserquintett
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6e0558a0-c9cc-4dd6-9cfa-f32b24d35f9c
+  recordings: [5b3140a0-83dd-4e67-a3fa-ccd76d12ab17]

@@ -1,0 +1,34 @@
+id: jacques-amade-undated-11
+performers:
+- name: Jacques Amade
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2000
+original_label: null
+works:
+- {bwv: '1090', complete: true}
+- {bwv: '1096', complete: true}
+- {bwv: '1097', complete: true}
+- {bwv: '1102', complete: true}
+- {bwv: '1105', complete: true}
+- {bwv: '1119', complete: true}
+- {bwv: '1120', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/eb7adbfa-1a74-4ada-86f4-86e4d4ff164e
+  title: Œuvres pour Orgue / Noël
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7253b92d-6fc5-447c-a8b3-96032059ea35
+  recordings: [a2564c1b-e402-4177-95a7-a66d14a39782]

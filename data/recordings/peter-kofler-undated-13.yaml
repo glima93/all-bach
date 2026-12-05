@@ -1,0 +1,36 @@
+id: peter-kofler-undated-13
+performers:
+- name: Peter Kofler
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2019
+original_label: null
+works:
+- {bwv: '1112', complete: true}
+- {bwv: '1113', complete: true}
+- {bwv: '1114', complete: true}
+- {bwv: '1115', complete: true}
+- {bwv: '1116', complete: true}
+- {bwv: '1117', complete: true}
+- {bwv: '1118', complete: true}
+- {bwv: '1119', complete: true}
+- {bwv: '1120', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d3ee8dda-5a66-4321-b689-7ee85ae25af8
+  title: 'Opus Bach: Orgelwerke, Organ Works Vol. 1'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c2e63723-7bbc-4383-9880-14f036ac19eb
+  recordings: [4b713b5d-d3fe-4998-9a82-471870f8d9f1]

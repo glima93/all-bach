@@ -1,0 +1,38 @@
+id: gerhard-gnann-1999-6
+performers:
+- name: Gerhard Gnann
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1999]
+  place: Église Saint-Jean-Baptiste de Saessolsheim
+released: 2000
+original_label: null
+works:
+- {bwv: '1091', complete: true}
+- {bwv: '1094', complete: true}
+- {bwv: '1097', complete: true}
+- {bwv: '1100', complete: true}
+- {bwv: '1105', complete: true}
+- {bwv: '1108', complete: true}
+- {bwv: '1112', complete: true}
+- {bwv: '1114', complete: true}
+- {bwv: '1115', complete: true}
+- {bwv: '1116', complete: true}
+- {bwv: '1117', complete: true}
+- {bwv: '1118', complete: true}
+- {bwv: '1120', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1e2c0d7a-a7da-4107-8c4d-4b6d7c4bcc1b
+  title: 'A Book of Chorale‐Settings: Passion'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 65c46ec6-5958-49c4-b301-ca59f11b5f53
+  recordings: [196d2e9b-0d43-4a15-9b2a-02887a00635e, 3f7629dc-91e4-4ff5-92f8-4815fc1e77a5, e6bdcff9-85d2-4a4a-9aef-09ca1a9d70ad]
