@@ -1,0 +1,33 @@
+id: ton-koopman-1999
+performers:
+- name: Ton Koopman
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1999]
+  place: Martinikerk
+released: 1999
+original_label: null
+works:
+- {bwv: '553', complete: true}
+- {bwv: '554', complete: true}
+- {bwv: '555', complete: true}
+- {bwv: '556', complete: true}
+- {bwv: '557', complete: true}
+- {bwv: '558', complete: true}
+- {bwv: '559', complete: true}
+- {bwv: '560', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/50a2f1ea-d3be-3ca8-8260-76052e32b911
+  title: 'Bach 2000: The Complete Bach Edition'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 448da1b1-43a3-4239-b2c1-f7e46463439e
+  recordings: [c0e4f2ea-bad3-46a7-8044-09ae14173d82]

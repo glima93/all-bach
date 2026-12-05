@@ -1,0 +1,29 @@
+id: joachim-vetter-undated
+performers:
+- name: Joachim Vetter
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '1105', complete: true}
+- {bwv: '1120', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a700cc31-96c8-4705-a196-2340da60b308
+  title: St.-Martin-Kirche Rostock - Orgel solo, Fagott & Orgel, Glockenspiel der AstronomischenUhr
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 73590269-7018-4893-871f-7db89dcc86e0
+  recordings: [134baccc-3499-4a46-844a-68070da9161d]

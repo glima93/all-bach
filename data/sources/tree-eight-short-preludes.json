@@ -1,0 +1,231 @@
+{
+ "collection": "eight-short-preludes",
+ "collector": 8,
+ "taken": "2026-12-04",
+ "recordings": 116,
+ "performances": 31,
+ "works": [
+  {
+   "bwv": "553",
+   "id": "fb57e85c-320b-33ac-9801-ae5c7f37468b",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "fb57e85c-320b-33ac-9801-ae5c7f37468b",
+     "title": "Präludium und Fuge C-Dur, BWV 553"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Präludium und Fuge C-Dur, BWV 553",
+   "key": "C major",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "ded5bcc4-48fd-3b1d-b81b-be631ffe0784",
+     "title": "Präludium und Fuge C-Dur, BWV 553: I. Präludium"
+    },
+    {
+     "id": "137bf01a-c828-3ba5-ad97-c60c3a535d01",
+     "title": "Präludium und Fuge C-Dur, BWV 553: II. Fuge"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "554",
+   "id": "57eca78c-508b-33c2-bc66-d95d0cdd84a7",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "57eca78c-508b-33c2-bc66-d95d0cdd84a7",
+     "title": "Präludium und Fuge d-Moll, BWV 554"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Präludium und Fuge d-Moll, BWV 554",
+   "key": "D minor",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "d3062426-0c8e-3f54-abe4-be801aa42fb3",
+     "title": "Präludium und Fuge d-Moll, BWV 554: I. Präludium"
+    },
+    {
+     "id": "166b5ce1-1f49-319e-8c98-04ce25288d3c",
+     "title": "Präludium und Fuge d-Moll, BWV 554: II. Fuge"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "555",
+   "id": "51a250a4-b8e6-36d5-b6c3-aee9be3044af",
+   "also": [],
+   "skipped": {
+    "8deda8df-03bb-47ec-959b-afadd969dcda": "arrangement of Präludium und Fuge e-Moll, BWV 555: I. Präludium"
+   },
+   "candidates": [
+    {
+     "id": "51a250a4-b8e6-36d5-b6c3-aee9be3044af",
+     "title": "Präludium und Fuge e-Moll, BWV 555"
+    },
+    {
+     "id": "8deda8df-03bb-47ec-959b-afadd969dcda",
+     "title": "Prelude in E minor, BWV 555"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Präludium und Fuge e-Moll, BWV 555",
+   "key": "E minor",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "83d768d6-38ce-3a57-8256-58c1ac97b721",
+     "title": "Präludium und Fuge e-Moll, BWV 555: I. Präludium"
+    },
+    {
+     "id": "ccadb1b4-50d5-3e86-9461-05bbe53e8f2a",
+     "title": "Präludium und Fuge e-Moll, BWV 555: II. Fuge"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "556",
+   "id": "cfc30d27-5951-3a14-b5c4-180b39361b9f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "cfc30d27-5951-3a14-b5c4-180b39361b9f",
+     "title": "Präludium und Fuge F-Dur, BWV 556"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Präludium und Fuge F-Dur, BWV 556",
+   "key": "F major",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "78d9f8a4-46b6-3ff6-be8d-5f014938b5c4",
+     "title": "Präludium und Fuge F-Dur, BWV 556: I. Präludium"
+    },
+    {
+     "id": "0777d709-defd-35df-94c6-766c289b3eae",
+     "title": "Präludium und Fuge F-Dur, BWV 556: II. Fuge"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "557",
+   "id": "c9a2bc1b-bc81-351c-991a-22a303eb842c",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "c9a2bc1b-bc81-351c-991a-22a303eb842c",
+     "title": "Präludium und Fuge G-Dur, BWV 557"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Präludium und Fuge G-Dur, BWV 557",
+   "key": "G major",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "bbc7ce36-84a2-3280-9f76-4640da29b9ca",
+     "title": "Präludium und Fuge G-Dur, BWV 557: I. Präludium"
+    },
+    {
+     "id": "47e4acd5-66c2-35a9-975b-ddaad1cb92a1",
+     "title": "Präludium und Fuge G-Dur, BWV 557: II. Fuge"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "558",
+   "id": "cf60db2a-0dbc-3a25-a020-5adb0c71d731",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "cf60db2a-0dbc-3a25-a020-5adb0c71d731",
+     "title": "Präludium und Fuge g-Moll, BWV 558"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Präludium und Fuge g-Moll, BWV 558",
+   "key": "G minor",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "2ce52a0d-0343-370d-b388-ba2f81ae8a33",
+     "title": "Präludium und Fuge g-Moll, BWV 558: I. Präludium"
+    },
+    {
+     "id": "6ebaeecc-39e0-3648-b615-4cc6d494c5c2",
+     "title": "Präludium und Fuge g-Moll, BWV 558: II. Fuge"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "559",
+   "id": "a0aac86c-8190-330c-b853-f207e18c07d2",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "a0aac86c-8190-330c-b853-f207e18c07d2",
+     "title": "Präludium und Fuge a-Moll, BWV 559"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Präludium und Fuge a-Moll, BWV 559",
+   "key": "A minor",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "a77ea6b1-7a49-33d8-975c-428cc790122d",
+     "title": "Präludium und Fuge a-Moll, BWV 559: I. Präludium"
+    },
+    {
+     "id": "23e5ec95-d444-3c71-b543-550f9f467bd2",
+     "title": "Präludium und Fuge a-Moll, BWV 559: II. Fuge"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "560",
+   "id": "cb983dd7-90b6-3e1a-bce5-9c25af505a03",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "cb983dd7-90b6-3e1a-bce5-9c25af505a03",
+     "title": "Präludium und Fuge B-Dur, BWV 560"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Präludium und Fuge B-Dur, BWV 560",
+   "key": "B-flat major",
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "85eaa550-e714-3791-94cf-483d4f04a09c",
+     "title": "Präludium und Fuge B-Dur, BWV 560: I. Präludium"
+    },
+    {
+     "id": "7dd3e003-458b-3184-8a0c-340d8848a529",
+     "title": "Präludium und Fuge B-Dur, BWV 560: II. Fuge"
+    }
+   ],
+   "sections": []
+  }
+ ]
+}

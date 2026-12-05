@@ -2418,6 +2418,56 @@ OVERRIDE_BY_SNAPSHOT.setdefault("organ-chorale-preludes", {}).update({
         "belong to the arias (as BWV 680 in run 21; checker, run 32)"),
 })
 
+# Place names misspelt in MusicBrainz, corrected in every snapshot (run 33).
+PLACE_FIXES = {
+    "Maria Himmelfarht": "Mariä Himmelfahrt",
+    "Kirche Maria Himmelfarht": "Kirche Mariä Himmelfahrt",
+}
+
+# Run 33 (Neumeister Chorales, BWV 1090-1120; Eight Short Preludes and Fugues, BWV 553-560).
+JOIN_BY_SNAPSHOT.setdefault("neumeister", {}).update({
+    "196d2e9b-0d43-4a15-9b2a-02887a00635e": ("3f7629dc-91e4-4ff5-92f8-4815fc1e77a5", "Rilling's A Book of Chorale-Settings (Hänssler): "
+        "the organ preludes on every volume are Gerhard Gnann's, recorded 1998-99; this volume's row credits the album (as in runs 19-21, 31, 32)"),
+    "e6bdcff9-85d2-4a4a-9aef-09ca1a9d70ad": ("3f7629dc-91e4-4ff5-92f8-4815fc1e77a5", "Rilling's A Book of Chorale-Settings (Hänssler): "
+        "the organ preludes on every volume are Gerhard Gnann's, recorded 1998-99; this volume's row credits the album (as in runs 19-21, 31, 32)"),
+    "84cc1b9f-3662-4d14-9f08-370fcced843b": ("08433030-d188-4379-8bc4-33442c07a1b1", "Alard's Complete Works for Keyboard 1 (The Young Heir): "
+        "the chorales played without the soprano (BWV 1092, 1098) belong to the same Sainte-Aurélie sessions; the collector split the album by credit"),
+    "bd5b9ae2-eaf3-4a7b-905f-b88cc72096f0": ("e66d8013-d84e-4b63-abb3-653038933b06", "Koopman's organ chorales on Geistliche Lieder "
+        "(Michaëlskerk, 2023): one organ session; the undated row is the same album (as in run 17)"),
+})
+EXCLUDE_BY_SNAPSHOT.setdefault("neumeister", {}).update({
+    "011b5f1b-3a08-44fa-8e87-6aa9b52ede87": "Feike Asma died in December 1984, before the Neumeister chorales were published (1985); "
+        "'Alle Menschen müssen sterben' on Speelt Bach & Händel is almost certainly the Orgelbüchlein prelude BWV 643, beside the "
+        "album's BWV 622 and 639 (checker, run 33)",
+    "d7f853cb-70e3-47ea-8aa4-71c341710c92": "Heller Tag (Lex Mihi Ars, 2006): a medieval and folk group with no instrument credit; the "
+        "title track is the hymn 'Christ, der du bist der helle Tag' sung, not the organ prelude BWV 1120 (checker, run 33)",
+    "53909a97-f342-4d3f-89a9-0af0e0062bd8": "Bouchard's Complete Organ Works, Vol. 11 (Dorian) is Pachelbel's: the track is Pachelbel's "
+        "'Christe, der du bist Tag und Licht', the version transmitted under his name, not BWV 1096 (Sono Luminus track list; checker, run 33)",
+    "1fa91570-dff6-4901-9719-905a87bc39ba": "Stella's Complete Keyboard Music (Brilliant) is Pachelbel's; BWV 1096 is the only Bach link "
+        "on it, so the track is Pachelbel's version of 'Christe, der du bist Tag und Licht' (checker, run 33)",
+})
+OVERRIDE_BY_SNAPSHOT.setdefault("neumeister", {}).update({
+    "06e125aa-e2e5-4033-9b8d-223d34749ed6": ({"years": [1986]},
+        "Hurford's Neumeister chorales were recorded at the Augustinerkirche, Vienna, in June 1986; 1974 is the start of the box's "
+        "range, and the chorales were only found in 1984-85 (checker, run 33)"),
+    "a9e56f06-6ece-4238-9791-65afff9fcbf0": ({"instrument": "voices-and-instruments", "performance_practice": "historical", "years": [2009]},
+        "PraeBACHtorius (Huelgas Ensemble, live at Saintes Cathedral, 12 July 2009): the chorale prelude sung and played by the period "
+        "group, an arrangement filed like the album's other Bach tracks (checker, run 33)"),
+    "3f7629dc-91e4-4ff5-92f8-4815fc1e77a5": ({"performers": [{"name": "Gerhard Gnann", "role": "organ"}], "place": "Église Saint-Jean-Baptiste de Saessolsheim"},
+        "Rilling's A Book of Chorale-Settings: the organ preludes are Gnann's, at Saessolsheim; the Bach-Collegium, the Gächinger Kantorei "
+        "and Rilling belong to the sung chorales (as in runs 19-21, 31, 32)"),
+    "08433030-d188-4379-8bc4-33442c07a1b1": ({"performers": [{"name": "Benjamin Alard", "role": "organ"}, {"name": "Gerlinde Sämann", "role": "soprano"}],
+                                              "instrument": "organ", "arrangement": False},
+        "Alard's Complete Works for Keyboard 1: the chorales are Alard's, on the Silbermann organ of Sainte-Aurélie; the soprano sings "
+        "the chorale melody (as in runs 15, 31 and 32)"),
+    "e66d8013-d84e-4b63-abb3-653038933b06": ({"performers": [{"name": "Ton Koopman", "role": "organ"}]},
+        "Koopman's organ solos on Geistliche Lieder (Michaëlskerk, 2023); Klaus Mertens sings only the songs (as in runs 17, 21 and 31)"),
+})
+OVERRIDE_BY_SNAPSHOT.setdefault("eight-short-preludes", {}).update({
+    "6c286a7d-22d6-4290-a2cb-5e2ae08f910f": ({"years": [1995, 1996]},
+        "Preston's DG Preludes and Fugues at St John's Smith Square: the sessions ran from December 1995 to January 1996 (checker, run 33)"),
+})
+
 def _dumper():
     class D(yaml.SafeDumper):
         pass
@@ -2501,7 +2551,7 @@ def expand(c: dict, bwvs: list[str], moves: dict[str, list[str]]) -> dict:
         "years": [y for y in c["y"] if int(y) >= 1888], "mv": mv,  # MusicBrainz date typos (1107 for 1991)
         "firstRelease": c.get("f"), "live": bool(c.get("l")),
         "ins": c.get("ins") or [], "roles": c.get("roles") or {},
-        "places": c.get("pl") or [],
+        "places": [PLACE_FIXES.get(x, x) for x in c.get("pl") or []],
         "releases": [{"id": c["r"][0], "title": c["r"][1]}] if c.get("r") else [],
         "repId": c["rep"], "recIds": [c["rep"]],
     }

@@ -1,0 +1,33 @@
+id: ute-gremmel-geuchen-2010-5
+performers:
+- name: Ute Gremmel-Geuchen
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2010]
+  place: Abbaye Saint-Étienne de Marmoutier
+released: 2012
+original_label: null
+works:
+- {bwv: '553', complete: true}
+- {bwv: '554', complete: true}
+- {bwv: '555', complete: true}
+- {bwv: '556', complete: true}
+- {bwv: '557', complete: true}
+- {bwv: '558', complete: true}
+- {bwv: '559', complete: true}
+- {bwv: '560', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/55f300ff-2071-4de4-92c9-a8f5db19a1a5
+  title: Complete Organ Works played on Silbermann organs Vol. 11
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 14620af3-d24c-492d-bd05-ba4aae4cab69
+  recordings: [4e2d3aac-5b6a-4192-9704-e9dfbdc6e426]

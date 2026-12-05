@@ -1,0 +1,33 @@
+id: peter-hurford-1974-14
+performers:
+- name: Peter Hurford
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1974, 1979, 1986]
+  place: Church of Our Lady of Sorrows
+released: 1995
+original_label: null
+works:
+- {bwv: '553', complete: true}
+- {bwv: '554', complete: true}
+- {bwv: '555', complete: true}
+- {bwv: '556', complete: true}
+- {bwv: '557', complete: true}
+- {bwv: '558', complete: true}
+- {bwv: '559', complete: true}
+- {bwv: '560', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/745a035e-8e70-44a2-a5b0-212234c38ec1
+  title: The Organ Works
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7475712c-efb2-4498-99fc-163a33d7d975
+  recordings: [5155b700-aeb4-4deb-8d77-a41ada51cd45]

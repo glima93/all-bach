@@ -1,0 +1,27 @@
+id: ulf-samuelsson-undated-7
+performers:
+- name: Ulf Samuelsson
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Ålems kyrka
+released: 2006
+original_label: null
+works:
+- {bwv: '1118', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3d26db15-f4b9-4112-8660-b0d66d0df30d
+  title: Bach i Ålem
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9b57e219-72b6-46bd-acc0-4847204c79b2
+  recordings: [f2f85ec4-ea09-40d3-b99f-68142fedb30f]

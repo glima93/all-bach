@@ -1,0 +1,56 @@
+id: christopher-herrick-1999-5
+performers:
+- name: Christopher Herrick
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1999]
+  place: Stadtkirche Zofingen
+released: 2000
+original_label: null
+works:
+- {bwv: '1090', complete: true}
+- {bwv: '1091', complete: true}
+- {bwv: '1092', complete: true}
+- {bwv: '1093', complete: true}
+- {bwv: '1094', complete: true}
+- {bwv: '1095', complete: true}
+- {bwv: '1096', complete: true}
+- {bwv: '1097', complete: true}
+- {bwv: '1098', complete: true}
+- {bwv: '1099', complete: true}
+- {bwv: '1100', complete: true}
+- {bwv: '1101', complete: true}
+- {bwv: '1102', complete: true}
+- {bwv: '1103', complete: true}
+- {bwv: '1104', complete: true}
+- {bwv: '1105', complete: true}
+- {bwv: '1106', complete: true}
+- {bwv: '1107', complete: true}
+- {bwv: '1108', complete: true}
+- {bwv: '1109', complete: true}
+- {bwv: '1110', complete: true}
+- {bwv: '1111', complete: true}
+- {bwv: '1112', complete: true}
+- {bwv: '1113', complete: true}
+- {bwv: '1114', complete: true}
+- {bwv: '1115', complete: true}
+- {bwv: '1116', complete: true}
+- {bwv: '1117', complete: true}
+- {bwv: '1118', complete: true}
+- {bwv: '1119', complete: true}
+- {bwv: '1120', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a8a59caa-466b-4141-8f71-2d3bc518f4d9
+  title: The Neumeister Chorales
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 2201c61a-cdd5-454e-9ccd-52c25e382afc
+  recordings: [7662f325-15ea-4dbc-9ae4-6761b21bb88e]

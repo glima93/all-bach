@@ -1,0 +1,29 @@
+id: dallas-brass-undated
+performers:
+- name: Dallas Brass
+  role: ensemble
+instrument: ensemble
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2012
+original_label: null
+works:
+- {bwv: '1105', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/24adc966-dbe5-4ee8-9582-8d3fffa0c0a5
+  title: Classics
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: ac1c0acb-a640-4028-8713-e5a3d51c7c71
+  recordings: [d2fb7561-3eb8-4c9a-acc6-6b45a3afa16a]

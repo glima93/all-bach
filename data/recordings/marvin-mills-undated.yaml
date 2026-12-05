@@ -1,0 +1,28 @@
+id: marvin-mills-undated
+performers:
+- name: Marvin Mills
+  role: organ
+instrument: organ
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1991
+original_label: null
+works:
+- {bwv: '556', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ac78727b-8b15-432d-a4db-ef1452c8506c
+  title: Historic Organs of Baltimore
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fa4391ab-841c-4b3a-9218-3cafa6c5298d
+  recordings: [b76ffadf-807f-4cdb-ae68-fb5b6976cf6b]
