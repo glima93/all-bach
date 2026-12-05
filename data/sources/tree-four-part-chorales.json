@@ -1,0 +1,4445 @@
+{
+ "collection": "four-part-chorales",
+ "collector": 8,
+ "taken": "2026-12-05",
+ "recordings": 870,
+ "performances": 868,
+ "works": [
+  {
+   "bwv": "250",
+   "id": "0e045c30-9a02-33bc-a84c-e6dc4fb6946b",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "0e045c30-9a02-33bc-a84c-e6dc4fb6946b",
+     "title": "Choralsatz, BWV 250 \"Was Gott tut, das ist wohlgetan\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 250 \"Was Gott tut, das ist wohlgetan\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "0e045c30-9a02-33bc-a84c-e6dc4fb6946b",
+     "title": "Choralsatz, BWV 250 \"Was Gott tut, das ist wohlgetan\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "251",
+   "id": "d9c893ff-37c0-3920-9cf3-e8759a3ee89f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d9c893ff-37c0-3920-9cf3-e8759a3ee89f",
+     "title": "Choralsatz, BWV 251 \"Sei Lob und Ehr dem höchsten Gut\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 251 \"Sei Lob und Ehr dem höchsten Gut\"",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d9c893ff-37c0-3920-9cf3-e8759a3ee89f",
+     "title": "Choralsatz, BWV 251 \"Sei Lob und Ehr dem höchsten Gut\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "252",
+   "id": "e2064aa6-6e87-32f4-853f-057d70c61bdb",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "e2064aa6-6e87-32f4-853f-057d70c61bdb",
+     "title": "Choralsatz, BWV 252 \"Nun danket alle Gott\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 252 \"Nun danket alle Gott\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e2064aa6-6e87-32f4-853f-057d70c61bdb",
+     "title": "Choralsatz, BWV 252 \"Nun danket alle Gott\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "253",
+   "id": "580981bc-9c31-4535-9798-3394dc9b3ffb",
+   "also": [
+    "cf3c6c44-c55e-4ac4-b1b7-891bc016b5a6"
+   ],
+   "skipped": {
+    "27ca9418-1d1f-4763-90e1-3e483f3043e7": "arrangement of Chorale, BWV 253 \"Ach bleib bei uns, Herr Jesu Christ\""
+   },
+   "candidates": [
+    {
+     "id": "580981bc-9c31-4535-9798-3394dc9b3ffb",
+     "title": "Chorale: In dieser lett'n betrübten Zeit, BWV 253"
+    },
+    {
+     "id": "cf3c6c44-c55e-4ac4-b1b7-891bc016b5a6",
+     "title": "Chorale, BWV 253 \"Ach bleib bei uns, Herr Jesu Christ\""
+    },
+    {
+     "id": "27ca9418-1d1f-4763-90e1-3e483f3043e7",
+     "title": "Chorale, BWV 253 \"Ach bleib bei uns, Herr Jesu Christ\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Chorale: In dieser lett'n betrübten Zeit, BWV 253",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "580981bc-9c31-4535-9798-3394dc9b3ffb",
+     "title": "Chorale: In dieser lett'n betrübten Zeit, BWV 253",
+     "also": [
+      "cf3c6c44-c55e-4ac4-b1b7-891bc016b5a6"
+     ]
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "254",
+   "id": "222be889-65eb-3bb8-9135-1634a0852f2d",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "222be889-65eb-3bb8-9135-1634a0852f2d",
+     "title": "Choralsatz, BWV 254 \"Ach Gott, erhör mein Seufzen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 254 \"Ach Gott, erhör mein Seufzen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "222be889-65eb-3bb8-9135-1634a0852f2d",
+     "title": "Choralsatz, BWV 254 \"Ach Gott, erhör mein Seufzen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "255",
+   "id": "7bc21c94-bca6-31ee-b26e-e97988910821",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "7bc21c94-bca6-31ee-b26e-e97988910821",
+     "title": "Choralsatz, BWV 255 \"Ach Gott und Herr\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 255 \"Ach Gott und Herr\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "7bc21c94-bca6-31ee-b26e-e97988910821",
+     "title": "Choralsatz, BWV 255 \"Ach Gott und Herr\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "256",
+   "id": "44343751-2140-46a0-b6ea-97828b2a92a0",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "44343751-2140-46a0-b6ea-97828b2a92a0",
+     "title": "Choralsatz, BWV 256 \"Ach, lieben Christen, seidgetrost\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 256 \"Ach, lieben Christen, seidgetrost\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "44343751-2140-46a0-b6ea-97828b2a92a0",
+     "title": "Choralsatz, BWV 256 \"Ach, lieben Christen, seidgetrost\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "257",
+   "id": "9042ac09-54ec-4d5b-ab68-efc6677ef752",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "9042ac09-54ec-4d5b-ab68-efc6677ef752",
+     "title": "Choralsatz, BWV 257 \"Wär Gott nicht mit uns diese Zeit\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 257 \"Wär Gott nicht mit uns diese Zeit\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "9042ac09-54ec-4d5b-ab68-efc6677ef752",
+     "title": "Choralsatz, BWV 257 \"Wär Gott nicht mit uns diese Zeit\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "258",
+   "id": "aff33e3d-1e9c-308a-a2aa-0f7bcc58750d",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "aff33e3d-1e9c-308a-a2aa-0f7bcc58750d",
+     "title": "Choralsatz, BWV 258 \"Wo Gott der Herr nicht bei uns hält\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 258 \"Wo Gott der Herr nicht bei uns hält\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "aff33e3d-1e9c-308a-a2aa-0f7bcc58750d",
+     "title": "Choralsatz, BWV 258 \"Wo Gott der Herr nicht bei uns hält\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "259",
+   "id": "c23b5e50-cce8-390f-b3af-f69056755089",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "c23b5e50-cce8-390f-b3af-f69056755089",
+     "title": "Choralsatz, BWV 259 \"Ach was soll ich Sünder machen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 259 \"Ach was soll ich Sünder machen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "c23b5e50-cce8-390f-b3af-f69056755089",
+     "title": "Choralsatz, BWV 259 \"Ach was soll ich Sünder machen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "260",
+   "id": "b1c05c82-e6f6-34ce-9cfb-77d0999ca05f",
+   "also": [
+    "5f126f0c-1d76-4d73-bbbb-dd1080d3b8a2",
+    "89aa04f2-e446-4a79-a2a5-d15dad1f0c61"
+   ],
+   "skipped": {
+    "ab767c09-de58-4360-9c77-add0af48761c": "arrangement of Choral, BWV 260 \"Allein Gott in der Höh sei Ehr\""
+   },
+   "candidates": [
+    {
+     "id": "b1c05c82-e6f6-34ce-9cfb-77d0999ca05f",
+     "title": "Choral, BWV 260 \"Allein Gott in der Höh sei Ehr\""
+    },
+    {
+     "id": "5f126f0c-1d76-4d73-bbbb-dd1080d3b8a2",
+     "title": "Chorale: O heil'ger Geist, du hochstes Gut, BWV 260"
+    },
+    {
+     "id": "89aa04f2-e446-4a79-a2a5-d15dad1f0c61",
+     "title": "Chorale: O Jesu Christ, Sohn eingeborn, BWV 260"
+    },
+    {
+     "id": "ab767c09-de58-4360-9c77-add0af48761c",
+     "title": "Choral, BWV 260 \"Allein Gott in der Höh sei Ehr\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choral, BWV 260 \"Allein Gott in der Höh sei Ehr\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b1c05c82-e6f6-34ce-9cfb-77d0999ca05f",
+     "title": "Choral, BWV 260 \"Allein Gott in der Höh sei Ehr\"",
+     "also": [
+      "5f126f0c-1d76-4d73-bbbb-dd1080d3b8a2",
+      "89aa04f2-e446-4a79-a2a5-d15dad1f0c61"
+     ]
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "261",
+   "id": "c38d6b98-78da-4a9c-baa9-66c39d149da9",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "c38d6b98-78da-4a9c-baa9-66c39d149da9",
+     "title": "Chorale Harmonization, BWV 261 “Allein zu dir, Herr Jesu Christ”"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Chorale Harmonization, BWV 261 “Allein zu dir, Herr Jesu Christ”",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "c38d6b98-78da-4a9c-baa9-66c39d149da9",
+     "title": "Chorale Harmonization, BWV 261 “Allein zu dir, Herr Jesu Christ”"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "262",
+   "id": "8e673159-30c3-3917-a611-9f240596f755",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "8e673159-30c3-3917-a611-9f240596f755",
+     "title": "Choralsatz, BWV 262 \"Alle Menschen müssen sterben\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 262 \"Alle Menschen müssen sterben\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "8e673159-30c3-3917-a611-9f240596f755",
+     "title": "Choralsatz, BWV 262 \"Alle Menschen müssen sterben\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "263",
+   "id": "1112c198-6831-3cc1-964e-ece6e15a70c7",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "1112c198-6831-3cc1-964e-ece6e15a70c7",
+     "title": "Choralsatz, BWV 263 \"Alles ist an Gottes Segen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 263 \"Alles ist an Gottes Segen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1112c198-6831-3cc1-964e-ece6e15a70c7",
+     "title": "Choralsatz, BWV 263 \"Alles ist an Gottes Segen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "264",
+   "id": "e3581a55-4a4d-3da1-8805-a5609fd4ae5d",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "e3581a55-4a4d-3da1-8805-a5609fd4ae5d",
+     "title": "Choralsatz, BWV 264 \"Als der gütige Gott\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 264 \"Als der gütige Gott\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e3581a55-4a4d-3da1-8805-a5609fd4ae5d",
+     "title": "Choralsatz, BWV 264 \"Als der gütige Gott\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "265",
+   "id": "2ed384ee-c7f5-4bd5-8340-22a8f5233100",
+   "also": [],
+   "skipped": {
+    "7189d6a9-f459-4424-8b64-e8442de61c7e": "arrangement of Choralsatz, BWV 265 \"Als Jesu Christus in der Nacht\""
+   },
+   "candidates": [
+    {
+     "id": "2ed384ee-c7f5-4bd5-8340-22a8f5233100",
+     "title": "Choralsatz, BWV 265 \"Als Jesu Christus in der Nacht\""
+    },
+    {
+     "id": "7189d6a9-f459-4424-8b64-e8442de61c7e",
+     "title": "Choralsatz, BWV 265 \"Als Jesu Christus in der Nacht\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 265 \"Als Jesu Christus in der Nacht\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "2ed384ee-c7f5-4bd5-8340-22a8f5233100",
+     "title": "Choralsatz, BWV 265 \"Als Jesu Christus in der Nacht\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "266",
+   "id": "0fbe5471-f1cf-3139-ad30-411dd4507171",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "0fbe5471-f1cf-3139-ad30-411dd4507171",
+     "title": "Choralsatz, BWV 266 \"Als vierzig Tag nach Ostern war\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 266 \"Als vierzig Tag nach Ostern war\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "0fbe5471-f1cf-3139-ad30-411dd4507171",
+     "title": "Choralsatz, BWV 266 \"Als vierzig Tag nach Ostern war\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "267",
+   "id": "57554a09-f5ff-3e5b-b781-60d3ca6cf2e2",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "57554a09-f5ff-3e5b-b781-60d3ca6cf2e2",
+     "title": "Choralsatz, BWV 267 \"An Wasserflüssen Babylon\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 267 \"An Wasserflüssen Babylon\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "57554a09-f5ff-3e5b-b781-60d3ca6cf2e2",
+     "title": "Choralsatz, BWV 267 \"An Wasserflüssen Babylon\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "268",
+   "id": "8acc942f-e347-3404-9cc6-a31d29aaf8d0",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "8acc942f-e347-3404-9cc6-a31d29aaf8d0",
+     "title": "Choralsatz, BWV 268 \"Auf, auf, mein Herz, und du mein ganzer Sinn\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 268 \"Auf, auf, mein Herz, und du mein ganzer Sinn\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "8acc942f-e347-3404-9cc6-a31d29aaf8d0",
+     "title": "Choralsatz, BWV 268 \"Auf, auf, mein Herz, und du mein ganzer Sinn\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "269",
+   "id": "0f917156-e719-3681-925d-c48cac21bdf0",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "0f917156-e719-3681-925d-c48cac21bdf0",
+     "title": "Choralsatz, BWV 269 \"Aus meines Herzens Grunde\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 269 \"Aus meines Herzens Grunde\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "0f917156-e719-3681-925d-c48cac21bdf0",
+     "title": "Choralsatz, BWV 269 \"Aus meines Herzens Grunde\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "270",
+   "id": "a1ef3d51-37d7-4c80-9eb8-d75dd596b0b6",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "a1ef3d51-37d7-4c80-9eb8-d75dd596b0b6",
+     "title": "Choralsatz, BWV 270 \"Befiehl du deine Wege\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 270 \"Befiehl du deine Wege\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "a1ef3d51-37d7-4c80-9eb8-d75dd596b0b6",
+     "title": "Choralsatz, BWV 270 \"Befiehl du deine Wege\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "271",
+   "id": "362fef45-01a9-4ce2-b11b-563fb2d7a8a1",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "362fef45-01a9-4ce2-b11b-563fb2d7a8a1",
+     "title": "Choralsatz, BWV 271 \"Befiehl du deine Wege\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 271 \"Befiehl du deine Wege\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "362fef45-01a9-4ce2-b11b-563fb2d7a8a1",
+     "title": "Choralsatz, BWV 271 \"Befiehl du deine Wege\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "272",
+   "id": "eec24e4a-7ec3-49bc-84dd-31b74151fea8",
+   "also": [],
+   "skipped": {
+    "5aa0de80-35ed-4ad5-bd54-8c83fe9dd647": "arrangement of Choralsatz, BWV 272 \"Befiehl du deine Wege\""
+   },
+   "candidates": [
+    {
+     "id": "eec24e4a-7ec3-49bc-84dd-31b74151fea8",
+     "title": "Choralsatz, BWV 272 \"Befiehl du deine Wege\""
+    },
+    {
+     "id": "5aa0de80-35ed-4ad5-bd54-8c83fe9dd647",
+     "title": "Befiehl, du deine Wege, BWV 272 (A chorale arranged for 15 instruments)"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 272 \"Befiehl du deine Wege\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "eec24e4a-7ec3-49bc-84dd-31b74151fea8",
+     "title": "Choralsatz, BWV 272 \"Befiehl du deine Wege\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "273",
+   "id": "6de5d893-56a5-3de7-b9e6-1487c23b3ff3",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "6de5d893-56a5-3de7-b9e6-1487c23b3ff3",
+     "title": "Choralsatz, BWV 273 \"Christ, der du bist der helle Tag\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 273 \"Christ, der du bist der helle Tag\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "6de5d893-56a5-3de7-b9e6-1487c23b3ff3",
+     "title": "Choralsatz, BWV 273 \"Christ, der du bist der helle Tag\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "274",
+   "id": "d82636f2-8086-3f8d-8d69-badf5d224310",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d82636f2-8086-3f8d-8d69-badf5d224310",
+     "title": "Choralsatz, BWV 274 \"Christe, der du bist Tag und Licht\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 274 \"Christe, der du bist Tag und Licht\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d82636f2-8086-3f8d-8d69-badf5d224310",
+     "title": "Choralsatz, BWV 274 \"Christe, der du bist Tag und Licht\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "275",
+   "id": "cecd36d5-18bd-336a-a0b6-ae1cb6013779",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "cecd36d5-18bd-336a-a0b6-ae1cb6013779",
+     "title": "Choralsatz, BWV 275 \"Christe, du Beistand deiner Kreuzgemeine\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 275 \"Christe, du Beistand deiner Kreuzgemeine\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "cecd36d5-18bd-336a-a0b6-ae1cb6013779",
+     "title": "Choralsatz, BWV 275 \"Christe, du Beistand deiner Kreuzgemeine\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "276",
+   "id": "1dbbb3e5-3635-307b-84ed-b074f31c4de8",
+   "also": [],
+   "skipped": {
+    "b5fc5d5e-5461-4f5f-b243-dd84520dee05": "arrangement of Choralsatz, BWV 276 \"Christ ist erstanden\""
+   },
+   "candidates": [
+    {
+     "id": "1dbbb3e5-3635-307b-84ed-b074f31c4de8",
+     "title": "Choralsatz, BWV 276 \"Christ ist erstanden\""
+    },
+    {
+     "id": "b5fc5d5e-5461-4f5f-b243-dd84520dee05",
+     "title": "Choralsatz, BWV 276 \"Christ ist erstanden\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 276 \"Christ ist erstanden\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1dbbb3e5-3635-307b-84ed-b074f31c4de8",
+     "title": "Choralsatz, BWV 276 \"Christ ist erstanden\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "277",
+   "id": "5b045665-6e40-34df-924b-cd4bc1941933",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "5b045665-6e40-34df-924b-cd4bc1941933",
+     "title": "Choralsatz, BWV 277 \"Christ lag in Todesbanden\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 277 \"Christ lag in Todesbanden\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "5b045665-6e40-34df-924b-cd4bc1941933",
+     "title": "Choralsatz, BWV 277 \"Christ lag in Todesbanden\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "278",
+   "id": "658d5bd6-b284-4a48-a7be-49f4b7d6683b",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "658d5bd6-b284-4a48-a7be-49f4b7d6683b",
+     "title": "Choralsatz, BWV 278 \"Christ lag in Todesbanden\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 278 \"Christ lag in Todesbanden\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "658d5bd6-b284-4a48-a7be-49f4b7d6683b",
+     "title": "Choralsatz, BWV 278 \"Christ lag in Todesbanden\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "279",
+   "id": "0ebeb9dc-47e2-456f-937c-3c039026812e",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "0ebeb9dc-47e2-456f-937c-3c039026812e",
+     "title": "Choralsatz, BWV 279 \"Christ lag in Todesbanden\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 279 \"Christ lag in Todesbanden\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "0ebeb9dc-47e2-456f-937c-3c039026812e",
+     "title": "Choralsatz, BWV 279 \"Christ lag in Todesbanden\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "280",
+   "id": "19690a03-9db7-36b4-b0bc-e46d14c98287",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "19690a03-9db7-36b4-b0bc-e46d14c98287",
+     "title": "Choral, BWV 280 \"Christ, unser Herr, zum Jordan kam\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choral, BWV 280 \"Christ, unser Herr, zum Jordan kam\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "19690a03-9db7-36b4-b0bc-e46d14c98287",
+     "title": "Choral, BWV 280 \"Christ, unser Herr, zum Jordan kam\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "281",
+   "id": "f698ce81-b98d-3339-85e1-81a4cec2917b",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "f698ce81-b98d-3339-85e1-81a4cec2917b",
+     "title": "Choralsatz, BWV 281 \"Christus, der ist mein Leben\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 281 \"Christus, der ist mein Leben\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "f698ce81-b98d-3339-85e1-81a4cec2917b",
+     "title": "Choralsatz, BWV 281 \"Christus, der ist mein Leben\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "282",
+   "id": "bb595ab0-2bb5-40b4-9253-4adc48efe2a4",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "bb595ab0-2bb5-40b4-9253-4adc48efe2a4",
+     "title": "Choralsatz, BWV 282 \"Christus, der ist mein Leben\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 282 \"Christus, der ist mein Leben\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "bb595ab0-2bb5-40b4-9253-4adc48efe2a4",
+     "title": "Choralsatz, BWV 282 \"Christus, der ist mein Leben\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "283",
+   "id": "d73ee9f6-d061-407e-ad85-977d8e91529f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d73ee9f6-d061-407e-ad85-977d8e91529f",
+     "title": "Choralsatz, BWV 283 \"Christus, der uns selig macht\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 283 \"Christus, der uns selig macht\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d73ee9f6-d061-407e-ad85-977d8e91529f",
+     "title": "Choralsatz, BWV 283 \"Christus, der uns selig macht\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "284",
+   "id": "d0bbac58-03ee-3ed5-8ad7-ed2f7d285e67",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d0bbac58-03ee-3ed5-8ad7-ed2f7d285e67",
+     "title": "Choralsatz, BWV 284 \"Christus ist erstanden\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 284 \"Christus ist erstanden\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d0bbac58-03ee-3ed5-8ad7-ed2f7d285e67",
+     "title": "Choralsatz, BWV 284 \"Christus ist erstanden\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "285",
+   "id": "fa32b3c6-073d-46c3-8692-93dea2f1f96d",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "fa32b3c6-073d-46c3-8692-93dea2f1f96d",
+     "title": "Choralsatz, BWV 285 \"Da der Herr Christ zu Tische saß\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 285 \"Da der Herr Christ zu Tische saß\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "fa32b3c6-073d-46c3-8692-93dea2f1f96d",
+     "title": "Choralsatz, BWV 285 \"Da der Herr Christ zu Tische saß\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "286",
+   "id": "44883b1b-7eb0-31ae-9a20-2d4cf5fb6f96",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "44883b1b-7eb0-31ae-9a20-2d4cf5fb6f96",
+     "title": "Choralsatz, BWV 286 \"Danket dem Herren, denn er ist sehr freundlich\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 286 \"Danket dem Herren, denn er ist sehr freundlich\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "44883b1b-7eb0-31ae-9a20-2d4cf5fb6f96",
+     "title": "Choralsatz, BWV 286 \"Danket dem Herren, denn er ist sehr freundlich\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "287",
+   "id": "6d53c60c-ea1d-3ebb-9261-ab2237c68931",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "6d53c60c-ea1d-3ebb-9261-ab2237c68931",
+     "title": "Choralsatz, BWV 287 \"Dank sei Gott in der Höhe\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 287 \"Dank sei Gott in der Höhe\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "6d53c60c-ea1d-3ebb-9261-ab2237c68931",
+     "title": "Choralsatz, BWV 287 \"Dank sei Gott in der Höhe\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "288",
+   "id": "56b38762-b267-422a-95f9-1308f6ed27cc",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "56b38762-b267-422a-95f9-1308f6ed27cc",
+     "title": "Choralsatz, BWV 288 \"Das alte Jahr vergangen ist\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 288 \"Das alte Jahr vergangen ist\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "56b38762-b267-422a-95f9-1308f6ed27cc",
+     "title": "Choralsatz, BWV 288 \"Das alte Jahr vergangen ist\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "289",
+   "id": "e56d0f38-fef6-4000-97ca-705123f1c6f1",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "e56d0f38-fef6-4000-97ca-705123f1c6f1",
+     "title": "Choralsatz, BWV 289 \"Das alte Jahr vergangen ist\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 289 \"Das alte Jahr vergangen ist\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e56d0f38-fef6-4000-97ca-705123f1c6f1",
+     "title": "Choralsatz, BWV 289 \"Das alte Jahr vergangen ist\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "290",
+   "id": "b47fdc0b-fffc-3221-a6ea-b95acfc8f881",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b47fdc0b-fffc-3221-a6ea-b95acfc8f881",
+     "title": "Choralsatz, BWV 290 \"Das walt Gott Vater und Gott Sohn\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 290 \"Das walt Gott Vater und Gott Sohn\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b47fdc0b-fffc-3221-a6ea-b95acfc8f881",
+     "title": "Choralsatz, BWV 290 \"Das walt Gott Vater und Gott Sohn\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "291",
+   "id": "802479e1-70a7-3137-b9f8-7aed1c22182c",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "802479e1-70a7-3137-b9f8-7aed1c22182c",
+     "title": "Choralsatz, BWV 291 \"Das walt mein Gott\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 291 \"Das walt mein Gott\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "802479e1-70a7-3137-b9f8-7aed1c22182c",
+     "title": "Choralsatz, BWV 291 \"Das walt mein Gott\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "292",
+   "id": "f6df4cf4-25ce-387c-b61c-7a787e10f044",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "f6df4cf4-25ce-387c-b61c-7a787e10f044",
+     "title": "Choralsatz, BWV 292 \"Den Vater dort oben\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 292 \"Den Vater dort oben\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "f6df4cf4-25ce-387c-b61c-7a787e10f044",
+     "title": "Choralsatz, BWV 292 \"Den Vater dort oben\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "293",
+   "id": "719c81db-a879-3b8e-bb9f-b6f5a7b32638",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "719c81db-a879-3b8e-bb9f-b6f5a7b32638",
+     "title": "Choralsatz, BWV 293 \"Der du bist drei in Einigkeit\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 293 \"Der du bist drei in Einigkeit\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "719c81db-a879-3b8e-bb9f-b6f5a7b32638",
+     "title": "Choralsatz, BWV 293 \"Der du bist drei in Einigkeit\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "294",
+   "id": "fe6d999c-e04b-4221-a25e-063a8b0ef3d9",
+   "also": [],
+   "skipped": {
+    "93fa5ba1-0986-4377-8240-f5d3fe31368c": "arrangement of Choralsatz, BWV 294 \"Der Tag, der ist so freudenreich\""
+   },
+   "candidates": [
+    {
+     "id": "fe6d999c-e04b-4221-a25e-063a8b0ef3d9",
+     "title": "Choralsatz, BWV 294 \"Der Tag, der ist so freudenreich\""
+    },
+    {
+     "id": "93fa5ba1-0986-4377-8240-f5d3fe31368c",
+     "title": "Choralsatz, BWV 294 \"Der Tag, der ist so freudenreich\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 294 \"Der Tag, der ist so freudenreich\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "fe6d999c-e04b-4221-a25e-063a8b0ef3d9",
+     "title": "Choralsatz, BWV 294 \"Der Tag, der ist so freudenreich\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "295",
+   "id": "0b50ad10-9363-3e2b-9760-8e4ee74d854f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "0b50ad10-9363-3e2b-9760-8e4ee74d854f",
+     "title": "Choralsatz, BWV 295 \"Des Heilgen Geistes reiche Gnad\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 295 \"Des Heilgen Geistes reiche Gnad\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "0b50ad10-9363-3e2b-9760-8e4ee74d854f",
+     "title": "Choralsatz, BWV 295 \"Des Heilgen Geistes reiche Gnad\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "296",
+   "id": "34e95655-c2fb-3098-8661-2f546ee8c9a5",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "34e95655-c2fb-3098-8661-2f546ee8c9a5",
+     "title": "Choralsatz, BWV 296 \"Die Nacht ist kommen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 296 \"Die Nacht ist kommen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "34e95655-c2fb-3098-8661-2f546ee8c9a5",
+     "title": "Choralsatz, BWV 296 \"Die Nacht ist kommen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "297",
+   "id": "3c68c192-7a7d-4b1a-a6d6-862e3f0d78a8",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "3c68c192-7a7d-4b1a-a6d6-862e3f0d78a8",
+     "title": "Choralsatz, BWV 297 \"Die Sonn hat sich mit ihrem Geianz gewendet\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 297 \"Die Sonn hat sich mit ihrem Geianz gewendet\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "3c68c192-7a7d-4b1a-a6d6-862e3f0d78a8",
+     "title": "Choralsatz, BWV 297 \"Die Sonn hat sich mit ihrem Geianz gewendet\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "298",
+   "id": "d9850998-268a-3114-a208-a16a9f79766f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d9850998-268a-3114-a208-a16a9f79766f",
+     "title": "Choral, BWV 298 \"Dies sind die heil'gen zehn Gebot'\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choral, BWV 298 \"Dies sind die heil'gen zehn Gebot'\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d9850998-268a-3114-a208-a16a9f79766f",
+     "title": "Choral, BWV 298 \"Dies sind die heil'gen zehn Gebot'\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "299",
+   "id": "44ae4134-94f8-416d-875c-0b11363599a7",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "44ae4134-94f8-416d-875c-0b11363599a7",
+     "title": "Choralsatz, BWV 299 [1] \"Dir, dir, Jehova, will ich singen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 299 [1] \"Dir, dir, Jehova, will ich singen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "44ae4134-94f8-416d-875c-0b11363599a7",
+     "title": "Choralsatz, BWV 299 [1] \"Dir, dir, Jehova, will ich singen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "300",
+   "id": "dc0d04a2-f9b7-4026-aa26-6c90aad40686",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "dc0d04a2-f9b7-4026-aa26-6c90aad40686",
+     "title": "Choralsatz, BWV 300 \"Du grosser Schmerzensmann\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 300 \"Du grosser Schmerzensmann\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "dc0d04a2-f9b7-4026-aa26-6c90aad40686",
+     "title": "Choralsatz, BWV 300 \"Du grosser Schmerzensmann\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "301",
+   "id": "eb04db15-9cff-3c39-a3f6-2f3345fcda01",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "eb04db15-9cff-3c39-a3f6-2f3345fcda01",
+     "title": "Choralsatz, BWV 301 \"Du, o schönes Weltgebäude\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 301 \"Du, o schönes Weltgebäude\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "eb04db15-9cff-3c39-a3f6-2f3345fcda01",
+     "title": "Choralsatz, BWV 301 \"Du, o schönes Weltgebäude\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "302",
+   "id": "d2dbac87-c621-4275-a917-77bf40f1a40f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d2dbac87-c621-4275-a917-77bf40f1a40f",
+     "title": "Choralsatz, BWV 302 \"Ein' feste Burg ist unser Gott\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 302 \"Ein' feste Burg ist unser Gott\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d2dbac87-c621-4275-a917-77bf40f1a40f",
+     "title": "Choralsatz, BWV 302 \"Ein' feste Burg ist unser Gott\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "303",
+   "id": "754a6dbe-6e06-363a-a3f6-9dcdf14f7505",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "754a6dbe-6e06-363a-a3f6-9dcdf14f7505",
+     "title": "Choralsatz, BWV 303 \"Ein feste Burg ist unser Gott\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 303 \"Ein feste Burg ist unser Gott\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "754a6dbe-6e06-363a-a3f6-9dcdf14f7505",
+     "title": "Choralsatz, BWV 303 \"Ein feste Burg ist unser Gott\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "304",
+   "id": "fdd5739b-4291-3fb6-8b08-d6fffdf81235",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "fdd5739b-4291-3fb6-8b08-d6fffdf81235",
+     "title": "Choralsatz, BWV 304 \"Eins ist not! ach Herr, dies Eine\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 304 \"Eins ist not! ach Herr, dies Eine\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "fdd5739b-4291-3fb6-8b08-d6fffdf81235",
+     "title": "Choralsatz, BWV 304 \"Eins ist not! ach Herr, dies Eine\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "305",
+   "id": "72e5b08d-1259-3505-ba6c-a857de5ad011",
+   "also": [],
+   "skipped": {
+    "439d6768-51b2-4e6a-9df5-57e325e7258b": "arrangement of Choralsatz, BWV 305 \"Erbarm dich mein, o Herre Gott\""
+   },
+   "candidates": [
+    {
+     "id": "72e5b08d-1259-3505-ba6c-a857de5ad011",
+     "title": "Choralsatz, BWV 305 \"Erbarm dich mein, o Herre Gott\""
+    },
+    {
+     "id": "439d6768-51b2-4e6a-9df5-57e325e7258b",
+     "title": "Choralsatz, BWV 305 \"Erbarm dich mein, o Herre Gott\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 305 \"Erbarm dich mein, o Herre Gott\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "72e5b08d-1259-3505-ba6c-a857de5ad011",
+     "title": "Choralsatz, BWV 305 \"Erbarm dich mein, o Herre Gott\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "306",
+   "id": "1c3647f3-6092-3d15-8082-c50689053987",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "1c3647f3-6092-3d15-8082-c50689053987",
+     "title": "Choralsatz, BWV 306 \"Erstanden ist der heilge Christ\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 306 \"Erstanden ist der heilge Christ\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1c3647f3-6092-3d15-8082-c50689053987",
+     "title": "Choralsatz, BWV 306 \"Erstanden ist der heilge Christ\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "307",
+   "id": "2cba0e44-08b7-3c80-8f6d-33fb1b5c46f3",
+   "also": [],
+   "skipped": {
+    "5707ef00-4dc5-497d-940f-b3a7e91dce7d": "arrangement of Choralsatz, BWV 307 \"Es ist gewißlich an der Zeit\""
+   },
+   "candidates": [
+    {
+     "id": "5707ef00-4dc5-497d-940f-b3a7e91dce7d",
+     "title": "Es ist gewisslich an der Zeit, BWV 307"
+    },
+    {
+     "id": "2cba0e44-08b7-3c80-8f6d-33fb1b5c46f3",
+     "title": "Choralsatz, BWV 307 \"Es ist gewißlich an der Zeit\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 307 \"Es ist gewißlich an der Zeit\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "2cba0e44-08b7-3c80-8f6d-33fb1b5c46f3",
+     "title": "Choralsatz, BWV 307 \"Es ist gewißlich an der Zeit\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "308",
+   "id": "070917ee-f7dd-34a0-acae-49b3499185c8",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "070917ee-f7dd-34a0-acae-49b3499185c8",
+     "title": "Choralsatz, BWV 308 \"Es spricht der Unweisen Mund wohl\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 308 \"Es spricht der Unweisen Mund wohl\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "070917ee-f7dd-34a0-acae-49b3499185c8",
+     "title": "Choralsatz, BWV 308 \"Es spricht der Unweisen Mund wohl\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "309",
+   "id": "8c70b455-5370-3b14-be07-8ddb512807b9",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "8c70b455-5370-3b14-be07-8ddb512807b9",
+     "title": "Choralsatz, BWV 309 \"Es stehn vor Gottes Throne\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 309 \"Es stehn vor Gottes Throne\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "8c70b455-5370-3b14-be07-8ddb512807b9",
+     "title": "Choralsatz, BWV 309 \"Es stehn vor Gottes Throne\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "310",
+   "id": "f4b61085-b9a5-327b-9d97-6ee60e38f3b6",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "f4b61085-b9a5-327b-9d97-6ee60e38f3b6",
+     "title": "Choralsatz, BWV 310 \"Es wird schier der letzte Tag herkommen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 310 \"Es wird schier der letzte Tag herkommen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "f4b61085-b9a5-327b-9d97-6ee60e38f3b6",
+     "title": "Choralsatz, BWV 310 \"Es wird schier der letzte Tag herkommen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "311",
+   "id": "ba802358-2e22-4001-a07f-d70a7f2aa007",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "ba802358-2e22-4001-a07f-d70a7f2aa007",
+     "title": "Choralsatz, BWV 311 \"Es woll uns Gott genädig sein\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 311 \"Es woll uns Gott genädig sein\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "ba802358-2e22-4001-a07f-d70a7f2aa007",
+     "title": "Choralsatz, BWV 311 \"Es woll uns Gott genädig sein\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "312",
+   "id": "78c9ae5d-1a1e-3038-9466-e7788ad5aa5e",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "78c9ae5d-1a1e-3038-9466-e7788ad5aa5e",
+     "title": "Choralsatz, BWV 312 \"Es woll uns Gott genädig sein\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 312 \"Es woll uns Gott genädig sein\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "78c9ae5d-1a1e-3038-9466-e7788ad5aa5e",
+     "title": "Choralsatz, BWV 312 \"Es woll uns Gott genädig sein\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "313",
+   "id": "07855396-74fd-3ed2-bd5b-62ad34ad059c",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "07855396-74fd-3ed2-bd5b-62ad34ad059c",
+     "title": "Choralsatz, BWV 313 \"Für Freuden laßt uns springen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 313 \"Für Freuden laßt uns springen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "07855396-74fd-3ed2-bd5b-62ad34ad059c",
+     "title": "Choralsatz, BWV 313 \"Für Freuden laßt uns springen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "314",
+   "id": "887a9d41-8741-3898-8c75-1d04e558bdac",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "887a9d41-8741-3898-8c75-1d04e558bdac",
+     "title": "Choralsatz, BWV 314 \"Gelobet seist du, Jesu Christ\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 314 \"Gelobet seist du, Jesu Christ\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "887a9d41-8741-3898-8c75-1d04e558bdac",
+     "title": "Choralsatz, BWV 314 \"Gelobet seist du, Jesu Christ\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "315",
+   "id": "d9535e64-cec8-368d-9487-9f48c0099dc0",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d9535e64-cec8-368d-9487-9f48c0099dc0",
+     "title": "Choralsatz, BWV 315 \"Gib dich zufrieden und sei stille\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 315 \"Gib dich zufrieden und sei stille\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d9535e64-cec8-368d-9487-9f48c0099dc0",
+     "title": "Choralsatz, BWV 315 \"Gib dich zufrieden und sei stille\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "316",
+   "id": "706f565c-b790-3029-9367-d663f9a1868b",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "706f565c-b790-3029-9367-d663f9a1868b",
+     "title": "Choralsatz, BWV 316 \"Gott, der du selber bist das Licht\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 316 \"Gott, der du selber bist das Licht\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "706f565c-b790-3029-9367-d663f9a1868b",
+     "title": "Choralsatz, BWV 316 \"Gott, der du selber bist das Licht\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "317",
+   "id": "12ac6437-b71c-3ae3-9a8f-2de8a68c41df",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "12ac6437-b71c-3ae3-9a8f-2de8a68c41df",
+     "title": "Choralsatz, BWV 317 \"Gott, der Vater, wohn uns bei\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 317 \"Gott, der Vater, wohn uns bei\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "12ac6437-b71c-3ae3-9a8f-2de8a68c41df",
+     "title": "Choralsatz, BWV 317 \"Gott, der Vater, wohn uns bei\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "319",
+   "id": "95edab66-3426-3cec-9ac6-f91af1dac67c",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "95edab66-3426-3cec-9ac6-f91af1dac67c",
+     "title": "Choralsatz, BWV 319 \"Gott hat das Evangelium\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 319 \"Gott hat das Evangelium\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "95edab66-3426-3cec-9ac6-f91af1dac67c",
+     "title": "Choralsatz, BWV 319 \"Gott hat das Evangelium\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "320",
+   "id": "094c8ad8-89f3-45a3-9b01-4884a410a9a6",
+   "also": [],
+   "skipped": {
+    "0399e845-55d8-423f-9bad-23d4f9fdf60b": "arrangement of Choralsatz, BWV 320 \"Gott lebet noch\""
+   },
+   "candidates": [
+    {
+     "id": "094c8ad8-89f3-45a3-9b01-4884a410a9a6",
+     "title": "Choralsatz, BWV 320 \"Gott lebet noch\""
+    },
+    {
+     "id": "0399e845-55d8-423f-9bad-23d4f9fdf60b",
+     "title": "Choralsatz, BWV 320 \"Gott lebet noch\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 320 \"Gott lebet noch\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "094c8ad8-89f3-45a3-9b01-4884a410a9a6",
+     "title": "Choralsatz, BWV 320 \"Gott lebet noch\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "321",
+   "id": "0588973a-d6c8-3b46-b242-afa4b14228fa",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "0588973a-d6c8-3b46-b242-afa4b14228fa",
+     "title": "Choralsatz, BWV 321 \"Gottlob, es geht nunmehr zum Ende\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 321 \"Gottlob, es geht nunmehr zum Ende\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "0588973a-d6c8-3b46-b242-afa4b14228fa",
+     "title": "Choralsatz, BWV 321 \"Gottlob, es geht nunmehr zum Ende\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "322",
+   "id": "a13f4fea-206f-3e90-9e3e-504f00c80c8b",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "a13f4fea-206f-3e90-9e3e-504f00c80c8b",
+     "title": "Choralsatz, BWV 322 \"Gott sei gelobet und gebenedeiet\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 322 \"Gott sei gelobet und gebenedeiet\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "a13f4fea-206f-3e90-9e3e-504f00c80c8b",
+     "title": "Choralsatz, BWV 322 \"Gott sei gelobet und gebenedeiet\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "323",
+   "id": "c025339c-05f4-3705-8b26-535876362da9",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "c025339c-05f4-3705-8b26-535876362da9",
+     "title": "Choralsatz, BWV 323 \"Gott sei uns gnädig und barmherzig\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 323 \"Gott sei uns gnädig und barmherzig\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "c025339c-05f4-3705-8b26-535876362da9",
+     "title": "Choralsatz, BWV 323 \"Gott sei uns gnädig und barmherzig\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "324",
+   "id": "9c0c1382-13bd-3834-9a81-4b91189a8627",
+   "also": [
+    "69548249-1921-4c0f-aa81-9a90695bb75a"
+   ],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "9c0c1382-13bd-3834-9a81-4b91189a8627",
+     "title": "Choralsatz, BWV 324 \"Meine Seele erhebet den Herren\""
+    },
+    {
+     "id": "69548249-1921-4c0f-aa81-9a90695bb75a",
+     "title": "Chorale: Lob und Preis sei Gott, dem Vater, BWV 324"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 324 \"Meine Seele erhebet den Herren\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "9c0c1382-13bd-3834-9a81-4b91189a8627",
+     "title": "Choralsatz, BWV 324 \"Meine Seele erhebet den Herren\"",
+     "also": [
+      "69548249-1921-4c0f-aa81-9a90695bb75a"
+     ]
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "325",
+   "id": "238b3ebc-83b1-3b5a-9272-bf12d8aac440",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "238b3ebc-83b1-3b5a-9272-bf12d8aac440",
+     "title": "Choralsatz, BWV 325 \"Heilig, heilig, heilig\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 325 \"Heilig, heilig, heilig\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "238b3ebc-83b1-3b5a-9272-bf12d8aac440",
+     "title": "Choralsatz, BWV 325 \"Heilig, heilig, heilig\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "326",
+   "id": "0b24a887-2b83-372c-9eda-eb7238c960e9",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "0b24a887-2b83-372c-9eda-eb7238c960e9",
+     "title": "Choralsatz, BWV 326 \"Herr Gott, dich loben alle wir\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 326 \"Herr Gott, dich loben alle wir\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "0b24a887-2b83-372c-9eda-eb7238c960e9",
+     "title": "Choralsatz, BWV 326 \"Herr Gott, dich loben alle wir\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "327",
+   "id": "cc835ce4-73ef-38f3-a164-50f5475d4d8b",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "cc835ce4-73ef-38f3-a164-50f5475d4d8b",
+     "title": "Choralsatz, BWV 327 \"Für deinen Thron tret ich hiermit\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 327 \"Für deinen Thron tret ich hiermit\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "cc835ce4-73ef-38f3-a164-50f5475d4d8b",
+     "title": "Choralsatz, BWV 327 \"Für deinen Thron tret ich hiermit\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "328",
+   "id": "e57ea0a9-6702-3769-aa25-4f0a60cc6efd",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "e57ea0a9-6702-3769-aa25-4f0a60cc6efd",
+     "title": "Choralsatz, BWV 328 \"Herr Gott, dich loben wir\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 328 \"Herr Gott, dich loben wir\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e57ea0a9-6702-3769-aa25-4f0a60cc6efd",
+     "title": "Choralsatz, BWV 328 \"Herr Gott, dich loben wir\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "329",
+   "id": "f2b7950d-cddb-3cb1-b76e-de5ed57838ad",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "f2b7950d-cddb-3cb1-b76e-de5ed57838ad",
+     "title": "Choralsatz, BWV 329 \"Herr, ich denk an jene Zeit\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 329 \"Herr, ich denk an jene Zeit\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "f2b7950d-cddb-3cb1-b76e-de5ed57838ad",
+     "title": "Choralsatz, BWV 329 \"Herr, ich denk an jene Zeit\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "330",
+   "id": "d5404fcd-c7fc-47eb-b245-1b8b73014ec3",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d5404fcd-c7fc-47eb-b245-1b8b73014ec3",
+     "title": "Choralsatz, BWV 330 \"Herr, ich habe mißgehandelt\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 330 \"Herr, ich habe mißgehandelt\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d5404fcd-c7fc-47eb-b245-1b8b73014ec3",
+     "title": "Choralsatz, BWV 330 \"Herr, ich habe mißgehandelt\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "331",
+   "id": "7b80df6e-860c-3a64-9d15-009d09e504b3",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "7b80df6e-860c-3a64-9d15-009d09e504b3",
+     "title": "Choralsatz, BWV 331 \"Herr, ich habe mißgehandelt\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 331 \"Herr, ich habe mißgehandelt\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "7b80df6e-860c-3a64-9d15-009d09e504b3",
+     "title": "Choralsatz, BWV 331 \"Herr, ich habe mißgehandelt\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "332",
+   "id": "b4689069-5e27-32f2-97bb-6fb7a86cc430",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b4689069-5e27-32f2-97bb-6fb7a86cc430",
+     "title": "Choralsatz, BWV 332 \"Herr Jesu Christ, dich zu uns wend\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 332 \"Herr Jesu Christ, dich zu uns wend\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b4689069-5e27-32f2-97bb-6fb7a86cc430",
+     "title": "Choralsatz, BWV 332 \"Herr Jesu Christ, dich zu uns wend\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "333",
+   "id": "8bffa10d-e033-4ed8-9668-192a7af1c873",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "8bffa10d-e033-4ed8-9668-192a7af1c873",
+     "title": "Choralsatz BWV 333 \"Herr Jesu Christ, du hast bereit\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz BWV 333 \"Herr Jesu Christ, du hast bereit\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "8bffa10d-e033-4ed8-9668-192a7af1c873",
+     "title": "Choralsatz BWV 333 \"Herr Jesu Christ, du hast bereit\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "334",
+   "id": "02626514-8fe9-3b10-ac5c-22de2734c197",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "02626514-8fe9-3b10-ac5c-22de2734c197",
+     "title": "Choralsatz, BWV 334 \"Herr Jesu Christ, du höchstes Gut\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 334 \"Herr Jesu Christ, du höchstes Gut\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "02626514-8fe9-3b10-ac5c-22de2734c197",
+     "title": "Choralsatz, BWV 334 \"Herr Jesu Christ, du höchstes Gut\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "335",
+   "id": "f637813d-42f0-409d-b942-96cabd1de795",
+   "also": [],
+   "skipped": {
+    "9e777155-036b-4a89-80cc-446ef45a2548": "arrangement of Choralsatz, BWV 335 \"Herr Jesu Christ, mein's Lebens Licht\""
+   },
+   "candidates": [
+    {
+     "id": "f637813d-42f0-409d-b942-96cabd1de795",
+     "title": "Choralsatz, BWV 335 \"Herr Jesu Christ, mein's Lebens Licht\""
+    },
+    {
+     "id": "9e777155-036b-4a89-80cc-446ef45a2548",
+     "title": "Herr Jesu Christ, meins Lebens Licht, BWV 335"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 335 \"Herr Jesu Christ, mein's Lebens Licht\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "f637813d-42f0-409d-b942-96cabd1de795",
+     "title": "Choralsatz, BWV 335 \"Herr Jesu Christ, mein's Lebens Licht\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "336",
+   "id": "4cb70d82-a46a-441f-b396-654e59cb204e",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "4cb70d82-a46a-441f-b396-654e59cb204e",
+     "title": "Choralsatz, BWV 336 \"Herr Jesu Christ, wahr' Mensch und Gott\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 336 \"Herr Jesu Christ, wahr' Mensch und Gott\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "4cb70d82-a46a-441f-b396-654e59cb204e",
+     "title": "Choralsatz, BWV 336 \"Herr Jesu Christ, wahr' Mensch und Gott\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "337",
+   "id": "fac1b12a-ff10-3891-a1ab-f48de193afe5",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "fac1b12a-ff10-3891-a1ab-f48de193afe5",
+     "title": "Choralsatz, BWV 337 \"Herr, nun laß in Friede\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 337 \"Herr, nun laß in Friede\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "fac1b12a-ff10-3891-a1ab-f48de193afe5",
+     "title": "Choralsatz, BWV 337 \"Herr, nun laß in Friede\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "338",
+   "id": "dec7daf2-a2f1-3f53-b78b-a064cbd25e00",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "dec7daf2-a2f1-3f53-b78b-a064cbd25e00",
+     "title": "Choralsatz, BWV 338 \"Herr, straf mich nicht in deinem Zorn\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 338 \"Herr, straf mich nicht in deinem Zorn\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "dec7daf2-a2f1-3f53-b78b-a064cbd25e00",
+     "title": "Choralsatz, BWV 338 \"Herr, straf mich nicht in deinem Zorn\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "339",
+   "id": "3e62a521-47a8-3ebc-94da-5fdcc871e918",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "3e62a521-47a8-3ebc-94da-5fdcc871e918",
+     "title": "Choralsatz, BWV 339 \"Herr, wie du willst, so shicks mit mir\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 339 \"Herr, wie du willst, so shicks mit mir\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "3e62a521-47a8-3ebc-94da-5fdcc871e918",
+     "title": "Choralsatz, BWV 339 \"Herr, wie du willst, so shicks mit mir\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "340",
+   "id": "9072de9d-b9e5-3df3-a0b0-5d01eab0d0d8",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "9072de9d-b9e5-3df3-a0b0-5d01eab0d0d8",
+     "title": "Choralsatz, BWV 340 \"Herzlich lieb hab ich dich, o Herr\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 340 \"Herzlich lieb hab ich dich, o Herr\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "9072de9d-b9e5-3df3-a0b0-5d01eab0d0d8",
+     "title": "Choralsatz, BWV 340 \"Herzlich lieb hab ich dich, o Herr\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "341",
+   "id": "5df2b82d-e8d6-421b-9df5-4b2346f406eb",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "5df2b82d-e8d6-421b-9df5-4b2346f406eb",
+     "title": "Choralsatz, BWV 341 \"Heut' ist, o Mensch, ein großer Trauertag\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 341 \"Heut' ist, o Mensch, ein großer Trauertag\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "5df2b82d-e8d6-421b-9df5-4b2346f406eb",
+     "title": "Choralsatz, BWV 341 \"Heut' ist, o Mensch, ein großer Trauertag\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "342",
+   "id": "c8d1dfb6-104f-3572-b445-71fccf2f1e50",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "c8d1dfb6-104f-3572-b445-71fccf2f1e50",
+     "title": "Choralsatz, BWV 342 \"Heut triumphieret Gottes Sohn\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 342 \"Heut triumphieret Gottes Sohn\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "c8d1dfb6-104f-3572-b445-71fccf2f1e50",
+     "title": "Choralsatz, BWV 342 \"Heut triumphieret Gottes Sohn\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "343",
+   "id": "cec02552-f194-3db7-a4df-614f36f56133",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "cec02552-f194-3db7-a4df-614f36f56133",
+     "title": "Choralsatz, BWV 343 \"Hilf Gott, daß mirs gelinge\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 343 \"Hilf Gott, daß mirs gelinge\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "cec02552-f194-3db7-a4df-614f36f56133",
+     "title": "Choralsatz, BWV 343 \"Hilf Gott, daß mirs gelinge\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "344",
+   "id": "2ff434e1-cbb1-392c-8195-27e52a276d67",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "2ff434e1-cbb1-392c-8195-27e52a276d67",
+     "title": "Choralsatz, BWV 344 \"Hilf, Herr, Jesu laß gelingen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 344 \"Hilf, Herr, Jesu laß gelingen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "2ff434e1-cbb1-392c-8195-27e52a276d67",
+     "title": "Choralsatz, BWV 344 \"Hilf, Herr, Jesu laß gelingen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "345",
+   "id": "232caaa9-96eb-3d8e-afd1-81e823d8e1f1",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "232caaa9-96eb-3d8e-afd1-81e823d8e1f1",
+     "title": "Choralsatz, BWV 345 \"Ich bin ja, Herr, in deiner Macht\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 345 \"Ich bin ja, Herr, in deiner Macht\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "232caaa9-96eb-3d8e-afd1-81e823d8e1f1",
+     "title": "Choralsatz, BWV 345 \"Ich bin ja, Herr, in deiner Macht\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "346",
+   "id": "c14dd4aa-ce27-3242-947e-1232eaed33a5",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "c14dd4aa-ce27-3242-947e-1232eaed33a5",
+     "title": "Choralsatz, BWV 346 \"Ich dank dir, Gott, für deine Wohltat\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 346 \"Ich dank dir, Gott, für deine Wohltat\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "c14dd4aa-ce27-3242-947e-1232eaed33a5",
+     "title": "Choralsatz, BWV 346 \"Ich dank dir, Gott, für deine Wohltat\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "347",
+   "id": "03f87a44-b2ab-3125-9cf3-b89dd5c7ed48",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "03f87a44-b2ab-3125-9cf3-b89dd5c7ed48",
+     "title": "Choralsatz, BWV 347 \"Ich dank dir, lieber Herre\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 347 \"Ich dank dir, lieber Herre\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "03f87a44-b2ab-3125-9cf3-b89dd5c7ed48",
+     "title": "Choralsatz, BWV 347 \"Ich dank dir, lieber Herre\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "348",
+   "id": "d93fabb3-8abe-4f7a-96b0-1e9a6b0bc704",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d93fabb3-8abe-4f7a-96b0-1e9a6b0bc704",
+     "title": "Choralsatz, BWV 348 \"Ich dank dir, lieber Herre\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 348 \"Ich dank dir, lieber Herre\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d93fabb3-8abe-4f7a-96b0-1e9a6b0bc704",
+     "title": "Choralsatz, BWV 348 \"Ich dank dir, lieber Herre\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "349",
+   "id": "d9489f1f-7482-3520-a5a2-bb1c6c38fa17",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d9489f1f-7482-3520-a5a2-bb1c6c38fa17",
+     "title": "Choralsatz, BWV 349 \"Ich dank dir schon durch deinen Sohn\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 349 \"Ich dank dir schon durch deinen Sohn\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d9489f1f-7482-3520-a5a2-bb1c6c38fa17",
+     "title": "Choralsatz, BWV 349 \"Ich dank dir schon durch deinen Sohn\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "350",
+   "id": "416c1a4f-9fe4-3809-8616-38e4d980584b",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "416c1a4f-9fe4-3809-8616-38e4d980584b",
+     "title": "Choralsatz, BWV 350 \"Ich danke dir, o Gott, in deinem Throne\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 350 \"Ich danke dir, o Gott, in deinem Throne\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "416c1a4f-9fe4-3809-8616-38e4d980584b",
+     "title": "Choralsatz, BWV 350 \"Ich danke dir, o Gott, in deinem Throne\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "351",
+   "id": "efb0ab2f-c033-3998-a685-a127e4c0a954",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "efb0ab2f-c033-3998-a685-a127e4c0a954",
+     "title": "Choralsatz, BWV 351 \"Ich hab mein Sach Gott heimgestellt\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 351 \"Ich hab mein Sach Gott heimgestellt\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "efb0ab2f-c033-3998-a685-a127e4c0a954",
+     "title": "Choralsatz, BWV 351 \"Ich hab mein Sach Gott heimgestellt\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "352",
+   "id": "755741cd-419d-38df-bac2-96ce58141650",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "755741cd-419d-38df-bac2-96ce58141650",
+     "title": "Choralsatz, BWV 352 \"Jesu, der du meine Seele\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 352 \"Jesu, der du meine Seele\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "755741cd-419d-38df-bac2-96ce58141650",
+     "title": "Choralsatz, BWV 352 \"Jesu, der du meine Seele\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "353",
+   "id": "7346bea5-0907-4806-9490-136b6d6afb99",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "7346bea5-0907-4806-9490-136b6d6afb99",
+     "title": "Choralsatz, BWV 353 \"Jesu, der du meine Seele\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 353 \"Jesu, der du meine Seele\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "7346bea5-0907-4806-9490-136b6d6afb99",
+     "title": "Choralsatz, BWV 353 \"Jesu, der du meine Seele\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "354",
+   "id": "4c97af34-1630-42c5-98d1-f88c55571054",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "4c97af34-1630-42c5-98d1-f88c55571054",
+     "title": "Choralsatz, BWV 354 \"Jesu, der du meine Seele\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 354 \"Jesu, der du meine Seele\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "4c97af34-1630-42c5-98d1-f88c55571054",
+     "title": "Choralsatz, BWV 354 \"Jesu, der du meine Seele\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "355",
+   "id": "4b1b628f-5a97-351c-bad0-83d97f4b6297",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "4b1b628f-5a97-351c-bad0-83d97f4b6297",
+     "title": "Choralsatz, BWV 355 \"Jesu, der du selbsten wohl\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 355 \"Jesu, der du selbsten wohl\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "4b1b628f-5a97-351c-bad0-83d97f4b6297",
+     "title": "Choralsatz, BWV 355 \"Jesu, der du selbsten wohl\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "356",
+   "id": "42e9d93a-bfe0-3596-a601-381547e20172",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "42e9d93a-bfe0-3596-a601-381547e20172",
+     "title": "Choralsatz, BWV 356 \"Jesu, du mein liebstes leben\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 356 \"Jesu, du mein liebstes leben\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "42e9d93a-bfe0-3596-a601-381547e20172",
+     "title": "Choralsatz, BWV 356 \"Jesu, du mein liebstes leben\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "357",
+   "id": "1cedd593-7ab7-4c80-b0db-e0d04b689b48",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "1cedd593-7ab7-4c80-b0db-e0d04b689b48",
+     "title": "Choralsatz, BWV 357 \"Jesu, Jesu, du bist mein\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 357 \"Jesu, Jesu, du bist mein\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1cedd593-7ab7-4c80-b0db-e0d04b689b48",
+     "title": "Choralsatz, BWV 357 \"Jesu, Jesu, du bist mein\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "358",
+   "id": "6ae99710-15bb-360d-9735-7a8fc71ba0d1",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "6ae99710-15bb-360d-9735-7a8fc71ba0d1",
+     "title": "Choralsatz, BWV 358 \"Jesu, meine Freude\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 358 \"Jesu, meine Freude\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "6ae99710-15bb-360d-9735-7a8fc71ba0d1",
+     "title": "Choralsatz, BWV 358 \"Jesu, meine Freude\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "359",
+   "id": "3e8325f1-a7f3-3278-a2fb-23a1c7a06111",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "3e8325f1-a7f3-3278-a2fb-23a1c7a06111",
+     "title": "Choralsatz, BWV 359 \"Jesu, meiner Seelen Wonne\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 359 \"Jesu, meiner Seelen Wonne\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "3e8325f1-a7f3-3278-a2fb-23a1c7a06111",
+     "title": "Choralsatz, BWV 359 \"Jesu, meiner Seelen Wonne\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "360",
+   "id": "ca6feeff-1101-42fd-9d00-83e4c3b1b4fd",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "ca6feeff-1101-42fd-9d00-83e4c3b1b4fd",
+     "title": "Choralsatz, BWV 360 \"Jesu, meiner Seelen Wonne\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 360 \"Jesu, meiner Seelen Wonne\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "ca6feeff-1101-42fd-9d00-83e4c3b1b4fd",
+     "title": "Choralsatz, BWV 360 \"Jesu, meiner Seelen Wonne\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "361",
+   "id": "175b59b4-27cf-3311-84f0-cfbba29b0dbd",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "175b59b4-27cf-3311-84f0-cfbba29b0dbd",
+     "title": "Choralsatz, BWV 361 \"Jesu, meines Herzens Freud\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 361 \"Jesu, meines Herzens Freud\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "175b59b4-27cf-3311-84f0-cfbba29b0dbd",
+     "title": "Choralsatz, BWV 361 \"Jesu, meines Herzens Freud\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "362",
+   "id": "302cb54f-83ae-3a9a-8307-0dd846edc27f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "302cb54f-83ae-3a9a-8307-0dd846edc27f",
+     "title": "Choralsatz, BWV 362 \"Jesu, nun sei gepreiset\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 362 \"Jesu, nun sei gepreiset\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "302cb54f-83ae-3a9a-8307-0dd846edc27f",
+     "title": "Choralsatz, BWV 362 \"Jesu, nun sei gepreiset\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "363",
+   "id": "d4d2ad9b-48cc-3bc1-a7c4-251f1e622594",
+   "also": [
+    "3ea22803-7131-403f-b2b1-70be30832af2"
+   ],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d4d2ad9b-48cc-3bc1-a7c4-251f1e622594",
+     "title": "Choral, BWV 363 \"Jesus Christus unser Heiland\""
+    },
+    {
+     "id": "3ea22803-7131-403f-b2b1-70be30832af2",
+     "title": "Chorale: Wer sich will zu dem Tisch machen, BWV 363"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choral, BWV 363 \"Jesus Christus unser Heiland\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d4d2ad9b-48cc-3bc1-a7c4-251f1e622594",
+     "title": "Choral, BWV 363 \"Jesus Christus unser Heiland\"",
+     "also": [
+      "3ea22803-7131-403f-b2b1-70be30832af2"
+     ]
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "364",
+   "id": "76abd168-d14d-3625-a2dc-e1ce01cf2496",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "76abd168-d14d-3625-a2dc-e1ce01cf2496",
+     "title": "Choralsatz, BWV 364 \"Jesus Christus, unser Heiland\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 364 \"Jesus Christus, unser Heiland\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "76abd168-d14d-3625-a2dc-e1ce01cf2496",
+     "title": "Choralsatz, BWV 364 \"Jesus Christus, unser Heiland\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "365",
+   "id": "15136139-48dd-3700-9cef-b4d795af718e",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "15136139-48dd-3700-9cef-b4d795af718e",
+     "title": "Choralsatz, BWV 365 \"Jesus, meine Zuversicht\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 365 \"Jesus, meine Zuversicht\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "15136139-48dd-3700-9cef-b4d795af718e",
+     "title": "Choralsatz, BWV 365 \"Jesus, meine Zuversicht\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "367",
+   "id": "b2f0b07b-5b43-3205-b233-bed187096080",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b2f0b07b-5b43-3205-b233-bed187096080",
+     "title": "Choralsatz, BWV 367 \"In allen meinen Taten\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 367 \"In allen meinen Taten\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b2f0b07b-5b43-3205-b233-bed187096080",
+     "title": "Choralsatz, BWV 367 \"In allen meinen Taten\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "368",
+   "id": "e8829114-722a-302f-96ca-fc209d7fae4c",
+   "also": [],
+   "skipped": {
+    "8c8af0eb-f8c4-41bd-880d-2ce4606b4f27": "arrangement of Choralsatz, BWV 368 \"In dulci jubilo\""
+   },
+   "candidates": [
+    {
+     "id": "e8829114-722a-302f-96ca-fc209d7fae4c",
+     "title": "Choralsatz, BWV 368 \"In dulci jubilo\""
+    },
+    {
+     "id": "8c8af0eb-f8c4-41bd-880d-2ce4606b4f27",
+     "title": "Choralsatz, BWV 368 \"In dulci jubilo\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 368 \"In dulci jubilo\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e8829114-722a-302f-96ca-fc209d7fae4c",
+     "title": "Choralsatz, BWV 368 \"In dulci jubilo\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "369",
+   "id": "3bd0ec42-f5f6-4d65-bf7a-1695cd66c1b0",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "3bd0ec42-f5f6-4d65-bf7a-1695cd66c1b0",
+     "title": "Choralstaz, BWV 369 \"Keinen hat Gott verlassen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralstaz, BWV 369 \"Keinen hat Gott verlassen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "3bd0ec42-f5f6-4d65-bf7a-1695cd66c1b0",
+     "title": "Choralstaz, BWV 369 \"Keinen hat Gott verlassen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "370",
+   "id": "b730fcee-f688-367d-b611-898354ac5cca",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b730fcee-f688-367d-b611-898354ac5cca",
+     "title": "Choralsatz, BWV 370 \"Komm, Gott Schöpfer, Heiliger Geist\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 370 \"Komm, Gott Schöpfer, Heiliger Geist\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b730fcee-f688-367d-b611-898354ac5cca",
+     "title": "Choralsatz, BWV 370 \"Komm, Gott Schöpfer, Heiliger Geist\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "371",
+   "id": "82acf64e-19b8-4600-b8aa-01ae87a8002e",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "82acf64e-19b8-4600-b8aa-01ae87a8002e",
+     "title": "Choralsatz, BWV 371 \"Kyrie! Gott Vater in Ewigkeit\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 371 \"Kyrie! Gott Vater in Ewigkeit\"",
+   "key": null,
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "2fdba3e7-b096-3c95-9e0a-63bdad2a91c2",
+     "title": "Choralsatz, BWV 371 \"Kyrie, Gott Vater in Ewigkeit\": I. \"Kyrie, Gott Vater in Ewigkeit\""
+    },
+    {
+     "id": "5d96cc36-c4fe-3523-aabf-7c2d848e156c",
+     "title": "Choralsatz, BWV 371 \"Kyrie! Gott Vater in Ewigkeit\": II. \"Christe, aller Welt Trost\""
+    },
+    {
+     "id": "d819627f-841e-3ac3-a4cb-b9a8da8a6bf9",
+     "title": "Choralsatz, BWV 371 \"Kyrie! Gott Vater in Ewigkeit\": III. \"Kyrie, Gott heiliger Geist\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "372",
+   "id": "cd850db4-155f-3580-b0c1-16e57a372926",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "cd850db4-155f-3580-b0c1-16e57a372926",
+     "title": "Choralsatz, BWV 372 \"Laß, o Herr, dein Ohr sich neigen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 372 \"Laß, o Herr, dein Ohr sich neigen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "cd850db4-155f-3580-b0c1-16e57a372926",
+     "title": "Choralsatz, BWV 372 \"Laß, o Herr, dein Ohr sich neigen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "373",
+   "id": "fa826213-285b-36ca-a797-2f3a206c5762",
+   "also": [],
+   "skipped": {
+    "b6f7d624-81cb-4521-8759-cfdb3102a8d9": "arrangement of Choralsatz, BWV 373 \"Liebster Jesu, wir sind hier\""
+   },
+   "candidates": [
+    {
+     "id": "fa826213-285b-36ca-a797-2f3a206c5762",
+     "title": "Choralsatz, BWV 373 \"Liebster Jesu, wir sind hier\""
+    },
+    {
+     "id": "b6f7d624-81cb-4521-8759-cfdb3102a8d9",
+     "title": "Choralsatz, BWV 373 \"Liebster Jesu, wir sind hier\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 373 \"Liebster Jesu, wir sind hier\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "fa826213-285b-36ca-a797-2f3a206c5762",
+     "title": "Choralsatz, BWV 373 \"Liebster Jesu, wir sind hier\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "374",
+   "id": "c43092b4-258a-3c86-a953-14bb36ed65d5",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "c43092b4-258a-3c86-a953-14bb36ed65d5",
+     "title": "Choralsatz, BWV 374 \"Lobet den Herren, denn er ist sehr freundlich\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 374 \"Lobet den Herren, denn er ist sehr freundlich\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "c43092b4-258a-3c86-a953-14bb36ed65d5",
+     "title": "Choralsatz, BWV 374 \"Lobet den Herren, denn er ist sehr freundlich\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "375",
+   "id": "37bea5d1-f96c-4282-8374-18879eaeed6e",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "37bea5d1-f96c-4282-8374-18879eaeed6e",
+     "title": "Choralsatz, BWV 375 \"Lobt Gott, ihr Christen allzugleich\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 375 \"Lobt Gott, ihr Christen allzugleich\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "37bea5d1-f96c-4282-8374-18879eaeed6e",
+     "title": "Choralsatz, BWV 375 \"Lobt Gott, ihr Christen allzugleich\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "376",
+   "id": "b5c87ec1-a205-30a8-a81d-059ce02ccb0d",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b5c87ec1-a205-30a8-a81d-059ce02ccb0d",
+     "title": "Choralsatz, BWV 376 \"Lobt Gott, ihr Christen allzugleich\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 376 \"Lobt Gott, ihr Christen allzugleich\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b5c87ec1-a205-30a8-a81d-059ce02ccb0d",
+     "title": "Choralsatz, BWV 376 \"Lobt Gott, ihr Christen allzugleich\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "377",
+   "id": "77a88f91-527f-4406-90f1-7073e35168c6",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "77a88f91-527f-4406-90f1-7073e35168c6",
+     "title": "Choralsatz, BWV 377 \"Mach's mit mir, Gott, nach deiner Güt'\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 377 \"Mach's mit mir, Gott, nach deiner Güt'\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "77a88f91-527f-4406-90f1-7073e35168c6",
+     "title": "Choralsatz, BWV 377 \"Mach's mit mir, Gott, nach deiner Güt'\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "378",
+   "id": "4b8fa8d3-f5e2-386b-8d96-f968de0f7fa4",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "4b8fa8d3-f5e2-386b-8d96-f968de0f7fa4",
+     "title": "Choralsatz, BWV 378 \"Mein Augen schließ ich jetzt\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 378 \"Mein Augen schließ ich jetzt\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "4b8fa8d3-f5e2-386b-8d96-f968de0f7fa4",
+     "title": "Choralsatz, BWV 378 \"Mein Augen schließ ich jetzt\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "379",
+   "id": "43c8932f-44c7-3954-b0ab-4c23fbbafebd",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "43c8932f-44c7-3954-b0ab-4c23fbbafebd",
+     "title": "Choralsatz, BWV 379 \"Meinen Jesum laß ich nicht, Jesus \""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 379 \"Meinen Jesum laß ich nicht, Jesus \"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "43c8932f-44c7-3954-b0ab-4c23fbbafebd",
+     "title": "Choralsatz, BWV 379 \"Meinen Jesum laß ich nicht, Jesus \""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "380",
+   "id": "728aabc4-cf0e-3052-8f9f-4f52aa1d30a4",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "728aabc4-cf0e-3052-8f9f-4f52aa1d30a4",
+     "title": "Choralsatz, BWV 380 „Meinen Jesum laß ich nicht, weil“"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 380 „Meinen Jesum laß ich nicht, weil“",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "728aabc4-cf0e-3052-8f9f-4f52aa1d30a4",
+     "title": "Choralsatz, BWV 380 „Meinen Jesum laß ich nicht, weil“"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "381",
+   "id": "b65d6a5e-2932-3e3a-a17f-8603183e42b5",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b65d6a5e-2932-3e3a-a17f-8603183e42b5",
+     "title": "Choralsatz, BWV 381 \"Meines Lebens letzte Zeit\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 381 \"Meines Lebens letzte Zeit\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b65d6a5e-2932-3e3a-a17f-8603183e42b5",
+     "title": "Choralsatz, BWV 381 \"Meines Lebens letzte Zeit\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "382",
+   "id": "0fd36eb9-a627-37d1-9210-402c00211eaf",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "0fd36eb9-a627-37d1-9210-402c00211eaf",
+     "title": "Choralsatz, BWV 382 \"Mit Fried und Freud ich fahr dahin\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 382 \"Mit Fried und Freud ich fahr dahin\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "0fd36eb9-a627-37d1-9210-402c00211eaf",
+     "title": "Choralsatz, BWV 382 \"Mit Fried und Freud ich fahr dahin\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "383",
+   "id": "c9eb6c18-18ff-367a-9147-d0f368aa918f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "c9eb6c18-18ff-367a-9147-d0f368aa918f",
+     "title": "Choralsatz, BWV 383 \"Mitten wir im Leben sind\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 383 \"Mitten wir im Leben sind\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "c9eb6c18-18ff-367a-9147-d0f368aa918f",
+     "title": "Choralsatz, BWV 383 \"Mitten wir im Leben sind\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "384",
+   "id": "d47cd854-5c95-39b3-a374-b9b1b38c6f5d",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d47cd854-5c95-39b3-a374-b9b1b38c6f5d",
+     "title": "Choralsatz, BWV 384 \"Nicht so traurig, nicht so sehr\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 384 \"Nicht so traurig, nicht so sehr\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d47cd854-5c95-39b3-a374-b9b1b38c6f5d",
+     "title": "Choralsatz, BWV 384 \"Nicht so traurig, nicht so sehr\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "385",
+   "id": "194d4e57-8eba-30a2-97ad-da1160845b31",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "194d4e57-8eba-30a2-97ad-da1160845b31",
+     "title": "Choralsatz, BWV 385 \"Nun bitten wir den heiligen Geist\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 385 \"Nun bitten wir den heiligen Geist\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "194d4e57-8eba-30a2-97ad-da1160845b31",
+     "title": "Choralsatz, BWV 385 \"Nun bitten wir den heiligen Geist\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "386",
+   "id": "6b47c55a-487a-3ec6-b9d1-e1b30f6b70aa",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "6b47c55a-487a-3ec6-b9d1-e1b30f6b70aa",
+     "title": "Choralsatz, BWV 386 \"Nun danket alle Gott\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 386 \"Nun danket alle Gott\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "6b47c55a-487a-3ec6-b9d1-e1b30f6b70aa",
+     "title": "Choralsatz, BWV 386 \"Nun danket alle Gott\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "387",
+   "id": "283a5089-69c5-3f7c-a1b4-22eb0103fa52",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "283a5089-69c5-3f7c-a1b4-22eb0103fa52",
+     "title": "Choralsatz, BWV 387 \"Nun freut euch, Gottes Kinder all\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 387 \"Nun freut euch, Gottes Kinder all\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "283a5089-69c5-3f7c-a1b4-22eb0103fa52",
+     "title": "Choralsatz, BWV 387 \"Nun freut euch, Gottes Kinder all\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "388",
+   "id": "2dca5d87-5534-3e92-b562-b28b3982332c",
+   "also": [],
+   "skipped": {
+    "1328e3bb-7e58-4309-8021-e6a22d62e33f": "arrangement of Choralsatz, BWV 388 „Nun freut euch, lieben Christen gmein“"
+   },
+   "candidates": [
+    {
+     "id": "2dca5d87-5534-3e92-b562-b28b3982332c",
+     "title": "Choralsatz, BWV 388 „Nun freut euch, lieben Christen gmein“"
+    },
+    {
+     "id": "1328e3bb-7e58-4309-8021-e6a22d62e33f",
+     "title": "Choralsatz, BWV 388 „Nun freut euch, lieben Christen gmein“"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 388 „Nun freut euch, lieben Christen gmein“",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "2dca5d87-5534-3e92-b562-b28b3982332c",
+     "title": "Choralsatz, BWV 388 „Nun freut euch, lieben Christen gmein“"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "389",
+   "id": "76acd9c0-4757-3d75-b63c-24f8fc13c11a",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "76acd9c0-4757-3d75-b63c-24f8fc13c11a",
+     "title": "Choralsatz, BWV 389 \"Nun lob, mein Seel, den Herren\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 389 \"Nun lob, mein Seel, den Herren\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "76acd9c0-4757-3d75-b63c-24f8fc13c11a",
+     "title": "Choralsatz, BWV 389 \"Nun lob, mein Seel, den Herren\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "390",
+   "id": "714b77ac-34b3-36ba-b4a8-cd5a35a32fa7",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "714b77ac-34b3-36ba-b4a8-cd5a35a32fa7",
+     "title": "Choralsatz, BWV 390 \"Nun lob, mein Seel, den Herren\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 390 \"Nun lob, mein Seel, den Herren\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "714b77ac-34b3-36ba-b4a8-cd5a35a32fa7",
+     "title": "Choralsatz, BWV 390 \"Nun lob, mein Seel, den Herren\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "391",
+   "id": "2bb7fb54-9776-37bd-a043-5f7af10a8640",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "2bb7fb54-9776-37bd-a043-5f7af10a8640",
+     "title": "Choralsatz, BWV 391 \"Nun preiset alle Gottes Barmherzigkeit\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 391 \"Nun preiset alle Gottes Barmherzigkeit\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "2bb7fb54-9776-37bd-a043-5f7af10a8640",
+     "title": "Choralsatz, BWV 391 \"Nun preiset alle Gottes Barmherzigkeit\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "392",
+   "id": "53f50f96-df22-3813-bd1e-bd755991acfa",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "53f50f96-df22-3813-bd1e-bd755991acfa",
+     "title": "Choralsatz, BWV 392 \"Nun ruhen alle Wälder\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 392 \"Nun ruhen alle Wälder\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "53f50f96-df22-3813-bd1e-bd755991acfa",
+     "title": "Choralsatz, BWV 392 \"Nun ruhen alle Wälder\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "393",
+   "id": "8acd0f50-f710-4a4c-aef1-70133c1b951b",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "8acd0f50-f710-4a4c-aef1-70133c1b951b",
+     "title": "Choralsatz, BWV 393 \"O Welt, sieh hier dein Leben\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 393 \"O Welt, sieh hier dein Leben\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "8acd0f50-f710-4a4c-aef1-70133c1b951b",
+     "title": "Choralsatz, BWV 393 \"O Welt, sieh hier dein Leben\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "394",
+   "id": "cf5a7c83-e418-4ca2-ad73-a0ef5db1d3fd",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "cf5a7c83-e418-4ca2-ad73-a0ef5db1d3fd",
+     "title": "Choralsatz, BWV 394 \"O Welt, sieh hier dein Leben\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 394 \"O Welt, sieh hier dein Leben\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "cf5a7c83-e418-4ca2-ad73-a0ef5db1d3fd",
+     "title": "Choralsatz, BWV 394 \"O Welt, sieh hier dein Leben\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "395",
+   "id": "60052ae8-56e0-3b5b-97a7-e2c4bc7c27ec",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "60052ae8-56e0-3b5b-97a7-e2c4bc7c27ec",
+     "title": "Choralsatz, BWV 395 \"O Welt, ich muß dich lassen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 395 \"O Welt, ich muß dich lassen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "60052ae8-56e0-3b5b-97a7-e2c4bc7c27ec",
+     "title": "Choralsatz, BWV 395 \"O Welt, ich muß dich lassen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "396",
+   "id": "b8096edb-e05e-359c-9aeb-d8a6d8cf947d",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b8096edb-e05e-359c-9aeb-d8a6d8cf947d",
+     "title": "Choralsatz, BWV 396 \"Nun sich der Tag geendet hat\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 396 \"Nun sich der Tag geendet hat\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b8096edb-e05e-359c-9aeb-d8a6d8cf947d",
+     "title": "Choralsatz, BWV 396 \"Nun sich der Tag geendet hat\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "397",
+   "id": "4e9b4854-eb65-4efe-b8b9-8b2c145c241c",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "4e9b4854-eb65-4efe-b8b9-8b2c145c241c",
+     "title": "Choralsatz, BWV 397 \"O Ewigkeit, du Donnerwort\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 397 \"O Ewigkeit, du Donnerwort\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "4e9b4854-eb65-4efe-b8b9-8b2c145c241c",
+     "title": "Choralsatz, BWV 397 \"O Ewigkeit, du Donnerwort\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "398",
+   "id": "829c3589-b9df-4735-adc2-e974b08619f2",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "829c3589-b9df-4735-adc2-e974b08619f2",
+     "title": "Choralsatz, BWV 398 \"O Gott, du frommer Gott\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 398 \"O Gott, du frommer Gott\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "829c3589-b9df-4735-adc2-e974b08619f2",
+     "title": "Choralsatz, BWV 398 \"O Gott, du frommer Gott\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "399",
+   "id": "f1e8fd80-ce49-3f2d-a44a-3c3e20270383",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "f1e8fd80-ce49-3f2d-a44a-3c3e20270383",
+     "title": "Choralsatz, BWV 399 \"O Gott, du frommer Gott\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 399 \"O Gott, du frommer Gott\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "f1e8fd80-ce49-3f2d-a44a-3c3e20270383",
+     "title": "Choralsatz, BWV 399 \"O Gott, du frommer Gott\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "400",
+   "id": "467f3ba5-ba1d-4833-8447-d4a65bd8f350",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "467f3ba5-ba1d-4833-8447-d4a65bd8f350",
+     "title": "Choralsatz, BWV 400 \"O Herzensangst, o Bangigkeit und Zagen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 400 \"O Herzensangst, o Bangigkeit und Zagen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "467f3ba5-ba1d-4833-8447-d4a65bd8f350",
+     "title": "Choralsatz, BWV 400 \"O Herzensangst, o Bangigkeit und Zagen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "401",
+   "id": "177a3e07-dcd4-31f8-ab78-cef9f82bc4d6",
+   "also": [],
+   "skipped": {
+    "11991c37-a076-4ef2-93bf-fa50cbfb459c": "arrangement of Choralsatz, BWV 401 \"O Lamm Gottes, unschuldig\""
+   },
+   "candidates": [
+    {
+     "id": "177a3e07-dcd4-31f8-ab78-cef9f82bc4d6",
+     "title": "Choralsatz, BWV 401 \"O Lamm Gottes, unschuldig\""
+    },
+    {
+     "id": "11991c37-a076-4ef2-93bf-fa50cbfb459c",
+     "title": "Choralsatz, BWV 401 \"O Lamm Gottes, unschuldig\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 401 \"O Lamm Gottes, unschuldig\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "177a3e07-dcd4-31f8-ab78-cef9f82bc4d6",
+     "title": "Choralsatz, BWV 401 \"O Lamm Gottes, unschuldig\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "402",
+   "id": "7d3feb2d-c19a-4eb2-a5ef-f822232e5a41",
+   "also": [],
+   "skipped": {
+    "228d7437-fbb4-4629-880f-93258492f1bf": "arrangement of Choralsatz, BWV 402 \"O Mensch, bewein' dein Sünde groß\""
+   },
+   "candidates": [
+    {
+     "id": "7d3feb2d-c19a-4eb2-a5ef-f822232e5a41",
+     "title": "Choralsatz, BWV 402 \"O Mensch, bewein' dein Sünde groß\""
+    },
+    {
+     "id": "228d7437-fbb4-4629-880f-93258492f1bf",
+     "title": "Choralsatz, BWV 402 \"O Mensch, bewein' dein Sünde groß\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 402 \"O Mensch, bewein' dein Sünde groß\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "7d3feb2d-c19a-4eb2-a5ef-f822232e5a41",
+     "title": "Choralsatz, BWV 402 \"O Mensch, bewein' dein Sünde groß\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "403",
+   "id": "7fa33393-90a1-4eea-8002-891cbcbf5632",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "7fa33393-90a1-4eea-8002-891cbcbf5632",
+     "title": "Choralsatz, BWV 403 \"O Mensch, schau Jesum Christum an\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 403 \"O Mensch, schau Jesum Christum an\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "7fa33393-90a1-4eea-8002-891cbcbf5632",
+     "title": "Choralsatz, BWV 403 \"O Mensch, schau Jesum Christum an\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "404",
+   "id": "1d7621f0-b2cf-420b-8296-6a68eaad0dd4",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "1d7621f0-b2cf-420b-8296-6a68eaad0dd4",
+     "title": "Choralsatz, BWV 404 \"O Traurigkeit, O Herzeleid\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 404 \"O Traurigkeit, O Herzeleid\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1d7621f0-b2cf-420b-8296-6a68eaad0dd4",
+     "title": "Choralsatz, BWV 404 \"O Traurigkeit, O Herzeleid\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "405",
+   "id": "7286d4a2-3a53-4ccc-8e09-eeb6e6b4cee3",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "7286d4a2-3a53-4ccc-8e09-eeb6e6b4cee3",
+     "title": "Choralsatz, BWV 405 \"O wie selig seid ihr doch, ihr Frommen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 405 \"O wie selig seid ihr doch, ihr Frommen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "7286d4a2-3a53-4ccc-8e09-eeb6e6b4cee3",
+     "title": "Choralsatz, BWV 405 \"O wie selig seid ihr doch, ihr Frommen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "406",
+   "id": "e92b396c-ab0b-419b-b1a2-63149e52c9f1",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "e92b396c-ab0b-419b-b1a2-63149e52c9f1",
+     "title": "Choralsatz, BWV 406 \"O wie selig seid ihr doch, ihr Frommen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 406 \"O wie selig seid ihr doch, ihr Frommen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e92b396c-ab0b-419b-b1a2-63149e52c9f1",
+     "title": "Choralsatz, BWV 406 \"O wie selig seid ihr doch, ihr Frommen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "408",
+   "id": "ea53c9a3-55fd-4286-b982-55eef1bd8bef",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "ea53c9a3-55fd-4286-b982-55eef1bd8bef",
+     "title": "Choralsatz, BWV 408 \"Schaut, ihr Sünder!\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 408 \"Schaut, ihr Sünder!\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "ea53c9a3-55fd-4286-b982-55eef1bd8bef",
+     "title": "Choralsatz, BWV 408 \"Schaut, ihr Sünder!\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "409",
+   "id": "6051cd7d-b364-3c86-9c8d-77320705a710",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "6051cd7d-b364-3c86-9c8d-77320705a710",
+     "title": "Choralsatz, BWV 409 \"Seelenbräutigam\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 409 \"Seelenbräutigam\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "6051cd7d-b364-3c86-9c8d-77320705a710",
+     "title": "Choralsatz, BWV 409 \"Seelenbräutigam\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "410",
+   "id": "eba09b79-c3f8-4253-9573-ee1050a9504a",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "eba09b79-c3f8-4253-9573-ee1050a9504a",
+     "title": "Choralsatz, BWV 410 \"Sei gegrüßet, Jesu gütig\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 410 \"Sei gegrüßet, Jesu gütig\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "eba09b79-c3f8-4253-9573-ee1050a9504a",
+     "title": "Choralsatz, BWV 410 \"Sei gegrüßet, Jesu gütig\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "411",
+   "id": "c1649f3f-c313-3266-b2ba-61fa17bb1d23",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "c1649f3f-c313-3266-b2ba-61fa17bb1d23",
+     "title": "Choralsatz, BWV 411 \"Singt dem Herrn ein neues Lied\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 411 \"Singt dem Herrn ein neues Lied\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "c1649f3f-c313-3266-b2ba-61fa17bb1d23",
+     "title": "Choralsatz, BWV 411 \"Singt dem Herrn ein neues Lied\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "412",
+   "id": "be68b898-8cd7-49e0-b56e-6bade7ae4d34",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "be68b898-8cd7-49e0-b56e-6bade7ae4d34",
+     "title": "Choralsatz, BWV 412 \"So giebst du nun, mein Jesu, gute Nacht\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 412 \"So giebst du nun, mein Jesu, gute Nacht\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "be68b898-8cd7-49e0-b56e-6bade7ae4d34",
+     "title": "Choralsatz, BWV 412 \"So giebst du nun, mein Jesu, gute Nacht\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "413",
+   "id": "0cdee533-a5d7-4650-85fa-f9be97594a13",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "0cdee533-a5d7-4650-85fa-f9be97594a13",
+     "title": "Choralsatz, BWV 413 \"Sollt' ich meinem Gott nicht singen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 413 \"Sollt' ich meinem Gott nicht singen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "0cdee533-a5d7-4650-85fa-f9be97594a13",
+     "title": "Choralsatz, BWV 413 \"Sollt' ich meinem Gott nicht singen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "414",
+   "id": "50335ad4-48e3-382a-970a-903065940fdf",
+   "also": [],
+   "skipped": {
+    "86c890a8-bbad-4cb3-b7ff-66f17bb1699a": "arrangement of Choralsatz, BWV 414 \"Uns ist ein Kindlein heut geborn\""
+   },
+   "candidates": [
+    {
+     "id": "50335ad4-48e3-382a-970a-903065940fdf",
+     "title": "Choralsatz, BWV 414 \"Uns ist ein Kindlein heut geborn\""
+    },
+    {
+     "id": "86c890a8-bbad-4cb3-b7ff-66f17bb1699a",
+     "title": "Choralsatz, BWV 414 \"Uns ist ein Kindlein heut geborn\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 414 \"Uns ist ein Kindlein heut geborn\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "50335ad4-48e3-382a-970a-903065940fdf",
+     "title": "Choralsatz, BWV 414 \"Uns ist ein Kindlein heut geborn\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "415",
+   "id": "f8fab03c-7972-3d4d-8498-7b29ef469e25",
+   "also": [],
+   "skipped": {
+    "a1952ed1-9c8f-412f-b15f-9c234612cb8c": "arrangement of Choralsatz, BWV 415 \"Valet will ich dir geben\""
+   },
+   "candidates": [
+    {
+     "id": "f8fab03c-7972-3d4d-8498-7b29ef469e25",
+     "title": "Choralsatz, BWV 415 \"Valet will ich dir geben\""
+    },
+    {
+     "id": "a1952ed1-9c8f-412f-b15f-9c234612cb8c",
+     "title": "Choralsatz, BWV 415 \"Valet will ich dir geben\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 415 \"Valet will ich dir geben\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "f8fab03c-7972-3d4d-8498-7b29ef469e25",
+     "title": "Choralsatz, BWV 415 \"Valet will ich dir geben\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "416",
+   "id": "232e122b-7d30-32f0-affe-2cfaf01648c1",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "232e122b-7d30-32f0-affe-2cfaf01648c1",
+     "title": "Choralsatz, BWV 416 \"Vater unser im Himmelreich\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 416 \"Vater unser im Himmelreich\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "232e122b-7d30-32f0-affe-2cfaf01648c1",
+     "title": "Choralsatz, BWV 416 \"Vater unser im Himmelreich\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "417",
+   "id": "cf8d5d1c-cfd1-486e-8a65-65faf16158ed",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "cf8d5d1c-cfd1-486e-8a65-65faf16158ed",
+     "title": "Choralsatz, BWV 417 \"Von Gott will ich nicht lassen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 417 \"Von Gott will ich nicht lassen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "cf8d5d1c-cfd1-486e-8a65-65faf16158ed",
+     "title": "Choralsatz, BWV 417 \"Von Gott will ich nicht lassen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "418",
+   "id": "69d980dd-f87e-3820-9095-e45c1a9e6ef7",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "69d980dd-f87e-3820-9095-e45c1a9e6ef7",
+     "title": "Choralsatz, BWV 418 \"Von Gott will ich nicht lassen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 418 \"Von Gott will ich nicht lassen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "69d980dd-f87e-3820-9095-e45c1a9e6ef7",
+     "title": "Choralsatz, BWV 418 \"Von Gott will ich nicht lassen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "419",
+   "id": "fce35a3f-896a-396a-a670-f9a397a24eb8",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "fce35a3f-896a-396a-a670-f9a397a24eb8",
+     "title": "Choralsatz, BWV 419 \"Von Gott will ich nicht lassen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 419 \"Von Gott will ich nicht lassen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "fce35a3f-896a-396a-a670-f9a397a24eb8",
+     "title": "Choralsatz, BWV 419 \"Von Gott will ich nicht lassen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "420",
+   "id": "da806adc-b398-3d71-befe-6e00693ce8e9",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "da806adc-b398-3d71-befe-6e00693ce8e9",
+     "title": "Choralsatz, BWV 420 \"Warum betrübst du dich, mein Herz\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 420 \"Warum betrübst du dich, mein Herz\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "da806adc-b398-3d71-befe-6e00693ce8e9",
+     "title": "Choralsatz, BWV 420 \"Warum betrübst du dich, mein Herz\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "421",
+   "id": "6d7b8202-03f7-4ca7-85ec-cb0c18c09abc",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "6d7b8202-03f7-4ca7-85ec-cb0c18c09abc",
+     "title": "Choralsatz, BWV 421 \"Warum betrübst du dich, mein Herz\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 421 \"Warum betrübst du dich, mein Herz\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "6d7b8202-03f7-4ca7-85ec-cb0c18c09abc",
+     "title": "Choralsatz, BWV 421 \"Warum betrübst du dich, mein Herz\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "422",
+   "id": "b48277b3-d274-31eb-be0e-7a1698c368da",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b48277b3-d274-31eb-be0e-7a1698c368da",
+     "title": "Choralsatz, BWV 422 \"Warum sollt ich mich denn grämen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 422 \"Warum sollt ich mich denn grämen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b48277b3-d274-31eb-be0e-7a1698c368da",
+     "title": "Choralsatz, BWV 422 \"Warum sollt ich mich denn grämen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "423",
+   "id": "dde30141-a2f0-3af9-91d4-7c6892f3c231",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "dde30141-a2f0-3af9-91d4-7c6892f3c231",
+     "title": "Choralsatz, BWV 423 \"Was betrübst du dich, mein Herze\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 423 \"Was betrübst du dich, mein Herze\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "dde30141-a2f0-3af9-91d4-7c6892f3c231",
+     "title": "Choralsatz, BWV 423 \"Was betrübst du dich, mein Herze\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "424",
+   "id": "1437f57e-203b-4b8f-a929-69235515086c",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "1437f57e-203b-4b8f-a929-69235515086c",
+     "title": "Choralsatz, BWV 424 \"Was bist du doch, o Seele, so betrübet\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 424 \"Was bist du doch, o Seele, so betrübet\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1437f57e-203b-4b8f-a929-69235515086c",
+     "title": "Choralsatz, BWV 424 \"Was bist du doch, o Seele, so betrübet\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "425",
+   "id": "8562bcc9-a0c9-309f-9b76-e801ab598028",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "8562bcc9-a0c9-309f-9b76-e801ab598028",
+     "title": "Choralsatz, BWV 425 \"Was willt du dich, o meine Seele, kränken\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 425 \"Was willt du dich, o meine Seele, kränken\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "8562bcc9-a0c9-309f-9b76-e801ab598028",
+     "title": "Choralsatz, BWV 425 \"Was willt du dich, o meine Seele, kränken\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "426",
+   "id": "7770ec3e-9b21-3730-8ebd-f069de7aafdc",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "7770ec3e-9b21-3730-8ebd-f069de7aafdc",
+     "title": "Choralsatz, BWV 426 \"Weltlich Ehr und zeitlich Gut\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 426 \"Weltlich Ehr und zeitlich Gut\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "7770ec3e-9b21-3730-8ebd-f069de7aafdc",
+     "title": "Choralsatz, BWV 426 \"Weltlich Ehr und zeitlich Gut\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "427",
+   "id": "a0af507a-31b0-3749-af92-969ba08d96ed",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "a0af507a-31b0-3749-af92-969ba08d96ed",
+     "title": "Choralsatz, BWV 427 \"Wenn ich in Angst und Not\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 427 \"Wenn ich in Angst und Not\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "a0af507a-31b0-3749-af92-969ba08d96ed",
+     "title": "Choralsatz, BWV 427 \"Wenn ich in Angst und Not\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "428",
+   "id": "26ac9812-a373-3cff-8f1b-67b44a4ca7a7",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "26ac9812-a373-3cff-8f1b-67b44a4ca7a7",
+     "title": "Choralsatz, BWV 428 \"Wenn mein Stündlein vorhanden ist\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 428 \"Wenn mein Stündlein vorhanden ist\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "26ac9812-a373-3cff-8f1b-67b44a4ca7a7",
+     "title": "Choralsatz, BWV 428 \"Wenn mein Stündlein vorhanden ist\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "429",
+   "id": "dea8df6b-811e-4c7d-a5be-4b4f5c8aa157",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "dea8df6b-811e-4c7d-a5be-4b4f5c8aa157",
+     "title": "Choralsatz, BWV 429 \"Wenn mein Stündlein vorhanden ist\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 429 \"Wenn mein Stündlein vorhanden ist\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "dea8df6b-811e-4c7d-a5be-4b4f5c8aa157",
+     "title": "Choralsatz, BWV 429 \"Wenn mein Stündlein vorhanden ist\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "430",
+   "id": "4b60214e-7563-4cab-b9d7-4293843ebe31",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "4b60214e-7563-4cab-b9d7-4293843ebe31",
+     "title": "Choralsatz, BWV 430 \"Wenn mein Stündlein vorhanden ist\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 430 \"Wenn mein Stündlein vorhanden ist\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "4b60214e-7563-4cab-b9d7-4293843ebe31",
+     "title": "Choralsatz, BWV 430 \"Wenn mein Stündlein vorhanden ist\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "431",
+   "id": "7b0e4e70-657d-3f0b-8107-96458b0aa4fb",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "7b0e4e70-657d-3f0b-8107-96458b0aa4fb",
+     "title": "Choralsatz, BWV 431 \"Wenn wir in höchsten Nöten sein\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 431 \"Wenn wir in höchsten Nöten sein\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "7b0e4e70-657d-3f0b-8107-96458b0aa4fb",
+     "title": "Choralsatz, BWV 431 \"Wenn wir in höchsten Nöten sein\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "432",
+   "id": "37753dd2-4307-48bc-9150-fd675a982102",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "37753dd2-4307-48bc-9150-fd675a982102",
+     "title": "Choralsatz, BWV 432 \"Wenn wir in höchsten Nöten sein\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 432 \"Wenn wir in höchsten Nöten sein\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "37753dd2-4307-48bc-9150-fd675a982102",
+     "title": "Choralsatz, BWV 432 \"Wenn wir in höchsten Nöten sein\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "433",
+   "id": "2fee49bc-431a-3b02-9a7a-ddc3e762741d",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "2fee49bc-431a-3b02-9a7a-ddc3e762741d",
+     "title": "Choralsatz, BWV 433 \"Wer Gott vertraut, hat wohl gebaut\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 433 \"Wer Gott vertraut, hat wohl gebaut\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "2fee49bc-431a-3b02-9a7a-ddc3e762741d",
+     "title": "Choralsatz, BWV 433 \"Wer Gott vertraut, hat wohl gebaut\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "434",
+   "id": "167a4008-b750-3ff2-8f22-3df8a06b4735",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "167a4008-b750-3ff2-8f22-3df8a06b4735",
+     "title": "Choralsatz, BWV 434 \"Wer nur den lieben Gott läßt walten\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 434 \"Wer nur den lieben Gott läßt walten\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "167a4008-b750-3ff2-8f22-3df8a06b4735",
+     "title": "Choralsatz, BWV 434 \"Wer nur den lieben Gott läßt walten\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "435",
+   "id": "41bb4f2c-36f2-3a21-98bd-aa5a18e5d9e7",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "41bb4f2c-36f2-3a21-98bd-aa5a18e5d9e7",
+     "title": "Choralsatz, BWV 435 \"Wie bist du, Seele, in mir so gar betrübt\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 435 \"Wie bist du, Seele, in mir so gar betrübt\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "41bb4f2c-36f2-3a21-98bd-aa5a18e5d9e7",
+     "title": "Choralsatz, BWV 435 \"Wie bist du, Seele, in mir so gar betrübt\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "436",
+   "id": "629d2ef7-39ee-390a-bac8-aefd10335f99",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "629d2ef7-39ee-390a-bac8-aefd10335f99",
+     "title": "Choralsatz, BWV 436 \"Wie schön leuchtet der Morgenstern\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 436 \"Wie schön leuchtet der Morgenstern\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "629d2ef7-39ee-390a-bac8-aefd10335f99",
+     "title": "Choralsatz, BWV 436 \"Wie schön leuchtet der Morgenstern\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "437",
+   "id": "cdc38160-ab67-3c24-ad40-b0373ffa9daa",
+   "also": [],
+   "skipped": {
+    "157c200e-2c9e-401e-b8f5-523ac5f48384": "arrangement of Choralsatz, BWV 437 \"Wir glauben all an einen Gott\""
+   },
+   "candidates": [
+    {
+     "id": "cdc38160-ab67-3c24-ad40-b0373ffa9daa",
+     "title": "Choralsatz, BWV 437 \"Wir glauben all an einen Gott\""
+    },
+    {
+     "id": "157c200e-2c9e-401e-b8f5-523ac5f48384",
+     "title": "Choralsatz, BWV 437 \"Wir glauben all an einen Gott\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 437 \"Wir glauben all an einen Gott\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "cdc38160-ab67-3c24-ad40-b0373ffa9daa",
+     "title": "Choralsatz, BWV 437 \"Wir glauben all an einen Gott\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "438",
+   "id": "beb8e0fe-373d-3a35-b3f7-fbf060c1eb3f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "beb8e0fe-373d-3a35-b3f7-fbf060c1eb3f",
+     "title": "Choralsatz, BWV 438 \"Wo Gott zum Haus nicht gibt sein Gunst\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 438 \"Wo Gott zum Haus nicht gibt sein Gunst\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "beb8e0fe-373d-3a35-b3f7-fbf060c1eb3f",
+     "title": "Choralsatz, BWV 438 \"Wo Gott zum Haus nicht gibt sein Gunst\""
+    }
+   ],
+   "sections": []
+  }
+ ]
+}
