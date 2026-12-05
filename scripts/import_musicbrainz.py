@@ -2418,6 +2418,12 @@ OVERRIDE_BY_SNAPSHOT.setdefault("organ-chorale-preludes", {}).update({
         "belong to the arias (as BWV 680 in run 21; checker, run 32)"),
 })
 
+# Place names misspelt in MusicBrainz, corrected in every snapshot (run 33).
+PLACE_FIXES = {
+    "Maria Himmelfarht": "Mariä Himmelfahrt",
+    "Kirche Maria Himmelfarht": "Kirche Mariä Himmelfahrt",
+}
+
 # Run 33 (Neumeister Chorales, BWV 1090-1120; Eight Short Preludes and Fugues, BWV 553-560).
 JOIN_BY_SNAPSHOT.setdefault("neumeister", {}).update({
     "196d2e9b-0d43-4a15-9b2a-02887a00635e": ("3f7629dc-91e4-4ff5-92f8-4815fc1e77a5", "Rilling's A Book of Chorale-Settings (Hänssler): "
@@ -2545,7 +2551,7 @@ def expand(c: dict, bwvs: list[str], moves: dict[str, list[str]]) -> dict:
         "years": [y for y in c["y"] if int(y) >= 1888], "mv": mv,  # MusicBrainz date typos (1107 for 1991)
         "firstRelease": c.get("f"), "live": bool(c.get("l")),
         "ins": c.get("ins") or [], "roles": c.get("roles") or {},
-        "places": c.get("pl") or [],
+        "places": [PLACE_FIXES.get(x, x) for x in c.get("pl") or []],
         "releases": [{"id": c["r"][0], "title": c["r"][1]}] if c.get("r") else [],
         "repId": c["rep"], "recIds": [c["rep"]],
     }
