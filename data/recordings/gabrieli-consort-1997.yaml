@@ -1,0 +1,34 @@
+id: gabrieli-consort-1997
+performers:
+- name: Gabrieli Consort
+  role: choir
+- name: Gemeindechor Dresden
+  role: choir
+- name: Gemeindechor Freiberg
+  role: choir
+- name: Andreas Vogt
+  role: spoken
+- name: Paul McCreesh
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1997]
+  place: Ev.-Luth. Kirche - St. Michaelis
+released: 1998
+original_label: null
+works:
+- {bwv: '323', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/883f175f-6dbb-4cc4-8a25-55108b4a02d0
+  title: Epiphany Mass
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 24e6199f-710f-4b4b-849e-8d3a0808ba18
+  recordings: [e16e7a95-a6f8-48f8-9142-8c3f46571ee5]

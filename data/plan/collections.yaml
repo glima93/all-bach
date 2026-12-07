@@ -114,10 +114,10 @@ collections:
 - {id: neumeister, title: "Neumeister Chorales", chapter: Organ, bwv: ["1090-1120"], mode: organ, wave: 3, run: 33, status: imported}
 - {id: eight-short-preludes, title: "Eight Short Preludes and Fugues", chapter: Organ, bwv: ["553-560"], mode: organ, wave: 3, run: 33, status: imported,
    note: "Probably by a pupil (Krebs?)"}
-- {id: four-part-chorales, title: "Four-part Chorales", chapter: Chorales, bwv: ["250-438"], mode: vocal, wave: 3, run: 34, status: collected,
+- {id: four-part-chorales, title: "Four-part Chorales", chapter: Chorales, bwv: ["250-438"], mode: vocal, wave: 3, run: 34, status: imported,
    note: "Single-movement works, mostly recorded as anthologies"}
-- {id: schemelli, title: "Schemelli Songbook", chapter: Songs and Arias, bwv: ["439-507"], mode: vocal, wave: 3, run: 35, status: todo}
-- {id: songs-arias, title: "Songs, Arias and Quodlibet", chapter: Songs and Arias, bwv: ["508-524"], mode: vocal, wave: 3, run: 35, status: todo,
+- {id: schemelli, title: "Schemelli Songbook", chapter: Songs and Arias, bwv: ["439-507"], mode: vocal, wave: 3, run: 35, status: queued}
+- {id: songs-arias, title: "Songs, Arias and Quodlibet", chapter: Songs and Arias, bwv: ["508-524"], mode: vocal, wave: 3, run: 35, status: queued,
    note: "Bist du bei mir (508, by Stölzel) and the Anna Magdalena Notebook songs"}
 - {id: canons, title: "Canons", chapter: Late contrapuntal works, bwv: ["1072-1078", "1086", "1087"], mode: open, wave: 3, run: 36, status: todo,
    note: "1087: the fourteen canons on the Goldberg ground"}

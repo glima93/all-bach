@@ -1,0 +1,32 @@
+id: rostocker-motettenchor-undated-4
+performers:
+- name: Rostocker Motettenchor
+  role: choir
+- name: Capella Fidicinia
+  role: orchestra
+- name: Hartwig Eschenburg
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: Paul-Gerhardt-Kirche
+released: 1988
+original_label: null
+works:
+- {bwv: '361', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/099050dc-5ed1-4218-bf36-a860d06279fa
+  title: 'Sternstunden der Musik: J. S. Bach'
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 497c2e24-5eba-4127-b1ba-433c7b25fee4
+  recordings: [1e8a31f4-e3b0-4181-8486-f37b6436690d]

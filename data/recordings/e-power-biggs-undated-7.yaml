@@ -1,0 +1,29 @@
+id: e-power-biggs-undated-7
+performers:
+- name: E. Power Biggs
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 1971
+original_label: null
+works:
+- {bwv: '302', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/92431d64-0177-490c-a8ff-3057924d0ecb
+  title: The Biggs Bach Book
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8be84470-71d4-42e7-8283-6d568b64abc7
+  recordings: [a87206b4-2517-4590-b354-eead8be7030c]

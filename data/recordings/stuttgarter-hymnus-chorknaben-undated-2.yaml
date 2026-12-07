@@ -1,0 +1,31 @@
+id: stuttgarter-hymnus-chorknaben-undated-2
+performers:
+- name: Stuttgarter Hymnus-Chorknaben
+  role: choir
+- name: Gerhard Wilhelm
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2007
+original_label: null
+works:
+- {bwv: '299', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e3aab666-2563-4572-b43e-9f86375c26ba
+  title: 'Ich bete an die Macht der Liebe: Die großen geistlichen Chöre'
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 44d64561-c3b5-4364-9964-f4f4cf58180a
+  recordings: [6d6e5733-a43b-4997-8c3c-a67c5a3b29ee]

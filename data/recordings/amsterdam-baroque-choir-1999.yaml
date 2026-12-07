@@ -1,0 +1,35 @@
+id: amsterdam-baroque-choir-1999
+performers:
+- name: Amsterdam Baroque Choir
+  role: choir
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Matthew Halls
+  role: organ
+- name: Ton Koopman
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: null
+released: 1999
+original_label: null
+works:
+- {bwv: '250', complete: true}
+- {bwv: '251', complete: true}
+- {bwv: '252', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/50a2f1ea-d3be-3ca8-8260-76052e32b911
+  title: 'Bach 2000: The Complete Bach Edition'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7573ab88-b3ee-424a-84ec-3f8581385e5d
+  recordings: [6d7769dd-2e56-4505-aaa3-0701f9268fec, 88aaa7bc-0019-48e5-9fcb-0c35f29d38b5, 8a10a703-091e-4f96-99d3-23203b24478a]

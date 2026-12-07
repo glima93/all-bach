@@ -1,0 +1,37 @@
+id: rundfunkchor-berlin-undated
+performers:
+- name: Rundfunkchor Berlin
+  role: choir
+- name: Sigurd Brauns
+  role: organ
+- name: Katharina Maechler
+  role: cello
+- name: Laszlo Tamas
+  role: violone
+- name: Robin Gritton
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1999
+original_label: null
+works:
+- {bwv: '339', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/50a2f1ea-d3be-3ca8-8260-76052e32b911
+  title: 'Bach 2000: The Complete Bach Edition'
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d0cbe60f-f919-4873-8c64-537fd600a4f5
+  recordings: [83c96d9b-8813-43fa-ab0e-c2d133fa7371]

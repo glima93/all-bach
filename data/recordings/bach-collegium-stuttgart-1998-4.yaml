@@ -1,0 +1,61 @@
+id: bach-collegium-stuttgart-1998-4
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Gerhard Gnann
+  role: organ
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1998]
+  place: Stadthalle Sindelfingen
+released: 2000
+original_label: null
+works:
+- {bwv: '258', complete: true}
+- {bwv: '267', complete: true}
+- {bwv: '280', complete: true}
+- {bwv: '286', complete: true}
+- {bwv: '303', complete: true}
+- {bwv: '305', complete: true}
+- {bwv: '308', complete: true}
+- {bwv: '309', complete: true}
+- {bwv: '311', complete: true}
+- {bwv: '312', complete: true}
+- {bwv: '323', complete: true}
+- {bwv: '324', complete: true}
+- {bwv: '326', complete: true}
+- {bwv: '337', complete: true}
+- {bwv: '338', complete: true}
+- {bwv: '372', complete: true}
+- {bwv: '374', complete: true}
+- {bwv: '376', complete: true}
+- {bwv: '382', complete: true}
+- {bwv: '390', complete: true}
+- {bwv: '411', complete: true}
+- {bwv: '427', complete: true}
+- {bwv: '438', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/580e4c91-b566-4561-bd83-17c0fbe096cf
+  title: 'A Book of Chorale‐Settings: Incidental Festivities, Psalms'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [116275d4-f934-49d9-80bc-589c5842d7ea, 11d2176e-db02-460f-8105-72ad0e630019, 1eca7457-733b-4441-ad3b-a3199f52e29f,
+    28b65aff-e08f-4a64-af9c-edcb985a7c1c, 3f775cb5-142d-4c95-86b2-a8837f64aa7e, 5297ba8f-0d5a-41bb-bc39-f990131a7c6b,
+    55eeeaaa-8b0f-459e-928a-5971f57ddc6b, 5fd14ab9-d81d-45ad-84ec-c8cb02bf18e1, 6652abfc-77c9-4e67-9058-d4c63efbcad9,
+    66f7cb6e-e124-4f4a-b656-9042ed39f0b7, 68f15867-c8a2-4c29-8241-0b8656f0c011, 857e37e7-dc11-4502-84da-dc8cca48620b,
+    8724dcaa-f980-43a1-9e00-dd54a62dbf45, 9b4652c5-2635-4187-acf9-6251001d1194, af359e29-bdd1-4c5d-94ae-a6ea5e3662ce,
+    bd4a3e9e-34de-4a5e-b967-4a11c0984c43, cde5e698-8a7c-422d-a23d-1065f76cf927, d0e0381d-5354-4e2e-9f56-fd8b34b2915b,
+    de0849ed-7f8d-4745-9c00-fef5ed3a24b2, e303e910-a771-4c10-b4cd-014dcc54b6e3, ec582f7f-56dc-44d1-9aab-1248b0fccfc7,
+    fc622d4b-221b-495e-9a1f-521d3da51991]

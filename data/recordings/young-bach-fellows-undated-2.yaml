@@ -1,0 +1,29 @@
+id: young-bach-fellows-undated-2
+performers:
+- name: Young Bach Fellows
+  role: ensemble
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2021
+original_label: null
+works:
+- {bwv: '324', complete: true}
+- {bwv: '400', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fe9ce1c6-0b4b-46e6-9d03-ebf126072d65
+  title: Avrotros klassiek presenteert
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 2ba29921-c9d7-4555-8099-3ba61f477e8f
+  recordings: [16cbfd14-b03d-40c9-9e7e-62420e5fb172, f3861ff4-ce5e-4f01-ae5d-ddca527ab6b1]

@@ -1,0 +1,30 @@
+id: marlborough-college-chapel-choir-undated
+performers:
+- name: Marlborough College Chapel Choir
+  role: choir
+- name: Robin Nelson
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2001
+original_label: null
+works:
+- {bwv: '368', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/122b7545-fafe-4948-a71a-a84e891a1ca5
+  title: Advent to Christmas
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 79bf14ed-af2e-4f36-854b-38b74bea1d3c
+  recordings: [df592288-07cd-4f27-8428-82205919bd0a]

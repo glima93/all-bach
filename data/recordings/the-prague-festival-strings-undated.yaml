@@ -1,0 +1,31 @@
+id: the-prague-festival-strings-undated
+performers:
+- name: The Prague Festival Strings
+  role: orchestra
+- name: Pavel Urbánek
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2014
+original_label: null
+works:
+- {bwv: '361', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d0001145-f60a-4fff-84c9-e682707c1351
+  title: 100 Must‐Have Christmas Fireplace Moods
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 48204573-b7fa-48a2-ba72-d4d5c9856e1f
+  recordings: [e88a72ad-a665-4b7c-8557-d84fd2ea6c12]

@@ -1,0 +1,65 @@
+id: gachinger-kantorei-stuttgart-1998-2
+performers:
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+- name: Helmuth Rilling
+  role: conductor
+- name: Gerhard Gnann
+  role: organ
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1998, 1999]
+  place: Stadthalle Sindelfingen; Église Saint-Jean-Baptiste de Saessolsheim
+released: 2000
+original_label: null
+works:
+- {bwv: '250', complete: true}
+- {bwv: '251', complete: true}
+- {bwv: '252', complete: true}
+- {bwv: '263', complete: true}
+- {bwv: '268', complete: true}
+- {bwv: '269', complete: true}
+- {bwv: '287', complete: true}
+- {bwv: '290', complete: true}
+- {bwv: '291', complete: true}
+- {bwv: '292', complete: true}
+- {bwv: '301', complete: true}
+- {bwv: '316', complete: true}
+- {bwv: '319', complete: true}
+- {bwv: '327', complete: true}
+- {bwv: '340', complete: true}
+- {bwv: '343', complete: true}
+- {bwv: '346', complete: true}
+- {bwv: '347', complete: true}
+- {bwv: '348', complete: true}
+- {bwv: '349', complete: true}
+- {bwv: '350', complete: true}
+- {bwv: '386', complete: true}
+- {bwv: '389', complete: true}
+- {bwv: '391', complete: true}
+- {bwv: '399', complete: true}
+- {bwv: '426', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7afb1c73-6af3-477d-9288-71141e41ed3e
+  title: 'A Book of Chorale‐Settings: Morning / Thanks & Praise / Christian Life'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e8e5f32c-41c6-453f-914e-08468b47f385
+  recordings: [254317d2-3f89-4f9e-ac0e-6579cec7f2f6, 2aba0c2f-8235-4fba-ad91-dae645ef5dfe, 38136697-11e5-4d59-8dbd-1225e330d436,
+    3ced6e29-65ca-4fd0-b4f6-42a5d21d111e, 5f49188e-8628-44e3-80e3-1aa85a9cd7d3, 63a460fd-6c75-4250-9d4f-d26084dca270,
+    6adb4cf9-9e0b-4840-bb25-4c53e4138787, 74d62e2b-f995-4e9a-8dc8-f7d52887fc45, 863d3636-a78e-412d-9504-5528c75bee7d,
+    8d567334-e73a-43df-b7fc-cef7121fa22a, 8fe5acc9-f9ee-4dc9-959c-c4539d7f2fda, 9061f655-32f0-46f5-bb19-34e61ef57872,
+    91c1fa08-6241-4e74-a532-2a709997e554, a646d02d-4887-4f9e-8ebd-ac1b0308288c, a83d8c0c-f902-4bd4-9f36-4ad3d8c88a3c,
+    a9134bd8-d612-4959-845d-76114cf3e3d2, aa34565d-a42d-4dd5-a07f-31329922b710, ac9a7daf-03a7-4ee4-8ce9-b6d267b56a43,
+    ba9ffd55-47c8-43c4-8f52-a923f608f34f, bded7c8b-45d2-4ee7-8864-0cbd004cf2c2, bf5a4890-572b-4c2b-b028-ea4327df10b1,
+    c18e638f-8b40-4293-aa14-36f94a73a0a7, d91937e4-e351-470c-8b33-dbb1ed507c27, eb30f87b-3f7b-4a97-aee7-31f803381916,
+    f265153f-f9d0-4eac-a1f5-7e1cddaa6175]

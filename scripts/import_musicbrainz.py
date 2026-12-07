@@ -348,6 +348,8 @@ JOIN_BY_RELEASE = {
   # The Church Cantatas, in four parts (runs 27-30): like the secular cantatas.
   **{f"church-cantatas-{i}": "choruses, chorales, recitatives and arias have different line-ups, and a disc of cantatas is split into one row per work"
      for i in (1, 2, 3, 4)},
+  # Run 34: the four-part chorales are mostly recorded as anthologies, split into one row per chorale.
+  "four-part-chorales": "a disc of chorales is split into one row per chorale, and choir and instruments into other rows",
 }
 # Chamber sets the collector splits by line-up (the solo partita, the sonatas with keyboard, the continuo sonatas
 # with a cellist or gambist added): rows on the same release, with the same recording years and the same solo
@@ -366,6 +368,24 @@ SHARED_RECORDING_BY_SNAPSHOT: dict[str, dict[str, str]] = {
     "church-cantatas-3": {
         "8f571d8d-1623-439f-ac06-42f3154e27e7": "represents Koopman's BWV 140 choruses but is also the BWV 83/I "
             "recording in amsterdam-baroque-orchestra-1998-7 (Vol. 8); without this the choruses were merged there and dropped (run 29)",
+    },
+    "four-part-chorales": {
+        "51fe7a19-1ab1-4756-9554-a3d849e0a37b": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
+        "116275d4-f934-49d9-80bc-589c5842d7ea": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
+        "196d2e9b-0d43-4a15-9b2a-02887a00635e": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
+        "196d2e9b-0d43-4a15-9b2a-02887a00635e": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
+        "d0e0381d-5354-4e2e-9f56-fd8b34b2915b": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
+        "3f2575a3-a5b6-4fd5-8900-adf4292dbcb9": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
+        "b31de7fe-bef4-4268-bc15-d815242654ca": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
+        "7d976c5b-1389-4dd5-89f1-68aabc7621bc": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
+        "68f15867-c8a2-4c29-8241-0b8656f0c011": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
+        "cd3ee2a7-bd68-4f8b-8aef-ba25c17f4131": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
+        "87473c7f-fe67-4c29-9919-feb9621aa16c": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
+        "73da66b9-eef7-45db-b4d0-5584917581f9": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
+        "e6bdcff9-85d2-4a4a-9aef-09ca1a9d70ad": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
+        "aa34565d-a42d-4dd5-a07f-31329922b710": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
+        "6adb4cf9-9e0b-4840-bb25-4c53e4138787": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
+        "48b12680-c221-44c8-801b-bb184e0e9e0f": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
     },
 }
 NO_JOIN: set[str] = set()
@@ -1647,6 +1667,7 @@ PERIOD_INSTRUMENT = re.compile(r"baroque|natural (horn|trumpet)|corno da caccia|
 # catches them when MusicBrainz gives no instrument credits.
 PERIOD_ENSEMBLE = re.compile(
     r"hannoversche hofkapelle|magdalena consort|the bach players|huelgas|"  # run 29
+    r"k.lner akademie|"  # run 34
     r"baroque|barock|barroc|baroc|antiqua|alte musik|ancient music|concentus musicus|leonhardt|collegium aureum|"
     r"petite bande|english concert|taverner|brandenburg consort|giardino armonico|concerto italiano|bach collegium|"
     r"europa galante|age of enlightenment|tafelmusik|concert des nations|caf. zimmermann|dunedin consort|concerto copenhagen|"
@@ -1691,7 +1712,7 @@ ARRANGED_NAMES = re.compile(r"brass|blechbl|\bsax(ophone?)?\b(?<!manfred sax)|sw
                             r"percussion|duckmandu|galliano|trombone|alfee|moorhouse|anugama|dan gibson|syrinx|"
                             r"early learning centre|malmsteen|alkaloid|allegaeon|drinkall|\bfragile\b|ritenour|max richter|pieranunzi|alperin|dellarole|allhoff|joachim k.hn|"
                             r"glorvigen|horacio franco|mehmari|symphonette|ayasa|vomitron|\bdj\b|myleene klass|richard souther|\be nomine\b|thijs van leer|lingua ignota|dominic miller|david d.or|דוד ד׳אור|"
-                            r"sarband|dance of joy|haitham haidar|\btarja\b", re.I)
+                            r"sarband|dance of joy|haitham haidar|\btarja\b|tord gustavsen", re.I)
 # In orchestral works only: names of groups that are not orchestras, so play the music arranged.
 ARRANGED_GROUP_NAMES = re.compile(r"quartet|quartett|quatuor|quartetto|\bcellos\b|(?<!hanover )\bband\b|"
                                   r"trumpet ensemble|brass|\btrio\b", re.I)
@@ -1718,7 +1739,7 @@ GROUP_NAME = re.compile(r"\bensemble\b|orchest|consort|collegium|camerata|solois
 # Release titles that mean an arrangement (film and game soundtracks, lessons, nursery and relaxation albums).
 ARRANGED_RELEASES = re.compile(r"soundtrack|learn to play|nursery|lullab|\bbaby\b|babies|bossa|switched.on|"
                                r"\bspa\b|for sleep|relaxation|relaxing|meditation|stress relief|healing|tune your brain|lifescapes|suzuki|dangerous liaisons|פסקול|motion picture|movies go baroque|bach minimaliste|"
-                               r"concertos? for recorder|bachbusters|remix|l.alphabet des grands musiciens|production music|bedtime|majors for minors|f.r inl.rning|classical background|orchestral excerpts|sing & moovie|サウンドトラック|inspector morse", re.I)
+                               r"concertos? for recorder|bachbusters|remix|l.alphabet des grands musiciens|production music|bedtime|majors for minors|f.r inl.rning|classical background|orchestral excerpts|sing & moovie|サウンドトラック|inspector morse|fireplace", re.I)
 
 # Open-score works (mode "open", the Art of Fugue): keyboards, strings, viols and orchestra are native (plan note);
 # winds, brass, saxophones, recorders, guitars and crossover groups play it arranged. Credits, then group names.
@@ -2466,6 +2487,41 @@ OVERRIDE_BY_SNAPSHOT.setdefault("neumeister", {}).update({
 OVERRIDE_BY_SNAPSHOT.setdefault("eight-short-preludes", {}).update({
     "6c286a7d-22d6-4290-a2cb-5e2ae08f910f": ({"years": [1995, 1996]},
         "Preston's DG Preludes and Fugues at St John's Smith Square: the sessions ran from December 1995 to January 1996 (checker, run 33)"),
+})
+
+# Run 34: the checker's findings on the four-part chorales.
+EXCLUDE_BY_SNAPSHOT.setdefault("four-part-chorales", {}).update({
+    "434fa5f3-5d34-4fb2-a0dd-73adfec6de44": "Albert Schweitzer, der Organist: a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "46ba7f1b-7896-4f4a-8e67-c1240c745fa6": "Albert Schweitzer, der Organist: a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "7f294dc1-cb7b-45e2-a119-63976483b71e": "Albert Schweitzer, der Organist: a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "ad5b2a9f-e7e4-4963-9a66-2d755501bf2a": "Albert Schweitzer, der Organist: a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "bca10245-acb7-4303-9cea-a7756997df7c": "Albert Schweitzer, der Organist: a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "c56e947a-1ef6-44f4-ae5d-34f897f7c969": "Albert Schweitzer, der Organist: a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "ce8874a8-f13d-4f4b-afaa-101cba32731c": "Albert Schweitzer, der Organist: a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "ddf6c01c-d1b3-48b2-ba88-0f7bc34d4451": "Albert Schweitzer, der Organist: a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "e59d9834-20e3-45d4-a07c-aa7e36c538f0": "Albert Schweitzer, der Organist: a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "37fbb306-f9eb-4f85-b171-0a682964eed8": "Douglas E. Bush's Orgelbüchlein (BWV 601, 608, 622, 624, 630, 633): a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "51cee281-27e0-40e3-b754-2d5e284691be": "Douglas E. Bush's Orgelbüchlein (BWV 601, 608, 622, 624, 630, 633): a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "b5c3db8c-5661-47ce-b492-ffeb2f8c853d": "Douglas E. Bush's Orgelbüchlein (BWV 601, 608, 622, 624, 630, 633): a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "da118ca0-0aee-4a0b-8358-246bf9e46ab1": "Douglas E. Bush's Orgelbüchlein (BWV 601, 608, 622, 624, 630, 633): a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "da2dc30d-c462-4aff-8ec2-47d3a07fe1b6": "Douglas E. Bush's Orgelbüchlein (BWV 601, 608, 622, 624, 630, 633): a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "e07d4b09-2ce4-4200-8479-b12890e7d0e2": "Douglas E. Bush's Orgelbüchlein (BWV 601, 608, 622, 624, 630, 633): a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "ce7a2c69-3d30-419c-9ad0-fd0b1da30a2c": "Anthony Newman's 24 Organ Preludes and Fugues: a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "081613b9-42df-4f01-8084-92b490689582": "Egbert Schoenmaker alone on the organ: a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "fd7c8327-b921-4d7b-aa9f-488731767b8a": "Egbert Schoenmaker alone on the organ: a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "55e2ed9c-9d3c-48ec-955d-0bb33d88e200": "Felix Friedrich's Complete Works for Organ: a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "4cf2d0fe-079a-41bb-af60-91c189eb576d": "Felix Friedrich's Complete Works for Organ: a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "d7e883f0-6f38-4074-922d-e027c6fc4d8d": "Gerhard Weinberger alone on the organ: 'Wo Gott der Herr' is almost certainly BWV 1128; a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "19ec4b67-bdd8-4479-959c-8e9f100a4652": "Ute Gremmel-Geuchen alone on the organ (probably BWV 614): a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "d8b365a3-e3cc-43e6-bbca-108802b3c704": "Hans Fagius alone on the organ: a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "99430841-6a97-4f91-8583-151c1db2d532": "Virgil Fox's Heavy Organ (the 'harp' credit is a MusicBrainz error): a solo organist on an organ album: the organ chorale prelude on the same hymn, not the four-part chorale (checker, run 34)",
+    "09244908-c632-40e9-9228-de6d04375798": "Gardiner's The Four Orchestral Suites: no chorale on that release; a mislink to BWV 299 (checker, run 34)",
+})
+OVERRIDE_BY_SNAPSHOT.setdefault("four-part-chorales", {}).update({
+    "03da3cb5-2abb-47ca-ada5-12daab5e8517": ({'performance_practice': 'unknown'}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as runs 25, 29, 30) (checker, run 34)"),
+    "03b160a8-7c1a-4ab7-96aa-075e80c3c9f2": ({'performance_practice': 'unknown'}, "Nicol Matt's Brilliant chorales: the Freiburger Barockorchester credit is the album's (as runs 25, 29, 30) (checker, run 34)"),
+    "418fc6e7-279d-4b1d-8776-b5df5ae202c0": ({'arrangement': True}, "Lautten Compagney's Redemption: only strings are credited, the chorale played as on the album's other Bach tracks, filed as arrangements (checker, run 34)"),
+    "6e7735b9-00ce-4573-9ca5-222be9f71a90": ({'instrument': 'piano', 'arrangement': True}, 'Claudio Colombo is a pianist (his other files on this album are piano): the chorale played on the piano (checker, run 34)'),
 })
 
 def _dumper():
@@ -3297,7 +3353,9 @@ def main(snapshot: str) -> int:
                 if not fix["arrangement"]:
                     new.pop("arranger", None)
             new["help_wanted"] = help_items(new, per_performer[main_name])
-        target = next((by_mbid[m] for m in perf["recIds"] if m in by_mbid), None)
+        # Run 34: a shared recording id never matches the file of the other collection, even when it is the
+        # performance's only id (it is kept in the new file's ids).
+        target = next((by_mbid[m] for m in perf["recIds"] if m in by_mbid and m not in shared), None)
         if target is None:
             for path, r in existing.items():
                 if path in used_paths or r.get("musicbrainz") or norm(r["performers"][0]["name"]) != main_name:

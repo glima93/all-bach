@@ -1,0 +1,32 @@
+id: charles-daniels-2018
+performers:
+- name: Charles Daniels
+  role: performer
+- name: Mieneke van der Velden
+  role: performer
+- name: Menno van Delft
+  role: performer
+- name: Fred Jacobs
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2018]
+  place: Huis Bartolotti
+released: null
+original_label: null
+works:
+- {bwv: '299', complete: true}
+links:
+- platform: musicbrainz
+  kind: page
+  url: https://musicbrainz.org/recording/00de614f-b28f-4953-b131-01a0e7ab07b9
+  title: null
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: 96ef0f54-1d27-4594-af7c-532bf75439da
+  recordings: [00de614f-b28f-4953-b131-01a0e7ab07b9]

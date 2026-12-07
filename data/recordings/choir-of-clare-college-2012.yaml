@@ -1,0 +1,29 @@
+id: choir-of-clare-college-2012
+performers:
+- name: Choir of Clare College, Cambridge
+  role: conductor
+- name: Graham Ross
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2012]
+  place: null
+released: 2013
+original_label: null
+works:
+- {bwv: '436', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fa34333d-579f-49a3-a9e9-85ca2ef28211
+  title: 'Veni Emmanuel: Music for Advent'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5fe7fae5-1ab1-490b-a872-e341dc60f3e9
+  recordings: [d98d2a71-4fee-4ecf-93b9-9c572dec5fae]

@@ -1,0 +1,80 @@
+id: die-kolner-akademie-2018
+performers:
+- name: Die Kölner Akademie
+  role: orchestra
+- name: Michael Alexander Willens
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2018]
+  place: Deutschlandfunk Kammermusiksaal
+released: 2018
+original_label: null
+works:
+- {bwv: '251', complete: true}
+- {bwv: '279', complete: true}
+- {bwv: '321', complete: true}
+- {bwv: '324', complete: true}
+- {bwv: '325', complete: true}
+- {bwv: '328', complete: true}
+- {bwv: '330', complete: true}
+- {bwv: '331', complete: true}
+- {bwv: '332', complete: true}
+- {bwv: '333', complete: true}
+- {bwv: '334', complete: true}
+- {bwv: '337', complete: true}
+- {bwv: '338', complete: true}
+- {bwv: '339', complete: true}
+- {bwv: '340', complete: true}
+- {bwv: '341', complete: true}
+- {bwv: '342', complete: true}
+- {bwv: '344', complete: true}
+- {bwv: '345', complete: true}
+- {bwv: '347', complete: true}
+- {bwv: '348', complete: true}
+- {bwv: '349', complete: true}
+- {bwv: '351', complete: true}
+- {bwv: '355', complete: true}
+- {bwv: '356', complete: true}
+- {bwv: '357', complete: true}
+- {bwv: '362', complete: true}
+- {bwv: '363', complete: true}
+- {bwv: '364', complete: true}
+- {bwv: '365', complete: true}
+- {bwv: '367', complete: true}
+- {bwv: '368', complete: true}
+- {bwv: '369', complete: true}
+- {bwv: '370', complete: true}
+- {bwv: '371', complete: false, movements: ['Kyrie, Gott Vater in Ewigkeit']}
+- {bwv: '372', complete: true}
+- {bwv: '375', complete: true}
+- {bwv: '376', complete: true}
+- {bwv: '377', complete: true}
+- {bwv: '378', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fbd74201-1331-43f6-91dc-2f788fab4946
+  title: BACH 333 4-Part Chorales vol. 2
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: dabfaee3-92db-4448-ab99-ed6a68348557
+  recordings: [017ac3be-d85a-42f2-b6ec-8d7c5212e2db, 0ddc012c-26be-4009-b52f-e32f525a9da9, 1b907a1f-9906-4576-9114-235b64a2aa01,
+    1c77f5cd-21e6-477a-aedd-83bdb828fa71, 252bc077-eaf3-441d-8f1b-194f663d71f2, 268c423b-efbe-4522-8605-c9295e5e2bb8,
+    27380289-0337-40fe-97b1-5d89022eac43, 2cf5996e-2e82-4e31-b83b-0eda1a397b43, 352cfa76-1fe5-49a3-bac6-040b2de1c916,
+    37b520e3-a234-4548-8b9b-b7cbd4a68dbe, 3a466188-cd7e-4fea-8dca-f7f5ad77ad12, 40377670-f086-4187-b4d4-2ed080feccda,
+    424d5205-ddcd-448b-8060-3ce4e9ee9097, 4db7677b-0ded-4333-a6f5-6ec038094072, 59d4c48a-eca0-4084-b182-6d5b30b9f972,
+    5c7cdcb8-2c96-4fdc-8113-89f8813a55cf, 6931045c-20ca-4fb8-994d-5abb01b31c49, 6a5e2681-4dff-4534-8a5f-2db524a2ac53,
+    6faf4918-b8ca-47cb-be94-f5b8630d1c88, 6fdb67b4-63df-4c3a-b140-ded5e7df0869, 7d049afe-4a5f-471e-8668-6f2a76824c9b,
+    7dcd1be7-4731-4e5d-8d1d-53ccbd239e09, 892623ff-2e15-4cc3-8d6d-406e921f9d2a, 908f6d84-962c-4fbb-a695-5b91dfbf4ba6,
+    933c5885-7e05-413f-85f6-324b89d0a9c1, 94cfb27c-a6d2-431e-910b-a4433e9accf8, 955e2a4f-3de1-4a7a-9a8c-2127d95c9235,
+    9976a21c-179e-4bb5-ba9e-467b73c09da1, 9bf171d1-d22b-408b-8de8-446a25a2f1ce, 9ef6e37a-7da7-4b61-9590-5870a600f11d,
+    ae487d42-24da-48eb-99c7-0a99700fd5fa, afce422d-30fb-4c5e-ae82-1b088f1f92a9, b2ff0ed3-9d24-4f59-8a81-e7427d75986a,
+    d90cd21a-75f6-4e62-bd9e-7fef5f331927, daec50e7-524e-4bee-9d59-514753123100, dd8b6775-9cc3-4499-8c1a-d4abeabee463,
+    ea843653-cd4e-48b2-a071-8065690f7562, f0ddf75e-b1cd-421e-a629-ce3b9a25d44e, f76c7dfe-a258-4411-88e3-6fab0a921ab2,
+    fb3e20c2-9c7a-421a-9a35-6ebc081a73e9]

@@ -1,0 +1,30 @@
+id: empire-brass-undated
+performers:
+- name: Empire Brass
+  role: ensemble
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: Washington Cathedral
+released: 1986
+original_label: null
+works:
+- {bwv: '278', complete: true}
+- {bwv: '390', complete: true}
+- {bwv: '436', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/96c3dd97-c047-4086-bcf3-43276248b751
+  title: A Bach Festival
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4dd16d22-fb16-45d7-9b89-533bdf15e941
+  recordings: [982ff600-1f42-4602-a9e0-d32cb407fd61, c9f087e3-7448-4bc0-a99d-c5bf7875e024]

@@ -1,0 +1,30 @@
+id: dunedin-consort-undated-7
+performers:
+- name: Dunedin Consort
+  role: ensemble
+- name: John Butt
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2016
+original_label: null
+works:
+- {bwv: '289', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d937a261-47de-4d87-a552-14afd6bf7e00
+  title: Christmas Oratorio
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 1cca9a39-48c5-48f8-9710-969f81c4d319
+  recordings: [d528e6e2-6d29-4437-a78f-6bf5c6d1b29f]

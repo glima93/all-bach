@@ -1,0 +1,59 @@
+id: gachinger-kantorei-stuttgart-1998-4
+performers:
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+- name: Helmuth Rilling
+  role: conductor
+- name: Gerhard Gnann
+  role: organ
+- name: Christoph Prégardien
+  role: tenor
+- name: Stella Doufexis
+  role: soprano
+- name: Michael Gross
+  role: cello
+- name: Albert Michael Locher
+  role: double bass
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1998, 1999]
+  place: Stadthalle Sindelfingen; Église Saint-Jean-Baptiste de Saessolsheim
+released: 2000
+original_label: null
+works:
+- {bwv: '315', complete: true}
+- {bwv: '335', complete: true}
+- {bwv: '339', complete: true}
+- {bwv: '352', complete: true}
+- {bwv: '353', complete: true}
+- {bwv: '355', complete: true}
+- {bwv: '356', complete: true}
+- {bwv: '357', complete: true}
+- {bwv: '358', complete: true}
+- {bwv: '359', complete: true}
+- {bwv: '360', complete: true}
+- {bwv: '361', complete: true}
+- {bwv: '379', complete: true}
+- {bwv: '380', complete: true}
+- {bwv: '384', complete: true}
+- {bwv: '409', complete: true}
+- {bwv: '417', complete: true}
+- {bwv: '419', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/000a4136-9a98-43ae-b681-230cd7a399fa
+  title: 'A Book of Chorale‐Settings: Patience & Serenity / Jesus Hymns'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e8e5f32c-41c6-453f-914e-08468b47f385
+  recordings: [0043c77b-004d-42c9-832e-5b4517499dbd, 03cdd15f-e4e3-4ddb-935d-37ce27f2b1b9, 0669f40e-cdf0-4f8e-ad28-6ed8f4b6beab,
+    0dc9f2e1-1605-483a-8b7e-14088a312cb6, 1d5ae7a2-3ee5-4ede-bdb2-cb4622b9c3f8, 24ca0fac-8542-488a-9b36-8a8e5cc2417b,
+    2c9c2bed-42c0-4bbe-be1c-e74947fe2cdf, 5edbfbc5-6392-4d28-b48c-c6abbfde018e, 6071c9bb-4135-419d-8eb0-143e31905420,
+    628d052b-4444-4215-8dea-c3555e0346b5, 92993ef6-f829-4cf0-a596-30623131fe0d, a279b4e7-bbf1-47e9-851f-81d4d8219016,
+    aa68cc5a-006d-465a-b3c3-78d70676f773, bf18e73c-690e-4b1d-b697-4af88480485d, e5f5f1d8-0eaa-4163-aa5d-9e020c92cd78]

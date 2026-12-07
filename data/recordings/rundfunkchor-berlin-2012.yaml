@@ -1,0 +1,31 @@
+id: rundfunkchor-berlin-2012
+performers:
+- name: Rundfunkchor Berlin
+  role: choir
+- name: Jörg Strodthoff
+  role: organ
+- name: Simon Halsey
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2012]
+  place: Ev. Auenkirche Berlin-Wilmersdorf
+released: 2013
+original_label: null
+works:
+- {bwv: '269', complete: true}
+- {bwv: '386', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/414f4372-b643-42a7-abb3-badfc90d55d7
+  title: Morgenlicht - Kirchenlieder & Choräle
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d0cbe60f-f919-4873-8c64-537fd600a4f5
+  recordings: [25d93ac2-8b07-4141-a2b2-803d1d66d577, 2c435931-8c55-48b2-b15d-116c812ac1bd]

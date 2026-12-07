@@ -1,0 +1,29 @@
+id: vikingur-olafsson-undated-7
+performers:
+- name: Víkingur Ólafsson
+  role: piano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2026
+original_label: null
+works:
+- {bwv: '392', complete: true}
+- {bwv: '436', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/35e044c0-c234-442f-ad21-720605d6829e
+  title: Continuum II
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With piano, piano.
+musicbrainz:
+  recordings: [b7240ae1-1e99-46f2-9005-173df6a2ad15, ef917b41-2fa1-4c88-9bf4-3efd2426aa00]

@@ -1,0 +1,46 @@
+id: bach-collegium-stuttgart-1998-6
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Gerhard Gnann
+  role: organ
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1998]
+  place: Pfarrkirche St. Martin; Stadthalle Sindelfingen
+released: 2000
+original_label: null
+works:
+- {bwv: '264', complete: true}
+- {bwv: '288', complete: true}
+- {bwv: '289', complete: true}
+- {bwv: '294', complete: true}
+- {bwv: '313', complete: true}
+- {bwv: '314', complete: true}
+- {bwv: '344', complete: true}
+- {bwv: '362', complete: true}
+- {bwv: '368', complete: true}
+- {bwv: '375', complete: true}
+- {bwv: '414', complete: true}
+- {bwv: '436', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5ab4003b-9903-49ed-88a3-dc12868c962a
+  title: 'A Book of Chorale‐Settings: Advent and Christmas'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [0b1015cc-f11f-473e-9151-9f952bf4550f, 196d2e9b-0d43-4a15-9b2a-02887a00635e, 1b456b7b-9d48-4fb2-b918-27659c00f886,
+    1b57c2b0-8bdf-466a-8a4e-38e39fc224b9, 309844c1-9f65-43d4-9472-7e9be650abf8, 30cc3683-08af-4858-b685-3a13763f4492,
+    328a8d27-0d0c-40d0-92b6-562e154d3bdd, 671c0b1c-7e47-42ab-b82a-02988c912c6f, 7cae2bfd-7eff-4750-97f9-e66328030d6e,
+    b82e71ce-43bf-4f06-b44c-50d4e4d1fb24, bd6413e0-d6e6-42cd-8308-b30240cec975]

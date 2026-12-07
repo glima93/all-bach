@@ -1,0 +1,29 @@
+id: robin-gritton-undated
+performers:
+- name: Robin Gritton
+  role: voices and instruments
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2000
+original_label: null
+works:
+- {bwv: '368', complete: true}
+- {bwv: '414', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b57cae67-4ebc-455b-bc30-46f57e91b6e1
+  title: 'Jauchzet, frohlocket: Famous Christmas Music'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f7a0334c-b1de-4bc8-bd8a-5ab78ee704a3
+  recordings: [2a03ee5f-c6ba-4f64-9989-b5a22d02bd50, 32c054a8-d051-4d20-bfa6-e753340282c5]

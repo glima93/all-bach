@@ -1,0 +1,31 @@
+id: choir-of-clare-college-undated
+performers:
+- name: Choir of Clare College, Cambridge
+  role: choir
+- name: Graham Ross
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2014
+original_label: null
+works:
+- {bwv: '368', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/dc666b57-bb84-4cb3-bd4c-5f44fd077ccc
+  title: 'Lux de caelo: Music for Christmas'
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5fe7fae5-1ab1-490b-a872-e341dc60f3e9
+  recordings: [61cb054f-2a1b-42ce-a542-839d811b67c3]

@@ -1,0 +1,28 @@
+id: claudio-colombo-undated-4
+performers:
+- name: Claudio Colombo
+  role: piano
+instrument: piano
+performance_practice: modern
+arrangement: true
+recorded:
+  years: []
+  place: null
+released: 2020
+original_label: null
+works:
+- {bwv: '299', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f74d8cbc-975c-4d24-be08-8bd362bf4c0e
+  title: Notebook for Anna Magdalena Bach & Complete Inventions and Sinfonias
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5826e0da-a183-43f7-ac71-522946885998
+  recordings: [6e7735b9-00ce-4573-9ca5-222be9f71a90]
