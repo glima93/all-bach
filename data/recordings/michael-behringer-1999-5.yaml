@@ -1,0 +1,27 @@
+id: michael-behringer-1999-5
+performers:
+- name: Michael Behringer
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: [1999]
+  place: Pfarrkirche Mariä Krönung
+released: 2000
+original_label: null
+works:
+- {bwv: '299', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/444dfbaa-ca88-4787-8310-bc624f24cdce
+  title: Clavier‐Büchlein für Anna Magdalena Bach, 1725
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7f95286a-dd71-49db-896d-67dfb7c1b4a8
+  recordings: [66753d2c-ca73-4d49-974b-e6a5e8696650]

@@ -1,0 +1,31 @@
+id: christian-gerhaher-undated
+performers:
+- name: Christian Gerhaher
+  role: baritone
+- name: Gerald Huber
+  role: piano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2010
+original_label: null
+works:
+- {bwv: '392', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/91844d5c-2d4e-402d-ac38-c73d4b695fd6
+  title: Wiegenlieder, Volume 2
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With piano, piano.
+musicbrainz:
+  artist: 8edee8f0-a23b-4c8a-9b26-661062d5e3e3
+  recordings: [21c9475d-06b4-466c-891a-8d96722a20cb]

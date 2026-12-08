@@ -1,0 +1,33 @@
+id: rostocker-motettenchor-undated-5
+performers:
+- name: Rostocker Motettenchor
+  role: choir
+- name: Capella Fidicinia
+  role: orchestra
+- name: Hartwig Eschenburg
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1990
+original_label: null
+works:
+- {bwv: '368', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5bb75823-3841-4311-8c6f-7f422360843a
+  title: Christmas Music
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 497c2e24-5eba-4127-b1ba-433c7b25fee4
+  recordings: [27d91273-beb4-4c85-a4d7-040f37ffae85]

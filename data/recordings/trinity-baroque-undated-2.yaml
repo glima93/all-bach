@@ -1,0 +1,29 @@
+id: trinity-baroque-undated-2
+performers:
+- name: Trinity Baroque
+  role: choir
+- name: Julian Podger
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: Stadtkirche St. Wenzel
+released: 2007
+original_label: null
+works:
+- {bwv: '370', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/bb81ee9a-9c49-478c-bb2f-675aa79aaef1
+  title: 'Motetten: Meines Herzens Weide'
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: e591fae3-555a-45f1-b91a-0ade9b6e5153
+  recordings: [81b0d3eb-fc0c-457f-9d53-c27bc4b0ae9d]

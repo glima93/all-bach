@@ -1,0 +1,38 @@
+id: lautten-compagney-2020-5
+performers:
+- name: Lautten Compagney
+  role: ensemble
+- name: Wolfgang Katschner
+  role: conductor
+- name: Ulrike Becker
+  role: cello
+- name: Anne von Hoff
+  role: violin
+- name: Ulrike Paetz
+  role: viola
+- name: Annette Rheinfurth
+  role: double bass
+- name: Birgit Schnurpfeil
+  role: violin
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: true
+recorded:
+  years: [2020]
+  place: Christuskirche
+released: 2020
+original_label: null
+works:
+- {bwv: '430', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7f45430c-9c15-41c4-85af-f57315f9de0b
+  title: Redemption
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 61e6953a-1b1c-40fe-8b72-fdf86ce718ec
+  recordings: [418fc6e7-279d-4b1d-8776-b5df5ae202c0]

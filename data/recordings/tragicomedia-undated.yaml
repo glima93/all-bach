@@ -1,0 +1,31 @@
+id: tragicomedia-undated
+performers:
+- name: Tragicomedia
+  role: orchestra
+- name: Andrew Lawrence‐King
+  role: organ
+- name: Stephen Stubbs
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: St. Andrew's Church
+released: 1994
+original_label: null
+works:
+- {bwv: '299', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7cff1757-e4d6-485d-978f-3fa20ae11bad
+  title: Notenbüchlein für Anna Magdalena Bach
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 640e9f0b-fe43-44c1-9e33-3c9e4be720c9
+  recordings: [77ad6614-e965-40f8-bec3-2820855f0939]

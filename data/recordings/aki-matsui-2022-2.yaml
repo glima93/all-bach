@@ -1,0 +1,37 @@
+id: aki-matsui-2022-2
+performers:
+- name: Aki Matsui
+  role: soprano
+- name: Shimon Yoshida
+  role: tenor
+- name: Toru Yamamoto
+  role: cello
+- name: Masaaki Suzuki
+  role: organ
+- name: Hiroya Aoki
+  role: alto
+- name: Dominik Wörner
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2022]
+  place: 神戸松蔭女子学院大学チャペル
+released: 2024
+original_label: null
+works:
+- {bwv: '299', complete: true}
+- {bwv: '370', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b47b8ea1-1233-46ee-96e6-9481e7620bfa
+  title: 'The Vocal Works: Cantatas / Passions / Oratorios / Masses / Motets'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 739e4974-7b17-48bf-8e0e-47b13cc88d2a
+  recordings: [03e51e2f-d2c0-4f5c-ac1c-63eb6b2261c4, 57dd94b6-896f-4c1d-8cba-4838bf9086b3, bf869b53-dc5a-4a04-9b93-7307eef5793e]

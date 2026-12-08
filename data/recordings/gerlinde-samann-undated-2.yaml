@@ -1,0 +1,30 @@
+id: gerlinde-samann-undated-2
+performers:
+- name: Gerlinde Sämann
+  role: soprano
+- name: Benjamin Alard
+  role: clavichord
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2025
+original_label: null
+works:
+- {bwv: '299', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/71e7cb94-9ee2-4430-ae5d-c4e2b3444930
+  title: 'The Complete Works for Keyboard, Vol. 10: Trio Sonatas, BWV 525-530 - Notebook for A.M. Bach'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: bd67c5d0-4bdf-4adb-aab7-9d1d4f074dff
+  recordings: [ef65417c-0a2d-4622-9a86-802bb3af3c10]

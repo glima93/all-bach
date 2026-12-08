@@ -1,0 +1,28 @@
+id: berliner-mozart-chor-undated
+performers:
+- name: Berliner Mozart‐Chor
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2014
+original_label: null
+works:
+- {bwv: '414', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/372c9053-01fc-498a-a664-2e075fd27642
+  title: Gibt Trost und Kraft zu jeder Zeit …
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 37ad23e5-cfeb-4d13-a30d-3eb68f55aa44
+  recordings: [89a79acc-c096-47d3-9e3d-b9e054249e34]

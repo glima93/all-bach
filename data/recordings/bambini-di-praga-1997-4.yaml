@@ -1,0 +1,32 @@
+id: bambini-di-praga-1997-4
+performers:
+- name: Bambini di Praga
+  role: choir
+- name: Jan Kalfus
+  role: performer
+- name: Bohumil Kulínský
+  role: conductor
+- name: Kühnův smíšený sbor
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1997]
+  place: St. Claire Church
+released: 1997
+original_label: null
+works:
+- {bwv: '282', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3646e2b1-553b-4378-bd80-dfc573fe5473
+  title: Jesus bleibet meine Freude
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 403d0055-8939-40f3-8fd5-8f7c47440fa6
+  recordings: [6ac7209a-5445-42d5-b1bd-60dfab7e837d]

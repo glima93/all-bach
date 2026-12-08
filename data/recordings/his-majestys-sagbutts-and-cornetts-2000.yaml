@@ -1,0 +1,49 @@
+id: his-majestys-sagbutts-and-cornetts-2000
+performers:
+- name: His Majestys Sagbutts and Cornetts
+  role: ensemble
+- name: His Majestys Consort of Voices
+  role: voice
+- name: Susan Addison
+  role: sackbut
+- name: Abigail Newman
+  role: sackbut
+- name: Timothy Roberts
+  role: organ
+- name: Steve Saunders
+  role: sackbut
+- name: Jeremy West
+  role: cornett
+- name: Katherine Sharman
+  role: cello
+- name: Julia Gooding
+  role: soprano
+- name: Robert Macdonald
+  role: bass
+- name: Angus Smith
+  role: tenor
+- name: Ashley Stafford
+  role: alto
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2000]
+  place: St Jude‐on‐the‐Hill
+released: 2002
+original_label: null
+works:
+- {bwv: '431', complete: true}
+- {bwv: '432', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/53769ed1-08e0-4620-848e-1a97ef955913
+  title: A Bach Album
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 20fb42cd-2c1c-49e1-acbb-790ccd0d6eec
+  recordings: [0647c942-ebb9-4265-aea0-4ff4b092f137, d0093cf8-e818-4d1b-a7ff-2ab88ef17413]

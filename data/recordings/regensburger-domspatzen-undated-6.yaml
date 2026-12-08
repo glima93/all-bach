@@ -1,0 +1,62 @@
+id: regensburger-domspatzen-undated-6
+performers:
+- name: Regensburger Domspatzen
+  role: choir
+- name: Collegium St. Emmeram
+  role: orchestra
+- name: Hanns‐Martin Schneidt
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1994
+original_label: null
+works:
+- {bwv: '282', complete: true}
+- {bwv: '287', complete: true}
+- {bwv: '290', complete: true}
+- {bwv: '304', complete: true}
+- {bwv: '305', complete: true}
+- {bwv: '312', complete: true}
+- {bwv: '327', complete: true}
+- {bwv: '338', complete: true}
+- {bwv: '346', complete: true}
+- {bwv: '348', complete: true}
+- {bwv: '369', complete: true}
+- {bwv: '371', complete: true}
+- {bwv: '382', complete: true}
+- {bwv: '383', complete: true}
+- {bwv: '386', complete: true}
+- {bwv: '390', complete: true}
+- {bwv: '411', complete: true}
+- {bwv: '413', complete: true}
+- {bwv: '415', complete: true}
+- {bwv: '417', complete: true}
+- {bwv: '425', complete: true}
+- {bwv: '429', complete: true}
+- {bwv: '434', complete: true}
+- {bwv: '437', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/331bdcbb-55a1-4fbe-b622-1de4cbd46dcd
+  title: 'Nun danket alle Gott: Choräle und Motetten von Johann Sebastian Bach'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d654ba62-1301-43a5-bf4b-603adcb4ffbe
+  recordings: [024928cb-71c2-4270-904b-4d6b70fab2db, 03889231-d03e-44f1-b8b5-3b11e761d0b4, 16d03f09-2add-4670-99f9-5b27f9df9511,
+    1e6acec7-3771-4e07-a9cd-4481b0b373cf, 2f3fc8ab-0ae0-45ba-afdc-0b80ddec3598, 33ec8999-3fb1-42fc-ae5b-fd12615eb063,
+    47846690-15ff-497d-a4f7-19dbb24f61a8, 532dabdc-5dfb-435f-b2a6-9118c5639307, 59112f0b-a800-4092-8c5a-e8474a698917,
+    6b0cf54f-7ced-4fb6-87ed-5452fe733d6a, 6b8d8211-add0-4b3c-95b1-f6eee2da8bfc, 70bde89e-6528-4e35-a0c1-5fc5e4c6ba79,
+    768ae8d1-bae9-4705-a6d5-7b3f580faf96, 790b9102-9d87-4c5a-a0fc-a4614d7d717b, 79f91a10-479a-463f-b230-98b10fc9557b,
+    83d7748d-b932-43eb-a7c6-b936a4615a95, 85fb91c6-80a1-4769-9854-ba5474decfe0, 86142e9e-9c28-4896-83be-b5285a8ef2d8,
+    870887e2-6974-46cc-a439-a1b1fb1fd206, 8ad4d8c6-00b0-414f-83ea-f480222eac98, b2eeeb78-4205-4e73-9dd1-45c60ced218c,
+    b859c137-f88b-4d86-8ada-2bc9571ce626, c9393972-b3a6-45d5-a3f3-69c9cbe13b05, cc97474c-668f-410c-a29c-a625c69f3bad]

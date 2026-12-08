@@ -1,0 +1,31 @@
+id: ormond-college-choir-undated-2
+performers:
+- name: Ormond College Choir
+  role: choir
+- name: Elizabeth Anderson
+  role: harpsichord
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1997
+original_label: null
+works:
+- {bwv: '368', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5acbd9c2-654a-4061-b521-d8d8d5a631b1
+  title: Merry Christmas
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: '''In dulci jubilo'' on a Christmas album: MusicBrainz links it to BWV 368, but it may be the Pearsall or
+  Praetorius setting; the snapshot has no track titles to check.'
+musicbrainz:
+  artist: 5210238d-d64c-45d7-8cfa-4e29ec47c1ef
+  recordings: [333e6078-6a62-4be3-8378-0dc9d1092274]
