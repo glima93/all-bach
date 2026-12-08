@@ -116,7 +116,7 @@ collections:
    note: "Probably by a pupil (Krebs?)"}
 - {id: four-part-chorales, title: "Four-part Chorales", chapter: Chorales, bwv: ["250-438"], mode: vocal, wave: 3, run: 34, status: imported,
    note: "Single-movement works, mostly recorded as anthologies"}
-- {id: schemelli, title: "Schemelli Songbook", chapter: Songs and Arias, bwv: ["439-507"], mode: vocal, wave: 3, run: 35, status: queued}
+- {id: schemelli, title: "Schemelli Songbook", chapter: Songs and Arias, bwv: ["439-507"], mode: vocal, wave: 3, run: 35, status: collected}
 - {id: songs-arias, title: "Songs, Arias and Quodlibet", chapter: Songs and Arias, bwv: ["508-524"], mode: vocal, wave: 3, run: 35, status: queued,
    note: "Bist du bei mir (508, by Stölzel) and the Anna Magdalena Notebook songs"}
 - {id: canons, title: "Canons", chapter: Late contrapuntal works, bwv: ["1072-1078", "1086", "1087"], mode: open, wave: 3, run: 36, status: todo,
