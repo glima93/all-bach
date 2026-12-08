@@ -23,7 +23,8 @@ status: draft
 help_wanted:
 - Recording year
 - Streaming links (Spotify, Apple Music, YouTube …)
-notes: null
+notes: '''In dulci jubilo'' on a Christmas album: MusicBrainz links it to BWV 368, but it may be the Pearsall or
+  Praetorius setting; the snapshot has no track titles to check.'
 musicbrainz:
   artist: e3823878-e94b-4d58-8c4c-4f28a0d82123
   recordings: [e7472d5b-27a9-4b54-92d0-cb719002587b]

@@ -1,4 +1,4 @@
-id: tragicomedia-1999
+id: tragicomedia-undated
 performers:
 - name: Tragicomedia
   role: orchestra
@@ -7,12 +7,12 @@ performers:
 - name: Stephen Stubbs
   role: conductor
 instrument: voices-and-instruments
-performance_practice: unknown
+performance_practice: historical
 arrangement: false
 recorded:
-  years: [1999]
+  years: []
   place: St. Andrew's Church
-released: null
+released: 1994
 original_label: null
 works:
 - {bwv: '299', complete: true}
@@ -23,6 +23,7 @@ links:
   title: Notenbüchlein für Anna Magdalena Bach
 status: draft
 help_wanted:
+- Recording year
 - Streaming links (Spotify, Apple Music, YouTube …)
 notes: null
 musicbrainz:

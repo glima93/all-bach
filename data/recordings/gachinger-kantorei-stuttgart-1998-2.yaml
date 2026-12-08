@@ -2,64 +2,278 @@ id: gachinger-kantorei-stuttgart-1998-2
 performers:
 - name: Gächinger Kantorei Stuttgart
   role: choir
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
 - name: Helmuth Rilling
   role: conductor
 - name: Gerhard Gnann
   role: organ
-- name: Bach‐Collegium Stuttgart
-  role: orchestra
+- name: Sibylla Rubens
+  role: soprano
+- name: Stella Doufexis
+  role: soprano
+- name: Ingeborg Danz
+  role: alto
+- name: Christoph Prégardien
+  role: tenor
+- name: James Taylor
+  role: tenor
+- name: Michael Behringer
+  role: harpsichord
+- name: Michael Groß
+  role: cello
+- name: Albert Michael Locher
+  role: double bass
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
 recorded:
   years: [1998, 1999]
-  place: Stadthalle Sindelfingen; Église Saint-Jean-Baptiste de Saessolsheim
-released: 2000
+  place: Stadthalle Sindelfingen; Église Saint-Jean-Baptiste de Saessolsheim; Pfarrkirche St. Martin; Jesuitenkirche
+released: 1998
 original_label: null
 works:
 - {bwv: '250', complete: true}
 - {bwv: '251', complete: true}
 - {bwv: '252', complete: true}
+- {bwv: '254', complete: true}
+- {bwv: '255', complete: true}
+- {bwv: '256', complete: true}
+- {bwv: '257', complete: true}
+- {bwv: '258', complete: true}
+- {bwv: '259', complete: true}
+- {bwv: '260', complete: true}
+- {bwv: '261', complete: true}
+- {bwv: '262', complete: true}
 - {bwv: '263', complete: true}
+- {bwv: '264', complete: true}
+- {bwv: '265', complete: true}
+- {bwv: '266', complete: true}
+- {bwv: '267', complete: true}
 - {bwv: '268', complete: true}
 - {bwv: '269', complete: true}
+- {bwv: '270', complete: true}
+- {bwv: '271', complete: true}
+- {bwv: '272', complete: true}
+- {bwv: '273', complete: true}
+- {bwv: '274', complete: true}
+- {bwv: '275', complete: true}
+- {bwv: '276', complete: true}
+- {bwv: '277', complete: true}
+- {bwv: '278', complete: true}
+- {bwv: '280', complete: true}
+- {bwv: '281', complete: true}
+- {bwv: '283', complete: true}
+- {bwv: '284', complete: true}
+- {bwv: '285', complete: true}
+- {bwv: '286', complete: true}
 - {bwv: '287', complete: true}
+- {bwv: '288', complete: true}
+- {bwv: '289', complete: true}
 - {bwv: '290', complete: true}
 - {bwv: '291', complete: true}
 - {bwv: '292', complete: true}
+- {bwv: '293', complete: true}
+- {bwv: '294', complete: true}
+- {bwv: '295', complete: true}
+- {bwv: '296', complete: true}
+- {bwv: '297', complete: true}
+- {bwv: '298', complete: true}
+- {bwv: '300', complete: true}
 - {bwv: '301', complete: true}
+- {bwv: '302', complete: true}
+- {bwv: '303', complete: true}
+- {bwv: '304', complete: true}
+- {bwv: '305', complete: true}
+- {bwv: '306', complete: true}
+- {bwv: '307', complete: true}
+- {bwv: '308', complete: true}
+- {bwv: '309', complete: true}
+- {bwv: '310', complete: true}
+- {bwv: '311', complete: true}
+- {bwv: '312', complete: true}
+- {bwv: '313', complete: true}
+- {bwv: '314', complete: true}
+- {bwv: '315', complete: true}
 - {bwv: '316', complete: true}
+- {bwv: '317', complete: true}
 - {bwv: '319', complete: true}
+- {bwv: '320', complete: true}
+- {bwv: '321', complete: true}
+- {bwv: '322', complete: true}
+- {bwv: '323', complete: true}
+- {bwv: '324', complete: true}
+- {bwv: '325', complete: true}
+- {bwv: '326', complete: true}
 - {bwv: '327', complete: true}
+- {bwv: '328', complete: true}
+- {bwv: '329', complete: true}
+- {bwv: '330', complete: true}
+- {bwv: '331', complete: true}
+- {bwv: '332', complete: true}
+- {bwv: '333', complete: true}
+- {bwv: '334', complete: true}
+- {bwv: '335', complete: true}
+- {bwv: '336', complete: true}
+- {bwv: '337', complete: true}
+- {bwv: '338', complete: true}
+- {bwv: '339', complete: true}
 - {bwv: '340', complete: true}
+- {bwv: '341', complete: true}
+- {bwv: '342', complete: true}
 - {bwv: '343', complete: true}
+- {bwv: '344', complete: true}
+- {bwv: '345', complete: true}
 - {bwv: '346', complete: true}
 - {bwv: '347', complete: true}
 - {bwv: '348', complete: true}
 - {bwv: '349', complete: true}
 - {bwv: '350', complete: true}
+- {bwv: '351', complete: true}
+- {bwv: '352', complete: true}
+- {bwv: '353', complete: true}
+- {bwv: '354', complete: true}
+- {bwv: '355', complete: true}
+- {bwv: '356', complete: true}
+- {bwv: '357', complete: true}
+- {bwv: '358', complete: true}
+- {bwv: '359', complete: true}
+- {bwv: '360', complete: true}
+- {bwv: '361', complete: true}
+- {bwv: '362', complete: true}
+- {bwv: '363', complete: true}
+- {bwv: '364', complete: true}
+- {bwv: '365', complete: true}
+- {bwv: '367', complete: true}
+- {bwv: '368', complete: true}
+- {bwv: '369', complete: true}
+- {bwv: '370', complete: true}
+- {bwv: '371', complete: true}
+- {bwv: '372', complete: true}
+- {bwv: '373', complete: true}
+- {bwv: '374', complete: true}
+- {bwv: '375', complete: true}
+- {bwv: '376', complete: true}
+- {bwv: '377', complete: true}
+- {bwv: '378', complete: true}
+- {bwv: '379', complete: true}
+- {bwv: '380', complete: true}
+- {bwv: '381', complete: true}
+- {bwv: '382', complete: true}
+- {bwv: '383', complete: true}
+- {bwv: '384', complete: true}
+- {bwv: '385', complete: true}
 - {bwv: '386', complete: true}
+- {bwv: '387', complete: true}
+- {bwv: '388', complete: true}
 - {bwv: '389', complete: true}
+- {bwv: '390', complete: true}
 - {bwv: '391', complete: true}
+- {bwv: '392', complete: true}
+- {bwv: '393', complete: true}
+- {bwv: '394', complete: true}
+- {bwv: '395', complete: true}
+- {bwv: '396', complete: true}
+- {bwv: '397', complete: true}
 - {bwv: '399', complete: true}
+- {bwv: '400', complete: true}
+- {bwv: '401', complete: true}
+- {bwv: '402', complete: true}
+- {bwv: '403', complete: true}
+- {bwv: '404', complete: true}
+- {bwv: '405', complete: true}
+- {bwv: '406', complete: true}
+- {bwv: '408', complete: true}
+- {bwv: '409', complete: true}
+- {bwv: '410', complete: true}
+- {bwv: '411', complete: true}
+- {bwv: '412', complete: true}
+- {bwv: '414', complete: true}
+- {bwv: '415', complete: true}
+- {bwv: '416', complete: true}
+- {bwv: '417', complete: true}
+- {bwv: '418', complete: true}
+- {bwv: '419', complete: true}
+- {bwv: '420', complete: true}
+- {bwv: '421', complete: true}
+- {bwv: '422', complete: true}
+- {bwv: '423', complete: true}
+- {bwv: '424', complete: true}
+- {bwv: '425', complete: true}
 - {bwv: '426', complete: true}
+- {bwv: '427', complete: true}
+- {bwv: '428', complete: true}
+- {bwv: '429', complete: true}
+- {bwv: '430', complete: true}
+- {bwv: '431', complete: true}
+- {bwv: '432', complete: true}
+- {bwv: '433', complete: true}
+- {bwv: '434', complete: true}
+- {bwv: '435', complete: true}
+- {bwv: '436', complete: true}
+- {bwv: '437', complete: true}
+- {bwv: '438', complete: true}
 links:
 - platform: musicbrainz
   kind: release
-  url: https://musicbrainz.org/release/7afb1c73-6af3-477d-9288-71141e41ed3e
-  title: 'A Book of Chorale‐Settings: Morning / Thanks & Praise / Christian Life'
+  url: https://musicbrainz.org/release/e3f1cdc2-5a58-45a2-8635-b50a3273c128
+  title: 'A Book of Chorale‐Settings: Von Gottvertrauen, Kreuz & Trost / Von Rechtfertigung & Buße / Von Sterben,
+    Tod & Ewigkeit / Am Abend'
 status: draft
 help_wanted:
 - Streaming links (Spotify, Apple Music, YouTube …)
 notes: null
 musicbrainz:
   artist: e8e5f32c-41c6-453f-914e-08468b47f385
-  recordings: [254317d2-3f89-4f9e-ac0e-6579cec7f2f6, 2aba0c2f-8235-4fba-ad91-dae645ef5dfe, 38136697-11e5-4d59-8dbd-1225e330d436,
-    3ced6e29-65ca-4fd0-b4f6-42a5d21d111e, 5f49188e-8628-44e3-80e3-1aa85a9cd7d3, 63a460fd-6c75-4250-9d4f-d26084dca270,
-    6adb4cf9-9e0b-4840-bb25-4c53e4138787, 74d62e2b-f995-4e9a-8dc8-f7d52887fc45, 863d3636-a78e-412d-9504-5528c75bee7d,
-    8d567334-e73a-43df-b7fc-cef7121fa22a, 8fe5acc9-f9ee-4dc9-959c-c4539d7f2fda, 9061f655-32f0-46f5-bb19-34e61ef57872,
-    91c1fa08-6241-4e74-a532-2a709997e554, a646d02d-4887-4f9e-8ebd-ac1b0308288c, a83d8c0c-f902-4bd4-9f36-4ad3d8c88a3c,
-    a9134bd8-d612-4959-845d-76114cf3e3d2, aa34565d-a42d-4dd5-a07f-31329922b710, ac9a7daf-03a7-4ee4-8ce9-b6d267b56a43,
-    ba9ffd55-47c8-43c4-8f52-a923f608f34f, bded7c8b-45d2-4ee7-8864-0cbd004cf2c2, bf5a4890-572b-4c2b-b028-ea4327df10b1,
-    c18e638f-8b40-4293-aa14-36f94a73a0a7, d91937e4-e351-470c-8b33-dbb1ed507c27, eb30f87b-3f7b-4a97-aee7-31f803381916,
-    f265153f-f9d0-4eac-a1f5-7e1cddaa6175]
+  recordings: [0043c77b-004d-42c9-832e-5b4517499dbd, 00ae4fb4-0241-4e6a-af53-3893224b0dbd, 0255b867-c74d-4c6d-b15f-139d1eea35d2,
+    03cdd15f-e4e3-4ddb-935d-37ce27f2b1b9, 03fadb86-bc5e-4751-b585-55163c21b9f7, 0669f40e-cdf0-4f8e-ad28-6ed8f4b6beab,
+    09ea34e1-64ba-425c-a2c9-81691bd1d543, 0b1015cc-f11f-473e-9151-9f952bf4550f, 0c8d72ca-c74b-4898-b868-2fee8539703e,
+    0dc9f2e1-1605-483a-8b7e-14088a312cb6, 114436e2-ded4-4fde-8c6f-c6a88525a09f, 11d2176e-db02-460f-8105-72ad0e630019,
+    132869d1-69ee-4bae-87c9-4c0d4a2245a0, 1752fa54-5717-4261-b23b-1cc54a34487a, 17c43beb-e81c-4c92-b9f2-8d36698ee3f9,
+    1a5e9000-eda4-4bb3-8762-72100dd65e75, 1b456b7b-9d48-4fb2-b918-27659c00f886, 1b57c2b0-8bdf-466a-8a4e-38e39fc224b9,
+    1c4871a8-a2cd-44e9-9814-a4b639136f46, 1d5ae7a2-3ee5-4ede-bdb2-cb4622b9c3f8, 1ddca51d-8929-4ff5-9273-99b389144373,
+    1de4c28a-8305-4bb7-813e-a5940d5809a3, 1e88edd3-8f86-4891-8b5c-4f649c615732, 1eca7457-733b-4441-ad3b-a3199f52e29f,
+    20fb64c0-6dd9-47b6-a1e0-f5a6b3775208, 21d23ced-e653-4ef0-97ce-63e119ddfa64, 24ca0fac-8542-488a-9b36-8a8e5cc2417b,
+    254317d2-3f89-4f9e-ac0e-6579cec7f2f6, 25e9b00f-8f01-4d06-9f54-0d48ac67b611, 28b65aff-e08f-4a64-af9c-edcb985a7c1c,
+    28f2a65d-e189-4d72-8b8a-9c7c73f08ec4, 29ef7b18-6900-4823-9e10-6a57c17a53ae, 2aba0c2f-8235-4fba-ad91-dae645ef5dfe,
+    2c875cd4-02f3-4244-b3ec-af343e1b2345, 2c9c2bed-42c0-4bbe-be1c-e74947fe2cdf, 309844c1-9f65-43d4-9472-7e9be650abf8,
+    30cc3683-08af-4858-b685-3a13763f4492, 328a8d27-0d0c-40d0-92b6-562e154d3bdd, 32c64d79-bcae-47fa-9ed4-38f4f9ee5fa5,
+    32e82fdd-dfd5-40dd-a70d-4a5bfd865813, 33e82982-fbea-4923-87fd-911e84f798d3, 368270c8-cf96-4351-ac40-644766d842da,
+    38136697-11e5-4d59-8dbd-1225e330d436, 3c05365c-e8fd-4d39-a33c-b5fa23407609, 3ced6e29-65ca-4fd0-b4f6-42a5d21d111e,
+    3f775cb5-142d-4c95-86b2-a8837f64aa7e, 4449e543-0b49-47b3-b43e-cd538ae1d2c4, 44aa6bec-7855-4e7e-9ad1-3ee6901faa04,
+    50f68a06-f762-44f0-88dc-ac48efd893a9, 5297ba8f-0d5a-41bb-bc39-f990131a7c6b, 55eeeaaa-8b0f-459e-928a-5971f57ddc6b,
+    5717ba17-c76b-4ae6-a983-e266268c8225, 58c595ab-508d-4497-8bbe-17a596668f18, 5aabc182-11bd-40d7-8247-27b88cc95472,
+    5edbfbc5-6392-4d28-b48c-c6abbfde018e, 5f49188e-8628-44e3-80e3-1aa85a9cd7d3, 5fd14ab9-d81d-45ad-84ec-c8cb02bf18e1,
+    6071c9bb-4135-419d-8eb0-143e31905420, 628d052b-4444-4215-8dea-c3555e0346b5, 63a460fd-6c75-4250-9d4f-d26084dca270,
+    6652abfc-77c9-4e67-9058-d4c63efbcad9, 66f7cb6e-e124-4f4a-b656-9042ed39f0b7, 671c0b1c-7e47-42ab-b82a-02988c912c6f,
+    6a06b0f7-9af6-4f1b-a073-79953e174603, 6ce39f87-eb23-4168-b37a-f60a55ec9481, 6f8db23a-b799-423d-a089-9db01e1dc2c5,
+    7482818a-14e1-4938-9714-29eaefaacdcb, 74d62e2b-f995-4e9a-8dc8-f7d52887fc45, 758586a3-9279-4849-a85d-ec47f44438b1,
+    76421828-d0d4-4a44-956f-a51325dfa9e5, 779957a3-1440-4d8e-af9a-49a6ed18c7ff, 77b335f0-53d0-45ad-8c8c-a312da96ebca,
+    7cae2bfd-7eff-4750-97f9-e66328030d6e, 7f2dc0b6-d213-431f-b4b0-b046f986a6af, 7f61d6b5-c1b3-4741-8e8a-434cb7d1eabf,
+    806ee6dc-eb20-4536-8dfe-f368b5baef1a, 81f94ecd-0a6d-47ba-995a-28c4f31b5a56, 823d702f-3c75-4d17-a717-afd3f9f5d476,
+    857e37e7-dc11-4502-84da-dc8cca48620b, 863d3636-a78e-412d-9504-5528c75bee7d, 86ea96a0-d5b8-498f-ab56-46eb50d47262,
+    8724dcaa-f980-43a1-9e00-dd54a62dbf45, 8ab52e68-7a13-49d7-b073-4775bd0fdbb7, 8d567334-e73a-43df-b7fc-cef7121fa22a,
+    8f73a1c0-f089-4542-adb1-92ed73a18987, 8fe5acc9-f9ee-4dc9-959c-c4539d7f2fda, 9061f655-32f0-46f5-bb19-34e61ef57872,
+    91c1fa08-6241-4e74-a532-2a709997e554, 92993ef6-f829-4cf0-a596-30623131fe0d, 938f3fa0-d355-40a8-9bb2-3e1e07fb46ad,
+    93ab89a3-4117-4aac-9395-f4e45dc07fd3, 96e42f55-5557-4d0d-a8b6-94d5534bc22c, 99c9f22a-2fe8-44ec-87d5-41b1130ba06a,
+    9b4652c5-2635-4187-acf9-6251001d1194, a0104a90-7e94-493c-956b-f5f658f8974c, a279b4e7-bbf1-47e9-851f-81d4d8219016,
+    a3adf155-9bef-4d30-82ec-d7d1cb5f65bc, a646d02d-4887-4f9e-8ebd-ac1b0308288c, a83d8c0c-f902-4bd4-9f36-4ad3d8c88a3c,
+    a9134bd8-d612-4959-845d-76114cf3e3d2, aa68cc5a-006d-465a-b3c3-78d70676f773, aafdfb22-921b-4bb3-acad-8fc5165a8476,
+    ac9a7daf-03a7-4ee4-8ce9-b6d267b56a43, accbc26c-8650-4259-b8c9-ec566690e8c6, ae88a6c6-2241-47cd-90df-25533d99bb9d,
+    aebcdbee-ad84-4605-8913-a4bd888b7db6, af2de559-9555-4d81-8354-71026f4c7232, af359e29-bdd1-4c5d-94ae-a6ea5e3662ce,
+    af36660c-56c7-4c67-82b8-7a89cd1f9dce, afe51e39-e16a-4619-9ab0-49063298849e, b23ef5fd-69cb-4d70-a8c1-83843afe26c9,
+    b55b0eaa-2389-407e-9855-465267a59eb4, b7775757-507c-4c6a-8ebe-6d7b07f8686a, b82e71ce-43bf-4f06-b44c-50d4e4d1fb24,
+    b8fb6517-03c4-426f-9d94-5d0dac116c90, ba4ccba7-4815-425f-95a9-8e0deb83866c, ba9ffd55-47c8-43c4-8f52-a923f608f34f,
+    bbad614c-4e86-4f19-8d6c-0e31709d32e3, bcc5391b-46cf-4831-bba5-2226c5497de4, bd36367b-d52e-4188-bfc4-039148e00e7d,
+    bd4a3e9e-34de-4a5e-b967-4a11c0984c43, bd6413e0-d6e6-42cd-8308-b30240cec975, bded7c8b-45d2-4ee7-8864-0cbd004cf2c2,
+    be0d7a5f-dbf0-4b5d-82c5-c5005f4fca2d, bf18e73c-690e-4b1d-b697-4af88480485d, bf5a4890-572b-4c2b-b028-ea4327df10b1,
+    c102bdbc-f459-4615-8910-cc1eb9143271, c18e638f-8b40-4293-aa14-36f94a73a0a7, c4d147a4-6dd4-43a2-83ec-2b0fdac0dd37,
+    c7857189-7e78-4273-a3af-d1147a93d208, cc1e7038-8a79-49f2-9897-071e1eb0c019, cc25ce5e-5706-46dd-bb42-851981224736,
+    cde5e698-8a7c-422d-a23d-1065f76cf927, ce67953a-b70e-42e3-be24-c96727e7321b, cf26af45-a0a9-4679-adc1-2efb6e8b3e28,
+    d3a7ab5c-5538-42af-b4c4-51439a498168, d91937e4-e351-470c-8b33-dbb1ed507c27, de0849ed-7f8d-4745-9c00-fef5ed3a24b2,
+    def8ad8b-e515-475b-ad9a-2df83126c368, e0bc2cbb-8474-43bc-9ee2-6776bc173808, e303e910-a771-4c10-b4cd-014dcc54b6e3,
+    e32c1320-60b6-4897-aa56-5b41cdcdde3c, e5a90b4e-e4f0-46c3-b64e-602cd220b10a, e5f5f1d8-0eaa-4163-aa5d-9e020c92cd78,
+    ea8390dc-fbd0-4879-8b99-cae9d471bb89, eb30f87b-3f7b-4a97-aee7-31f803381916, ec582f7f-56dc-44d1-9aab-1248b0fccfc7,
+    ef5ed438-f572-4ee1-954e-448b23503cef, f2532b21-f227-4da2-920f-d948fb313e4d, f265153f-f9d0-4eac-a1f5-7e1cddaa6175,
+    f5bca9b4-b3ad-4534-a3d7-8b2acf7945fe, f72d43a8-dd27-40e5-a301-a8a466964c43, f83673b2-ab6a-4298-8da4-ab2f107328e2,
+    fb841409-6cd0-49fe-815b-b758fff2cd9a, fc622d4b-221b-495e-9a1f-521d3da51991, fe8574be-60d9-489b-8616-77ca3d946811]

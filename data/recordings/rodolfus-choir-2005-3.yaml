@@ -3,7 +3,9 @@ performers:
 - name: Rodolfus Choir
   role: choir
 - name: Ralph Allwood
-  role: performer
+  role: conductor
+- name: David Goode
+  role: organ
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
@@ -13,10 +15,12 @@ recorded:
 released: 2005
 original_label: null
 works:
+- {bwv: '288', complete: true}
 - {bwv: '294', complete: true}
 - {bwv: '314', complete: true}
 - {bwv: '358', complete: true}
 - {bwv: '368', complete: true}
+- {bwv: '376', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -29,4 +33,4 @@ notes: null
 musicbrainz:
   artist: 6812351d-e38f-4cc3-b2eb-ec0a7209bfe2
   recordings: [109b0e1f-ce2a-49d2-a88f-e69791b8eff0, 1d5a16b6-f08b-4a91-aaac-6f572b3c646c, 45db0683-a18d-47e1-8452-096da2907907,
-    96eb70aa-5910-42f8-8a1b-5e37a0a14e89]
+    96eb70aa-5910-42f8-8a1b-5e37a0a14e89, 9aa74708-5404-4e49-8df6-fcdb4f5ebba5, c813993a-7404-4bfa-8b40-6a2aefab03a0]

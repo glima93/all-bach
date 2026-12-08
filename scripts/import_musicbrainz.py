@@ -389,6 +389,9 @@ SHARED_RECORDING_BY_SNAPSHOT: dict[str, dict[str, str]] = {
     },
 }
 NO_JOIN: set[str] = set()
+# Releases that hold parts of one recorded set (volumes of an edition, reissues and samplers of it), per snapshot:
+# (release ids, representative recording ID of the row they join, reason). See main(); added in run 34.
+JOIN_RELEASES_BY_SNAPSHOT: dict[str, list[tuple[set[str], str, str]]] = {}
 JOIN_BY_PLAYER_RELEASE = {
   "flute-works": "a flutist's set is split into the solo Partita, the obbligato sonatas and the continuo sonatas",
   "gamba-sonatas": "a set is split by line-up when a player is credited on only some sonatas",
@@ -2524,6 +2527,70 @@ OVERRIDE_BY_SNAPSHOT.setdefault("four-part-chorales", {}).update({
     "6e7735b9-00ce-4573-9ca5-222be9f71a90": ({'instrument': 'piano', 'arrangement': True}, 'Claudio Colombo is a pianist (his other files on this album are piano): the chorale played on the piano (checker, run 34)'),
 })
 
+# Run 34, the open items of the draft (decided 8 Dec 2026).
+JOIN_RELEASES_BY_SNAPSHOT["four-part-chorales"] = [
+    ({"e3f1cdc2-5a58-45a2-8635-b50a3273c128", "1e2c0d7a-a7da-4107-8c4d-4b6d7c4bcc1b", "580e4c91-b566-4561-bd83-17c0fbe096cf",
+      "999bf1c3-c2d4-4793-a7ff-73c68cf45c72", "5ab4003b-9903-49ed-88a3-dc12868c962a", "4536b511-6892-402e-93b6-b02e01f53b69",
+      "7afb1c73-6af3-477d-9288-71141e41ed3e", "000a4136-9a98-43ae-b681-230cd7a399fa", "3af49ff0-f192-48e8-9e05-d0813124dfbb",
+      "420d6ced-5ee9-4cc8-aec9-e0133542886c"},
+     "09ea34e1-64ba-425c-a2c9-81691bd1d543",
+     "Rilling's A Book of Chorale-Settings (Hänssler, Edition Bachakademie, 1998-99): one set issued in eight volumes, the lead credit "
+     "alternating between choir and orchestra; Edition Bachakademie and An Introduction to the Complete Works reissue chorales of it"),
+    ({"50a2f1ea-d3be-3ca8-8260-76052e32b911", "daa11635-9acc-417d-aaa3-11cdfa41271e", "b57cae67-4ebc-455b-bc30-46f57e91b6e1"},
+     "00148fb3-866b-4c4a-91c9-beb059780878",
+     "the Rundfunkchor Berlin and Gritton's chorales for Bach 2000 (Teldec, 1999): an undated track of the same edition, the "
+     "Introduction sampler and Jauchzet, frohlocket (credited to Gritton alone, two chorales of the set) hold the same recordings"),
+    ({"b21ae842-3f5d-487e-8db8-ac408434c872"}, "109b0e1f-ce2a-49d2-a88f-e69791b8eff0",
+     "the Rodolfus Choir's chorales on BBC Music Vol. 14 No. 4, A Bach Christmas (Eton College, 2005): one disc; the undated rows are its other tracks"),
+    ({"c3b1d921-8855-4c7a-9154-ea5badb209fe"}, "03da3cb5-2abb-47ca-ada5-12daab5e8517",
+     "Nicol Matt's chorales for Brilliant's Bach Edition (1999): Vol. 23 and Vol. 17 hold disjoint chorales of one recorded set"),
+    ({"d996abaa-ce14-45c7-944a-9c62adee19fe"}, "017ac3be-d85a-42f2-b6ec-8d7c5212e2db",
+     "the Kölner Akademie's Bach 333 chorales (Deutschlandfunk Kammermusiksaal, 2018): the complete edition's undated rows hold the "
+     "chorales not on 4-Part Chorales Vol. 2, one recorded set"),
+]
+EXCLUDE_BY_SNAPSHOT["four-part-chorales"].update({
+    "a87206b4-2517-4590-b354-eead8be7030c": "E. Power Biggs alone on the organ (The Biggs Bach Book): a solo organist on an organ album: "
+        "'Ein feste Burg' is the organ chorale prelude (probably BWV 720), not the four-part chorale BWV 302 (checker, run 34)",
+    "101d391b-68a9-4254-bb55-59b84dfb1df3": "Janine Johnson alone on the harpsichord (Works for Harpsichord): the chorale prelude on "
+        "'Gott der Vater wohn uns bei' (probably BWV 748), not the four-part chorale BWV 317 (checker, run 34)",
+    "53b43244-8086-493a-be30-693147c46d38": "Hans-Joachim Trappe credited alone on the organ (Musik für Orgel und Trompete): a solo organ "
+        "track, the organ chorale prelude on the same hymn (probably Orgelbüchlein), not the four-part chorale (checker, run 34)",
+    "b87606e5-5bac-47bd-a758-c09eddeffeec": "Hans-Joachim Trappe credited alone on the organ (Musik für Orgel und Trompete): a solo organ "
+        "track, the organ chorale prelude on the same hymn (probably Orgelbüchlein), not the four-part chorale (checker, run 34)",
+    "aacea4f5-b44a-45a9-a025-eac974e4d79d": "Elizabeth Anderson alone on the harpsichord on Merry Christmas: a keyboard 'In dulci jubilo' "
+        "(a chorale prelude such as BWV 729 or 751), not the four-part chorale the Ormond College Choir sings (checker, run 34)",
+})
+_DULCI = ({"notes": "'In dulci jubilo' on a Christmas album: MusicBrainz links it to BWV 368, but it may be the Pearsall or Praetorius "
+                    "setting; the snapshot has no track titles to check."},
+          "kept as MusicBrainz links it, with a note asking for a check (run 34)")
+OVERRIDE_BY_SNAPSHOT["four-part-chorales"].update({
+    **{rep: _DULCI for rep in ("1dca49d5-ef7a-4f7d-9286-aab3c4b5502c", "e7472d5b-27a9-4b54-92d0-cb719002587b",
+                               "f0aad988-b36b-4a04-9509-8bcfcff7abb4", "61cb054f-2a1b-42ce-a542-839d811b67c3",
+                               "df592288-07cd-4f27-8428-82205919bd0a", "6453983b-1db4-457b-8d24-9f02c32bf7bf",
+                               "333e6078-6a62-4be3-8378-0dc9d1092274")},
+    "109b0e1f-ce2a-49d2-a88f-e69791b8eff0": ({"performers": [{"name": "Rodolfus Choir", "role": "choir"}, {"name": "Ralph Allwood", "role": "conductor"},
+                                                             {"name": "David Goode", "role": "organ"}]},
+        "Allwood conducts the Rodolfus Choir; David Goode is the organist (role credit on the disc) (checker, run 34)"),
+    "77ad6614-e965-40f8-bec3-2820855f0939": ({"performance_practice": "historical", "released": 1994, "years": []},
+        "Tragicomedia (Stubbs, Lawrence-King) is a period group; its Notenbüchlein selection (Teldec 4509-91183-2, St Andrew's Toddington) "
+        "was first released in 1994, so MusicBrainz's 1999 cannot be the recording year (checker, run 34)"),
+    "03e51e2f-d2c0-4f5c-ac1c-63eb6b2261c4": ({"performance_practice": "historical"},
+        "Bach Collegium Japan's singers and players with Suzuki (The Vocal Works, 2024): a period group, as its other files (checker, run 34)"),
+    "00de614f-b28f-4953-b131-01a0e7ab07b9": ({"performance_practice": "historical"},
+        "Daniels, van der Velden (gamba), van Delft (harpsichord) and Jacobs (theorbo) at Huis Bartolotti: period players (checker, run 34)"),
+    "09ea34e1-64ba-425c-a2c9-81691bd1d543": ({"notes": None, "performers": [
+            {"name": "Gächinger Kantorei Stuttgart", "role": "choir"}, {"name": "Bach‐Collegium Stuttgart", "role": "orchestra"},
+            {"name": "Helmuth Rilling", "role": "conductor"}, {"name": "Gerhard Gnann", "role": "organ"},
+            {"name": "Sibylla Rubens", "role": "soprano"}, {"name": "Stella Doufexis", "role": "soprano"},
+            {"name": "Ingeborg Danz", "role": "alto"}, {"name": "Christoph Prégardien", "role": "tenor"},
+            {"name": "James Taylor", "role": "tenor"}, {"name": "Michael Behringer", "role": "harpsichord"},
+            {"name": "Michael Groß", "role": "cello"}, {"name": "Albert Michael Locher", "role": "double bass"}]},
+        "Rilling's A Book of Chorale-Settings joined from its volumes: the complete set, not a selection; 'Michael Gross' and "
+        "'Michael Groß' are one cellist (run 34)"),
+    "16cbfd14-b03d-40c9-9e7e-62420e5fb172": ({"performance_practice": "historical"},
+        "the Young Bach Fellows are the Netherlands Bach Society's young period ensemble (checker, run 34)"),
+})
+
 def _dumper():
     class D(yaml.SafeDumper):
         pass
@@ -2953,7 +3020,7 @@ def from_perf(perf: dict, bwvs: list[str], moves: dict[str, list[str]], native: 
         "works": works_block(perf, bwvs, moves),
         "links": mb_links(perf),
         "status": "draft",
-        "musicbrainz": {**({"artist": perf["ids"][0]} if perf["ids"][0] else {}), "recordings": Flow(sorted(perf["recIds"]))},
+        "musicbrainz": {**({"artist": perf["ids"][0]} if perf["ids"][0] else {}), "recordings": Flow(sorted(set(perf["recIds"])))},
         "help_wanted": [],
         "notes": "Live recording." if perf.get("live") else None,
     }
@@ -3255,24 +3322,41 @@ def main(snapshot: str) -> int:
     joins = JOIN_BY_SNAPSHOT.get(Path(snapshot).stem.removeprefix("musicbrainz-"), {})
     overrides = OVERRIDE_BY_SNAPSHOT.get(Path(snapshot).stem.removeprefix("musicbrainz-"), {})
     by_rep = {p["repId"]: p for p in perfs}
+    def fold(a: dict, b: dict) -> None:
+        # Players heard only on the folded-in row (a cellist added for the continuo sonatas) join the set.
+        for i, (name, aid) in enumerate(zip(b["names"], b["ids"])):
+            if aid not in a["ids"] and (aid is not None or name not in a["names"]):  # a row with no artist id repeats the lead
+                a["names"], a["ids"] = a["names"] + [name], a["ids"] + [aid]
+                if len(a["types"]) == len(a["ids"]) - 1 and i < len(b["types"]):
+                    a["types"] = a["types"] + [b["types"][i]]
+        a["roles"] = {**b["roles"], **a["roles"]}
+        a["ins"] = a["ins"] + [i for i in b["ins"] if i not in a["ins"]]
+        a["mv"] = sorted(set(a["mv"]) | set(b["mv"]))
+        a["years"] = sorted(set(a["years"]) | set(b["years"]))
+        fr = [x for x in (a.get("firstRelease"), b.get("firstRelease")) if x]
+        a["firstRelease"] = min(fr) if fr else None
+        a["places"] = list(dict.fromkeys(a["places"] + b["places"]))
+        a["recIds"] = a["recIds"] + b["recIds"]
+
     for extra, (into, _) in joins.items():
         if extra in by_rep and into in by_rep:
-            a, b = by_rep[into], by_rep.pop(extra)
-            # Players heard only on the folded-in row (a cellist added for the continuo sonatas) join the set.
-            for i, (name, aid) in enumerate(zip(b["names"], b["ids"])):
-                if aid not in a["ids"] and (aid is not None or name not in a["names"]):  # a row with no artist id repeats the lead
-                    a["names"], a["ids"] = a["names"] + [name], a["ids"] + [aid]
-                    if len(a["types"]) == len(a["ids"]) - 1 and i < len(b["types"]):
-                        a["types"] = a["types"] + [b["types"][i]]
-            a["roles"] = {**b["roles"], **a["roles"]}
-            a["ins"] = a["ins"] + [i for i in b["ins"] if i not in a["ins"]]
-            a["mv"] = sorted(set(a["mv"]) | set(b["mv"]))
-            a["years"] = sorted(set(a["years"]) | set(b["years"]))
-            fr = [x for x in (a.get("firstRelease"), b.get("firstRelease")) if x]
-            a["firstRelease"] = min(fr) if fr else None
-            a["places"] = list(dict.fromkeys(a["places"] + b["places"]))
-            a["recIds"] = a["recIds"] + b["recIds"]
+            b = by_rep.pop(extra)
+            fold(by_rep[into], b)
             perfs.remove(b)
+    # Run 34: whole releases folded into one performance (a set issued in volumes, a reissue or sampler of it):
+    # every row whose earliest release is listed and that shares an artist with the target row joins it. Rows
+    # are matched as objects, since a recording linked to two works is two rows with the same representative.
+    release_joined = 0
+    for rels, into, _ in JOIN_RELEASES_BY_SNAPSHOT.get(Path(snapshot).stem.removeprefix("musicbrainz-"), []):
+        if into not in by_rep:
+            continue
+        a = by_rep[into]
+        artists = set(a["ids"]) - {None}
+        for b in [p for p in perfs if p is not a and p["releases"] and p["releases"][0]["id"] in rels
+                  and artists & set(p["ids"])]:
+            fold(a, b)
+            perfs.remove(b)
+            release_joined += 1
     # Recording ids MusicBrainz also files under a work of another collection (run 29: Koopman's BWV 140
     # choruses are represented by a Vol. 8 recording already in the BWV 83 file). They are dropped from the
     # performance's ids after the joins, so the row is not matched to that other file.
@@ -3438,7 +3522,7 @@ def main(snapshot: str) -> int:
     merged = sum(1 for t, _ in results if t is not None)
     unmatched = [p.name for p in untouched if {w["bwv"] for w in existing[p]["works"]} & set(bwvs)
                  and not existing[p].get("musicbrainz")]
-    joined = sum(1 for e, (i, _) in joins.items() if e in {c["rep"] for c in rows})
+    joined = sum(1 for e, (i, _) in joins.items() if e in {c["rep"] for c in rows}) + release_joined
     print(f"{len(rows) - len(perfs) - joined} rows skipped (see EXCLUDE), {joined} joined, {merged} existing files updated, "
           f"{len(results) - merged} new files; hand-made files for these works not matched: {unmatched}")
     return 0
