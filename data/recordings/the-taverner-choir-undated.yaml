@@ -1,0 +1,34 @@
+id: the-taverner-choir-undated
+performers:
+- name: The Taverner Choir, Consort & Players
+  role: orchestra
+- name: Andrew Parrott
+  role: conductor
+- name: Taverner Choir
+  role: choir
+- name: Taverner Players
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1993
+original_label: null
+works:
+- {bwv: '493', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6ca041f5-d324-4a46-a9eb-0db29abde280
+  title: 'The Carol Album: Seven Centuries of Christmas Music'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: cb14ce84-7aed-4db6-b1c1-1cc8a5e1b917
+  recordings: [9633f025-8686-4586-8883-51df606f87c3]

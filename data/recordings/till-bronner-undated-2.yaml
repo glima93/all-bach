@@ -1,0 +1,33 @@
+id: till-bronner-undated-2
+performers:
+- name: Till Brönner
+  role: performer
+- name: Frank Chastenier
+  role: performer
+- name: Christian von Kaphengst
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2021
+original_label: null
+works:
+- {bwv: '469', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1162374c-ec70-436f-a128-7e84b3a45f68
+  title: Christmas
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f6705e91-319c-4ef2-879b-4f4e670e38ee
+  recordings: [26882c57-0767-4548-8810-71d17553425f]

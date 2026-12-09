@@ -1,0 +1,29 @@
+id: jan-vermeulen-undated-4
+performers:
+- name: Jan Vermeulen
+  role: voices and instruments
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2022
+original_label: null
+works:
+- {bwv: '515', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/df248289-0bd0-436d-b80c-f5934692d3d3
+  title: Little Preludes / Notebook for Anna Magdalena Bach / Inventions
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 1cca0d54-82c3-49f9-819f-ef125a2cdd91
+  recordings: [9bf7e432-6ca2-4a42-be48-c2988e378f39]

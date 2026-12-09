@@ -1,0 +1,28 @@
+id: carolyn-sampson-2021-2
+performers:
+- name: Carolyn Sampson
+  role: soprano
+- name: Mahan Esfahani
+  role: harpsichord
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2021]
+  place: St. John’s Church
+released: 2023
+original_label: null
+works:
+- {bwv: '452', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ea6a20fb-bd18-49d2-bfc2-65721204c064
+  title: Anna Magdalena Notebooks, 1722 and 1725
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c7e6286a-dcc5-46ed-b9a4-103cc02a3c39
+  recordings: [a8490e10-0d33-49e8-bef8-ab71eec7cdce]

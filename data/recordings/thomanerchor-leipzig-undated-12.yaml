@@ -1,0 +1,32 @@
+id: thomanerchor-leipzig-undated-12
+performers:
+- name: Thomanerchor Leipzig
+  role: choir
+- name: Helmut Walcha
+  role: organ
+- name: Karl Straube
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2018
+original_label: null
+works:
+- {bwv: '452', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/eff1515e-82bc-4091-aa4a-ab4a02dd5a97
+  title: 120 Years Of Deutsche Grammophon – 120 Legendary Tracks – The Anniversary Edition
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 995a8150-123b-4f04-8c2c-904a262dd607
+  recordings: [4f7acb1e-5e6c-4b2d-94c1-2df0c6a45db3]

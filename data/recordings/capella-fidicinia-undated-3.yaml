@@ -1,0 +1,32 @@
+id: capella-fidicinia-undated-3
+performers:
+- name: Capella Fidicinia
+  role: orchestra
+- name: Hans Grüß
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1984
+original_label: null
+works:
+- {bwv: '509', complete: true}
+- {bwv: '511', complete: true}
+- {bwv: '517', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ed7dbced-01b2-437b-8636-6ad2ee91624b
+  title: Eine Hausmusik bei Bach
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 0480f55d-c416-4537-91bd-fac323b5f78e
+  recordings: [70adfea2-7a22-4ddb-afd0-31649108899e, b215ffe5-1668-43d5-bd02-101f28a9a1a2, fb2a5247-416e-424f-b797-69c681463d20]

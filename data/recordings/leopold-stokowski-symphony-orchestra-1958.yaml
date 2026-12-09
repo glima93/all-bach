@@ -1,0 +1,29 @@
+id: leopold-stokowski-symphony-orchestra-1958
+performers:
+- name: Leopold Stokowski Symphony Orchestra
+  role: orchestra
+- name: Leopold Stokowski
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: [1958]
+  place: Manhattan Center
+released: 1987
+original_label: null
+works:
+- {bwv: '478', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/52236224-721c-4442-9e92-0aeac1890d0b
+  title: Stokowski Plays Bach
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 9e8df570-b101-49d2-b8e9-141d308f1f3a
+  recordings: [66c4a952-fe5b-47f0-aaed-4a167634e188]

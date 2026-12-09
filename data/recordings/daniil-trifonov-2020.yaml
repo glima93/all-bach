@@ -1,0 +1,28 @@
+id: daniil-trifonov-2020
+performers:
+- name: Daniil Trifonov
+  role: piano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: [2020]
+  place: Mechanics Hall
+released: 2021
+original_label: null
+works:
+- {bwv: '509', complete: true}
+- {bwv: '511', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6a3ce896-5753-4966-a517-7f3c057fa0dd
+  title: 'BACH: The Art of Life'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With piano, piano.
+musicbrainz:
+  artist: d41468ad-65f9-4b68-9b2b-f5fdcac88c45
+  recordings: [067ca2ff-a01b-4fb9-b75f-f8b1738324cf, 0a1cee79-9d91-47ec-8b3c-8485c8d590ed]

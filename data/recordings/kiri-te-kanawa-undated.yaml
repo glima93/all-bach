@@ -1,0 +1,30 @@
+id: kiri-te-kanawa-undated
+performers:
+- name: Kiri Te Kanawa
+  role: soprano
+- name: Christopher Bowers-Broadbent
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1997
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/0e24358d-b10f-429a-a9ec-076dcacae8d7
+  title: Baroque for Brides To Be
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 1a78bb97-ad86-4f89-b4b4-cc10953103c3
+  recordings: [bd14aed7-39da-4cae-8f3d-1a92895face6]

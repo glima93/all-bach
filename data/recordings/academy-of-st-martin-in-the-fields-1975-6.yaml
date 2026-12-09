@@ -1,0 +1,30 @@
+id: academy-of-st-martin-in-the-fields-1975-6
+performers:
+- name: Academy of St Martin in the Fields
+  role: orchestra
+- name: Dame Janet Baker
+  role: mezzo-soprano
+- name: Sir Neville Marriner
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1975]
+  place: 'Abbey Road Studios: Studio 1'
+released: 1991
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/02791e01-3a0a-458d-9b9e-64dcc995b94f
+  title: Chants sacrés
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f0ac992d-edd9-4672-ac23-ba0ca93f6539
+  recordings: [3724c82e-1276-4076-9e85-76ebbe787522]

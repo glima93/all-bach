@@ -1,0 +1,34 @@
+id: elly-ameling-1966-2
+performers:
+- name: Elly Ameling
+  role: soprano
+- name: Rudolf Ewerhart
+  role: organ
+- name: Johannes Koch
+  role: viola da gamba
+- name: Gustav Leonhardt
+  role: harpsichord
+- name: Angelica May
+  role: cello
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1966]
+  place: 'Schloss Kirchheim; Schloss Kirchheim: Cedernsaal'
+released: 1990
+original_label: null
+works:
+- {bwv: '452', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3e5cb71a-c7cf-4048-a87b-8c648978ebed
+  title: Notenbüchlein für Anna Magdalena Bach
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 40d87a33-0596-42c1-bdfe-cca6fe4dcc25
+  recordings: [ef5eeffc-e585-46d2-99ff-2f6d3e6b6c88]

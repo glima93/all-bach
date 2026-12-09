@@ -1,0 +1,57 @@
+id: peter-schreier-1991
+performers:
+- name: Peter Schreier
+  role: tenor
+- name: Ton Koopman
+  role: organ
+- name: Jaap ter Linden
+  role: cello
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1991]
+  place: Raphaëlkerk
+released: 2003
+original_label: null
+works:
+- {bwv: '441', complete: true}
+- {bwv: '443', complete: true}
+- {bwv: '445', complete: true}
+- {bwv: '446', complete: true}
+- {bwv: '447', complete: true}
+- {bwv: '449', complete: true}
+- {bwv: '450', complete: true}
+- {bwv: '452', complete: true}
+- {bwv: '453', complete: true}
+- {bwv: '460', complete: true}
+- {bwv: '461', complete: true}
+- {bwv: '466', complete: true}
+- {bwv: '469', complete: true}
+- {bwv: '475', complete: true}
+- {bwv: '478', complete: true}
+- {bwv: '479', complete: true}
+- {bwv: '482', complete: true}
+- {bwv: '493', complete: true}
+- {bwv: '495', complete: true}
+- {bwv: '506', complete: true}
+- {bwv: '507', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e38af179-ebff-4191-91a3-bce9fe198501
+  title: Orgel- und Cembalowerke, Kammermusik, Motetten
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 91affe0e-2034-4e18-a6d6-e3c99a861319
+  recordings: [21e43127-59c5-46ea-840d-c9c41bf1ee70, 26119c6d-4d39-4481-8819-62c01107d931, 2962974a-d563-4507-b350-47ec868af9d5,
+    29d1ed34-14e2-4dc5-b763-783c6d7a4c2f, 2f6944b8-e888-48a6-ba07-11a90dc5dd56, 33de09ef-9733-4778-a463-52ebb9f8d4e0,
+    4181c96a-2a9b-4c64-b663-9029fefba09b, 476cb803-b220-47ad-bc04-b727db3a1542, 5649df10-c906-4226-8da2-96907efe4d45,
+    5680e763-c09c-45cd-810d-d49ba18aaa2a, 70d4823f-4716-4073-9b0a-4f485f62763d, 764b3886-3df9-40b8-987f-29905d47f8af,
+    81c592c3-9fb9-4a2d-b3b7-00b8be05347b, 88d58782-afa3-4dfd-b731-916c6130cc1f, 9436ebdf-f324-4960-8279-3ca951ad71cd,
+    9a87fb91-ecc0-40fe-baed-93bc62740fc1, 9b54f430-1e45-42e9-9c22-826059ea2716, 9c8c3a64-9c2a-45d6-92a0-69f9a0c78fd0,
+    a4ea9c4d-41b9-45cd-b62e-16e565697574, a8c6f4d1-c066-4fd9-afb0-fbc7d79d511a, ab0227a5-201f-45a3-bbef-1a443097183b,
+    f10eb444-eaa8-4311-91dd-cb05a4dfc058]

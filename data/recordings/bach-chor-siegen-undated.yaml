@@ -1,0 +1,30 @@
+id: bach-chor-siegen-undated
+performers:
+- name: Bach-Chor Siegen
+  role: choir
+- name: Ulrich Stötzel
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2007
+original_label: null
+works:
+- {bwv: '469', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9e0bc555-6bca-4c05-91b9-8ac6f23b62ac
+  title: 'Paul Gerhardt: Die schönsten Choräle (Bach-Chor Siegen feat. conductor: Ulrich Stötzel)'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: aa516fea-5d46-4f61-b173-24ce6029e936
+  recordings: [5cd78ac5-fec1-4dee-9b2d-59b502b8f046]

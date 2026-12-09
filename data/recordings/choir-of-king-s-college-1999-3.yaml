@@ -1,0 +1,28 @@
+id: choir-of-king-s-college-1999-3
+performers:
+- name: Choir of King’s College, Cambridge
+  role: choir
+- name: Stephen Cleobury
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1999, 2000]
+  place: King’s College Chapel
+released: 2007
+original_label: null
+works:
+- {bwv: '493', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1557421f-d42f-4e1b-a213-739464e4349f
+  title: Classic Christmas Carols
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 67af7195-bcc0-413e-969b-b26f8a41d5ff
+  recordings: [2197fecb-b666-43d9-8416-3eda8e950cea]

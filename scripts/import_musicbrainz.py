@@ -350,6 +350,10 @@ JOIN_BY_RELEASE = {
      for i in (1, 2, 3, 4)},
   # Run 34: the four-part chorales are mostly recorded as anthologies, split into one row per chorale.
   "four-part-chorales": "a disc of chorales is split into one row per chorale, and choir and instruments into other rows",
+  # Run 35: a disc of sacred songs or of the Notebook songs is split into one row per song, and the singer and
+  # the continuo players into other rows.
+  "schemelli": "a disc of songs is split into one row per song, and singer and continuo into other rows",
+  "songs-arias": "a disc of songs is split into one row per song, and singer and continuo into other rows",
 }
 # Chamber sets the collector splits by line-up (the solo partita, the sonatas with keyboard, the continuo sonatas
 # with a cellist or gambist added): rows on the same release, with the same recording years and the same solo
@@ -387,6 +391,24 @@ SHARED_RECORDING_BY_SNAPSHOT: dict[str, dict[str, str]] = {
         "6adb4cf9-9e0b-4840-bb25-4c53e4138787": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
         "48b12680-c221-44c8-801b-bb184e0e9e0f": "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99): one track holds Gnann's organ prelude and the choir's setting, already in a Gerhard Gnann organ file (run 34)",
     },
+}
+SHARED_RECORDING_BY_SNAPSHOT["schemelli"] = {
+    "0153b8a2-f3a5-4262-a4c0-397d4334ef92": "Georg Jelden and Heinz Schnauffer, Bach Edition Vol. 2 (georg-jelden-1974): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
+    "1f17d060-dd0d-4b05-8a9c-dd0fde2b9e72": "Georg Jelden and Heinz Schnauffer, Bach Edition Vol. 2 (georg-jelden-1974): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
+    "ef5eeffc-e585-46d2-99ff-2f6d3e6b6c88": "Elly Ameling (elly-ameling-1966): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
+    "4f3e459d-56bd-48a1-afb6-a90492212650": "Philharmonic Art Ensemble (philharmonic-art-ensemble-undated): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
+    "57dd94b6-896f-4c1d-8cba-4838bf9086b3": "Aki Matsui (aki-matsui-2022-2): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
+    "87473c7f-fe67-4c29-9919-feb9621aa16c": "Rilling, A Book of Chorale-Settings (a Gnann organ track; gerhard-gnann-1999-4): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
+    "44aa6bec-7855-4e7e-9ad1-3ee6901faa04": "Rilling, A Book of Chorale-Settings (gachinger-kantorei-stuttgart-1998-2): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
+    "8ab52e68-7a13-49d7-b073-4775bd0fdbb7": "Rilling, A Book of Chorale-Settings (gachinger-kantorei-stuttgart-1998-2): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
+    "b7775757-507c-4c6a-8ebe-6d7b07f8686a": "Rilling, A Book of Chorale-Settings (gachinger-kantorei-stuttgart-1998-2): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
+    "77b335f0-53d0-45ad-8c8c-a312da96ebca": "Rilling, A Book of Chorale-Settings (gachinger-kantorei-stuttgart-1998-2): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
+    "bf18e73c-690e-4b1d-b697-4af88480485d": "Rilling, A Book of Chorale-Settings (gachinger-kantorei-stuttgart-1998-2): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
+    "a279b4e7-bbf1-47e9-851f-81d4d8219016": "Rilling, A Book of Chorale-Settings (gachinger-kantorei-stuttgart-1998-2): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
+    "a0104a90-7e94-493c-956b-f5f658f8974c": "Rilling, A Book of Chorale-Settings (gachinger-kantorei-stuttgart-1998-2): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
+    "7482818a-14e1-4938-9714-29eaefaacdcb": "Rilling, A Book of Chorale-Settings (gachinger-kantorei-stuttgart-1998-2): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
+    "2c9c2bed-42c0-4bbe-be1c-e74947fe2cdf": "Rilling, A Book of Chorale-Settings (gachinger-kantorei-stuttgart-1998-2): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
+    "b55b0eaa-2389-407e-9855-465267a59eb4": "Rilling, A Book of Chorale-Settings (gachinger-kantorei-stuttgart-1998-2): the same disc holds Schemelli songs and four-part chorales, and MusicBrainz's representative recording of the disc is already in a Four-part Chorales file; the songs get a file of their own (run 35)",
 }
 NO_JOIN: set[str] = set()
 # Releases that hold parts of one recorded set (volumes of an edition, reissues and samplers of it), per snapshot:
@@ -1678,7 +1700,7 @@ PERIOD_ENSEMBLE = re.compile(
     r"freiburger barock|netherlands bach society|nederlandse bachvereniging|pratum integrum|la stravaganza|collegium musicum 90|"
     r"orchestra of the antipodes|australian brandenburg|concerto k.ln|kammerakademie|cantus c.lln|il pomo d.oro|"
     r"les arts florissants|le concert d.astr.e|ensemble 415|harmonie universelle|sonnerie|la serenissima|"
-    r"academy of ancient|monteverdi(?![- ]?chor\b)|concerto amsterdam|english baroque|holland baroque|il complesso barocco|modo antiquo|ensemble 1700|"
+    r"academy of ancient|monteverdi(?![-‐ ]?chor\b)|concerto amsterdam|english baroque|holland baroque|il complesso barocco|modo antiquo|ensemble 1700|"
     r"incogniti|florilegium|freitagsakademie|hanover band|musica florea|simphonie du marais|ensemble caprice|"
     r"wiener akademie(?! ?kammerchor|chor)|eighteenth century|new london consort|linde consort|schola cantorum basiliensis|musica amphion|"
     r"combattimento|harmony of nations|nova stravaganza|muses galantes|new dutch academy|magnifica comm?unit|"
@@ -1738,6 +1760,12 @@ NOT_INSTRUMENTS = {"solo"}
 SCORINGS: dict[str, str] = {}  # scoring of each work, set in main()
 WORK_COLLECTION: dict[str, str] = {}
 SNAPSHOT_BWVS: set[str] = set()  # the works of the snapshot being imported, set in main()
+# Run 35: songs for one voice and continuo (the Schemelli songs, the Notebook songs). An orchestra or wind band
+# credited with no singer and no choir plays a transcription (Stokowski's Komm, süßer Tod), and so does a
+# performer with no credit at all who is not a choir (a jazz trumpeter, a pan flutist, a pianist's Notebook album).
+SONG_SNAPSHOTS = {"schemelli", "songs-arias"}
+SONG_MODE: list[bool] = [False]  # set in main()
+SINGING_ROLES = re.compile(r"soprano|alto|tenor|bass(?!oon)|baritone|counter|treble|voice|vocal|choir|chorus|mezzo|contralto", re.I)
 GROUP_NAME = re.compile(r"\bensemble\b|orchest|consort|collegium|camerata|soloists|sinfonia", re.I)
 # Release titles that mean an arrangement (film and game soundtracks, lessons, nursery and relaxation albums).
 ARRANGED_RELEASES = re.compile(r"soundtrack|learn to play|nursery|lullab|\bbaby\b|babies|bossa|switched.on|"
@@ -2591,6 +2619,59 @@ OVERRIDE_BY_SNAPSHOT["four-part-chorales"].update({
         "the Young Bach Fellows are the Netherlands Bach Society's young period ensemble (checker, run 34)"),
 })
 
+# Run 35: the Schemelli Songbook and the Songs, Arias and Quodlibet.
+_RILLING_BOOK = ({"e3f1cdc2-5a58-45a2-8635-b50a3273c128", "1e2c0d7a-a7da-4107-8c4d-4b6d7c4bcc1b", "580e4c91-b566-4561-bd83-17c0fbe096cf",
+                  "999bf1c3-c2d4-4793-a7ff-73c68cf45c72", "5ab4003b-9903-49ed-88a3-dc12868c962a", "4536b511-6892-402e-93b6-b02e01f53b69",
+                  "7afb1c73-6af3-477d-9288-71141e41ed3e", "000a4136-9a98-43ae-b681-230cd7a399fa", "3af49ff0-f192-48e8-9e05-d0813124dfbb",
+                  "420d6ced-5ee9-4cc8-aec9-e0133542886c"},
+                 "12239b72-8e61-494d-b346-5f6d1672f4a1",
+                 "Rilling's A Book of Chorale-Settings (Hänssler, 1998-99), as for the four-part chorales in run 34: its Schemelli songs, "
+                 "sung by the choir or by one to three soloists with continuo, are one set issued in eight volumes. Listed twice: the second "
+                 "pass takes the rows credited only to soloists who joined in the first")
+JOIN_RELEASES_BY_SNAPSHOT["schemelli"] = [
+    _RILLING_BOOK, _RILLING_BOOK,
+    ({"daa11635-9acc-417d-aaa3-11cdfa41271e"}, "a8f81cea-5db8-4f82-965b-12bc2d81397c",
+     "Mertens, Prégardien and Koopman's Schemelli songs for Bach 2000 (Teldec, 1999): the Introduction sampler holds a song of the set (as in run 34)"),
+    ({"7f25a4bc-3777-42de-8988-36881a9cb693", "1a9b9696-08d2-449e-9665-67d005c02b60"}, "72fc3588-2504-4e00-8a70-f7c1975ec4ea",
+     "Schreier and Karl Richter's 20 Sacred Songs from Schemelli's Songbook (Archiv, 1978): Toccata und Fuge and A Universal Musician reissue songs of it"),
+    ({"e38af179-ebff-4191-91a3-bce9fe198501", "9d71567b-a9c6-4150-bfc2-3add9c10ba76"}, "476cb803-b220-47ad-bc04-b727db3a1542",
+     "Schreier, Koopman and ter Linden's Schemelli songs (Philips, 1991): the box's undated tracks and The #1 Bach Album hold songs of the same set"),
+    ({"b47b8ea1-1233-46ee-96e6-9481e7620bfa"}, "a12f850b-dfa9-4014-98e9-e51f0ba8fe8b",
+     "Bach Collegium Japan's Schemelli songs in The Vocal Works (Kobe Shoin chapel, 2022): one set, the singers alternating and one track undated"),
+]
+JOIN_RELEASES_BY_SNAPSHOT["songs-arias"] = [
+    ({"606eac8c-a53d-464a-b767-21e5aead27e0"}, "8bef6e83-61ac-41a0-8ad0-16e8679f1b87",
+     "Tragicomedia's Notenbüchlein (Teldec, 1991): Das Alte Werk reissues a song of the same recording"),
+    ({"444dfbaa-ca88-4787-8310-bc624f24cdce"}, "07ab2a34-959e-414b-883d-2a791f5bed54",
+     "Rubens and Behringer's Clavier-Büchlein für Anna Magdalena Bach, 1725 (1999): one disc; its undated rows, Behringer's "
+     "keyboard settings of 'Gib dich zufrieden' among them, are other tracks of it"),
+]
+OVERRIDE_BY_SNAPSHOT.setdefault("schemelli", {}).update({
+    "fb9e5c41-9528-4f96-bcbf-a8483801d951": ({"performance_practice": "historical"},
+        "L'Arpeggiata (Christina Pluhar) is a period ensemble (checker, run 35)"),
+    "12239b72-8e61-494d-b346-5f6d1672f4a1": ({"performers": [
+            {"name": "Gächinger Kantorei Stuttgart", "role": "choir"}, {"name": "Bach‐Collegium Stuttgart", "role": "orchestra"},
+            {"name": "Helmuth Rilling", "role": "conductor"}, {"name": "Sibylla Rubens", "role": "soprano"},
+            {"name": "Stella Doufexis", "role": "soprano"}, {"name": "Ingeborg Danz", "role": "alto"},
+            {"name": "Christoph Prégardien", "role": "tenor"}, {"name": "James Taylor", "role": "tenor"},
+            {"name": "Andreas Schmidt", "role": "bass"}, {"name": "Michael Behringer", "role": "harpsichord"},
+            {"name": "Gerhard Gnann", "role": "organ"}, {"name": "Michael Groß", "role": "cello"},
+            {"name": "Albert Michael Locher", "role": "double bass"}]},
+        "Rilling's A Book of Chorale-Settings joined from its volumes (as in run 34); 'Michael Gross' and 'Michael Groß' are one cellist"),
+    "a12f850b-dfa9-4014-98e9-e51f0ba8fe8b": ({"performance_practice": "historical"},
+        "Bach Collegium Japan's singers and continuo with Suzuki (The Vocal Works): a period group, as its other files (as in run 34)"),
+    "5cd78ac5-fec1-4dee-9b2d-59b502b8f046": ({"performers": [{"name": "Bach-Chor Siegen", "role": "choir"}, {"name": "Ulrich Stötzel", "role": "conductor"}]},
+        "the artist credit names Paul Gerhardt, the hymn's poet; the release title and the track credits name the Bach-Chor Siegen and Ulrich Stötzel"),
+})
+OVERRIDE_BY_SNAPSHOT.setdefault("songs-arias", {}).update({
+    "4620d459-8446-41e6-aaeb-5b718e973d95": ({"arrangement": True},
+        "The Priests' Harmony: a crossover group with orchestra (Sally Herbert), an orchestral arrangement (checker, run 35)"),
+    "ec8ada5b-4166-407d-b786-f03f2c79620a": ({"performance_practice": "historical"},
+        "Bach Collegium Japan's Aki Matsui with Suzuki and Yamamoto (The Vocal Works): period players, as its other files (as in run 34)"),
+    "8bef6e83-61ac-41a0-8ad0-16e8679f1b87": ({"performance_practice": "historical"},
+        "Tragicomedia (Stubbs, Lawrence-King, Headley) is a period group (as in run 34)"),
+})
+
 def _dumper():
     class D(yaml.SafeDumper):
         pass
@@ -2890,6 +2971,9 @@ def vocal_of(perf: dict) -> tuple[str, str, bool, list[str]]:
                  and not any(t in GROUP_TYPES for t in perf["types"]))
     piano = [v for v in roles + perf["ins"] if VOCAL_PIANO.search(v)]
     # Release titles too (run 22): trumpet excerpt lessons and film-song albums take single arias.
+    if SONG_MODE[0] and not any(t == "Choir" for t in perf["types"]) and not any(SINGING_ROLES.search(v) for v in roles) \
+            and (not roles and not perf["ins"] or set(perf["types"]) & {"Orchestra"}):
+        no_voices = True  # run 35: see SONG_SNAPSHOTS
     if arranged or piano or no_voices or ARRANGED_NAMES.search(" ".join(perf["names"])) \
             or ARRANGED_RELEASES.search(titles) or VOCAL_ARRANGED_RELEASES.search(titles):
         arranged = arranged + [c for c in piano if c not in arranged]
@@ -3306,6 +3390,7 @@ def main(snapshot: str) -> int:
     scoring = " ".join(scorings.get(b, "") for b in bwvs) if data.get("mode") == "ensemble" else None
     SNAPSHOT_BWVS.clear()
     SNAPSHOT_BWVS.update(bwvs)
+    SONG_MODE[0] = Path(snapshot).stem.removeprefix("musicbrainz-") in SONG_SNAPSHOTS
     moves = movement_names()
     missing = [b for b in bwvs if b not in moves]
     if missing:
@@ -3392,6 +3477,10 @@ def main(snapshot: str) -> int:
                 perf["mv"] = [m for m in perf["mv"] if m.split(":")[0] not in (later, early) or m.split(":")[0] == keep]
     existing = {p: r for p, r in load("recordings")}
     by_mbid = {m: p for p, r in existing.items() for m in (r.get("musicbrainz") or {}).get("recordings", [])}
+    mbid_files: dict[str, list] = {}  # run 35: every file holding a recording id (a shared id is in two)
+    for p, r in existing.items():
+        for m in (r.get("musicbrainz") or {}).get("recordings", []):
+            mbid_files.setdefault(m, []).append(p)
 
     per_performer: dict[str, int] = {}
     for perf in perfs:
@@ -3439,7 +3528,11 @@ def main(snapshot: str) -> int:
             new["help_wanted"] = help_items(new, per_performer[main_name])
         # Run 34: a shared recording id never matches the file of the other collection, even when it is the
         # performance's only id (it is kept in the new file's ids).
-        target = next((by_mbid[m] for m in perf["recIds"] if m in by_mbid and m not in shared), None)
+        # Run 35: it still matches a file of this snapshot's works, so a row whose only id is shared finds its own
+        # file on a second import instead of writing a copy (elly-ameling-1966-2).
+        target = next((by_mbid[m] for m in perf["recIds"] if m in by_mbid and m not in shared), None) or next(
+            (p for m in perf["recIds"] if m in shared for p in mbid_files.get(m, [])
+             if {w["bwv"] for w in existing[p]["works"]} & set(bwvs)), None)
         if target is None:
             for path, r in existing.items():
                 if path in used_paths or r.get("musicbrainz") or norm(r["performers"][0]["name"]) != main_name:

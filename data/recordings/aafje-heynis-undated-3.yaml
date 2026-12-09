@@ -1,0 +1,31 @@
+id: aafje-heynis-undated-3
+performers:
+- name: Aafje Heynis
+  role: contralto
+- name: Simon C. Jansen
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1961
+original_label: null
+works:
+- {bwv: '475', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/156d952d-2b7b-4786-9c3a-50abb71ab7eb
+  title: Jesus, unser Trost und Leben / Auf! Auf! Mein Herz, mit Freuden
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d898491d-3069-4a11-9c07-4ed42ad0ea90
+  recordings: [c9384847-14df-437d-8d6d-c3999d31d68d]

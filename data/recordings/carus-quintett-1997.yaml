@@ -1,0 +1,26 @@
+id: carus-quintett-1997
+performers:
+- name: Carus‐Quintett
+  role: voice
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1997]
+  place: Münster zu Heilsbronn
+released: 1997
+original_label: null
+works:
+- {bwv: '469', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/76354080-418f-4886-84ab-a79b7c2a9182
+  title: Noël, Noël! Carus‐Quintett zur Weihnacht
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 10b0ef82-c173-4a9f-a91b-e5895c639d8d
+  recordings: [8e045b1e-e72b-48b2-a824-797f94d29a3b]

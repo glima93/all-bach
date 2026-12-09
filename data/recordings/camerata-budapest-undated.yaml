@@ -1,0 +1,34 @@
+id: camerata-budapest-undated
+performers:
+- name: Camerata Budapest
+  role: orchestra
+- name: Ingrid Kertesi
+  role: soprano
+- name: László Kovács
+  role: conductor
+- name: Kovács László
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1997
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/01d0b5a9-c077-4141-8e23-614ecd9e166b
+  title: 'Ave Maria: Sacred Arias and Choruses'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 2a7135a5-9f4f-4300-a5e1-9bd846779e63
+  recordings: [15be0567-3ea4-4739-9604-eff81b9318ba]

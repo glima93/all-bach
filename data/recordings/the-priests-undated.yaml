@@ -1,0 +1,31 @@
+id: the-priests-undated
+performers:
+- name: The Priests
+  role: lead
+- name: Sally Herbert
+  role: conductor
+- name: Royal Philharmonic Orchestra
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+recorded:
+  years: []
+  place: Abbey Road Studios; Amberville Studios
+released: 2009
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4233e1ff-94d9-41ff-897f-5e0df9b2a40d
+  title: Harmony
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3d7c80fd-bd65-45d7-9996-8b1f6aa5292b
+  recordings: [4620d459-8446-41e6-aaeb-5b718e973d95]

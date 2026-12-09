@@ -1,0 +1,32 @@
+id: tampereen-kaupunginorkesteri-1995
+performers:
+- name: Tampereen kaupunginorkesteri
+  role: orchestra
+- name: Monica Groop
+  role: mezzo-soprano
+- name: Markus Lehtinen
+  role: conductor
+- name: Tampere Filharmonia
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1995]
+  place: Tampere-talo
+released: 1995
+original_label: null
+works:
+- {bwv: '493', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2dffac01-69ac-4a55-9134-d0b6809b7001
+  title: Loista joulun tähtönen!
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: bb06349d-5a13-4625-851b-6da9382e8130
+  recordings: [966c37e2-8e8d-4b98-81e3-1c3623bd1cfe]

@@ -1,0 +1,28 @@
+id: natalie-dessay-undated
+performers:
+- name: Natalie Dessay
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2005
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/5fbe633b-93ce-450c-9143-e20d7fe519e9
+  title: Merry Christmas
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5ea647a7-554d-47c1-af80-5577a02be4fb
+  recordings: [f4bf54aa-3dec-4b35-9966-ebf18fcbb65b]

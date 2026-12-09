@@ -1,0 +1,39 @@
+id: claudio-colombo-undated-5
+performers:
+- name: Claudio Colombo
+  role: voices and instruments
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2020
+original_label: null
+works:
+- {bwv: '508', complete: true}
+- {bwv: '509', complete: true}
+- {bwv: '510', complete: true}
+- {bwv: '511', complete: true}
+- {bwv: '513', complete: true}
+- {bwv: '514', complete: true}
+- {bwv: '515', complete: true}
+- {bwv: '516', complete: true}
+- {bwv: '517', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f74d8cbc-975c-4d24-be08-8bd362bf4c0e
+  title: Notebook for Anna Magdalena Bach & Complete Inventions and Sinfonias
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5826e0da-a183-43f7-ac71-522946885998
+  recordings: [029a5c42-d945-4195-af82-523e12bddcad, 2a73ce21-25a6-488f-93b1-ec20b57a79da, 2b09c661-0e7d-4c93-851a-398959ea1e36,
+    35fb3d55-d8db-4fa1-b849-b948d6de44d7, 3e5d8711-3277-4881-9429-5827bcefa640, b9aa3d67-d5db-46aa-bcb4-f232181321b6,
+    e75c5bc4-bc1b-4e0e-8a1d-285c1adcce4d, ef6e3397-fdb1-447d-827f-d40d64ea3a52, f79400e9-be48-4a8b-906e-f9138a5f20fb]

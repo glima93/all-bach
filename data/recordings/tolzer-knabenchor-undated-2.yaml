@@ -1,0 +1,28 @@
+id: tolzer-knabenchor-undated-2
+performers:
+- name: Tölzer Knabenchor
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2013
+original_label: null
+works:
+- {bwv: '469', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/9dc112a5-f4a9-4e16-9c60-8fadc2cfa385
+  title: 'Die Johanniter: Steht auch mir zur Seite'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5d0be92a-f79e-4ea9-a61a-493b5573eece
+  recordings: [2096b20e-e4cb-4f63-9f0c-5d826f84fa92]

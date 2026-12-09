@@ -1,0 +1,30 @@
+id: coropiccolo-karlsruhe-undated
+performers:
+- name: CoroPiccolo Karlsruhe
+  role: choir
+- name: Christian-Markus Raiser
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2002
+original_label: null
+works:
+- {bwv: '469', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/be5d318a-b773-48a7-8803-e61927995e49
+  title: '„…wohl zu der halben Nacht“: Ein musikalischer Adventskalender: Advents- und Weihnachtslieder'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 992b9d69-3cca-44aa-8df9-2eaa74f59c69
+  recordings: [92ecab76-3c11-4ee8-be74-03a8ae599bf9]

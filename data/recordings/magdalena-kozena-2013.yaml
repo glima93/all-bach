@@ -1,0 +1,33 @@
+id: magdalena-kozena-2013
+performers:
+- name: Magdalena Kožená
+  role: mezzo-soprano
+- name: Christian Schmitt
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2013]
+  place: 'Hochschule für katholische Kirchenmusik und Musikpädagogik Regensburg: Konzertsaal'
+released: 2014
+original_label: null
+works:
+- {bwv: '451', complete: true}
+- {bwv: '478', complete: true}
+- {bwv: '479', complete: true}
+- {bwv: '487', complete: true}
+- {bwv: '501', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1446565b-4037-43f6-a3ba-79d946ccda16
+  title: 'Prayer: Voice & Organ'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: a08918ab-bfe3-4468-b6d8-429b36e79a53
+  recordings: [017ed99a-70d4-4a7c-b5e5-8c1a8f2e5d9d, 38a938ce-18ae-40cb-bec4-fcbce99e9ef5, 832c4d86-173e-4451-9220-b976e5f10ccc,
+    a117291b-4196-4d28-81e4-a92d332c06dc, fbb4a9f9-dd83-4a1d-b0b8-b0c36222fbb4]

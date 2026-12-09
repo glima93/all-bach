@@ -1,0 +1,39 @@
+id: calmus-ensemble-leipzig-undated-5
+performers:
+- name: Calmus Ensemble Leipzig
+  role: ensemble
+- name: Calmus Ensemble
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2007
+original_label: null
+works:
+- {bwv: '452', complete: true}
+- {bwv: '461', complete: true}
+- {bwv: '463', complete: true}
+- {bwv: '466', complete: true}
+- {bwv: '479', complete: true}
+- {bwv: '484', complete: true}
+- {bwv: '497', complete: true}
+- {bwv: '500', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ee9b872e-e431-4103-b4e4-c1ff311cc094
+  title: Dir, Dir, Jehova will ich singen
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b75a3d00-c21c-48d6-a73a-fdd1b3474e06
+  recordings: [2be0ee18-1fe7-41b3-a7bf-e1928f1510b4, 5c9b53fb-c19a-4f64-b182-8bfb31996b64, 5dd0f1fc-e134-44d7-95d5-f771e9f52829,
+    6cd570cb-71db-407d-a02a-ed4be8862ab3, 9149ee58-c594-4845-bb92-e430f24de3e8, a76e4b27-848e-4b64-9c89-cca0999ee4f1,
+    c9ff5624-0567-4c37-a716-ec6fe13b99bc, e87fe56a-0eda-4aaa-8b3e-0f16443a6417]

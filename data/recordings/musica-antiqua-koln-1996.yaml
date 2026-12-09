@@ -1,0 +1,38 @@
+id: musica-antiqua-koln-1996
+performers:
+- name: Musica Antiqua Köln
+  role: orchestra
+- name: Christoph Genz
+  role: tenor
+- name: Stefan Geyer
+  role: bass
+- name: Axel Köhler
+  role: countertenor
+- name: Dorothea Röschmann
+  role: soprano
+- name: Reinhard Goebel
+  role: conductor
+- name: Ex Tempore
+  role: voice
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1996]
+  place: Deutschlandfunk Kammermusiksaal
+released: 2018
+original_label: null
+works:
+- {bwv: '524', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d996abaa-ce14-45c7-944a-9c62adee19fe
+  title: Bach 333 - J.S. Bach The New Complete Edition
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 16f26d89-eabf-46fd-9786-4b66bb9a2302
+  recordings: [d3d43336-bf2c-4bf1-9581-93f97ed36789]

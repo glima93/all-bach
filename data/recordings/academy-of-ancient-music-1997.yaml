@@ -1,0 +1,31 @@
+id: academy-of-ancient-music-1997
+performers:
+- name: Academy of Ancient Music
+  role: orchestra
+- name: Emma Kirkby
+  role: soprano
+- name: Christopher Hogwood
+  role: performer
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1997]
+  place: Henry Wood Hall
+released: 1999
+original_label: null
+works:
+- {bwv: '508', complete: true}
+- {bwv: '509', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/76dedcc6-f502-4e81-a8e7-a11170b05781
+  title: Wedding Cantatas
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5c8fd1e4-574d-495f-9a24-2dfaadf2e8c0
+  recordings: [a272c40c-44a6-4235-8ebf-d307ad620030, dfad7060-b827-4260-af3e-ee3b9954f7be]

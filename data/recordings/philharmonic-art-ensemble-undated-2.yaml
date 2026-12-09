@@ -1,0 +1,34 @@
+id: philharmonic-art-ensemble-undated-2
+performers:
+- name: Philharmonic Art Ensemble
+  role: orchestra
+- name: Jochen Kowalski
+  role: countertenor
+- name: Frank Böhme
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2000
+original_label: null
+works:
+- {bwv: '465', complete: true}
+- {bwv: '469', complete: true}
+- {bwv: '493', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/50f4edbd-a21a-4fbb-9974-727f306e4655
+  title: Weihnachten Christmas Jochen Kowalski
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5d2c4ced-dbcd-43f8-8b1c-c708f3884eba
+  recordings: [4f3e459d-56bd-48a1-afb6-a90492212650, 5a81d241-a004-48f6-b83f-0988ac7f3244, 71e1b4ff-488d-4c4b-a371-8da88ae28acc]

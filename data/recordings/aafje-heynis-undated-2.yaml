@@ -1,0 +1,30 @@
+id: aafje-heynis-undated-2
+performers:
+- name: Aafje Heynis
+  role: contralto
+- name: Simon C. Jansen
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Adventskerk
+released: 2002
+original_label: null
+works:
+- {bwv: '458', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b4149626-7909-4c50-b89a-194d5fb7edd5
+  title: Cantatas, BWV 169 & 170 - Seven Sacred Songs
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d898491d-3069-4a11-9c07-4ed42ad0ea90
+  recordings: [e2220c91-77dd-41e0-acec-68d28e7d6313]

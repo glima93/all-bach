@@ -1,0 +1,31 @@
+id: egbert-juffer-undated-2
+performers:
+- name: Egbert Juffer
+  role: performer
+- name: Hugo van Neck
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2012
+original_label: null
+works:
+- {bwv: '493', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b2df3b09-0371-4382-b207-60ddf9253e5e
+  title: Golden Christmas Classics
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7eb6aa22-9051-4303-8639-5e5d3ec902f1
+  recordings: [44c0c866-246b-448b-bffb-1e95912b4b0e]

@@ -1,0 +1,29 @@
+id: hildegard-behrens-1985
+performers:
+- name: Hildegard Behrens
+  role: soprano
+- name: David Syrus
+  role: piano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: [1985]
+  place: Salle Wagram
+released: 1986
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8770e17f-9956-42e1-84e5-7f138717b09e
+  title: Premier Récital
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With piano, piano.
+musicbrainz:
+  artist: 34d49504-db7c-43d8-b753-39b4b5443df0
+  recordings: [15e486c7-bedc-4d08-a1b5-08fad90025af]

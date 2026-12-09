@@ -1,0 +1,39 @@
+id: aki-matsui-2022-3
+performers:
+- name: Aki Matsui
+  role: soprano
+- name: Masaaki Suzuki
+  role: harpsichord
+- name: Toru Yamamoto
+  role: cello
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2022]
+  place: 神戸松蔭女子学院大学チャペル
+released: 2024
+original_label: null
+works:
+- {bwv: '508', complete: true}
+- {bwv: '509', complete: true}
+- {bwv: '510', complete: true}
+- {bwv: '511', complete: true}
+- {bwv: '513', complete: true}
+- {bwv: '514', complete: true}
+- {bwv: '516', complete: true}
+- {bwv: '517', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b47b8ea1-1233-46ee-96e6-9481e7620bfa
+  title: 'The Vocal Works: Cantatas / Passions / Oratorios / Masses / Motets'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 739e4974-7b17-48bf-8e0e-47b13cc88d2a
+  recordings: [061b20fa-9727-435e-93f7-54e402fd6411, 10d3cb3b-a5e4-4a27-8e7c-6dc0b9f4ada7, 143034f4-31ce-4c2b-92a1-2a2e4913a6e2,
+    1da96ce9-92dd-41cf-8356-5f28ca99f325, 41c45750-7d0d-419b-98a3-f97d4767ce3a, 4b6ba2a1-566d-417f-bbc6-dce18fb5d915,
+    59dc8c59-b74e-4877-bece-51eff97fbd9f, ec8ada5b-4166-407d-b786-f03f2c79620a]

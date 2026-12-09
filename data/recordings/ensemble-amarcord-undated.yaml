@@ -1,0 +1,28 @@
+id: ensemble-amarcord-undated
+performers:
+- name: Ensemble Amarcord
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Brüderkirche
+released: 2001
+original_label: null
+works:
+- {bwv: '469', complete: true}
+- {bwv: '493', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8861ec0d-e985-4419-8b6b-291b666fd12e
+  title: In adventu Domini
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 708adcb7-e3b9-4815-b315-3ac108513ac3
+  recordings: [4f99b883-7f6b-4919-8657-1430800d881e, 57ac3bd5-5dff-4101-84d1-45d3c0411564]

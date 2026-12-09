@@ -1,0 +1,29 @@
+id: emily-gray-undated
+performers:
+- name: Emily Gray
+  role: voice
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2003
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4c956703-bc9c-4c37-bdfd-d08533e4c6d5
+  title: Classical Brit Awards
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 7f72e2f2-f40d-46e0-b066-a26cc7617181
+  recordings: [2cc69a6a-531c-48e5-a6a0-f42c3edb5a94]
