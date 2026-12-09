@@ -1,0 +1,402 @@
+{
+ "collection": "songs-arias",
+ "collector": 8,
+ "taken": "2026-12-08",
+ "recordings": 201,
+ "performances": 177,
+ "works": [
+  {
+   "bwv": "508",
+   "id": "89fb55bf-8822-3f4c-8cd3-4f8a7ce020a1",
+   "also": [
+    "31c35a6c-9780-3d4f-b33c-509bb5ff5bfd"
+   ],
+   "skipped": {
+    "127d8034-4c84-3e72-b4d2-483b611b18b8": "arrangement of Aria, BWV 508 “Bist du bei mir”",
+    "c0af0f80-3661-35d4-9477-6264ac0ebefc": "arrangement of Aria, BWV 508 “Bist du bei mir”",
+    "84c16f63-5352-4e87-b591-169cfe9172ed": "arrangement: arr 2 Trebles and String Quartet"
+   },
+   "candidates": [
+    {
+     "id": "89fb55bf-8822-3f4c-8cd3-4f8a7ce020a1",
+     "title": "Aria, BWV 508 “Bist du bei mir”"
+    },
+    {
+     "id": "127d8034-4c84-3e72-b4d2-483b611b18b8",
+     "title": "Bist du bei mir, BWV 508"
+    },
+    {
+     "id": "31c35a6c-9780-3d4f-b33c-509bb5ff5bfd",
+     "title": "Bist du bei mir, BWV 508"
+    },
+    {
+     "id": "c0af0f80-3661-35d4-9477-6264ac0ebefc",
+     "title": "Arie, BWV 508 „Bist Du bei mir“"
+    },
+    {
+     "id": "84c16f63-5352-4e87-b591-169cfe9172ed",
+     "title": "Bist du bei mir, BWV 508 from the Notebook of Anna Magdalena Bach"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Aria, BWV 508 “Bist du bei mir”",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "89fb55bf-8822-3f4c-8cd3-4f8a7ce020a1",
+     "title": "Aria, BWV 508 “Bist du bei mir”",
+     "also": [
+      "31c35a6c-9780-3d4f-b33c-509bb5ff5bfd"
+     ]
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "509",
+   "id": "13f0b8bc-02cf-414d-bd53-15bcd8a11b1d",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "13f0b8bc-02cf-414d-bd53-15bcd8a11b1d",
+     "title": "Die Lieder aus dem Notenbuch der Anna Magdalena Bach: VI , Gedenke doch mein Geist, BWV 509"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Die Lieder aus dem Notenbuch der Anna Magdalena Bach: VI , Gedenke doch mein Geist, BWV 509",
+   "key": "E-flat major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "13f0b8bc-02cf-414d-bd53-15bcd8a11b1d",
+     "title": "Die Lieder aus dem Notenbuch der Anna Magdalena Bach: VI , Gedenke doch mein Geist, BWV 509"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "510",
+   "id": "23675c26-7364-4624-ac0a-15ad3b383357",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "23675c26-7364-4624-ac0a-15ad3b383357",
+     "title": "Choralsatz F-Dur, BWV 510 “Gib dich zufrieden und sei stille”"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz F-Dur, BWV 510 “Gib dich zufrieden und sei stille”",
+   "key": "F major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "23675c26-7364-4624-ac0a-15ad3b383357",
+     "title": "Choralsatz F-Dur, BWV 510 “Gib dich zufrieden und sei stille”"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "511",
+   "id": "f2815a50-0660-4982-9a8f-3dc097904ca5",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "f2815a50-0660-4982-9a8f-3dc097904ca5",
+     "title": "Choralsatz, BWV 511 “Gib dich zufrieden und sei stille”"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 511 “Gib dich zufrieden und sei stille”",
+   "key": "G minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "f2815a50-0660-4982-9a8f-3dc097904ca5",
+     "title": "Choralsatz, BWV 511 “Gib dich zufrieden und sei stille”"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "512",
+   "id": "c9b4aeab-8a8c-4cb6-9690-5ac072adde4f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "c9b4aeab-8a8c-4cb6-9690-5ac072adde4f",
+     "title": "Choralsatz, BWV 512 “Gib dich zufrieden und sei stille”"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 512 “Gib dich zufrieden und sei stille”",
+   "key": "E minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "c9b4aeab-8a8c-4cb6-9690-5ac072adde4f",
+     "title": "Choralsatz, BWV 512 “Gib dich zufrieden und sei stille”"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "513",
+   "id": "8ee57f93-02ad-4948-a40a-174d12b2c8b2",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "8ee57f93-02ad-4948-a40a-174d12b2c8b2",
+     "title": "O Ewigkeit, du Donnerwort, BWV 513"
+    }
+   ],
+   "ambiguous": false,
+   "title": "O Ewigkeit, du Donnerwort, BWV 513",
+   "key": "F major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "8ee57f93-02ad-4948-a40a-174d12b2c8b2",
+     "title": "O Ewigkeit, du Donnerwort, BWV 513"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "514",
+   "id": "b55760fc-9d76-42f0-8765-fadbef3bcdee",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b55760fc-9d76-42f0-8765-fadbef3bcdee",
+     "title": "Choral “Schaffs mit mir, Gott”, BWV 514"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choral “Schaffs mit mir, Gott”, BWV 514",
+   "key": "C major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b55760fc-9d76-42f0-8765-fadbef3bcdee",
+     "title": "Choral “Schaffs mit mir, Gott”, BWV 514"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "515",
+   "id": "5510c68c-6afc-4180-99fd-102a6eaaf04a",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "5510c68c-6afc-4180-99fd-102a6eaaf04a",
+     "title": "Die Lieder aus dem Notenbuch der Anna Magdalena Bach: VII, Erbauliche Gedanken eines Tabakrauchers, BWV 515"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Die Lieder aus dem Notenbuch der Anna Magdalena Bach: VII, Erbauliche Gedanken eines Tabakrauchers, BWV 515",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "5510c68c-6afc-4180-99fd-102a6eaaf04a",
+     "title": "Die Lieder aus dem Notenbuch der Anna Magdalena Bach: VII, Erbauliche Gedanken eines Tabakrauchers, BWV 515"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "516",
+   "id": "818ded5c-baa7-4ca2-ad0c-e468f7de930c",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "818ded5c-baa7-4ca2-ad0c-e468f7de930c",
+     "title": "Aria “Warum betrübst du dich”, BWV 516"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Aria “Warum betrübst du dich”, BWV 516",
+   "key": "F minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "818ded5c-baa7-4ca2-ad0c-e468f7de930c",
+     "title": "Aria “Warum betrübst du dich”, BWV 516"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "517",
+   "id": "a97d6eea-cbd2-4e8b-a709-22d8fe2595a9",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "a97d6eea-cbd2-4e8b-a709-22d8fe2595a9",
+     "title": "Die Lieder aus dem Notenbuch der Anna Magdalena Bach: “Wie wohl ist mir, o Freund der Seelen”, BWV 517"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Die Lieder aus dem Notenbuch der Anna Magdalena Bach: “Wie wohl ist mir, o Freund der Seelen”, BWV 517",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "a97d6eea-cbd2-4e8b-a709-22d8fe2595a9",
+     "title": "Die Lieder aus dem Notenbuch der Anna Magdalena Bach: “Wie wohl ist mir, o Freund der Seelen”, BWV 517"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "519",
+   "id": "e7315916-1486-43b0-a6b1-343b59d29846",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "e7315916-1486-43b0-a6b1-343b59d29846",
+     "title": "Hier lieg' ich nun, BWV 519"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Hier lieg' ich nun, BWV 519",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e7315916-1486-43b0-a6b1-343b59d29846",
+     "title": "Hier lieg' ich nun, BWV 519"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "520",
+   "id": "f0e516c3-5c88-4839-8159-089f4489181a",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "f0e516c3-5c88-4839-8159-089f4489181a",
+     "title": "Das walt' mein Gott, BWV 520"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Das walt' mein Gott, BWV 520",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "f0e516c3-5c88-4839-8159-089f4489181a",
+     "title": "Das walt' mein Gott, BWV 520"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "521",
+   "id": "5954f4e1-7b5b-4a91-9d41-b2acc02c3b7c",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "5954f4e1-7b5b-4a91-9d41-b2acc02c3b7c",
+     "title": "Gott mein Herz dir Dank, BWV 521"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Gott mein Herz dir Dank, BWV 521",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "5954f4e1-7b5b-4a91-9d41-b2acc02c3b7c",
+     "title": "Gott mein Herz dir Dank, BWV 521"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "522",
+   "id": "e0bb25d0-db4a-4dd6-9fc0-bc551532b1e0",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "e0bb25d0-db4a-4dd6-9fc0-bc551532b1e0",
+     "title": "Meine Seele, lass es gehen, BWV 522"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Meine Seele, lass es gehen, BWV 522",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e0bb25d0-db4a-4dd6-9fc0-bc551532b1e0",
+     "title": "Meine Seele, lass es gehen, BWV 522"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "523",
+   "id": "a2e139ad-5ec1-485e-a41f-3c67a9e91dd3",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "a2e139ad-5ec1-485e-a41f-3c67a9e91dd3",
+     "title": "Ich gnuege mich an meinem Stande, BWV 523"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Ich gnuege mich an meinem Stande, BWV 523",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "a2e139ad-5ec1-485e-a41f-3c67a9e91dd3",
+     "title": "Ich gnuege mich an meinem Stande, BWV 523"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "524",
+   "id": "d2840bde-227e-3f84-93f2-e7ea511bfee2",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d2840bde-227e-3f84-93f2-e7ea511bfee2",
+     "title": "Quodlibet, BWV 524"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Quodlibet, BWV 524",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d2840bde-227e-3f84-93f2-e7ea511bfee2",
+     "title": "Quodlibet, BWV 524"
+    }
+   ],
+   "sections": []
+  }
+ ]
+}
