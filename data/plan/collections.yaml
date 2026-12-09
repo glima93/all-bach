@@ -121,5 +121,5 @@ collections:
    note: "Bist du bei mir (508, by Stölzel) and the Anna Magdalena Notebook songs"}
 - {id: canons, title: "Canons", chapter: Late contrapuntal works, bwv: ["1072-1078", "1086", "1087"], mode: open, wave: 3, run: 36, status: queued,
    note: "1087: the fourteen canons on the Goldberg ground"}
-- {id: additions, title: "Later additions and fragments", chapter: Additions, bwv: ["1081-1084", "1088", "1089", "1122-1127"], mode: open, wave: 3, run: 36, status: queued,
+- {id: additions, title: "Later additions and fragments", chapter: Additions, bwv: ["1081-1084", "1088", "1089", "1122-1127"], mode: open, wave: 3, run: 36, status: collected,
    note: "1127 Alles mit Gott (found 2005); 1083 Tilge, Höchster (after Pergolesi)"}

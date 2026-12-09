@@ -1,0 +1,358 @@
+{
+ "collection": "additions",
+ "collector": 8,
+ "taken": "2026-12-09",
+ "recordings": 177,
+ "performances": 22,
+ "works": [
+  {
+   "bwv": "1081",
+   "id": "1606a7f7-aa65-3123-aa63-06be9d60239d",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "1606a7f7-aa65-3123-aa63-06be9d60239d",
+     "title": "Credo in unum Deum, BWV 1081"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Credo in unum Deum, BWV 1081",
+   "key": "F major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1606a7f7-aa65-3123-aa63-06be9d60239d",
+     "title": "Credo in unum Deum, BWV 1081"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1082",
+   "id": "25100a97-354a-350c-bc50-2ef2741c1be3",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "25100a97-354a-350c-bc50-2ef2741c1be3",
+     "title": "Suscepit Israel puerum suum, BWV 1082"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Suscepit Israel puerum suum, BWV 1082",
+   "key": "E minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "25100a97-354a-350c-bc50-2ef2741c1be3",
+     "title": "Suscepit Israel puerum suum, BWV 1082"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1083",
+   "id": "ff33d7d5-4cc1-4390-b438-d7cf6a481172",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "ff33d7d5-4cc1-4390-b438-d7cf6a481172",
+     "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\"",
+   "key": null,
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "7c6ac70f-293f-319c-b2d8-d851e3cf75a9",
+     "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\": Versus 1 (Sopran, Alt) \"Tilge, Höchster meine Sünden\""
+    },
+    {
+     "id": "3949bb0d-038a-3cc3-bbba-0d2c9540f153",
+     "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\": Versus 2 (Sopran) \"Ist mein Herz in Missetaten\""
+    },
+    {
+     "id": "18a640f3-22b4-32ad-b6c4-d660664a8fc4",
+     "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\": Versus 3 (Sopran, Alt) \"Missetaten, die mich drücken\""
+    },
+    {
+     "id": "97578493-318a-34bb-a963-81967f1303e6",
+     "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\": Versus 4 (Alt) \"Dich erzürnt mein Tun und Lassen\""
+    },
+    {
+     "id": "46f4f9be-1539-3496-9af2-aae8449aad2a",
+     "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\": Versus 5 & 6 (Sopran, Alt) \"Wer wird seine Schuld verneinen\""
+    },
+    {
+     "id": "4517f31e-a933-313d-9b97-d697daffde1d",
+     "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\": Versus 7 (Sopran, Alt) \"Sieh! ich bin in Sünd empfangen\""
+    },
+    {
+     "id": "f04e8e97-d7d6-3671-a2b0-344d8b920836",
+     "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\": Versus 8 (Sopran) \"Sieh, du willst die Wahrheit haben\""
+    },
+    {
+     "id": "7d45ae6f-653a-3343-b01a-dcbe27903a16",
+     "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\": Versus 9 (Alt) \"Wasche mich doch rein von Sünden\""
+    },
+    {
+     "id": "30a058fe-236e-3320-a3a8-e603b2c823fd",
+     "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\": Versus 10 (Sopran, Alt) \"Laß mich Freud und Wonne spüren\""
+    },
+    {
+     "id": "ffd5f248-3e0a-3ed9-bf84-293a5aab94f5",
+     "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\": Versus 11-15 (Sopran, Alt) \"Schaue nicht auf meine Sünden\""
+    },
+    {
+     "id": "d354e060-2e26-386e-b9cc-cfdb1f455d57",
+     "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\": Versus 16 (Alt) \"Öffne Lippen, Mund und Seele\""
+    },
+    {
+     "id": "d72d1c1f-c465-3df1-8654-f7573c651b35",
+     "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\": Versus 17 & 18 (Sopran, Alt) \"Denn du willst kein Opfer haben\""
+    },
+    {
+     "id": "18413997-bf73-3d12-be61-f230d082806a",
+     "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\": Versus 19 & 20 (Sopran, Alt) \"Laß dein Zion blühend dauern\""
+    },
+    {
+     "id": "721bd4de-123a-4160-8fd5-5353293b7024",
+     "title": "Motette, BWV 1083 \"Tilge, Höchster, meine Sünden\": XIV. (Sopran, Alt) \"Amen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1088",
+   "id": "662fbfc6-7898-31ab-90dd-c93573d48879",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "662fbfc6-7898-31ab-90dd-c93573d48879",
+     "title": "So heb ich denn mein Auge sehnlich auf, BWV 1088"
+    }
+   ],
+   "ambiguous": false,
+   "title": "So heb ich denn mein Auge sehnlich auf, BWV 1088",
+   "key": "G minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "662fbfc6-7898-31ab-90dd-c93573d48879",
+     "title": "So heb ich denn mein Auge sehnlich auf, BWV 1088"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1089",
+   "id": "3feaf619-1452-4de4-9820-82f2b0e7003f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "3feaf619-1452-4de4-9820-82f2b0e7003f",
+     "title": "Choralsatz, BWV 1089 \"Da Jesus an dem Kreuze stund\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 1089 \"Da Jesus an dem Kreuze stund\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "3feaf619-1452-4de4-9820-82f2b0e7003f",
+     "title": "Choralsatz, BWV 1089 \"Da Jesus an dem Kreuze stund\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1122",
+   "id": "4fd4787e-ad66-3026-ad9a-35ff0d0986f7",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "4fd4787e-ad66-3026-ad9a-35ff0d0986f7",
+     "title": "Choralsatz, BWV 1122 \"Denket doch, ihr Menschenkinder\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 1122 \"Denket doch, ihr Menschenkinder\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "4fd4787e-ad66-3026-ad9a-35ff0d0986f7",
+     "title": "Choralsatz, BWV 1122 \"Denket doch, ihr Menschenkinder\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1123",
+   "id": "6e0a1149-bdfc-4d17-9c92-16c1a2228edf",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "6e0a1149-bdfc-4d17-9c92-16c1a2228edf",
+     "title": "Choralsatz, BWV 1123 \"Wo Gott zum Haus nicht gibt sein Gunst\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 1123 \"Wo Gott zum Haus nicht gibt sein Gunst\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "6e0a1149-bdfc-4d17-9c92-16c1a2228edf",
+     "title": "Choralsatz, BWV 1123 \"Wo Gott zum Haus nicht gibt sein Gunst\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1124",
+   "id": "b0f6cb5e-c651-3c0f-97e0-0d466a0a7cc5",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b0f6cb5e-c651-3c0f-97e0-0d466a0a7cc5",
+     "title": "Choralsatz, BWV 1124 \"Ich ruf zu dir, Herr Jesu Christ\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 1124 \"Ich ruf zu dir, Herr Jesu Christ\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b0f6cb5e-c651-3c0f-97e0-0d466a0a7cc5",
+     "title": "Choralsatz, BWV 1124 \"Ich ruf zu dir, Herr Jesu Christ\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1125",
+   "id": "9abeb9b2-f7ba-3761-a2e1-f3b55190d01a",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "9abeb9b2-f7ba-3761-a2e1-f3b55190d01a",
+     "title": "Choralsatz, BWV 1125 \"O Gott, du frommer Gott\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 1125 \"O Gott, du frommer Gott\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "9abeb9b2-f7ba-3761-a2e1-f3b55190d01a",
+     "title": "Choralsatz, BWV 1125 \"O Gott, du frommer Gott\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1126",
+   "id": "90f5f3d7-365c-3fed-9f60-c4be27e19353",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "90f5f3d7-365c-3fed-9f60-c4be27e19353",
+     "title": "Choralsatz, BWV 1126 \"Lobet Gott, unsern Herren\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Choralsatz, BWV 1126 \"Lobet Gott, unsern Herren\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "90f5f3d7-365c-3fed-9f60-c4be27e19353",
+     "title": "Choralsatz, BWV 1126 \"Lobet Gott, unsern Herren\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1127",
+   "id": "bf1ed84e-19db-4832-a85e-520246990212",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "bf1ed84e-19db-4832-a85e-520246990212",
+     "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\"",
+   "key": null,
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "c87f18b2-9dfe-413d-8a69-97e2b3600089",
+     "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": I. \"Alles mit Gott und nichts ohn' ihn wird einher Wundersegen ziehn\""
+    },
+    {
+     "id": "74aef24b-3fab-453e-968d-2921491ba391",
+     "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": II. \"Alles mit Gott und nichts ohn' ihn wird einher Jesus Segen ziehn\""
+    },
+    {
+     "id": "de7b5c40-f1e9-447b-b9f8-1c5ec191a604",
+     "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": III. \"Alles mit Gott und nichts ohn' ihn wird einher Landessegen ziehn\""
+    },
+    {
+     "id": "bf0477a5-7299-424e-8e90-f0854d6489a0",
+     "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": IV. \"Alles mit Gott und nichts ohn' ihn wird einher Himmelssegen ziehn\""
+    },
+    {
+     "id": "1de131a9-dcdb-4bc8-a6d9-7f89360e0125",
+     "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": V. \"Alles mit Gott und nichts ohn' ihn wird einher edlen Segen ziehn\""
+    },
+    {
+     "id": "9a625067-27ca-4c5e-b835-dc240ee8000d",
+     "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": VI. \"Alles mit Gott und nichts ohn' ihn wird einher Lebens-Segen ziehn\""
+    },
+    {
+     "id": "d2e83d28-53c5-49ca-8906-063ebc3ff7de",
+     "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": VII. \"Alles mit Gott und nichts ohn' ihn wird einher manchen Segen ziehn\""
+    },
+    {
+     "id": "d40abfe9-5402-4ac5-8c7a-5c269c13e09d",
+     "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": VIII. \"Alles mit Gott und nichts ohn' ihn wird einher ew'gen Segen ziehn\""
+    },
+    {
+     "id": "5d419cff-551c-4a13-9b9a-963e4d132eb8",
+     "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": IX. \"Alles mit Gott und nichts ohn' ihn wird einher reichen Segen ziehn\""
+    },
+    {
+     "id": "621ddf70-b1e4-49a1-abd4-e55b2a34a094",
+     "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": X. \"Alles mit Gott und nichts ohn' ihn wird einher neuen Segen ziehn\""
+    },
+    {
+     "id": "5b353659-9fb0-46fc-8d82-843096d152bd",
+     "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": XI. \"Alles mit Gott und nichts ohn' ihn wird einher Seelensegen ziehn\""
+    },
+    {
+     "id": "df9fa0b2-a747-4f6a-801e-de0aacde5611",
+     "title": "Aria, BWV 1127 \"Alles mit Gott und nichts ohn' ihn\": XII. \"Alles mit Gott und nichts ohn' ihn wird einher tausend Segen ziehn\""
+    }
+   ],
+   "sections": []
+  }
+ ]
+}
