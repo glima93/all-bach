@@ -1,7 +1,7 @@
-id: hilde-rossel-majdan-undated
+id: hugues-cuenod-undated
 performers:
-- name: Hilde Rössel-Majdan
-  role: contralto
+- name: Hugues Cuénod
+  role: tenor
 - name: Richard Harand
   role: cello
 - name: Franz Holetschek
@@ -15,12 +15,12 @@ recorded:
 released: 2018
 original_label: null
 works:
-- {bwv: '497', complete: true}
+- {bwv: '511', complete: true}
 links:
 - platform: musicbrainz
   kind: release
-  url: https://musicbrainz.org/release/89901625-92ec-4b8a-bc50-bc0b8309e592
-  title: BACH 333 Schemelli Gesangbuch
+  url: https://musicbrainz.org/release/d996abaa-ce14-45c7-944a-9c62adee19fe
+  title: Bach 333 - J.S. Bach The New Complete Edition
 status: draft
 help_wanted:
 - Recording year
@@ -28,5 +28,5 @@ help_wanted:
 - Streaming links (Spotify, Apple Music, YouTube …)
 notes: null
 musicbrainz:
-  artist: 8eb9e349-c0b1-4785-aae4-46150d231c02
-  recordings: [c42fc585-be20-4451-8d5f-1ae1253dc09b]
+  artist: 850a7381-6f61-486a-8b05-7b8e350a0138
+  recordings: [eb3b3002-c9e0-41c8-95c3-698c628b1d68]

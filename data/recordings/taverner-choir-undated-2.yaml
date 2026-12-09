@@ -1,13 +1,11 @@
-id: the-taverner-choir-undated
+id: taverner-choir-undated-2
 performers:
-- name: The Taverner Choir, Consort & Players
-  role: orchestra
-- name: Andrew Parrott
-  role: conductor
 - name: Taverner Choir
   role: choir
 - name: Taverner Players
   role: orchestra
+- name: Andrew Parrott
+  role: conductor
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false

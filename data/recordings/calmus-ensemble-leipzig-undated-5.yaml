@@ -1,8 +1,6 @@
 id: calmus-ensemble-leipzig-undated-5
 performers:
 - name: Calmus Ensemble Leipzig
-  role: ensemble
-- name: Calmus Ensemble
   role: choir
 instrument: voices-and-instruments
 performance_practice: unknown
@@ -31,7 +29,8 @@ help_wanted:
 - Recording year
 - Recording place
 - Streaming links (Spotify, Apple Music, YouTube …)
-notes: null
+notes: 'A choir''s ''Dir, dir, Jehova, will ich singen'': possibly the four-part setting BWV 299; MusicBrainz links
+  the Schemelli song BWV 452. Kept as MusicBrainz links it, with this note asking for a check.'
 musicbrainz:
   artist: b75a3d00-c21c-48d6-a73a-fdd1b3474e06
   recordings: [2be0ee18-1fe7-41b3-a7bf-e1928f1510b4, 5c9b53fb-c19a-4f64-b182-8bfb31996b64, 5dd0f1fc-e134-44d7-95d5-f771e9f52829,

@@ -1,14 +1,17 @@
 id: placido-domingo-undated
 performers:
-- name: Placido Domingo
-  role: voices and instruments
-- name: Marcello Viotti
-  role: conductor
+- name: Plácido Domingo
+  role: tenor
+- name: Sissel
+  role: voice
 - name: Orchestra Sinfonica di Milano Giuseppe Verdi
   role: orchestra
+- name: Marcello Viotti
+  role: conductor
 instrument: voices-and-instruments
 performance_practice: unknown
-arrangement: false
+arrangement: true
+arranger: null
 recorded:
   years: []
   place: Auditorium di Milano

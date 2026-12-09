@@ -6,11 +6,10 @@ performers:
   role: soprano
 - name: László Kovács
   role: conductor
-- name: Kovács László
-  role: conductor
 instrument: voices-and-instruments
 performance_practice: unknown
-arrangement: false
+arrangement: true
+arranger: null
 recorded:
   years: []
   place: null

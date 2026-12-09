@@ -2,10 +2,24 @@ id: capella-fidicinia-leipzig-undated-5
 performers:
 - name: Capella Fidicinia Leipzig
   role: ensemble
-- name: Hans Grüss
-  role: performer
 - name: Hans Grüß
   role: conductor
+- name: Peter Schreier
+  role: tenor
+- name: Gisela Burkhardt
+  role: soprano
+- name: Werner Marschall
+  role: alto
+- name: Ekkehard Wagner
+  role: tenor
+- name: Günther Schmidt
+  role: bass
+- name: Walter Heinz Bernstein
+  role: harpsichord
+- name: Siegfried Pank
+  role: viola da gamba
+- name: Achim Beyer
+  role: violone
 instrument: voices-and-instruments
 performance_practice: historical
 arrangement: false
@@ -16,8 +30,11 @@ released: 1984
 original_label: null
 works:
 - {bwv: '508', complete: true}
+- {bwv: '509', complete: true}
+- {bwv: '511', complete: true}
 - {bwv: '513', complete: true}
 - {bwv: '516', complete: true}
+- {bwv: '517', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -31,4 +48,6 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 0480f55d-c416-4537-91bd-fac323b5f78e
-  recordings: [14e0b469-f46c-4220-92a3-d3258f428c1b, 2dee0f19-fdea-4b6e-b92d-0be5fda7f6a1, 67b6e6c9-3d67-4aa3-8324-f33b1f0e5cfd]
+  recordings: [14e0b469-f46c-4220-92a3-d3258f428c1b, 2dee0f19-fdea-4b6e-b92d-0be5fda7f6a1, 67b6e6c9-3d67-4aa3-8324-f33b1f0e5cfd,
+    70adfea2-7a22-4ddb-afd0-31649108899e, b215ffe5-1668-43d5-bd02-101f28a9a1a2, ccdae5d8-972e-4159-899f-066cb222313c,
+    fb2a5247-416e-424f-b797-69c681463d20]

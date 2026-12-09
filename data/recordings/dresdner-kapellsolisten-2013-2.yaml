@@ -6,7 +6,8 @@ performers:
   role: conductor
 instrument: voices-and-instruments
 performance_practice: unknown
-arrangement: false
+arrangement: true
+arranger: null
 recorded:
   years: [2013]
   place: Villa Hügel

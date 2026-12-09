@@ -1,0 +1,30 @@
+id: elisabeth-speiser-undated
+performers:
+- name: Elisabeth Speiser
+  role: soprano
+- name: Hedwig Bilgram
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Plenarsaal der Akademie der Wissenschaften
+released: 2018
+original_label: null
+works:
+- {bwv: '512', complete: true}
+- {bwv: '517', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d996abaa-ce14-45c7-944a-9c62adee19fe
+  title: Bach 333 - J.S. Bach The New Complete Edition
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4192676f-87a1-4458-bfff-7494139506ba
+  recordings: [0ef3cf45-c7e3-40c5-83f2-a728271630ce, efa95739-e4ec-4a4a-a45d-41c241f86183]

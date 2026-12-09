@@ -18,7 +18,8 @@ performers:
   role: viola da gamba
 instrument: voices-and-instruments
 performance_practice: historical
-arrangement: false
+arrangement: true
+arranger: null
 recorded:
   years: [1991]
   place: St. Andrew's Church

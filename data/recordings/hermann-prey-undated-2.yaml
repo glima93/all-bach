@@ -1,29 +1,32 @@
-id: emily-gray-undated
+id: hermann-prey-undated-2
 performers:
-- name: Emily Gray
-  role: voice
+- name: Hermann Prey
+  role: baritone
+- name: Marçal Cervera
+  role: viola da gamba
+- name: Leonard Hokanson
+  role: harpsichord
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: false
 recorded:
   years: []
   place: null
-released: 2003
+released: 1993
 original_label: null
 works:
 - {bwv: '508', complete: true}
 links:
 - platform: musicbrainz
   kind: release
-  url: https://musicbrainz.org/release/4c956703-bc9c-4c37-bdfd-d08533e4c6d5
-  title: Classical Brit Awards
+  url: https://musicbrainz.org/release/66297751-37c2-48ef-9c07-f31f56eaab29
+  title: Sacred Songs
 status: draft
 help_wanted:
 - Recording year
-- Check whether this is the same performance as another entry by this performer
 - Recording place
 - Streaming links (Spotify, Apple Music, YouTube …)
 notes: null
 musicbrainz:
-  artist: 7f72e2f2-f40d-46e0-b066-a26cc7617181
-  recordings: [2cc69a6a-531c-48e5-a6a0-f42c3edb5a94]
+  artist: fd1ad2b5-93bd-4bf2-b416-324b5d33e41d
+  recordings: [92423c77-4d8d-4b59-ab33-ffdcee3cb71b]

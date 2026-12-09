@@ -31,7 +31,7 @@ performance_practice: unknown
 arrangement: false
 recorded:
   years: [1998, 1999]
-  place: Stadthalle Sindelfingen; Jesuitenkirche
+  place: Stadthalle Sindelfingen
 released: 2000
 original_label: null
 works:
@@ -43,20 +43,17 @@ works:
 - {bwv: '444', complete: true}
 - {bwv: '445', complete: true}
 - {bwv: '446', complete: true}
-- {bwv: '447', complete: true}
 - {bwv: '448', complete: true}
 - {bwv: '449', complete: true}
 - {bwv: '450', complete: true}
 - {bwv: '451', complete: true}
 - {bwv: '452', complete: true}
-- {bwv: '453', complete: true}
 - {bwv: '455', complete: true}
 - {bwv: '456', complete: true}
 - {bwv: '457', complete: true}
 - {bwv: '458', complete: true}
 - {bwv: '459', complete: true}
 - {bwv: '460', complete: true}
-- {bwv: '461', complete: true}
 - {bwv: '462', complete: true}
 - {bwv: '463', complete: true}
 - {bwv: '464', complete: true}
@@ -65,10 +62,8 @@ works:
 - {bwv: '467', complete: true}
 - {bwv: '468', complete: true}
 - {bwv: '469', complete: true}
-- {bwv: '470', complete: true}
 - {bwv: '471', complete: true}
 - {bwv: '472', complete: true}
-- {bwv: '473', complete: true}
 - {bwv: '474', complete: true}
 - {bwv: '475', complete: true}
 - {bwv: '477', complete: true}
@@ -82,25 +77,19 @@ works:
 - {bwv: '485', complete: true}
 - {bwv: '486', complete: true}
 - {bwv: '487', complete: true}
-- {bwv: '488', complete: true}
 - {bwv: '489', complete: true}
 - {bwv: '490', complete: true}
 - {bwv: '491', complete: true}
 - {bwv: '492', complete: true}
 - {bwv: '493', complete: true}
 - {bwv: '494', complete: true}
-- {bwv: '495', complete: true}
-- {bwv: '496', complete: true}
 - {bwv: '497', complete: true}
 - {bwv: '498', complete: true}
-- {bwv: '499', complete: true}
 - {bwv: '500', complete: true}
-- {bwv: '501', complete: true}
 - {bwv: '502', complete: true}
 - {bwv: '503', complete: true}
 - {bwv: '504', complete: true}
 - {bwv: '505', complete: true}
-- {bwv: '506', complete: true}
 - {bwv: '507', complete: true}
 links:
 - platform: musicbrainz

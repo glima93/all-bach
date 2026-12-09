@@ -1625,10 +1625,11 @@ INSTRUMENTS = {
     "treble recorder": "recorder", "oboe": "oboe", "baroque oboe": "oboe",
     "bass viol": "viola-da-gamba", "treble recorder / alto recorder": "recorder",
 }
-SAME_PERSON = {"鈴木雅明": "Masaaki Suzuki", "Александр Титов": "Alexander Titov", "정명훈": "Myung-Whun Chung", "寺神戸亮": "Ryo Terakado"}
+SAME_PERSON = {"Kovács László": "László Kovács", "Leonardo García-Alarcón": "Leonardo García Alarcón", "鈴木雅明": "Masaaki Suzuki", "Александр Титов": "Alexander Titov", "정명훈": "Myung-Whun Chung", "寺神戸亮": "Ryo Terakado"}
 # One group credited under two or more names on one recording (local-language names, old and new names, an
 # umbrella credit next to the group's own), run 30. The first one credited stays.
 GROUP_ALIASES = [
+    ("Tampere Filharmonia", "Tampereen kaupunginorkesteri"),  # run 35
     ("Chamber Orchestra of the Warsaw Philharmonic", "Orkiestra Kameralna Filharmonii Narodowej"),
     ("Failoni Chamber Orchestra", "Failoni Kamarazenekar", "Budapest Failoni Chamber Orchestr", "Budapest Failoni Chamber Orchestra"),
     ("Hungarian Radio Choir", "Magyar Rádió énekkara", "Magyar Rádió és Televízió énekkara"),
@@ -1765,6 +1766,9 @@ SNAPSHOT_BWVS: set[str] = set()  # the works of the snapshot being imported, set
 # performer with no credit at all who is not a choir (a jazz trumpeter, a pan flutist, a pianist's Notebook album).
 SONG_SNAPSHOTS = {"schemelli", "songs-arias"}
 SONG_MODE: list[bool] = [False]  # set in main()
+# Run 35 (checker): a modern orchestra with a singer plays an orchestration of a song too; Rilling's Bach-Collegium is
+# credited from the album on his Schemelli discs and plays the continuo, as the period groups do.
+SONG_CONTINUO_GROUPS = re.compile(r"bach.collegium stuttgart", re.I)
 SINGING_ROLES = re.compile(r"soprano|alto|tenor|bass(?!oon)|baritone|counter|treble|voice|vocal|choir|chorus|mezzo|contralto", re.I)
 GROUP_NAME = re.compile(r"\bensemble\b|orchest|consort|collegium|camerata|soloists|sinfonia", re.I)
 # Release titles that mean an arrangement (film and game soundtracks, lessons, nursery and relaxation albums).
@@ -2672,6 +2676,98 @@ OVERRIDE_BY_SNAPSHOT.setdefault("songs-arias", {}).update({
         "Tragicomedia (Stubbs, Lawrence-King, Headley) is a period group (as in run 34)"),
 })
 
+# Run 35: the checker's findings, settled at Gonçalo's request (9 Dec 2026).
+EXCLUDE_BY_SNAPSHOT.setdefault("four-part-chorales", {}).update({
+    "0153b8a2-f3a5-4262-a4c0-397d4334ef92": "Georg Jelden (tenor) and Heinz Schnauffer (organ), Bach Edition Vol. 2: the Schemelli songs 'Ich bin ja, Herr, in deiner Macht' (BWV 464) and 'Seelenbräutigam' (BWV 496), which MusicBrainz links to the four-part chorales BWV 345 and 361; filed in georg-jelden-1974-2 (checker, run 35)",
+    "1f17d060-dd0d-4b05-8a9c-dd0fde2b9e72": "Georg Jelden (tenor) and Heinz Schnauffer (organ), Bach Edition Vol. 2: Schemelli songs linked to the four-part chorales; filed in georg-jelden-1974-2 (checker, run 35)",
+})
+EXCLUDE_BY_SNAPSHOT.setdefault("church-cantatas-3", {}).update({
+    "4f3e459d-56bd-48a1-afb6-a90492212650": "Jochen Kowalski's Christmas album: 'Ich freue mich in dir' is the Schemelli song BWV 465, not the opening chorus of cantata BWV 133; filed in philharmonic-art-ensemble-undated-2 (checker, run 35)",
+})
+EXCLUDE_BY_SNAPSHOT.setdefault("schemelli", {}).update({
+    "44aa6bec-7855-4e7e-9ad1-3ee6901faa04": "BWV 501: Rilling's A Book of Chorale-Settings: the only recording MusicBrainz links to this song is already filed under a four-part chorale (gachinger-kantorei-stuttgart-1998-2) or Gnann's organ partita (gerhard-gnann-1999-4); a recording is filed once (checker, run 35)",
+    "8ab52e68-7a13-49d7-b073-4775bd0fdbb7": "BWV 447: Rilling's A Book of Chorale-Settings: the only recording MusicBrainz links to this song is already filed under a four-part chorale (gachinger-kantorei-stuttgart-1998-2) or Gnann's organ partita (gerhard-gnann-1999-4); a recording is filed once (checker, run 35)",
+    "b7775757-507c-4c6a-8ebe-6d7b07f8686a": "BWV 453: Rilling's A Book of Chorale-Settings: the only recording MusicBrainz links to this song is already filed under a four-part chorale (gachinger-kantorei-stuttgart-1998-2) or Gnann's organ partita (gerhard-gnann-1999-4); a recording is filed once (checker, run 35)",
+    "77b335f0-53d0-45ad-8c8c-a312da96ebca": "BWV 461: Rilling's A Book of Chorale-Settings: the only recording MusicBrainz links to this song is already filed under a four-part chorale (gachinger-kantorei-stuttgart-1998-2) or Gnann's organ partita (gerhard-gnann-1999-4); a recording is filed once (checker, run 35)",
+    "bf18e73c-690e-4b1d-b697-4af88480485d": "BWV 470: Rilling's A Book of Chorale-Settings: the only recording MusicBrainz links to this song is already filed under a four-part chorale (gachinger-kantorei-stuttgart-1998-2) or Gnann's organ partita (gerhard-gnann-1999-4); a recording is filed once (checker, run 35)",
+    "a279b4e7-bbf1-47e9-851f-81d4d8219016": "BWV 473: Rilling's A Book of Chorale-Settings: the only recording MusicBrainz links to this song is already filed under a four-part chorale (gachinger-kantorei-stuttgart-1998-2) or Gnann's organ partita (gerhard-gnann-1999-4); a recording is filed once (checker, run 35)",
+    "a0104a90-7e94-493c-956b-f5f658f8974c": "BWV 488: Rilling's A Book of Chorale-Settings: the only recording MusicBrainz links to this song is already filed under a four-part chorale (gachinger-kantorei-stuttgart-1998-2) or Gnann's organ partita (gerhard-gnann-1999-4); a recording is filed once (checker, run 35)",
+    "7482818a-14e1-4938-9714-29eaefaacdcb": "BWV 495: Rilling's A Book of Chorale-Settings: the only recording MusicBrainz links to this song is already filed under a four-part chorale (gachinger-kantorei-stuttgart-1998-2) or Gnann's organ partita (gerhard-gnann-1999-4); a recording is filed once (checker, run 35)",
+    "2c9c2bed-42c0-4bbe-be1c-e74947fe2cdf": "BWV 496: Rilling's A Book of Chorale-Settings: the only recording MusicBrainz links to this song is already filed under a four-part chorale (gachinger-kantorei-stuttgart-1998-2) or Gnann's organ partita (gerhard-gnann-1999-4); a recording is filed once (checker, run 35)",
+    "b55b0eaa-2389-407e-9855-465267a59eb4": "BWV 506: Rilling's A Book of Chorale-Settings: the only recording MusicBrainz links to this song is already filed under a four-part chorale (gachinger-kantorei-stuttgart-1998-2) or Gnann's organ partita (gerhard-gnann-1999-4); a recording is filed once (checker, run 35)",
+    "87473c7f-fe67-4c29-9919-feb9621aa16c": "BWV 499: Rilling's A Book of Chorale-Settings: the only recording MusicBrainz links to this song is already filed under a four-part chorale (gachinger-kantorei-stuttgart-1998-2) or Gnann's organ partita (gerhard-gnann-1999-4); a recording is filed once (checker, run 35)",
+    "ef5eeffc-e585-46d2-99ff-2f6d3e6b6c88": "Ameling's Notenbüchlein (Telefunken, 1966): 'Dir, dir, Jehova' in the Notebook is BWV 299, and this recording is already filed under it (elly-ameling-1966) (checker, run 35)",
+    "57dd94b6-896f-4c1d-8cba-4838bf9086b3": "BCJ's Vocal Works: the only recording MusicBrainz links to BWV 479 here is already filed under the four-part chorales (aki-matsui-2022-2); a recording is filed once (checker, run 35)",
+})
+JOIN_BY_SNAPSHOT.setdefault("schemelli", {}).update({
+    "2b19f5ed-0bf3-462b-9a8f-e7074c214701": ("f3f70dde-f6d7-4702-b684-6ac5f398a033", "Stutzmann and Orfeo 55's 'Vergiss mein nicht' (2012): Une cantate imaginaire and Bach 333 hold the same recording (checker, run 35)"),
+    "3b9b512c-57a6-417f-ac78-d599e406fda2": ("a8f81cea-5db8-4f82-965b-12bc2d81397c", "Classic FM: Music for Our Time reissues a song of Mertens and Koopman's Bach 2000 set (checker, run 35)"),
+})
+JOIN_BY_SNAPSHOT["schemelli"]["c42fc585-be20-4451-8d5f-1ae1253dc09b"] = ("7a57c56e-0bee-4705-8ef0-a294aaaf1f9b",
+    "BACH 333 Schemelli Gesangbuch reissues a song of Rössel-Majdan, Harand and Holetschek's set in the Bach 333 box (checker, run 35)")
+JOIN_BY_SNAPSHOT.setdefault("songs-arias", {}).update({
+    **{x: ("14e0b469-f46c-4220-92a3-d3258f428c1b", "Capella Fidicinia Leipzig with Grüß: Kammermusik 4, Eine Hausmusik bei Bach and Christmas Music hold one Eterna set of the Notebook songs (Schreier, Burkhardt; Bernstein, Pank, Beyer) (checker, run 35)")
+       for x in ("b215ffe5-1668-43d5-bd02-101f28a9a1a2", "70adfea2-7a22-4ddb-afd0-31649108899e", "fb2a5247-416e-424f-b797-69c681463d20", "ccdae5d8-972e-4159-899f-066cb222313c")},
+    **{x: ("91fdfa00-434a-47b0-af31-34be3661978f", "Kiri Te Kanawa's 'Bist du bei mir' with the ECO, Barry Rose and Bowers-Broadbent: the #1 Bach Album and Baroque for Brides To Be reissue it (checker, run 35)")
+       for x in ("340c7464-7eba-4bde-8592-620dc4f4acd1", "bd14aed7-39da-4cae-8f3d-1a92895face6")},
+    "2cc69a6a-531c-48e5-a6a0-f42c3edb5a94": ("7ea12e7b-c36b-4f55-a370-5af18c44685a", "Emily Gray's 'Bist du bei mir': the Classical Brit Awards compilation reissues her 2002 recording (checker, run 35)"),
+    "a1e082f2-3a01-4fad-84c7-8f49af08d260": ("4a19693b-2403-4caa-9c66-afc53c1ee301", "Guilleaume and Neumeyer's 'Bist du bei mir': the compilation reissues their Notebook songs; the 'piano' credit is the compilation's (checker, run 35)"),
+})
+OVERRIDE_BY_SNAPSHOT["schemelli"].update({
+    "0c6881cc-6e18-4036-8cbd-8be15869cd8a": ({"movements": ['439:0', '440:0', '441:0', '442:0', '443:0', '444:0', '445:0', '446:0', '447:0', '448:0', '449:0', '450:0', '451:0', '452:0', '453:0', '455:0', '456:0', '457:0', '458:0', '459:0', '460:0', '461:0', '462:0', '463:0', '464:0', '465:0', '466:0', '467:0', '468:0', '469:0', '470:0', '471:0', '472:0', '474:0', '475:0', '476:0', '477:0', '478:0', '479:0', '480:0', '481:0', '482:0', '483:0', '484:0', '485:0', '486:0', '487:0', '488:0', '489:0', '491:0', '492:0', '493:0', '494:0', '495:0', '496:0', '498:0', '499:0', '500:0', '501:0', '502:0', '503:0', '505:0', '506:0', '507:0']},
+        "Jelden's Schemelli songs: 'Ich bin ja, Herr, in deiner Macht' is linked in MusicBrainz to the four-part chorale BWV 345 (excluded there), so BWV 464 is added (checker, run 35)"),
+    "f3f70dde-f6d7-4702-b684-6ac5f398a033": ({"performance_practice": "historical", "performers": [{"name": "Nathalie Stutzmann", "role": "contralto"},
+            {"name": "Orfeo 55", "role": "orchestra"}, {"name": "Michele Pasotti", "role": "lute"}]},
+        "Stutzmann sings and directs Orfeo 55, a period group; Pasotti is its lutenist (checker, run 35)"),
+    "a8f81cea-5db8-4f82-965b-12bc2d81397c": ({"performance_practice": "historical"}, "Koopman with Jaap ter Linden (baroque cello): period continuo (checker, run 35)"),
+    "476cb803-b220-47ad-bc04-b727db3a1542": ({"performance_practice": "historical"}, "Koopman with Jaap ter Linden (baroque cello): period continuo (checker, run 35)"),
+    "9083bdb0-adb8-4539-bce2-3072d53e13c7": ({"notes": "Fennell's wind band: probably one of Alfred Reed's band transcriptions (of BWV 478 or 487); MusicBrainz links BWV 505. Kept as linked, with this note asking for a check."},
+        "the track may be another song (checker, run 35)"),
+    "0e07e866-bcf0-46ab-b62e-c53415ddb2f3": ({"notes": "MusicBrainz gives no roles: Rainer van Husen probably sings, with Konrad Hünteler (flute) and Kurt-Ludwig Forg (keyboard). Filed as an arrangement for the added flute."},
+        "no credits; the flute is not in the songs' scoring (checker, run 35)"),
+    "cbc3b8d6-65c9-4297-8819-94d3284c24fd": ({"arrangement": False}, "Hagegård with Öhrwall on the organ: the piano credit is the album's (checker, run 35)"),
+    "9633f025-8686-4586-8883-51df606f87c3": ({"performers": [{"name": "Taverner Choir", "role": "choir"}, {"name": "Taverner Players", "role": "orchestra"},
+            {"name": "Andrew Parrott", "role": "conductor"}]}, "the umbrella credit repeats the choir and players (checker, run 35)"),
+    "4f99b883-7f6b-4919-8657-1430800d881e": ({"notes": "A choir's 'Ich steh an deiner Krippen hier': possibly the Christmas Oratorio chorale (BWV 248, no. 59) rather than the Schemelli song BWV 469; kept as MusicBrainz links it, with this note asking for a check."}, "choir on a Christmas album (checker, run 35)"),
+    "a8490e10-0d33-49e8-bef8-ab71eec7cdce": ({"notes": "On a Notebook for Anna Magdalena Bach album: probably the 1725 Notebook's 'Dir, dir, Jehova, will ich singen', BWV 299; MusicBrainz links the Schemelli song BWV 452. Kept as MusicBrainz links it, with this note asking for a check."}, "Notebook album (checker, run 35)"),
+    "94520382-cbe2-4a86-865e-3b887d7ba9f7": ({"notes": "On a Notebook for Anna Magdalena Bach album: probably the 1725 Notebook's 'Dir, dir, Jehova, will ich singen', BWV 299; MusicBrainz links the Schemelli song BWV 452. Kept as MusicBrainz links it, with this note asking for a check."}, "Notebook album (checker, run 35)"),
+    "fc8b324a-4f7b-47fa-9144-2762f1285ef5": ({"notes": "On a Notebook for Anna Magdalena Bach album: probably the 1725 Notebook's 'Dir, dir, Jehova, will ich singen', BWV 299; MusicBrainz links the Schemelli song BWV 452. Kept as MusicBrainz links it, with this note asking for a check."}, "Notebook album (checker, run 35)"),
+    "7b182424-f30c-4b9b-9658-617eea6dc45d": ({"notes": "On a Notebook for Anna Magdalena Bach album: probably the 1725 Notebook's 'Dir, dir, Jehova, will ich singen', BWV 299; MusicBrainz links the Schemelli song BWV 452. Kept as MusicBrainz links it, with this note asking for a check."}, "Notebook album (checker, run 35)"),
+    "c31ba021-379e-4a29-8960-43530d6ec561": ({"notes": "On a Notebook for Anna Magdalena Bach album: probably the 1725 Notebook's 'Dir, dir, Jehova, will ich singen', BWV 299; MusicBrainz links the Schemelli song BWV 452. Kept as MusicBrainz links it, with this note asking for a check."}, "Notebook album (checker, run 35)"),
+    "f80ee938-e0f6-4892-acd5-24131e20bcac": ({"notes": "On a Notebook for Anna Magdalena Bach album: probably the 1725 Notebook's 'Dir, dir, Jehova, will ich singen', BWV 299; MusicBrainz links the Schemelli song BWV 452. Kept as MusicBrainz links it, with this note asking for a check."}, "Notebook album (checker, run 35)"),
+    "2be0ee18-1fe7-41b3-a7bf-e1928f1510b4": ({"performers": [{"name": "Calmus Ensemble Leipzig", "role": "choir"}], "notes": "A choir's 'Dir, dir, Jehova, will ich singen': possibly the four-part setting BWV 299; MusicBrainz links the Schemelli song BWV 452. Kept as MusicBrainz links it, with this note asking for a check."}, "choir (checker, run 35)"),
+    "9385a4ee-0b3c-42cc-b145-6fd909be49c8": ({"notes": "A choir's 'Dir, dir, Jehova, will ich singen': possibly the four-part setting BWV 299; MusicBrainz links the Schemelli song BWV 452. Kept as MusicBrainz links it, with this note asking for a check."}, "choir (checker, run 35)"),
+    "4f7acb1e-5e6c-4b2d-94c1-2df0c6a45db3": ({"notes": "A choir's 'Dir, dir, Jehova, will ich singen': possibly the four-part setting BWV 299; MusicBrainz links the Schemelli song BWV 452. Kept as MusicBrainz links it, with this note asking for a check."}, "choir (checker, run 35)"),
+    "fd7839af-955d-4916-b8b1-a3f5e0571e1d": ({"notes": "A choir's 'Ich steh an deiner Krippen hier': possibly the Christmas Oratorio chorale (BWV 248, no. 59) rather than the Schemelli song BWV 469; kept as MusicBrainz links it, with this note asking for a check."}, "choir on a Christmas album (checker, run 35)"),
+    "2096b20e-e4cb-4f63-9f0c-5d826f84fa92": ({"notes": "A choir's 'Ich steh an deiner Krippen hier': possibly the Christmas Oratorio chorale (BWV 248, no. 59) rather than the Schemelli song BWV 469; kept as MusicBrainz links it, with this note asking for a check."}, "choir on a Christmas album (checker, run 35)"),
+    "92ecab76-3c11-4ee8-be74-03a8ae599bf9": ({"notes": "A choir's 'Ich steh an deiner Krippen hier': possibly the Christmas Oratorio chorale (BWV 248, no. 59) rather than the Schemelli song BWV 469; kept as MusicBrainz links it, with this note asking for a check."}, "choir on a Christmas album (checker, run 35)"),
+    "8e045b1e-e72b-48b2-a824-797f94d29a3b": ({"notes": "A choir's 'Ich steh an deiner Krippen hier': possibly the Christmas Oratorio chorale (BWV 248, no. 59) rather than the Schemelli song BWV 469; kept as MusicBrainz links it, with this note asking for a check."}, "choir on a Christmas album (checker, run 35)"),
+    "54b5041a-def5-4669-85ce-a04833201777": ({"notes": "A choir's 'Ich steh an deiner Krippen hier': possibly the Christmas Oratorio chorale (BWV 248, no. 59) rather than the Schemelli song BWV 469; kept as MusicBrainz links it, with this note asking for a check."}, "choir on a Christmas album (checker, run 35)"),
+})
+OVERRIDE_BY_SNAPSHOT["songs-arias"].update({
+    "14e0b469-f46c-4220-92a3-d3258f428c1b": ({"performers": [{"name": "Capella Fidicinia Leipzig", "role": "ensemble"}, {"name": "Hans Grüß", "role": "conductor"},
+            {"name": "Peter Schreier", "role": "tenor"}, {"name": "Gisela Burkhardt", "role": "soprano"}, {"name": "Werner Marschall", "role": "alto"},
+            {"name": "Ekkehard Wagner", "role": "tenor"}, {"name": "Günther Schmidt", "role": "bass"}, {"name": "Walter Heinz Bernstein", "role": "harpsichord"},
+            {"name": "Siegfried Pank", "role": "viola da gamba"}, {"name": "Achim Beyer", "role": "violone"}]},
+        "Capella Fidicinia's Notebook set joined from its three releases; 'Grüss' and 'Grüß' are one conductor (checker, run 35)"),
+    "91fdfa00-434a-47b0-af31-34be3661978f": ({"performers": [{"name": "Kiri Te Kanawa", "role": "soprano"}, {"name": "English Chamber Orchestra", "role": "orchestra"},
+            {"name": "Barry Rose", "role": "conductor"}, {"name": "Christopher Bowers-Broadbent", "role": "organ"}]},
+        "Te Kanawa's 'Bist du bei mir' joined from three releases (checker, run 35)"),
+    "4a19693b-2403-4caa-9c66-afc53c1ee301": ({"arrangement": False}, "Guilleaume with Neumeyer on the harpsichord (checker, run 35)"),
+    "11e39772-beaa-47c5-9acd-6519ea903043": ({"performance_practice": "historical", "performers": [{"name": "Lorraine Hunt", "role": "soprano"},
+            {"name": "David Bowles", "role": "cello"}, {"name": "Nicholas McGegan", "role": "harpsichord"}]},
+        "McGegan's Notebook (1990): period players; roles from the track credits (checker, run 35)"),
+    "fb6ecb2c-b596-47b8-bd66-3ba06205f7fc": ({"performers": [{"name": "Plácido Domingo", "role": "tenor"}, {"name": "Sissel", "role": "voice"},
+            {"name": "Orchestra Sinfonica di Milano Giuseppe Verdi", "role": "orchestra"}, {"name": "Marcello Viotti", "role": "conductor"}]},
+        "Domingo's Sacred Songs: the performers in the track credits (checker, run 35)"),
+    "a272c40c-44a6-4235-8ebf-d307ad620030": ({"performers": [{"name": "Academy of Ancient Music", "role": "orchestra"}, {"name": "Emma Kirkby", "role": "soprano"},
+            {"name": "Christopher Hogwood", "role": "conductor"}]}, "Hogwood directs (checker, run 35)"),
+    "eb33987c-19c7-46fe-8c69-c1d6914249a8": ({"performers": [{"name": "Alison Balsom", "role": "trumpet"}, {"name": "Mark Caudle", "role": "viola da gamba"},
+            {"name": "Alastair Ross", "role": "chamber organ"}]}, "the credit spells Alastair Ross (checker, run 35)"),
+    "a78235bb-9b89-4738-b017-d93804698712": ({"notes": "MusicBrainz gives no roles: Rainer van Husen probably sings, with Konrad Hünteler (flute) and Kurt-Ludwig Forg (keyboard). Filed as an arrangement for the added flute."},
+        "no credits; the flute is not in the song's scoring (checker, run 35)"),
+})
+
 def _dumper():
     class D(yaml.SafeDumper):
         pass
@@ -2972,8 +3068,11 @@ def vocal_of(perf: dict) -> tuple[str, str, bool, list[str]]:
     piano = [v for v in roles + perf["ins"] if VOCAL_PIANO.search(v)]
     # Release titles too (run 22): trumpet excerpt lessons and film-song albums take single arias.
     if SONG_MODE[0] and not any(t == "Choir" for t in perf["types"]) and not any(SINGING_ROLES.search(v) for v in roles) \
-            and (not roles and not perf["ins"] or set(perf["types"]) & {"Orchestra"}):
+            and (not roles and not perf["ins"] or set(perf["types"]) & {"Orchestra"} or "orchestra" in [r.lower() for r in roles]):
         no_voices = True  # run 35: see SONG_SNAPSHOTS
+    if SONG_MODE[0] and (set(perf["types"]) & {"Orchestra"} or "orchestra" in [r.lower() for r in roles]) \
+            and not period_group(perf) and not SONG_CONTINUO_GROUPS.search(" ".join(perf["names"])):
+        no_voices = True  # run 35: a modern orchestra accompanying a song plays an orchestration (Te Kanawa, Domingo, Kowalski)
     if arranged or piano or no_voices or ARRANGED_NAMES.search(" ".join(perf["names"])) \
             or ARRANGED_RELEASES.search(titles) or VOCAL_ARRANGED_RELEASES.search(titles):
         arranged = arranged + [c for c in piano if c not in arranged]
@@ -3317,6 +3416,23 @@ def join_by_release(perfs: list[dict], lead: list[str] | None = None) -> list[di
             player = solo_player(p, lead) if p["releases"] else None
             key = key + (player,) if player else (p["repId"],)
         groups.setdefault(key, []).append(p)
+    if SONG_MODE[0]:
+        # Run 35 (checker): undated song rows on one release are one performance only when they share a performer;
+        # anthology boxes (Bach 333) hold songs by several singers and players recorded at different times.
+        split: dict[tuple, list[dict]] = {}
+        for key, g in groups.items():
+            if len(key) != 2 or key[1]:
+                split[key] = g
+                continue
+            comps: list[tuple[set, list[dict]]] = []
+            for p in g:
+                ids = {a for a in p["ids"] if a} or {p["names"][0]}
+                hit = [c for c in comps if c[0] & ids]
+                merged = (ids.union(*[c[0] for c in hit]), [q for c in hit for q in c[1]] + [p])
+                comps = [c for c in comps if c not in hit] + [merged]
+            for n, (_, members) in enumerate(comps):
+                split[key + (n,)] = members
+        groups = split
     out = []
     for group in [sub for g in groups.values() for sub in by_conductor(g)]:
         if len(group) == 1:

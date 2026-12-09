@@ -6,7 +6,8 @@ performers:
   role: orchestra
 instrument: voices-and-instruments
 performance_practice: unknown
-arrangement: false
+arrangement: true
+arranger: null
 recorded:
   years: []
   place: null
