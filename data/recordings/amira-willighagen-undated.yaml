@@ -1,0 +1,29 @@
+id: amira-willighagen-undated
+performers:
+- name: Amira Willighagen
+  role: voices and instruments
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2015
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c8575a8a-b965-4434-95d1-a335313f55c1
+  title: Merry Christmas
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 55157811-3c5f-42c2-8968-bebc6a2b1f9f
+  recordings: [b57a5dd5-0ba7-475a-87be-10394c9fb0c9]

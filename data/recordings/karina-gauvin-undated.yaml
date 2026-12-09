@@ -1,0 +1,33 @@
+id: karina-gauvin-undated
+performers:
+- name: Karina Gauvin
+  role: soprano
+- name: Luc Beauséjour
+  role: harpsichord
+- name: Sergei Istomin
+  role: cello
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Église Saint-Augustin
+released: 1996
+original_label: null
+works:
+- {bwv: '452', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4415508f-ab5c-4f73-8d10-f24482bc1e8d
+  title: Little Notebook for Anna Magdalena Bach (Selections)
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'On a Notebook for Anna Magdalena Bach album: probably the 1725 Notebook''s ''Dir, dir, Jehova, will ich
+  singen'', BWV 299; MusicBrainz links the Schemelli song BWV 452. Kept as MusicBrainz links it, with this note
+  asking for a check.'
+musicbrainz:
+  artist: 91fb614a-b7c8-444c-abb8-68afe5d9fd84
+  recordings: [94520382-cbe2-4a86-865e-3b887d7ba9f7]

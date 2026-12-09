@@ -13,8 +13,70 @@ recorded:
 released: 2000
 original_label: null
 works:
-- {bwv: '345', complete: true}
-- {bwv: '361', complete: true}
+- {bwv: '439', complete: true}
+- {bwv: '440', complete: true}
+- {bwv: '441', complete: true}
+- {bwv: '442', complete: true}
+- {bwv: '443', complete: true}
+- {bwv: '444', complete: true}
+- {bwv: '445', complete: true}
+- {bwv: '446', complete: true}
+- {bwv: '447', complete: true}
+- {bwv: '448', complete: true}
+- {bwv: '449', complete: true}
+- {bwv: '450', complete: true}
+- {bwv: '451', complete: true}
+- {bwv: '452', complete: true}
+- {bwv: '453', complete: true}
+- {bwv: '455', complete: true}
+- {bwv: '456', complete: true}
+- {bwv: '457', complete: true}
+- {bwv: '458', complete: true}
+- {bwv: '459', complete: true}
+- {bwv: '460', complete: true}
+- {bwv: '461', complete: true}
+- {bwv: '462', complete: true}
+- {bwv: '463', complete: true}
+- {bwv: '464', complete: true}
+- {bwv: '465', complete: true}
+- {bwv: '466', complete: true}
+- {bwv: '467', complete: true}
+- {bwv: '468', complete: true}
+- {bwv: '469', complete: true}
+- {bwv: '470', complete: true}
+- {bwv: '471', complete: true}
+- {bwv: '472', complete: true}
+- {bwv: '474', complete: true}
+- {bwv: '475', complete: true}
+- {bwv: '476', complete: true}
+- {bwv: '477', complete: true}
+- {bwv: '478', complete: true}
+- {bwv: '479', complete: true}
+- {bwv: '480', complete: true}
+- {bwv: '481', complete: true}
+- {bwv: '482', complete: true}
+- {bwv: '483', complete: true}
+- {bwv: '484', complete: true}
+- {bwv: '485', complete: true}
+- {bwv: '486', complete: true}
+- {bwv: '487', complete: true}
+- {bwv: '488', complete: true}
+- {bwv: '489', complete: true}
+- {bwv: '491', complete: true}
+- {bwv: '492', complete: true}
+- {bwv: '493', complete: true}
+- {bwv: '494', complete: true}
+- {bwv: '495', complete: true}
+- {bwv: '496', complete: true}
+- {bwv: '498', complete: true}
+- {bwv: '499', complete: true}
+- {bwv: '500', complete: true}
+- {bwv: '501', complete: true}
+- {bwv: '502', complete: true}
+- {bwv: '503', complete: true}
+- {bwv: '505', complete: true}
+- {bwv: '506', complete: true}
+- {bwv: '507', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -26,4 +88,9 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 19fee109-c803-4581-a21b-aec895fe9894
-  recordings: [0153b8a2-f3a5-4262-a4c0-397d4334ef92, 1f17d060-dd0d-4b05-8a9c-dd0fde2b9e72]
+  recordings: [0153b8a2-f3a5-4262-a4c0-397d4334ef92, 04677547-4fef-44e9-800e-f7ec25f2a3bf, 0c6881cc-6e18-4036-8cbd-8be15869cd8a,
+    15e8963b-28e5-4cb2-994f-5ad4f3a70174, 1c98aca0-637b-4deb-9023-d798e5456a63, 1f17d060-dd0d-4b05-8a9c-dd0fde2b9e72,
+    4a7de18b-d578-4cef-a031-c3284fb0ced8, 6582081f-0ea9-488f-b557-c728c56dcc1b, 77c77549-e40e-4a50-bf38-19283eb6d682,
+    8c7f04e9-b7d1-4fd5-9ec1-24be57e801c1, a2bbc276-1987-48a4-a861-b2e7e9f1a9d1, c5cd44a4-cbfc-4683-b327-72c5fc59d470,
+    c7442125-86c7-486a-a311-8dff0357ce1b, cae07a9d-f12c-4e4d-8cb9-dbb3e4ce3e5a, d614f444-5f7f-46d0-80ec-f5b708eed9df,
+    db0bd00f-408f-4630-a560-b4e83c93161c, dc8ef01d-e5e8-4382-9456-e12ce5f0360b, f50acdec-2de8-4806-891c-f23ed67aa39b]

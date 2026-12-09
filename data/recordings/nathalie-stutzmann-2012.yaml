@@ -1,0 +1,30 @@
+id: nathalie-stutzmann-2012
+performers:
+- name: Nathalie Stutzmann
+  role: contralto
+- name: Orfeo 55
+  role: orchestra
+- name: Michele Pasotti
+  role: lute
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2012]
+  place: Arsenal de Metz
+released: 2012
+original_label: null
+works:
+- {bwv: '505', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d996abaa-ce14-45c7-944a-9c62adee19fe
+  title: Bach 333 - J.S. Bach The New Complete Edition
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5a72ac1b-4d16-4d91-97c7-e67da8be36c8
+  recordings: [2b19f5ed-0bf3-462b-9a8f-e7074c214701, f3f70dde-f6d7-4702-b684-6ac5f398a033]

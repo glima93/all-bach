@@ -1,0 +1,31 @@
+id: adelaide-symphony-orchestra-undated-2
+performers:
+- name: Adelaide Symphony Orchestra
+  role: orchestra
+- name: David Stanhope
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2008
+original_label: null
+works:
+- {bwv: '478', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2ac86826-e633-4aa8-8c9e-a43c01193c1b
+  title: Just Classics
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 29dffb8e-db55-4d74-9c50-d06bcacfebef
+  recordings: [2bb1c144-30de-4e27-bb3e-67e73ba9e172]

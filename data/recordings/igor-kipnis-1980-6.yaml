@@ -1,0 +1,42 @@
+id: igor-kipnis-1980-6
+performers:
+- name: Igor Kipnis
+  role: harpsichord
+- name: Catharina Meints
+  role: viola da gamba
+- name: Benjamin Luxon
+  role: baritone
+- name: Judith Blegen
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1980]
+  place: CBS 30th Street Studio
+released: null
+original_label: null
+works:
+- {bwv: '508', complete: true}
+- {bwv: '509', complete: true}
+- {bwv: '510', complete: true}
+- {bwv: '512', complete: true}
+- {bwv: '513', complete: true}
+- {bwv: '514', complete: true}
+- {bwv: '515', complete: true}
+- {bwv: '516', complete: true}
+- {bwv: '517', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/a70561d8-d9ea-4667-b9bb-5580642300fe
+  title: The Notebook of Anna Magdalena Bach
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 54a49aee-7eb5-4676-afdb-0e6f3e974bc9
+  recordings: [09e263e1-1336-4280-89fb-5b947a39f4cf, 13a0b80a-cf20-4d48-a165-f5e12a587e39, 309bb771-810e-4105-a81a-577407c63e71,
+    36ef7bf6-ccab-4359-9672-6903b75696a2, 3fb77e3b-7d1f-4ed0-8815-d85534b8c0f8, 4fd5b849-1452-490e-9f0f-5812c9f5266f,
+    9e1ad9ad-c6ac-4f96-ad8f-70bc88a34af6, b71eeb4c-36c5-4168-ba0b-8996928fe624, e7053073-d1b8-4fd6-904b-d1843960807a]

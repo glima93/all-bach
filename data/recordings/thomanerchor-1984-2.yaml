@@ -1,0 +1,27 @@
+id: thomanerchor-1984-2
+performers:
+- name: Thomanerchor
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1984]
+  place: Paul-Gerhardt-Kirche
+released: 1989
+original_label: null
+works:
+- {bwv: '469', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/e4a142f4-7e20-447e-a15c-002e50225def
+  title: Ich steh an Deiner Krippen hier
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'A choir''s ''Ich steh an deiner Krippen hier'': possibly the Christmas Oratorio chorale (BWV 248, no. 59)
+  rather than the Schemelli song BWV 469; kept as MusicBrainz links it, with this note asking for a check.'
+musicbrainz:
+  artist: 995a8150-123b-4f04-8c2c-904a262dd607
+  recordings: [fd7839af-955d-4916-b8b1-a3f5e0571e1d]

@@ -1,0 +1,33 @@
+id: melbourne-symphony-orchestra-undated
+performers:
+- name: Melbourne Symphony Orchestra
+  role: orchestra
+- name: Yvonne Kenny
+  role: soprano
+- name: Vladimir Kamirski
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 1996
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/62a985e0-0adb-4a61-b92f-e64e789fc59d
+  title: Something Wonderful
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: d50f4a34-bee8-42ed-9259-e6e99297279a
+  recordings: [b80cd097-f33a-4a76-a35f-d865bbe4ab91]

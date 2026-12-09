@@ -1,0 +1,29 @@
+id: hakan-hagegard-undated
+performers:
+- name: Håkan Hagegård
+  role: baritone
+- name: Anders Öhrwall
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Adolf Fredriks kyrka; Abrahamsbergskyrkan
+released: 1976
+original_label: null
+works:
+- {bwv: '493', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c002667c-4ec3-4c44-bf60-ae13fcc4a726
+  title: Aftonpsalm och julesång
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With piano.
+musicbrainz:
+  artist: 8a6065d5-03b9-4480-8ab2-82ff544ebe9d
+  recordings: [cbc3b8d6-65c9-4297-8819-94d3284c24fd]

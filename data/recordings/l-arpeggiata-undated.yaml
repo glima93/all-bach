@@ -1,0 +1,33 @@
+id: l-arpeggiata-undated
+performers:
+- name: L’Arpeggiata
+  role: orchestra
+- name: Philippe Jaroussky
+  role: countertenor
+- name: Christina Pluhar
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2018
+original_label: null
+works:
+- {bwv: '478', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ba66b5bc-c4ea-453c-a8c2-42d869f2c732
+  title: Himmelsmusik
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 524e67a1-54d9-4e6f-a228-04ae270f376f
+  recordings: [fb9e5c41-9528-4f96-bcbf-a8483801d951]

@@ -1,0 +1,38 @@
+id: pieter-jan-belder-1999-12
+performers:
+- name: Pieter-Jan Belder
+  role: clavichord
+- name: Johannette Zomer
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1999]
+  place: Maria Minor
+released: 2000
+original_label: null
+works:
+- {bwv: '508', complete: true}
+- {bwv: '509', complete: true}
+- {bwv: '510', complete: true}
+- {bwv: '511', complete: true}
+- {bwv: '512', complete: true}
+- {bwv: '513', complete: true}
+- {bwv: '514', complete: true}
+- {bwv: '516', complete: true}
+- {bwv: '517', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3c952fb0-d0cf-4876-8858-748d0f401c84
+  title: 'Bach Edition, Volume 16: Chamber Music/Kammermusik'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 5ac46c3a-f0ca-48b0-b729-f6a40d1b80e1
+  recordings: [08097bca-816b-47ba-b2dd-6023205fad33, 1f41e791-93da-403d-b21e-304acee57b34, 49c83667-b864-4fab-9155-ba63dfe70ab8,
+    4de6cf8a-5fa5-49b3-8cbc-6327fed1994f, 65a1d849-db2a-4051-9ef0-d9b2ed56257a, 97df33ba-b563-47d4-bebd-9d96dd54dbda,
+    c74962db-164c-4906-8da6-0c1b98229445, caa208d7-b3e9-4b6d-8ae9-70182c1c71d3, f283cc64-9591-48c4-a006-9743a37751e2]

@@ -1,0 +1,30 @@
+id: kim-borg-undated
+performers:
+- name: Kim Borg
+  role: bass
+- name: Hjalmar Jensen
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2005
+original_label: null
+works:
+- {bwv: '478', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/145d2715-2bcd-4126-9a75-3bd354148e64
+  title: Immortal Recordings 1952-1954
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 59359efa-9d95-4586-a808-9701d384ee04
+  recordings: [29cb82de-b983-4557-b315-54d1c7ff3ec9]

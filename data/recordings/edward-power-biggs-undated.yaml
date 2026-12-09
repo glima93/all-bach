@@ -1,0 +1,29 @@
+id: edward-power-biggs-undated
+performers:
+- name: Edward Power Biggs
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '478', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f530cd7c-7c52-4207-b5ed-322dcec01548
+  title: Cathedral Music
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8be84470-71d4-42e7-8283-6d568b64abc7
+  recordings: [42275d4c-eeb7-42a2-b257-71ab27a1d885]

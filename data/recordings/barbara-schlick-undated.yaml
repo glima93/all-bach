@@ -1,0 +1,31 @@
+id: barbara-schlick-undated
+performers:
+- name: Barbara Schlick
+  role: soprano
+- name: Westdeutscher Rundfunk Köln
+  role: orchestra
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2006
+original_label: null
+works:
+- {bwv: '500', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2eff1a5c-2c49-4fb9-99a9-3261d695fd5d
+  title: 'Musik und Bildung: 2006 02 Im Treibhaus der Zukunft'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 4ca5f433-1a8b-4b90-9274-b17d7b6db9f5
+  recordings: [8ba21bed-f1c2-4176-b838-f058ca1bd0f1]

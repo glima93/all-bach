@@ -1,0 +1,30 @@
+id: gerard-souzay-undated
+performers:
+- name: Gérard Souzay
+  role: baritone
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2000
+original_label: null
+works:
+- {bwv: '509', complete: true}
+- {bwv: '515', complete: true}
+- {bwv: '517', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/20016e82-bb35-4bd6-a6e9-23da7098802c
+  title: Soli Deo Gloria - Meisterwerke in bedeutenden Aufnahmen
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: dd888278-d761-41c1-848b-e3af06c96915
+  recordings: [0609cef4-0837-4058-9aa2-a48582903f12, 473998d9-4885-4ac6-9461-690a1211ec9f, 7056db8c-6d6f-4858-870a-b371260c4916]

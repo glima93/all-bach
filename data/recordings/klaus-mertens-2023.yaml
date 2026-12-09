@@ -1,0 +1,56 @@
+id: klaus-mertens-2023
+performers:
+- name: Klaus Mertens
+  role: bass
+- name: Ton Koopman
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2023]
+  place: Michaëlskerk
+released: 2023
+original_label: null
+works:
+- {bwv: '439', complete: true}
+- {bwv: '440', complete: true}
+- {bwv: '443', complete: true}
+- {bwv: '449', complete: true}
+- {bwv: '452', complete: true}
+- {bwv: '453', complete: true}
+- {bwv: '462', complete: true}
+- {bwv: '466', complete: true}
+- {bwv: '468', complete: true}
+- {bwv: '469', complete: true}
+- {bwv: '470', complete: true}
+- {bwv: '471', complete: true}
+- {bwv: '478', complete: true}
+- {bwv: '479', complete: true}
+- {bwv: '480', complete: true}
+- {bwv: '484', complete: true}
+- {bwv: '487', complete: true}
+- {bwv: '492', complete: true}
+- {bwv: '494', complete: true}
+- {bwv: '498', complete: true}
+- {bwv: '502', complete: true}
+- {bwv: '505', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f1f7c875-ee1e-4cfa-9419-33d58d75c398
+  title: Geistliche Lieder
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3c632301-55e9-4ffc-959d-1e01d04e3c51
+  recordings: [06aeeed3-eb86-4585-8cc5-d0bbbffeeaf9, 1845edcc-eec5-46aa-ba71-4c10b01c4199, 2da4ea8c-1e69-4ced-9101-42eca837d370,
+    2fecbc9d-159f-4d1e-bac8-cecb05d16277, 3bcff5ea-5ffe-40b9-b048-20c8a17642f6, 3fb48f62-0ec2-469a-a6d6-e59f189f10cb,
+    470e0623-b536-4c22-93cf-e8e0d488d276, 4d5428cc-e37d-4754-b5af-e2861dc17790, 54cdbeca-83fa-4401-bc86-5000bef2ca07,
+    5a43552c-87ae-4feb-a1fb-05728f17fa38, 6f46987c-91d8-422d-9a33-5e172d285116, 823afc0a-bd05-458c-904f-74a06ccf599d,
+    902b2ade-eeaf-4a03-b5ec-e2acc063be89, aa55ff3d-83ea-4d3c-859a-26e0cea412b6, b9d42349-85e4-4e5a-892a-ebc0c88bdfd1,
+    c74b7136-084c-4ed2-bae9-42afed0b8c50, c7db1733-d855-4ac5-95bc-417381edd988, c8b3ca91-1274-4f59-87bc-173b38a4b325,
+    eccfdf33-31b1-4405-a4a0-7bcc2a58b41d, f007f7b4-7fa3-4a7c-beab-4eaba5644a2c, f25edd55-c248-4315-adce-b781e1767450,
+    fd1acae7-e41d-4b0f-bf85-f7c78b1df984]

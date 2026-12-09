@@ -1,0 +1,1672 @@
+{
+ "collection": "schemelli",
+ "collector": 8,
+ "taken": "2026-12-08",
+ "recordings": 347,
+ "performances": 383,
+ "works": [
+  {
+   "bwv": "439",
+   "id": "389dfae5-5921-3ebb-a7c1-1a77a1c4a5c6",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "389dfae5-5921-3ebb-a7c1-1a77a1c4a5c6",
+     "title": "Geistliches Lied, BWV 439 \"Ach, daß nicht die letzte Stunde\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 439 \"Ach, daß nicht die letzte Stunde\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "389dfae5-5921-3ebb-a7c1-1a77a1c4a5c6",
+     "title": "Geistliches Lied, BWV 439 \"Ach, daß nicht die letzte Stunde\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "440",
+   "id": "6729864f-907f-35fd-ba20-4b4eec007fca",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "6729864f-907f-35fd-ba20-4b4eec007fca",
+     "title": "Geistliches Lied, BWV 440 \"Auf, auf! die rechte Zeit ist hier\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 440 \"Auf, auf! die rechte Zeit ist hier\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "6729864f-907f-35fd-ba20-4b4eec007fca",
+     "title": "Geistliches Lied, BWV 440 \"Auf, auf! die rechte Zeit ist hier\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "441",
+   "id": "385ddcb4-6159-3e83-b584-f66695da2f2c",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "385ddcb4-6159-3e83-b584-f66695da2f2c",
+     "title": "Geistliches Lied, BWV 441 \"Auf, auf! mein Herz, mit Freuden\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 441 \"Auf, auf! mein Herz, mit Freuden\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "385ddcb4-6159-3e83-b584-f66695da2f2c",
+     "title": "Geistliches Lied, BWV 441 \"Auf, auf! mein Herz, mit Freuden\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "442",
+   "id": "73eb5adb-93c5-327a-9553-6490b8f4fc7e",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "73eb5adb-93c5-327a-9553-6490b8f4fc7e",
+     "title": "Geistliches Lied, BWV 442 \"Beglückter Stand getreuer Seelen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 442 \"Beglückter Stand getreuer Seelen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "73eb5adb-93c5-327a-9553-6490b8f4fc7e",
+     "title": "Geistliches Lied, BWV 442 \"Beglückter Stand getreuer Seelen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "443",
+   "id": "1ff3c06b-2cf0-3dfb-b23d-5fafc482bfb8",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "1ff3c06b-2cf0-3dfb-b23d-5fafc482bfb8",
+     "title": "Geistliches Lied, BWV 443 \"Beschränkt, ihr Weisen dieser Welt\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 443 \"Beschränkt, ihr Weisen dieser Welt\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1ff3c06b-2cf0-3dfb-b23d-5fafc482bfb8",
+     "title": "Geistliches Lied, BWV 443 \"Beschränkt, ihr Weisen dieser Welt\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "444",
+   "id": "0a40b93c-61ad-4de6-a99e-e492d26864e5",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "0a40b93c-61ad-4de6-a99e-e492d26864e5",
+     "title": "Geistliche Lied, BWV 444 \"Brich entzwei, mein armes Herze\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliche Lied, BWV 444 \"Brich entzwei, mein armes Herze\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "0a40b93c-61ad-4de6-a99e-e492d26864e5",
+     "title": "Geistliche Lied, BWV 444 \"Brich entzwei, mein armes Herze\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "445",
+   "id": "b3cf544b-76fb-39cd-ad65-626418a8b5ff",
+   "also": [],
+   "skipped": {
+    "294ecab0-0526-43e8-bf9d-94b11a1d9874": "arrangement of Geistliches Lied, BWV 445 \"Brunnquell aller Güter\""
+   },
+   "candidates": [
+    {
+     "id": "b3cf544b-76fb-39cd-ad65-626418a8b5ff",
+     "title": "Geistliches Lied, BWV 445 \"Brunnquell aller Güter\""
+    },
+    {
+     "id": "294ecab0-0526-43e8-bf9d-94b11a1d9874",
+     "title": "Geistliches Lied, BWV 445 \"Brunnquell aller Güter\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 445 \"Brunnquell aller Güter\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b3cf544b-76fb-39cd-ad65-626418a8b5ff",
+     "title": "Geistliches Lied, BWV 445 \"Brunnquell aller Güter\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "446",
+   "id": "46c5e27e-16d2-3841-bbed-90d76ef12128",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "46c5e27e-16d2-3841-bbed-90d76ef12128",
+     "title": "Geistliches Lied, BWV 446 \"Der lieben Sonne Licht und Pracht\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 446 \"Der lieben Sonne Licht und Pracht\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "46c5e27e-16d2-3841-bbed-90d76ef12128",
+     "title": "Geistliches Lied, BWV 446 \"Der lieben Sonne Licht und Pracht\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "447",
+   "id": "7a4c7442-28ce-33e7-a748-dd3640c100fa",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "7a4c7442-28ce-33e7-a748-dd3640c100fa",
+     "title": "Geistliches Lied, BWV 447 \"Der Tag ist hin\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 447 \"Der Tag ist hin\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "7a4c7442-28ce-33e7-a748-dd3640c100fa",
+     "title": "Geistliches Lied, BWV 447 \"Der Tag ist hin\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "448",
+   "id": "77b8e8d0-9a4c-376a-87bd-c961ac5a23ab",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "77b8e8d0-9a4c-376a-87bd-c961ac5a23ab",
+     "title": "Geistliches Lied, BWV 448 \"Der Tag mit seinem Lichte\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 448 \"Der Tag mit seinem Lichte\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "77b8e8d0-9a4c-376a-87bd-c961ac5a23ab",
+     "title": "Geistliches Lied, BWV 448 \"Der Tag mit seinem Lichte\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "449",
+   "id": "01404d77-153d-3080-aa39-16ee1bf14976",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "01404d77-153d-3080-aa39-16ee1bf14976",
+     "title": "Geistliches Lied, BWV 449 \"Dich bet ich an, mein höchster Gott\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 449 \"Dich bet ich an, mein höchster Gott\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "01404d77-153d-3080-aa39-16ee1bf14976",
+     "title": "Geistliches Lied, BWV 449 \"Dich bet ich an, mein höchster Gott\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "450",
+   "id": "1089cbc9-0faf-4f69-8b76-c594d4fd4a32",
+   "also": [],
+   "skipped": {
+    "903f8842-90f4-4e91-9785-bd91aaa5e893": "arrangement of Die bittre Leidenszeit beginnet abermal, BWV 450"
+   },
+   "candidates": [
+    {
+     "id": "1089cbc9-0faf-4f69-8b76-c594d4fd4a32",
+     "title": "Die bittre Leidenszeit beginnet abermal, BWV 450"
+    },
+    {
+     "id": "903f8842-90f4-4e91-9785-bd91aaa5e893",
+     "title": "Die bittre Leidenszeit beginnet abermal, BWV 450"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Die bittre Leidenszeit beginnet abermal, BWV 450",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1089cbc9-0faf-4f69-8b76-c594d4fd4a32",
+     "title": "Die bittre Leidenszeit beginnet abermal, BWV 450"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "451",
+   "id": "a84f5a4b-6c88-37fb-b629-cc7cdaa47425",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "a84f5a4b-6c88-37fb-b629-cc7cdaa47425",
+     "title": "Geistliches Lied, BWV 451 \"Die güldne Sonne\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 451 \"Die güldne Sonne\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "a84f5a4b-6c88-37fb-b629-cc7cdaa47425",
+     "title": "Geistliches Lied, BWV 451 \"Die güldne Sonne\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "452",
+   "id": "19c487df-0459-3703-ae4a-9a2ec556ee89",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "19c487df-0459-3703-ae4a-9a2ec556ee89",
+     "title": "Geistliches Lied, BWV 452 \"Dir, dir, Jehova, will ich singen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 452 \"Dir, dir, Jehova, will ich singen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "19c487df-0459-3703-ae4a-9a2ec556ee89",
+     "title": "Geistliches Lied, BWV 452 \"Dir, dir, Jehova, will ich singen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "453",
+   "id": "f241ce2e-aecb-4ef3-8d74-b2720d1d0d6c",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "f241ce2e-aecb-4ef3-8d74-b2720d1d0d6c",
+     "title": "Geistliches Lied, BWV 453 \"Eins ist not! ach Herr, dies Eine\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 453 \"Eins ist not! ach Herr, dies Eine\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "f241ce2e-aecb-4ef3-8d74-b2720d1d0d6c",
+     "title": "Geistliches Lied, BWV 453 \"Eins ist not! ach Herr, dies Eine\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "455",
+   "id": "55493956-3ffb-3807-9347-b12c62944daa",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "55493956-3ffb-3807-9347-b12c62944daa",
+     "title": "Geistliches Lied, BWV 455 \"Erwürgtes Lamm, das die verwahrten Siegel\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 455 \"Erwürgtes Lamm, das die verwahrten Siegel\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "55493956-3ffb-3807-9347-b12c62944daa",
+     "title": "Geistliches Lied, BWV 455 \"Erwürgtes Lamm, das die verwahrten Siegel\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "456",
+   "id": "e3379412-afc2-324d-ba12-054ad48042f9",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "e3379412-afc2-324d-ba12-054ad48042f9",
+     "title": "Geistliches Lied, BWV 456 \"Es glänzet der Christen inwendiges Leben\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 456 \"Es glänzet der Christen inwendiges Leben\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e3379412-afc2-324d-ba12-054ad48042f9",
+     "title": "Geistliches Lied, BWV 456 \"Es glänzet der Christen inwendiges Leben\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "457",
+   "id": "1b6528c4-73a0-3f88-8733-37856022e139",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "1b6528c4-73a0-3f88-8733-37856022e139",
+     "title": "Geistliches Lied, BWV 457 \"Es ist nun aus mit meinem Leben\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 457 \"Es ist nun aus mit meinem Leben\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1b6528c4-73a0-3f88-8733-37856022e139",
+     "title": "Geistliches Lied, BWV 457 \"Es ist nun aus mit meinem Leben\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "458",
+   "id": "074f7e7b-5cd3-42e7-b6c4-484fe9a4209d",
+   "also": [],
+   "skipped": {
+    "e2c6190a-b4d7-4c62-8a7d-a450e33955c2": "arrangement: catch all for arrangements",
+    "89b8a71c-517d-4003-9350-a10e1557ad48": "arrangement of Geistliches Lied, BWV 458, \"Es ist vollbracht! Vergiß ja nicht dies Wort\""
+   },
+   "candidates": [
+    {
+     "id": "074f7e7b-5cd3-42e7-b6c4-484fe9a4209d",
+     "title": "Geistliches Lied, BWV 458, \"Es ist vollbracht! Vergiß ja nicht dies Wort\""
+    },
+    {
+     "id": "e2c6190a-b4d7-4c62-8a7d-a450e33955c2",
+     "title": "Geistliches Lied, BWV 458, \"Es ist vollbracht! Vergiß ja nicht dies Wort\""
+    },
+    {
+     "id": "89b8a71c-517d-4003-9350-a10e1557ad48",
+     "title": "Geistliches Lied, BWV 458, \"Es ist vollbracht! Vergiß ja nicht dies Wort\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 458, \"Es ist vollbracht! Vergiß ja nicht dies Wort\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "074f7e7b-5cd3-42e7-b6c4-484fe9a4209d",
+     "title": "Geistliches Lied, BWV 458, \"Es ist vollbracht! Vergiß ja nicht dies Wort\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "459",
+   "id": "74e3bb6b-5f3c-3c38-a966-7d5e5e290d71",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "74e3bb6b-5f3c-3c38-a966-7d5e5e290d71",
+     "title": "Geistliches Lied, BWV 459 \"Es kostet viel, ein Christ zu sein\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 459 \"Es kostet viel, ein Christ zu sein\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "74e3bb6b-5f3c-3c38-a966-7d5e5e290d71",
+     "title": "Geistliches Lied, BWV 459 \"Es kostet viel, ein Christ zu sein\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "460",
+   "id": "0c65a2de-63d6-3702-8bf1-0bdc52905ec7",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "0c65a2de-63d6-3702-8bf1-0bdc52905ec7",
+     "title": "Geistliches Lied, BWV 460 \"Gib dich zufrieden und sei stille\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 460 \"Gib dich zufrieden und sei stille\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "0c65a2de-63d6-3702-8bf1-0bdc52905ec7",
+     "title": "Geistliches Lied, BWV 460 \"Gib dich zufrieden und sei stille\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "461",
+   "id": "9112caf3-1b55-317d-9654-0a50fa6f91b1",
+   "also": [],
+   "skipped": {
+    "85283034-318e-407b-8e6f-719852a3e3cd": "arrangement of Geistliches Lied, BWV 461 \"Gott lebet noch\""
+   },
+   "candidates": [
+    {
+     "id": "9112caf3-1b55-317d-9654-0a50fa6f91b1",
+     "title": "Geistliches Lied, BWV 461 \"Gott lebet noch\""
+    },
+    {
+     "id": "85283034-318e-407b-8e6f-719852a3e3cd",
+     "title": "Geistliches Lied, BWV 461 \"Gott lebet noch\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 461 \"Gott lebet noch\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "9112caf3-1b55-317d-9654-0a50fa6f91b1",
+     "title": "Geistliches Lied, BWV 461 \"Gott lebet noch\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "462",
+   "id": "8e175f10-f889-3c89-b9f6-1602a5a6143f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "8e175f10-f889-3c89-b9f6-1602a5a6143f",
+     "title": "Geistliches Lied, BWV 462 \"Gott, wie groß ist deine Güte\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 462 \"Gott, wie groß ist deine Güte\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "8e175f10-f889-3c89-b9f6-1602a5a6143f",
+     "title": "Geistliches Lied, BWV 462 \"Gott, wie groß ist deine Güte\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "463",
+   "id": "3f943fd7-a4cb-335b-9d6d-6ac9734a8cf6",
+   "also": [],
+   "skipped": {
+    "0ccddaec-dca3-4274-bc5c-93870ec292a6": "arrangement of Geistliches Lied, BWV 463 \"Herr, nicht schicke deine Rache\""
+   },
+   "candidates": [
+    {
+     "id": "3f943fd7-a4cb-335b-9d6d-6ac9734a8cf6",
+     "title": "Geistliches Lied, BWV 463 \"Herr, nicht schicke deine Rache\""
+    },
+    {
+     "id": "0ccddaec-dca3-4274-bc5c-93870ec292a6",
+     "title": "Geistliches Lied, BWV 463 \"Herr, nicht schicke deine Rache\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 463 \"Herr, nicht schicke deine Rache\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "3f943fd7-a4cb-335b-9d6d-6ac9734a8cf6",
+     "title": "Geistliches Lied, BWV 463 \"Herr, nicht schicke deine Rache\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "464",
+   "id": "d790da6b-56f9-372c-8bd0-041d61f44585",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d790da6b-56f9-372c-8bd0-041d61f44585",
+     "title": "Geistliches Lied, BWV 464 \"Ich bin ja, Herr, in deiner Macht\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 464 \"Ich bin ja, Herr, in deiner Macht\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d790da6b-56f9-372c-8bd0-041d61f44585",
+     "title": "Geistliches Lied, BWV 464 \"Ich bin ja, Herr, in deiner Macht\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "465",
+   "id": "4e68b99c-0804-3c44-ac33-e0a532079e99",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "4e68b99c-0804-3c44-ac33-e0a532079e99",
+     "title": "Geistliches Lied, BWV 465 \"Ich freue mich in dir\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 465 \"Ich freue mich in dir\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "4e68b99c-0804-3c44-ac33-e0a532079e99",
+     "title": "Geistliches Lied, BWV 465 \"Ich freue mich in dir\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "466",
+   "id": "ac6c1eab-9dee-30f0-b93b-3592ce21f377",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "ac6c1eab-9dee-30f0-b93b-3592ce21f377",
+     "title": "Geistliches Lied, BWV 466 \"Ich halte treulich still\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 466 \"Ich halte treulich still\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "ac6c1eab-9dee-30f0-b93b-3592ce21f377",
+     "title": "Geistliches Lied, BWV 466 \"Ich halte treulich still\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "467",
+   "id": "c736580e-43d4-31d5-882b-cb6fab95c32f",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "c736580e-43d4-31d5-882b-cb6fab95c32f",
+     "title": "Geistliches Lied, BWV 467 \"Ich laß dich nicht\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 467 \"Ich laß dich nicht\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "c736580e-43d4-31d5-882b-cb6fab95c32f",
+     "title": "Geistliches Lied, BWV 467 \"Ich laß dich nicht\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "468",
+   "id": "65a5455d-2972-3997-b046-29aa88bd2bfc",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "65a5455d-2972-3997-b046-29aa88bd2bfc",
+     "title": "Geistliches Lied, BWV 468 \"Ich liebe Jesum alle Stund\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 468 \"Ich liebe Jesum alle Stund\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "65a5455d-2972-3997-b046-29aa88bd2bfc",
+     "title": "Geistliches Lied, BWV 468 \"Ich liebe Jesum alle Stund\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "469",
+   "id": "d89389e2-c93b-3fef-a60d-67cfde54bf60",
+   "also": [],
+   "skipped": {
+    "d8b1c98c-1c1a-4c12-972d-f2148f369f54": "arrangement of Geistliches Lied, BWV 469 „Ich steh an deiner Krippen hier“"
+   },
+   "candidates": [
+    {
+     "id": "d8b1c98c-1c1a-4c12-972d-f2148f369f54",
+     "title": "Geistliches Lied, BWV 469 „Ich steh an deiner Krippen hier“"
+    },
+    {
+     "id": "d89389e2-c93b-3fef-a60d-67cfde54bf60",
+     "title": "Geistliches Lied, BWV 469 „Ich steh an deiner Krippen hier“"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 469 „Ich steh an deiner Krippen hier“",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d89389e2-c93b-3fef-a60d-67cfde54bf60",
+     "title": "Geistliches Lied, BWV 469 „Ich steh an deiner Krippen hier“"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "470",
+   "id": "fa5132df-1c8d-36ce-9146-a232aeb77395",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "fa5132df-1c8d-36ce-9146-a232aeb77395",
+     "title": "Geistliches Lied, BWV 470 \"Jesu, Jesu, du bist mein\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 470 \"Jesu, Jesu, du bist mein\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "fa5132df-1c8d-36ce-9146-a232aeb77395",
+     "title": "Geistliches Lied, BWV 470 \"Jesu, Jesu, du bist mein\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "471",
+   "id": "4931a196-abde-472a-8e86-fcf6703d2261",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "4931a196-abde-472a-8e86-fcf6703d2261",
+     "title": "Geistliches Lied, BWV 471 \"Jesu, deine Liebeswunden\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 471 \"Jesu, deine Liebeswunden\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "4931a196-abde-472a-8e86-fcf6703d2261",
+     "title": "Geistliches Lied, BWV 471 \"Jesu, deine Liebeswunden\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "472",
+   "id": "e27d04ef-b099-37e3-9754-b2256656c983",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "e27d04ef-b099-37e3-9754-b2256656c983",
+     "title": "Geistliches Lied, BWV 472 \"Jesu, meines Glaubens Zier\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 472 \"Jesu, meines Glaubens Zier\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e27d04ef-b099-37e3-9754-b2256656c983",
+     "title": "Geistliches Lied, BWV 472 \"Jesu, meines Glaubens Zier\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "473",
+   "id": "93cb774e-d078-45a4-a30a-be16d3d4b265",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "93cb774e-d078-45a4-a30a-be16d3d4b265",
+     "title": "Geistliches Lied, BWV 473 \"Jesu, meines Herzens Freud\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 473 \"Jesu, meines Herzens Freud\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "93cb774e-d078-45a4-a30a-be16d3d4b265",
+     "title": "Geistliches Lied, BWV 473 \"Jesu, meines Herzens Freud\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "474",
+   "id": "ed2f63d0-acf4-34cf-8c8e-4987da1873f3",
+   "also": [],
+   "skipped": {
+    "a4c8e74b-1220-4ee2-ac00-00f82737a2ea": "arrangement of Geistliches Lied, BWV 474 \"Jesus ist das schönste Licht\""
+   },
+   "candidates": [
+    {
+     "id": "ed2f63d0-acf4-34cf-8c8e-4987da1873f3",
+     "title": "Geistliches Lied, BWV 474 \"Jesus ist das schönste Licht\""
+    },
+    {
+     "id": "a4c8e74b-1220-4ee2-ac00-00f82737a2ea",
+     "title": "Geistliches Lied, BWV 474 \"Jesus ist das schönste Licht\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 474 \"Jesus ist das schönste Licht\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "ed2f63d0-acf4-34cf-8c8e-4987da1873f3",
+     "title": "Geistliches Lied, BWV 474 \"Jesus ist das schönste Licht\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "475",
+   "id": "1e3699d6-7a61-36c4-a76d-4f50747644cb",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "1e3699d6-7a61-36c4-a76d-4f50747644cb",
+     "title": "Geistliches Lied, BWV 475 \"Jesus, unser Trost und Leben\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 475 \"Jesus, unser Trost und Leben\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1e3699d6-7a61-36c4-a76d-4f50747644cb",
+     "title": "Geistliches Lied, BWV 475 \"Jesus, unser Trost und Leben\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "476",
+   "id": "f3b0f584-e942-45fd-b875-e373daa99689",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "f3b0f584-e942-45fd-b875-e373daa99689",
+     "title": "Geistliches Lied, BWV 476 \"Ihr Gestirn, ihr hohen Lüfte\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 476 \"Ihr Gestirn, ihr hohen Lüfte\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "f3b0f584-e942-45fd-b875-e373daa99689",
+     "title": "Geistliches Lied, BWV 476 \"Ihr Gestirn, ihr hohen Lüfte\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "477",
+   "id": "46c3db3c-7927-3153-9eea-23abfae25341",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "46c3db3c-7927-3153-9eea-23abfae25341",
+     "title": "Geistliches Lied, BWV 477 \"Kein Stündlein geht dahin\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 477 \"Kein Stündlein geht dahin\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "46c3db3c-7927-3153-9eea-23abfae25341",
+     "title": "Geistliches Lied, BWV 477 \"Kein Stündlein geht dahin\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "478",
+   "id": "61addaec-f9a2-41b5-bfe7-f7f1b9645da2",
+   "also": [
+    "de05e582-3799-33b4-8941-b1fb23daf873"
+   ],
+   "skipped": {
+    "9035ed0e-ec74-4330-9d88-71906b38ad7b": "arrangement of Geistliches Lied, BWV 478 \"Komm, süßer Tod\"",
+    "03643e64-cba0-4bf0-aac8-dc7ac784311d": "arrangement of Geistliches Lied, BWV 478 \"Komm, süßer Tod\"",
+    "b52fb5f4-7122-4f89-97fc-2549b19d089f": "arrangement of Geistliches Lied, BWV 478 \"Komm, süßer Tod\"",
+    "96e6a57f-53fb-4985-8381-e7409d3938ff": "arrangement of Geistliches Lied, BWV 478 \"Komm, süßer Tod\""
+   },
+   "candidates": [
+    {
+     "id": "61addaec-f9a2-41b5-bfe7-f7f1b9645da2",
+     "title": "Komm, süßer Tod, BWV 478"
+    },
+    {
+     "id": "9035ed0e-ec74-4330-9d88-71906b38ad7b",
+     "title": "Komm, süsser Tod, BWV 478"
+    },
+    {
+     "id": "03643e64-cba0-4bf0-aac8-dc7ac784311d",
+     "title": "Komm, süsser Tod, BWV 478"
+    },
+    {
+     "id": "b52fb5f4-7122-4f89-97fc-2549b19d089f",
+     "title": "Komm, süsser Tod, BWV 478"
+    },
+    {
+     "id": "de05e582-3799-33b4-8941-b1fb23daf873",
+     "title": "Geistliches Lied, BWV 478 \"Komm, süßer Tod\""
+    },
+    {
+     "id": "96e6a57f-53fb-4985-8381-e7409d3938ff",
+     "title": "Geistliches Lied, BWV 478 \"Komm, süßer Tod\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Komm, süßer Tod, BWV 478",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "61addaec-f9a2-41b5-bfe7-f7f1b9645da2",
+     "title": "Komm, süßer Tod, BWV 478",
+     "also": [
+      "de05e582-3799-33b4-8941-b1fb23daf873"
+     ]
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "479",
+   "id": "d757e99e-acf6-3f24-bf57-f46bac11f64e",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d757e99e-acf6-3f24-bf57-f46bac11f64e",
+     "title": "Geistliches Lied, BWV 479 \"Kommt, Seelen dieser Tag\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 479 \"Kommt, Seelen dieser Tag\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d757e99e-acf6-3f24-bf57-f46bac11f64e",
+     "title": "Geistliches Lied, BWV 479 \"Kommt, Seelen dieser Tag\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "480",
+   "id": "b2aab0fe-86d6-36b0-8ca6-ec271c0b380d",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b2aab0fe-86d6-36b0-8ca6-ec271c0b380d",
+     "title": "Geistliches Lied, BWV 480 \"Kommt wieder aus der finstren Gruft\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 480 \"Kommt wieder aus der finstren Gruft\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b2aab0fe-86d6-36b0-8ca6-ec271c0b380d",
+     "title": "Geistliches Lied, BWV 480 \"Kommt wieder aus der finstren Gruft\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "481",
+   "id": "81710078-eaa3-4b14-ba86-5d88459802bc",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "81710078-eaa3-4b14-ba86-5d88459802bc",
+     "title": "Geistliches Lied, BWV 481 \"Lasset uns mit Jesu ziehen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 481 \"Lasset uns mit Jesu ziehen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "81710078-eaa3-4b14-ba86-5d88459802bc",
+     "title": "Geistliches Lied, BWV 481 \"Lasset uns mit Jesu ziehen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "482",
+   "id": "751ab053-8be7-3a90-b7e0-4cacef8467e8",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "751ab053-8be7-3a90-b7e0-4cacef8467e8",
+     "title": "Geistliches Lied, BWV 482 \"Liebes Herz, bedenke doch\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 482 \"Liebes Herz, bedenke doch\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "751ab053-8be7-3a90-b7e0-4cacef8467e8",
+     "title": "Geistliches Lied, BWV 482 \"Liebes Herz, bedenke doch\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "483",
+   "id": "e1e32159-05f2-36a5-b188-d45efff2237d",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "e1e32159-05f2-36a5-b188-d45efff2237d",
+     "title": "Geistliches Lied, BWV 483 \"Liebster Gott, wann werd ich sterben\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 483 \"Liebster Gott, wann werd ich sterben\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e1e32159-05f2-36a5-b188-d45efff2237d",
+     "title": "Geistliches Lied, BWV 483 \"Liebster Gott, wann werd ich sterben\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "484",
+   "id": "756713c7-0769-3b84-9845-bc75c5e433d6",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "756713c7-0769-3b84-9845-bc75c5e433d6",
+     "title": "Geistliches Lied, BWV 484 \"Liebster Herr Jesu, wo bleibst du so lange\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 484 \"Liebster Herr Jesu, wo bleibst du so lange\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "756713c7-0769-3b84-9845-bc75c5e433d6",
+     "title": "Geistliches Lied, BWV 484 \"Liebster Herr Jesu, wo bleibst du so lange\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "485",
+   "id": "ab8d1f99-d431-37da-bb5f-4cb109704e80",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "ab8d1f99-d431-37da-bb5f-4cb109704e80",
+     "title": "Geistliches Lied, BWV 485 \"Liebster Immanuel, Herzog der Frommen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 485 \"Liebster Immanuel, Herzog der Frommen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "ab8d1f99-d431-37da-bb5f-4cb109704e80",
+     "title": "Geistliches Lied, BWV 485 \"Liebster Immanuel, Herzog der Frommen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "486",
+   "id": "e6a01e0a-a07a-3e90-80a3-222117990e17",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "e6a01e0a-a07a-3e90-80a3-222117990e17",
+     "title": "Geistliches Lied, BWV 486 \"Mein Jesu, dem die Seraphinen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 486 \"Mein Jesu, dem die Seraphinen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e6a01e0a-a07a-3e90-80a3-222117990e17",
+     "title": "Geistliches Lied, BWV 486 \"Mein Jesu, dem die Seraphinen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "487",
+   "id": "583d01e1-2444-4520-9f1e-be2e60e536ea",
+   "also": [],
+   "skipped": {
+    "b1893a26-f828-4d8c-8040-83399aaeca08": "arrangement of Geistliche Lied, BWV 487 \"Mein Jesu, was für Seelenweh\"",
+    "f87e9d73-5112-41f1-b922-f678e37de3a5": "arrangement of Geistliche Lied, BWV 487 \"Mein Jesu, was für Seelenweh\""
+   },
+   "candidates": [
+    {
+     "id": "b1893a26-f828-4d8c-8040-83399aaeca08",
+     "title": "Mein Jesu, was für Seelenweh, BWV 487"
+    },
+    {
+     "id": "583d01e1-2444-4520-9f1e-be2e60e536ea",
+     "title": "Geistliche Lied, BWV 487 \"Mein Jesu, was für Seelenweh\""
+    },
+    {
+     "id": "f87e9d73-5112-41f1-b922-f678e37de3a5",
+     "title": "Geistliche Lied, BWV 487 \"Mein Jesu, was für Seelenweh\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliche Lied, BWV 487 \"Mein Jesu, was für Seelenweh\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "583d01e1-2444-4520-9f1e-be2e60e536ea",
+     "title": "Geistliche Lied, BWV 487 \"Mein Jesu, was für Seelenweh\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "488",
+   "id": "22d1fd9e-2a90-4fcc-8adf-72b3a96a64a8",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "22d1fd9e-2a90-4fcc-8adf-72b3a96a64a8",
+     "title": "Geistliches Lied, BWV 488 \"Meines Lebens letzte Zeit\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 488 \"Meines Lebens letzte Zeit\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "22d1fd9e-2a90-4fcc-8adf-72b3a96a64a8",
+     "title": "Geistliches Lied, BWV 488 \"Meines Lebens letzte Zeit\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "489",
+   "id": "ef22241d-522e-3f3a-b681-61b14b75541c",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "ef22241d-522e-3f3a-b681-61b14b75541c",
+     "title": "Geistliches Lied, BWV 489 \"Nicht so traurig, nicht so sehr\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 489 \"Nicht so traurig, nicht so sehr\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "ef22241d-522e-3f3a-b681-61b14b75541c",
+     "title": "Geistliches Lied, BWV 489 \"Nicht so traurig, nicht so sehr\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "490",
+   "id": "ed9ae27c-8d51-3509-a560-2bb484b749af",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "ed9ae27c-8d51-3509-a560-2bb484b749af",
+     "title": "Geistliches Lied, BWV 490 \"Nur mein Jesus ist mein leben\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 490 \"Nur mein Jesus ist mein leben\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "ed9ae27c-8d51-3509-a560-2bb484b749af",
+     "title": "Geistliches Lied, BWV 490 \"Nur mein Jesus ist mein leben\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "491",
+   "id": "1693df7b-79ec-481d-96b8-2a63fc0ee6fd",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "1693df7b-79ec-481d-96b8-2a63fc0ee6fd",
+     "title": "Geistliches Lied, BWV 491 \"O du Liebe meiner Liebe\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 491 \"O du Liebe meiner Liebe\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "1693df7b-79ec-481d-96b8-2a63fc0ee6fd",
+     "title": "Geistliches Lied, BWV 491 \"O du Liebe meiner Liebe\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "492",
+   "id": "06211bd2-11d4-323f-be15-490716b615d2",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "06211bd2-11d4-323f-be15-490716b615d2",
+     "title": "Geistliches Lied, BWV 492 \"O finstre Nacht, wann wirst du doch vergehen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 492 \"O finstre Nacht, wann wirst du doch vergehen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "06211bd2-11d4-323f-be15-490716b615d2",
+     "title": "Geistliches Lied, BWV 492 \"O finstre Nacht, wann wirst du doch vergehen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "493",
+   "id": "f9c543aa-33ca-3cc9-a2e8-e31ac4714d47",
+   "also": [],
+   "skipped": {
+    "7422b640-eab5-407a-9788-f7214f4d2c9c": "arrangement of Geistliches Lied, BWV 493 \"O Jesulein süß\"",
+    "ab725006-ba5f-4fcc-9674-3601dc4acfe4": "arrangement of Geistliches Lied, BWV 493 \"O Jesulein süß\""
+   },
+   "candidates": [
+    {
+     "id": "f9c543aa-33ca-3cc9-a2e8-e31ac4714d47",
+     "title": "Geistliches Lied, BWV 493 \"O Jesulein süß\""
+    },
+    {
+     "id": "7422b640-eab5-407a-9788-f7214f4d2c9c",
+     "title": "Geistliches Lied, BWV 493 \"O Jesulein süß\""
+    },
+    {
+     "id": "ab725006-ba5f-4fcc-9674-3601dc4acfe4",
+     "title": "Geistliches Lied, BWV 493 \"O Jesulein süß\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 493 \"O Jesulein süß\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "f9c543aa-33ca-3cc9-a2e8-e31ac4714d47",
+     "title": "Geistliches Lied, BWV 493 \"O Jesulein süß\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "494",
+   "id": "0bcb5c4b-889f-3557-b653-1896f0250fbe",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "0bcb5c4b-889f-3557-b653-1896f0250fbe",
+     "title": "Geistliches Lied, BWV 494 \"O liebe Seele, zieh die Sinnen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 494 \"O liebe Seele, zieh die Sinnen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "0bcb5c4b-889f-3557-b653-1896f0250fbe",
+     "title": "Geistliches Lied, BWV 494 \"O liebe Seele, zieh die Sinnen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "495",
+   "id": "f9402b66-e011-3db8-ba78-4c1c879ded83",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "f9402b66-e011-3db8-ba78-4c1c879ded83",
+     "title": "Geistliches Lied, BWV 495 \"O wie selig seid ihr doch, ihr Frommen\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 495 \"O wie selig seid ihr doch, ihr Frommen\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "f9402b66-e011-3db8-ba78-4c1c879ded83",
+     "title": "Geistliches Lied, BWV 495 \"O wie selig seid ihr doch, ihr Frommen\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "496",
+   "id": "9edc2f88-6246-45dd-91f2-5f5ddde9a5d3",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "9edc2f88-6246-45dd-91f2-5f5ddde9a5d3",
+     "title": "Geistliches Lied, BWV 496 \"Seelenbräutigam, Jesu, Gottes Lamm\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 496 \"Seelenbräutigam, Jesu, Gottes Lamm\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "9edc2f88-6246-45dd-91f2-5f5ddde9a5d3",
+     "title": "Geistliches Lied, BWV 496 \"Seelenbräutigam, Jesu, Gottes Lamm\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "497",
+   "id": "43b06a43-6c7d-3b8b-a3b4-4fd14b5434ea",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "43b06a43-6c7d-3b8b-a3b4-4fd14b5434ea",
+     "title": "Geistliches Lied, BWV 497 \"Seelenweide\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 497 \"Seelenweide\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "43b06a43-6c7d-3b8b-a3b4-4fd14b5434ea",
+     "title": "Geistliches Lied, BWV 497 \"Seelenweide\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "498",
+   "id": "0882c250-38a1-4bbe-bc30-01757ec4c564",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "0882c250-38a1-4bbe-bc30-01757ec4c564",
+     "title": "Geidtliche Lied, BWV 498 \"Selig, wer an Jesum denkt\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geidtliche Lied, BWV 498 \"Selig, wer an Jesum denkt\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "0882c250-38a1-4bbe-bc30-01757ec4c564",
+     "title": "Geidtliche Lied, BWV 498 \"Selig, wer an Jesum denkt\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "499",
+   "id": "da8bcf48-9ed3-4856-b2c0-9111f64674e4",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "da8bcf48-9ed3-4856-b2c0-9111f64674e4",
+     "title": "Geistliches Lied, BWV 499 \"Sei gegrüßet, Jesu gütig\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 499 \"Sei gegrüßet, Jesu gütig\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "da8bcf48-9ed3-4856-b2c0-9111f64674e4",
+     "title": "Geistliches Lied, BWV 499 \"Sei gegrüßet, Jesu gütig\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "500",
+   "id": "15e26a15-6a4f-449f-a29f-499f0d0ae500",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "15e26a15-6a4f-449f-a29f-499f0d0ae500",
+     "title": "Geistliche Lied, BWV 500 \"So gehst du nun, mein Jesu, hin\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliche Lied, BWV 500 \"So gehst du nun, mein Jesu, hin\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "15e26a15-6a4f-449f-a29f-499f0d0ae500",
+     "title": "Geistliche Lied, BWV 500 \"So gehst du nun, mein Jesu, hin\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "501",
+   "id": "e357cac7-4d4a-451c-bab3-260b89692ada",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "e357cac7-4d4a-451c-bab3-260b89692ada",
+     "title": "Geistliche Lied, BWV 501 \"So gibst do nun, mein Jesu gute Nacht\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliche Lied, BWV 501 \"So gibst do nun, mein Jesu gute Nacht\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "e357cac7-4d4a-451c-bab3-260b89692ada",
+     "title": "Geistliche Lied, BWV 501 \"So gibst do nun, mein Jesu gute Nacht\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "502",
+   "id": "40169565-cf51-360d-a92b-83c357061001",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "40169565-cf51-360d-a92b-83c357061001",
+     "title": "Geistliches Lied, BWV 502 \"So wünsch ich mir zu guter Letzt\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 502 \"So wünsch ich mir zu guter Letzt\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "40169565-cf51-360d-a92b-83c357061001",
+     "title": "Geistliches Lied, BWV 502 \"So wünsch ich mir zu guter Letzt\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "503",
+   "id": "c3b94aa1-fe46-3342-b84e-13334cb8cbf6",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "c3b94aa1-fe46-3342-b84e-13334cb8cbf6",
+     "title": "Geistliches Lied, BWV 503 \"Steh ich bei meinem Gott\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 503 \"Steh ich bei meinem Gott\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "c3b94aa1-fe46-3342-b84e-13334cb8cbf6",
+     "title": "Geistliches Lied, BWV 503 \"Steh ich bei meinem Gott\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "504",
+   "id": "b457deff-c40e-35ae-8a6b-721d77bc2b4c",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "b457deff-c40e-35ae-8a6b-721d77bc2b4c",
+     "title": "Geistliches Lied, BWV 504 \"Vergiß mein nicht, daß ich dein nicht vergesse\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 504 \"Vergiß mein nicht, daß ich dein nicht vergesse\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "b457deff-c40e-35ae-8a6b-721d77bc2b4c",
+     "title": "Geistliches Lied, BWV 504 \"Vergiß mein nicht, daß ich dein nicht vergesse\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "505",
+   "id": "f4333f74-0cb3-3ee0-8ad2-0a0d1aa205f1",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "f4333f74-0cb3-3ee0-8ad2-0a0d1aa205f1",
+     "title": "Geistliches Lied, BWV 505 \"Vergiß mein nicht, mein allerliebster Gott\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 505 \"Vergiß mein nicht, mein allerliebster Gott\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "f4333f74-0cb3-3ee0-8ad2-0a0d1aa205f1",
+     "title": "Geistliches Lied, BWV 505 \"Vergiß mein nicht, mein allerliebster Gott\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "506",
+   "id": "15acc896-2f79-3576-a8d8-5e102ffe04b6",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "15acc896-2f79-3576-a8d8-5e102ffe04b6",
+     "title": "Geistliches Lied, BWV 506 \"Was bist du doch, o Seele, so betrübet\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 506 \"Was bist du doch, o Seele, so betrübet\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "15acc896-2f79-3576-a8d8-5e102ffe04b6",
+     "title": "Geistliches Lied, BWV 506 \"Was bist du doch, o Seele, so betrübet\""
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "507",
+   "id": "d51648a0-4d49-3caa-a228-978ca2550be4",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d51648a0-4d49-3caa-a228-978ca2550be4",
+     "title": "Geistliches Lied, BWV 507 \"Wo ist mein Schäflein, das ich liebe\""
+    }
+   ],
+   "ambiguous": false,
+   "title": "Geistliches Lied, BWV 507 \"Wo ist mein Schäflein, das ich liebe\"",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d51648a0-4d49-3caa-a228-978ca2550be4",
+     "title": "Geistliches Lied, BWV 507 \"Wo ist mein Schäflein, das ich liebe\""
+    }
+   ],
+   "sections": []
+  }
+ ]
+}

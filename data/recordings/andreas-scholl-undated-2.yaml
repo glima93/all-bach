@@ -1,0 +1,30 @@
+id: andreas-scholl-undated-2
+performers:
+- name: Andreas Scholl
+  role: countertenor
+- name: Edin Karamazov
+  role: lute
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2021
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/df9ee840-76a6-4352-aed7-a297123cfd84
+  title: Canciones
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: aa79e742-195b-413d-bf03-9562e9c39519
+  recordings: [04b26ec1-761d-4207-8197-7529b33e05d7]

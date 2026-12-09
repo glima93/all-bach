@@ -1,0 +1,32 @@
+id: hermann-prey-undated
+performers:
+- name: Hermann Prey
+  role: baritone
+- name: Marçal Cervera
+  role: viola da gamba
+- name: Leonard Hokanson
+  role: harpsichord
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2018
+original_label: null
+works:
+- {bwv: '481', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d996abaa-ce14-45c7-944a-9c62adee19fe
+  title: Bach 333 - J.S. Bach The New Complete Edition
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fd1ad2b5-93bd-4bf2-b416-324b5d33e41d
+  recordings: [7800ce06-1add-4220-856c-80a439a64497]

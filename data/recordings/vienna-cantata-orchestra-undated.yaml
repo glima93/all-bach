@@ -1,0 +1,33 @@
+id: vienna-cantata-orchestra-undated
+performers:
+- name: Vienna Cantata Orchestra
+  role: orchestra
+- name: Marilyn Horne
+  role: mezzo-soprano
+- name: Henry Lewis
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b3464a95-7750-477b-a477-926e9aaba32f
+  title: Where’er You Walk
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: cfebd841-5c53-4cfc-978e-1f591fde17bd
+  recordings: [54cfdcba-d641-4efd-b922-7a299b1ed257]

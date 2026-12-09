@@ -1,0 +1,43 @@
+id: hedwig-bilgram-1974
+performers:
+- name: Hedwig Bilgram
+  role: organ
+- name: Peter Schreier
+  role: tenor
+- name: Elisabeth Speiser
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1974]
+  place: Plenarsaal der Akademie der Wissenschaften
+released: 2018
+original_label: null
+works:
+- {bwv: '439', complete: true}
+- {bwv: '444', complete: true}
+- {bwv: '450', complete: true}
+- {bwv: '453', complete: true}
+- {bwv: '459', complete: true}
+- {bwv: '462', complete: true}
+- {bwv: '467', complete: true}
+- {bwv: '476', complete: true}
+- {bwv: '493', complete: true}
+- {bwv: '503', complete: true}
+- {bwv: '507', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d996abaa-ce14-45c7-944a-9c62adee19fe
+  title: Bach 333 - J.S. Bach The New Complete Edition
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8b2a2329-afa3-4b46-994d-8ae752268c5c
+  recordings: [0848d26a-111c-462d-9fab-cf3c6260ff91, 18d45abd-825d-484b-ab94-638144a4f373, 272a1f27-0361-4376-9564-a151438b54e8,
+    78fcd988-b906-442a-a0f8-ef889f371e63, c04f0c6f-d978-4bcf-8175-bbecec0e646f, cb7452c5-18fc-4f84-a2d2-f6a731f9acd0,
+    d46d4e8a-618c-4288-aac0-5400a2bc8e4a, e215e610-de0f-46ea-b733-bfa2ffaa52be, e2d63f05-e1ce-4fe0-b4c2-9b2f4710f168,
+    e56674c0-b918-4ea9-8afb-2198c4010652, f3c851d6-9279-420d-b842-4c192cdf2811]

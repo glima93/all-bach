@@ -1,0 +1,31 @@
+id: pablo-casals-1929
+performers:
+- name: Pau Casals
+  role: cello
+- name: Blas Net
+  role: piano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: [1929]
+  place: null
+released: 1996
+original_label: null
+works:
+- {bwv: '478', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f1d0da23-b791-4fa0-b139-ec7e0d0aa4d6
+  title: Pablo Casals Plays Rimsky-Korsakov / Beethoven / Bach / Valentini / Schumann / Dvorak / Mendelssohn / Haydn
+    / Boccherini / Brahms
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With piano, piano.
+musicbrainz:
+  artist: 2fcffd9a-f02a-4a2c-8085-6257f918949d
+  recordings: [30636448-e067-4d37-8414-e8a7fb8d8ba6]

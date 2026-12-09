@@ -1,0 +1,31 @@
+id: swr-vokalensemble-stuttgart-undated
+performers:
+- name: SWR Vokalensemble Stuttgart
+  role: voice
+- name: Marcus Creed
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2014
+original_label: null
+works:
+- {bwv: '469', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6cab5bc3-62a1-4739-956c-2f7658723d8d
+  title: Der musikalische Adventskalender
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'A choir''s ''Ich steh an deiner Krippen hier'': possibly the Christmas Oratorio chorale (BWV 248, no. 59)
+  rather than the Schemelli song BWV 469; kept as MusicBrainz links it, with this note asking for a check.'
+musicbrainz:
+  artist: 22479ae8-67fc-478c-8192-8cac360061fa
+  recordings: [54b5041a-def5-4669-85ce-a04833201777]

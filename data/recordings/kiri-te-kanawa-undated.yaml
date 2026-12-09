@@ -1,0 +1,35 @@
+id: kiri-te-kanawa-undated
+performers:
+- name: Kiri Te Kanawa
+  role: soprano
+- name: English Chamber Orchestra
+  role: orchestra
+- name: Barry Rose
+  role: conductor
+- name: Christopher Bowers-Broadbent
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 1984
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f767e711-1311-4e7a-9203-69b948cc1deb
+  title: A Portrait of Kiri Te Kanawa
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8c936585-f1e5-4729-9402-98f319d265b0
+  recordings: [340c7464-7eba-4bde-8592-620dc4f4acd1, 91fdfa00-434a-47b0-af31-34be3661978f, bd14aed7-39da-4cae-8f3d-1a92895face6]

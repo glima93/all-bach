@@ -1,0 +1,28 @@
+id: alice-babs-undated-2
+performers:
+- name: Alice Babs
+  role: voice
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: null
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/44ea0174-c6a4-4863-a131-f669b9d58e5b
+  title: 'Julens sånger (vocalist: Birgit Nilsson, Helena Döse, Tord Slättegård, Alice Babs)'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 6ae56e30-d394-4d18-8118-6a0a2b77eaaf
+  recordings: [a58ea865-a151-4eba-a472-ef9efe0c4311]

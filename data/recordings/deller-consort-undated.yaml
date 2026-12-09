@@ -1,0 +1,31 @@
+id: deller-consort-undated
+performers:
+- name: Deller Consort
+  role: ensemble
+- name: Alfred Deller
+  role: countertenor
+- name: Gustav Leonhardt
+  role: harpsichord
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: []
+  place: Wiener Musikverein
+released: 1995
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/3ac8ef77-7860-46e2-94bb-97693c61ba1f
+  title: Deller's Choice Alfred Deller Gustav Leonhardt
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 2adc8bdf-0c91-4f60-abdd-42c43ca6451f
+  recordings: [849d4082-5c02-4c81-a7b7-4147c67839f2]

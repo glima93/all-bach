@@ -1,0 +1,73 @@
+id: klaus-mertens-1999
+performers:
+- name: Klaus Mertens
+  role: bass
+- name: Christoph Prégardien
+  role: tenor
+- name: Ton Koopman
+  role: organ
+- name: Jaap ter Linden
+  role: cello
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1999]
+  place: null
+released: 1999
+original_label: null
+works:
+- {bwv: '439', complete: true}
+- {bwv: '440', complete: true}
+- {bwv: '443', complete: true}
+- {bwv: '445', complete: true}
+- {bwv: '447', complete: true}
+- {bwv: '449', complete: true}
+- {bwv: '451', complete: true}
+- {bwv: '452', complete: true}
+- {bwv: '453', complete: true}
+- {bwv: '462', complete: true}
+- {bwv: '465', complete: true}
+- {bwv: '466', complete: true}
+- {bwv: '468', complete: true}
+- {bwv: '469', complete: true}
+- {bwv: '470', complete: true}
+- {bwv: '471', complete: true}
+- {bwv: '472', complete: true}
+- {bwv: '475', complete: true}
+- {bwv: '478', complete: true}
+- {bwv: '479', complete: true}
+- {bwv: '480', complete: true}
+- {bwv: '483', complete: true}
+- {bwv: '484', complete: true}
+- {bwv: '487', complete: true}
+- {bwv: '492', complete: true}
+- {bwv: '494', complete: true}
+- {bwv: '498', complete: true}
+- {bwv: '500', complete: true}
+- {bwv: '502', complete: true}
+- {bwv: '505', complete: true}
+- {bwv: '507', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/50a2f1ea-d3be-3ca8-8260-76052e32b911
+  title: 'Bach 2000: The Complete Bach Edition'
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 3c632301-55e9-4ffc-959d-1e01d04e3c51
+  recordings: [0029adeb-2aac-40f1-a7fd-e7d4dc1789b2, 08dbc44b-a838-491f-af8a-8452e9d8e969, 0bc5e082-a8e5-4f5b-ab1b-d8281497dcca,
+    0e17fd12-3cb6-46ce-a234-c877b4247e65, 2a4368d2-de4e-4d61-a8bf-2ed4bf767a1d, 2a9d5fff-7f84-4ed2-91bc-ea0db825a5f4,
+    3b9b512c-57a6-417f-ac78-d599e406fda2, 3e5eefa7-ac80-480e-b324-0299dc589ae9, 432727ae-2c1a-4fd4-8fc0-fc2e3fca36bd,
+    43d49762-b4ec-453d-bed1-c3f264a5fcfc, 4f1ad42b-cc38-4778-9a1d-0177c6a29820, 5d628393-41c0-4705-8f64-51c8ec7a3a45,
+    63c1ae3d-451b-4a2a-ac80-7766f6a3d542, 6aea4cdb-1549-4f28-befa-a19ea13e51e4, 7758d919-92eb-4b06-83bf-dcb4f2d431d5,
+    8ce31096-1081-4f50-8939-f6139b01e220, 908841a3-c263-48ed-aea5-bbe344522628, 9f260c4f-43c3-4963-ada1-d52345c510dc,
+    a8f81cea-5db8-4f82-965b-12bc2d81397c, b1dc9bf6-f8e5-4bcb-a846-f7075ae46949, b4565270-8b1a-4180-9bec-7b47f4ef9b94,
+    cc0044ae-9009-4a83-a490-3add3c82dfe7, cedd594c-b6ff-4b0d-979b-00a9411ef482, d26b2d7a-7539-491a-be95-fc7ba8be964e,
+    dddba989-e6b8-448e-bb28-7121d89cd0e1, e3ba3ece-fad4-4e0f-a96a-2084c7541fe3, eae6d1b4-be67-4942-8845-7dce0127c414,
+    ebef7ed1-1cc1-4865-a125-7cbec46bf29f, ec9d2cdd-dbae-4ab9-8dad-9010842a954e, ef3409ce-166e-4c8b-a5f5-88f221c93c30,
+    f5f72d05-1dc1-4415-90fe-cab270017600, fc66329a-0dd7-4424-a57e-b1b9cc9ee621]

@@ -1,0 +1,51 @@
+id: tragicomedia-1991-6
+performers:
+- name: Tragicomedia
+  role: orchestra
+- name: Stephen Stubbs
+  role: conductor
+- name: Andrew Lawrence‐King
+  role: organ
+- name: John Potter
+  role: tenor
+- name: Harvey Brough
+  role: baritone
+- name: Emily Van Evera
+  role: soprano
+- name: Richard Wistreich
+  role: bass
+- name: Erin Headley
+  role: viola da gamba
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: true
+arranger: null
+recorded:
+  years: [1991]
+  place: St. Andrew's Church
+released: 1994
+original_label: null
+works:
+- {bwv: '508', complete: true}
+- {bwv: '509', complete: true}
+- {bwv: '510', complete: true}
+- {bwv: '511', complete: true}
+- {bwv: '513', complete: true}
+- {bwv: '514', complete: true}
+- {bwv: '515', complete: true}
+- {bwv: '516', complete: true}
+- {bwv: '517', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/7cff1757-e4d6-485d-978f-3fa20ae11bad
+  title: Notenbüchlein für Anna Magdalena Bach
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 640e9f0b-fe43-44c1-9e33-3c9e4be720c9
+  recordings: [53a7562e-4682-4395-9ea1-c2d9be7d3e2e, 5d70c0c3-79de-438c-8cb1-17ca24692781, 6144cb9a-a697-43df-826f-4ad0fd967394,
+    61d760db-ad73-467d-ba94-b128cfcd7816, 6ef5330e-4268-4174-b6c4-1c137e943a97, 8bef6e83-61ac-41a0-8ad0-16e8679f1b87,
+    d8c3aad5-4d21-4e22-be49-fa7c512e9319, e572bac7-69c2-4664-b695-c382179651b0, efb18546-7a6d-4627-844c-0db27fa0279f]

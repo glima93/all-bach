@@ -1,0 +1,28 @@
+id: bielefelder-kinderchor-undated
+performers:
+- name: Bielefelder Kinderchor
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 1993
+original_label: null
+works:
+- {bwv: '493', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/45b1bd9f-ee5b-4df4-b6bb-1fe3be181cca
+  title: Der Bielefelder Kinderchor singt Lieder zur Weihnacht
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 86f0f172-d8f2-4fa0-9556-1cd514056f07
+  recordings: [d5be5d27-7b8d-47a6-91f3-fb80c53231b2]

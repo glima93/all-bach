@@ -1,0 +1,34 @@
+id: placido-domingo-undated
+performers:
+- name: Plácido Domingo
+  role: tenor
+- name: Sissel
+  role: voice
+- name: Orchestra Sinfonica di Milano Giuseppe Verdi
+  role: orchestra
+- name: Marcello Viotti
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: Auditorium di Milano
+released: 2002
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f9aec519-fadb-4034-b07a-c15a98104148
+  title: Sacred Songs
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 521df2bd-01f6-456e-9d5f-f081068819c2
+  recordings: [fb6ecb2c-b596-47b8-bd66-3ba06205f7fc]

@@ -1,0 +1,31 @@
+id: london-symphony-orchestra-undated-4
+performers:
+- name: London Symphony Orchestra
+  role: orchestra
+- name: Leopold Stokowski
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 2012
+original_label: null
+works:
+- {bwv: '478', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/ad66752c-4a0b-4145-9d55-19f4655c3c14
+  title: 'Leopold Stokowski: The Stereo Collection 1954 -1975'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 38712b4c-0fd4-4c65-8c7a-45676fecc973
+  recordings: [7ef4b6a8-ad00-4fd1-85e1-a3afd5c7f099]

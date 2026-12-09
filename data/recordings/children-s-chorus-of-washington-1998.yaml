@@ -1,0 +1,26 @@
+id: children-s-chorus-of-washington-1998
+performers:
+- name: Children's Chorus of Washington
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1998]
+  place: St Paul's Lutheran Church
+released: 1998
+original_label: null
+works:
+- {bwv: '508', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2ecdec58-1adb-4656-b12d-b443f982f496
+  title: 1998 Spring Concert
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: b89778d2-1bea-4224-96d8-c3d725ed93e2
+  recordings: [8c1d18e5-f5de-41b3-92db-e44c538809b3]

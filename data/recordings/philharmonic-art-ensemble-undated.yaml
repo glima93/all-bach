@@ -9,13 +9,16 @@ performers:
 instrument: voices-and-instruments
 performance_practice: unknown
 arrangement: true
+arranger: null
 recorded:
   years: []
   place: null
 released: 2000
 original_label: null
 works:
-- {bwv: '133', complete: false, movements: [I. Coro "Ich freue mich in dir"]}
+- {bwv: '465', complete: true}
+- {bwv: '469', complete: true}
+- {bwv: '493', complete: true}
 links:
 - platform: musicbrainz
   kind: release
@@ -29,4 +32,4 @@ help_wanted:
 notes: null
 musicbrainz:
   artist: 5d2c4ced-dbcd-43f8-8b1c-c708f3884eba
-  recordings: [4f3e459d-56bd-48a1-afb6-a90492212650]
+  recordings: [4f3e459d-56bd-48a1-afb6-a90492212650, 5a81d241-a004-48f6-b83f-0988ac7f3244, 71e1b4ff-488d-4c4b-a371-8da88ae28acc]

@@ -1,0 +1,36 @@
+id: bach-collegium-stuttgart-1982-16
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Helmuth Rilling
+  role: conductor
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1982, 1983]
+  place: Herz Jesu Kirche Stuttgart
+released: 1985
+original_label: null
+works:
+- {bwv: '440', complete: true}
+- {bwv: '443', complete: true}
+- {bwv: '465', complete: true}
+- {bwv: '469', complete: true}
+- {bwv: '476', complete: true}
+- {bwv: '493', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/23d627fb-0e4e-47e1-963f-126cc231cdea
+  title: Magnificat BWV 243, Schemelli Song Book
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [251fd366-86b3-4553-be81-2aa8b8c33c7e, 25353007-061b-4fa1-873a-1489c5d21927, 482955c0-1e6d-4f70-a3f9-2eefaf138a1b,
+    ae83ebdc-7314-4f89-9db4-0a96d0533eb7, bb16448e-929a-476f-a688-2619010aa35b, da0b9201-98eb-49be-bdf1-fa5288b421ff]

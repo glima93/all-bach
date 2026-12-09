@@ -1,0 +1,31 @@
+id: marian-anderson-undated
+performers:
+- name: Marian Anderson
+  role: contralto
+- name: Kosti Vehanen
+  role: piano
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 1998
+original_label: null
+works:
+- {bwv: '478', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/f64fc8ee-535a-4f23-a69b-64ff9f4ddf2e
+  title: Prima Voce, Volume 2
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: With piano, piano.
+musicbrainz:
+  artist: 845ed4e4-a7c2-4065-ad8a-65303fdf8af4
+  recordings: [cea726fe-f8ee-4a35-89ae-c5cb35450f45]

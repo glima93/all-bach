@@ -1,0 +1,35 @@
+id: chor-der-st-hedwigs-kathedrale-berlin-undated-3
+performers:
+- name: Chor der St.-Hedwigs‐Kathedrale Berlin
+  role: choir
+- name: Domkapelle Berlin
+  role: ensemble
+- name: Wolfgang Meyer
+  role: organ
+- name: Roland Bader
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: Grunewaldkirche
+released: 1987
+original_label: null
+works:
+- {bwv: '452', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/32703c1a-11e6-4d5a-b0ba-2dd566fd3618
+  title: 'Halleluja: Festliche Chöre'
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'A choir''s ''Dir, dir, Jehova, will ich singen'': possibly the four-part setting BWV 299; MusicBrainz links
+  the Schemelli song BWV 452. Kept as MusicBrainz links it, with this note asking for a check.'
+musicbrainz:
+  artist: 54c24b45-17a0-493b-a444-c20a65ed6ef5
+  recordings: [9385a4ee-0b3c-42cc-b145-6fd909be49c8]

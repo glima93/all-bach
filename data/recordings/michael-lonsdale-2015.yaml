@@ -1,0 +1,30 @@
+id: michael-lonsdale-2015
+performers:
+- name: Michael Lonsdale
+  role: spoken
+- name: Bernard Masson
+  role: baritone
+- name: Père Vincent-Marie
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [2015]
+  place: Église Saint-Éloi
+released: 2018
+original_label: null
+works:
+- {bwv: '506', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/8ada54c6-9f87-423c-822e-576ab771ff6b
+  title: Le Chemin de la Croix
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Live recording.
+musicbrainz:
+  artist: f9ed4922-76af-4f9f-8784-f67c662af6f3
+  recordings: [55f3ad95-9aaa-410f-9db8-2830fa0db280]

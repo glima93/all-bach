@@ -1,0 +1,38 @@
+id: sibylla-rubens-1999-2
+performers:
+- name: Sibylla Rubens
+  role: soprano
+- name: Michael Behringer
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1999]
+  place: Pfarrkirche Mariä Krönung
+released: 2000
+original_label: null
+works:
+- {bwv: '508', complete: true}
+- {bwv: '509', complete: true}
+- {bwv: '510', complete: true}
+- {bwv: '511', complete: true}
+- {bwv: '512', complete: true}
+- {bwv: '513', complete: true}
+- {bwv: '514', complete: true}
+- {bwv: '516', complete: true}
+- {bwv: '517', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/444dfbaa-ca88-4787-8310-bc624f24cdce
+  title: Clavier‐Büchlein für Anna Magdalena Bach, 1725
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: f27e6800-fd1f-401e-9e9f-c286ae78c9e1
+  recordings: [04a59b5e-ca7d-4ff4-ab1f-84370bc91e4a, 076bf38d-1e86-4fd5-8f5a-e476c3015c14, 07ab2a34-959e-414b-883d-2a791f5bed54,
+    2afdd49f-3326-4317-9b21-14220a09a3eb, 44c3e72f-ca60-4519-a9ed-465528b1e09b, 52e773a1-aa20-487f-8873-53472d77bdaf,
+    92f768a4-6e52-42fc-b67b-2ee2fc6e0271, df27be1c-16fc-46ff-9d97-6706239706d3]

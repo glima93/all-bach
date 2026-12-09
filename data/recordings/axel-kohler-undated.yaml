@@ -1,0 +1,30 @@
+id: axel-kohler-undated
+performers:
+- name: Axel Köhler
+  role: voice
+- name: Peter Dicke
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: null
+released: 2010
+original_label: null
+works:
+- {bwv: '469', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/72b8d09a-7145-4dd2-9dab-2a91f62afba5
+  title: 'Hörmal: Denkmale zum Klingen bringen: Festliche Weihnachtsmusik, Vol. 2'
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: ef21fd11-d1f2-4cc5-94ce-9d273230444e
+  recordings: [af88edfb-4198-43e4-aa7e-2b5acf31ae43]

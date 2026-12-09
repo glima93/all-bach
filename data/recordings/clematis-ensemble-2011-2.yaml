@@ -1,0 +1,28 @@
+id: clematis-ensemble-2011-2
+performers:
+- name: Clematis Ensemble
+  role: ensemble
+- name: Leonardo García Alarcón
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2011]
+  place: Église Saint-Jean l'Évangéliste
+released: 2012
+original_label: null
+works:
+- {bwv: '524', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/11c4dc3e-32d9-45f3-87f8-9c3a787c3439
+  title: Music for weddings and other festivities
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 86fff24a-8d13-4f72-a76b-3f260b57b923
+  recordings: [03b3be03-fdd8-4a5a-967c-830634809f60]

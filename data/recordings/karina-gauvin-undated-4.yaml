@@ -1,0 +1,37 @@
+id: karina-gauvin-undated-4
+performers:
+- name: Karina Gauvin
+  role: soprano
+- name: Luc Beauséjour
+  role: harpsichord
+- name: Sergei Istomin
+  role: cello
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: []
+  place: Église Saint-Augustin
+released: 1996
+original_label: null
+works:
+- {bwv: '509', complete: true}
+- {bwv: '512', complete: true}
+- {bwv: '513', complete: true}
+- {bwv: '514', complete: true}
+- {bwv: '516', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/4415508f-ab5c-4f73-8d10-f24482bc1e8d
+  title: Little Notebook for Anna Magdalena Bach (Selections)
+status: draft
+help_wanted:
+- Recording year
+- Check whether this is the same performance as another entry by this performer
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 91fb614a-b7c8-444c-abb8-68afe5d9fd84
+  recordings: [6e4a9462-cd22-46f9-b052-23ca4cf43842, 74795bfd-9678-4c6d-8b9a-ee3bcd7061fd, 9c9914f3-0f0a-46aa-ade3-53fb48ac4f8f,
+    cd316f1d-1ab1-49ea-b372-c8405d104ea9, df3bede7-a909-435e-b223-b064f3ae0bc7]

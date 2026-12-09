@@ -1,0 +1,48 @@
+id: shimon-yoshida-2022
+performers:
+- name: Shimon Yoshida
+  role: tenor
+- name: Aki Matsui
+  role: soprano
+- name: Masaaki Suzuki
+  role: harpsichord
+- name: Toru Yamamoto
+  role: cello
+- name: Dominik Wörner
+  role: bass
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2022]
+  place: 神戸松蔭女子学院大学チャペル
+released: 2024
+original_label: null
+works:
+- {bwv: '445', complete: true}
+- {bwv: '461', complete: true}
+- {bwv: '462', complete: true}
+- {bwv: '469', complete: true}
+- {bwv: '470', complete: true}
+- {bwv: '478', complete: true}
+- {bwv: '481', complete: true}
+- {bwv: '487', complete: true}
+- {bwv: '489', complete: true}
+- {bwv: '493', complete: true}
+- {bwv: '494', complete: true}
+- {bwv: '505', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/b47b8ea1-1233-46ee-96e6-9481e7620bfa
+  title: 'The Vocal Works: Cantatas / Passions / Oratorios / Masses / Motets'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 633be05b-425f-4d8a-8af3-c3811fb24d29
+  recordings: [06809b9e-72fb-4c15-9a91-de1c9293546e, 07dc95cb-8be9-4c4d-9a24-7af3fd66aa68, 0cf5f968-7a2e-4884-a5ff-c8957be9517b,
+    27a9e0b2-cffc-40f0-8638-3082c44cf41c, 48139978-2e14-40ac-bb19-6ca835ba45d6, 5c780c53-692b-4304-93d0-6c008bbe5adb,
+    7756bf18-e755-41d4-b6dd-665d1eddecbe, 7b98f9a1-a1af-4341-824a-7dd1c669c1f6, 7d9d30cd-c4ef-4ccd-ac4d-ec4e286b5eb0,
+    9831a632-ed8b-4176-9a2b-52165e00c872, a12f850b-dfa9-4014-98e9-e51f0ba8fe8b, b321546e-62c4-4d48-964f-797dac2a32c4]

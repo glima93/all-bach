@@ -1,0 +1,29 @@
+id: margot-guilleaume-1960
+performers:
+- name: Margot Guilleaume
+  role: soprano
+- name: Helmut Tramnitz
+  role: organ
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1960]
+  place: Marienkirche
+released: 2018
+original_label: null
+works:
+- {bwv: '440', complete: true}
+- {bwv: '484', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d996abaa-ce14-45c7-944a-9c62adee19fe
+  title: Bach 333 - J.S. Bach The New Complete Edition
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: c67b1a4a-3653-4235-a0c7-fedbd2c9141f
+  recordings: [0cc4433a-80f7-4e4e-bb2c-bb1333961c36, 662b2f3c-47c2-46db-ac54-efd09f37cbc0]

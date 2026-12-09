@@ -1,0 +1,41 @@
+id: rainer-van-husen-undated-3
+performers:
+- name: Rainer van Husen
+  role: performer
+- name: Konrad Hünteler
+  role: performer
+- name: Kurt-Ludwig Forg
+  role: performer
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: Barockkirche Zwillbrock
+released: 2005
+original_label: null
+works:
+- {bwv: '440', complete: true}
+- {bwv: '450', complete: true}
+- {bwv: '452', complete: true}
+- {bwv: '469', complete: true}
+- {bwv: '475', complete: true}
+- {bwv: '478', complete: true}
+- {bwv: '479', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/6f5055e3-f773-4443-8d40-904abe402906
+  title: Meine Seele hört im Sehen
+status: draft
+help_wanted:
+- Recording year
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'MusicBrainz gives no roles: Rainer van Husen probably sings, with Konrad Hünteler (flute) and Kurt-Ludwig
+  Forg (keyboard). Filed as an arrangement for the added flute.'
+musicbrainz:
+  artist: 49373161-e225-4ec3-98aa-e45e8afa461b
+  recordings: [0e07e866-bcf0-46ab-b62e-c53415ddb2f3, 3a557b6d-0afb-45b0-abed-b1cbc564ebe9, 7fe43316-572b-4dbc-ab57-e75cc75e2131,
+    9b22b547-ca5c-4c13-8f5c-d2c1e1fbe503, aa2d873d-819a-4fa8-b50f-2fe56b29103b, cf02ec8f-5580-4dca-a1ff-ce6d6f62eb42,
+    d218f0b9-bf7a-4c17-875a-d664e3307f20]
