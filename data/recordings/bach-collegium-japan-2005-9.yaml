@@ -1,0 +1,31 @@
+id: bach-collegium-japan-2005-9
+performers:
+  - name: Bach Collegium Japan
+    role: orchestra
+  - name: Carolyn Sampson
+    role: soprano
+  - name: Masaaki Suzuki
+    role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2005]
+  place: Kobe Shoin Women's University Chapel
+released: 2005
+original_label: BIS
+works:
+  - { bwv: "1127", complete: true }
+links:
+  - platform: label
+    kind: album
+    url: https://bis.eclassical.com/label/bis/js-bach-cantatas-vol30-solo-cantatas-bwv-51-and-1127.html
+    title: "J.S. Bach: Cantatas, Vol. 30 (BWV 51, 1127)"
+  - platform: qobuz
+    kind: album
+    url: https://www.qobuz.com/de-de/album/bach-js-cantatas-vol-30-suzuki-bwv-51-210-1127-solo-cantatas-bach-collegium-japan-carolyn-sampson-and-masaaki-suzuki/v1eyiki8bxg9a
+    title: "Bach: Cantatas, Vol. 30"
+status: draft
+help_wanted:
+  - MusicBrainz link
+notes: "Cantatas vol. 30 (BIS-SACD-1471), recorded in September 2005 with BWV 51; the first recording of the aria after its discovery in Weimar that year (MusicWeb International, bach-cantatas.com). MusicBrainz joins it to the 2015 Tilge, Höchster (bach-collegium-japan-2015-3), so it is filed by hand."

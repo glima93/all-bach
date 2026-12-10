@@ -1,0 +1,32 @@
+id: balthasar-neumann-ensemble-1998
+performers:
+- name: Balthasar-Neumann-Ensemble
+  role: orchestra
+- name: Maya Boog
+  role: soprano
+- name: Michael Chance
+  role: countertenor
+- name: Thomas Hengelbrock
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1998]
+  place: Pfarrkirche Mariä Krönung
+released: 2016
+original_label: null
+works:
+- {bwv: '1083', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/d3054cab-39d4-4089-8949-d028fe9a4295
+  title: Balthasar‐Neumann‐Chor & Ensemble
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: b7eefc42-b1f8-439d-b583-ec3d3abc3d76
+  recordings: [d9a57821-f2a5-4fa5-9b2f-37b330bb4748]

@@ -1,0 +1,30 @@
+id: theatre-of-early-music-2006
+performers:
+- name: Theatre of Early Music
+  role: ensemble
+- name: Daniel Taylor
+  role: countertenor
+- name: Emma Kirkby
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2006]
+  place: Notre-Dame-de-Bon-Secours Chapel
+released: 2009
+original_label: null
+works:
+- {bwv: '1083', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1beccb8c-1fcc-4cdd-b3d3-a59f5baffa01
+  title: Stabat Mater
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: 5fdce434-6c5e-42fe-a8a3-2f6b650cc290
+  recordings: [f54759e7-9c18-4069-a2df-e3c1b419fdc3]

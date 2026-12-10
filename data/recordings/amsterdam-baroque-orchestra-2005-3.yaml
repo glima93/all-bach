@@ -1,0 +1,32 @@
+id: amsterdam-baroque-orchestra-2005-3
+performers:
+- name: Amsterdam Baroque Orchestra
+  role: orchestra
+- name: Lisa Larsson
+  role: soprano
+- name: Ton Koopman
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2005]
+  place: Waalse Kerk
+released: 2005
+original_label: null
+works:
+- {bwv: '1127', complete: false, movements: [I. "Alles mit Gott und nichts ohn' ihn wird einher Wundersegen ziehn",
+    IV. "Alles mit Gott und nichts ohn' ihn wird einher Himmelssegen ziehn", VIII. "Alles mit Gott und nichts ohn'
+      ihn wird einher ew'gen Segen ziehn", XII. "Alles mit Gott und nichts ohn' ihn wird einher tausend Segen ziehn"]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/dc172f9d-ebb0-4ab8-be98-8ca0ebfb8e5a
+  title: Cantatas, Volume 20
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: fed3aea9-0069-4970-9344-522066f0b0c1
+  recordings: [07865ffd-5b7a-4c44-9f1e-12d7d4c00f75]

@@ -1,0 +1,29 @@
+id: don-dorsey-undated-5
+performers:
+- name: Don Dorsey
+  role: synthesizer
+instrument: other
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: []
+  place: null
+released: 1986
+original_label: null
+works:
+- {bwv: '1087', complete: false, movements: [XIV. Canon à 4 per Augmentationem et Diminutionem]}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/29982b5b-9581-42f4-9c18-f2d64636d4e5
+  title: Telarc Sampler, Volume 3
+status: draft
+help_wanted:
+- Recording year
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Played on synthesizer.
+musicbrainz:
+  artist: 20f7d8cf-805a-41f1-8e11-ffd14b0c059e
+  recordings: [c68d623f-90c2-4988-a2fd-d39f9c93c261]

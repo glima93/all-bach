@@ -354,6 +354,10 @@ JOIN_BY_RELEASE = {
   # the continuo players into other rows.
   "schemelli": "a disc of songs is split into one row per song, and singer and continuo into other rows",
   "songs-arias": "a disc of songs is split into one row per song, and singer and continuo into other rows",
+  # Run 36: the canons are recorded as sets with a line-up per canon (as the Musical Offering), and the additions
+  # are vocal works whose movements have different line-ups (Tilge, Höchster split into a duet row and a solo row).
+  "canons": "each canon has its own line-up, so the collector split recorded sets by line-up",
+  "additions": "duets, solos and chorales have different line-ups, so the collector split each performance",
 }
 # Chamber sets the collector splits by line-up (the solo partita, the sonatas with keyboard, the continuo sonatas
 # with a cellist or gambist added): rows on the same release, with the same recording years and the same solo
@@ -1765,6 +1769,111 @@ SNAPSHOT_BWVS: set[str] = set()  # the works of the snapshot being imported, set
 # credited with no singer and no choir plays a transcription (Stokowski's Komm, süßer Tod), and so does a
 # performer with no credit at all who is not a choir (a jazz trumpeter, a pan flutist, a pianist's Notebook album).
 SONG_SNAPSHOTS = {"schemelli", "songs-arias"}
+# Run 36: the Canons and the later additions.
+EXCLUDE_BY_SNAPSHOT["canons"] = {
+    "d0fb31ee-46d0-4f95-8fa0-3c630fd49fe8": "Baby Bach's music-box track 'Goldberg Variations, Canons, BWV 988' is a canonic variation "
+        "of BWV 988 among Variations 1, 4 and 30, not the fourteen canons BWV 1087 (checker)",
+}
+EXCLUDE_BY_SNAPSHOT["additions"] = {
+    "07bf51e5-f43b-4354-83f5-3868b91992d6": "the Amen of Hengelbrock's 1998 Tilge, Höchster (same release and place, no year): "
+        "folded into balthasar-neumann-ensemble-1998, which is completed by its override (checker)",
+}
+NO_JOIN_BY_SNAPSHOT["canons"] = {
+    "895f2af5-8c10-47e5-820a-b531c616cdfa": "Gustav Leonhardt Edition (box, undated): the Leonhardt-Consort's BWV 1077 and Leonhardt's "
+        "harpsichord canons are different recordings that only share the box (checker)",
+}
+OVERRIDE_BY_SNAPSHOT["canons"] = {
+    "b3805a4a-16c3-4f8c-996a-ed46e268fd58": ({"performance_practice": "historical",
+                                              "place": "Pfarrkirche Mariä Krönung, Oberried (the canons, 28 Sep 1999); Zentralsaal, Bamberg (BWV 1078, May 1999)"},
+        "von der Goltz, Behringer and the other players are the Freiburger Barockorchester's period players (as their Musical "
+        "Offering file, gottfried-von-der-goltz-1999). Hänssler CD 92.133 gives two sessions (bach-cantatas.com), which is why "
+        "the Musical Offering file names the Zentralsaal"),
+    "a3e312e9-793c-4e66-8e43-582e1b8ff74f": ({"performers": [{"name": "Marlboro Festival Orchestra", "role": "orchestra"},
+                                              {"name": "Rudolf Serkin", "role": "piano"}],
+                                              "performance_practice": "modern",
+                                              "notes": "Marlboro Festival, 1976, arranged by Rudolf Serkin, with Marlboro players (Isidore Cohen, "
+                                                       "Felix Galimir, Irene Serkin and others; bach-cantatas.com). Issued by Sony on Bach: "
+                                                       "Orchestral Suites Nos. 2 & 3 with Casals's suites, which is why MusicBrainz credits Pau "
+                                                       "Casals as conductor; he died in 1973 and the canons were found in 1974. No conductor is "
+                                                       "named for the canons."},
+        "the checker found the 1976 Marlboro recording of BWV 1087 (Sony; Wolff's notes); only the Casals credit is wrong"),
+    "c026dca0-df8c-459b-9106-c46360ef19b9": ({"movements": ["1087:11", "1087:5", "1087:9", "1087:10", "1087:13"],
+                                              "performance_practice": "modern"},
+        "Anderson & Roe's The Art of Bach plays Nos. 12, 6, 10, 11 and 14 of BWV 1087 (the duo's track list), on modern pianos "
+        "as their other files"),
+    "5701f84e-ccce-4a3e-9115-82879fecd602": ({"performers": [{"name": "Bach Collegium Japan", "role": "ensemble"},
+                                              {"name": "Masaaki Suzuki", "role": "harpsichord"}]},
+        "鈴木雅明 is credited on the harpsichord; the role did not match the Latin name"),
+    "2c414f04-3453-49b4-bcff-f4647f7dbc22": ({"performance_practice": "historical"},
+        "the Palladian Ensemble (Thorby, Podger, Levine, Carter) plays period instruments; Linn CKD 036 has BWV 1087 as track 17"),
+    "08684c4d-8a2d-4485-8f6d-a88a22fdb4e1": ({"performance_practice": "historical"},
+        "Camerata Köln is a period-instrument group; BWV 1074 was printed in Telemann's Der getreue Music-Meister (1728)"),
+    "aece2cef-f9ca-4691-bedf-ac21aaded74a": ({"performance_practice": "historical"},
+        "Daniel Stepner and Music from Aston Magna (Centaur) play fortepiano, gamba and baroque flute"),
+    "27fc2b54-8b1e-4611-ab5d-25c431096952": ({"performers": [{"name": "Glen Wilson", "role": "harpsichord"},
+                                              {"name": "Jan-Piet Knijff", "role": "harpsichord"}]},
+        "Wilson and Knijff on two harpsichords (Teldec, 1990; bach-cantatas.com)"),
+}
+OVERRIDE_BY_SNAPSHOT["additions"] = {
+    "38841cdb-4b6d-4c70-8f18-519847da9cc5": ({"performers": [{"name": "English Baroque Soloists", "role": "orchestra"},
+                                              {"name": "Elin Manahan Thomas", "role": "soprano"},
+                                              {"name": "John Eliot Gardiner", "role": "conductor"}],
+                                              "notes": None},
+        "Gardiner's 2005 first recording of Alles mit Gott (SDG, a release of its own): the release credits leak Suzuki in as a "
+        "conductor, which also made the orchestra a 'conductor'"),
+    "bc847932-96ed-4261-b818-91cf971a04f5": ({"arrangement": False, "performance_practice": "historical"},
+        "American Bach Soloists' Transcriptions of Italian Music are Bach's own transcriptions; BWV 1083 is itself one "
+        "(of Pergolesi's Stabat Mater), so the word in the title does not make an arrangement. ABS is a period group"),
+    "7a8259b4-5747-410a-9823-e607815f3522": ({"performers": [{"name": "Ars Antiqua Austria", "role": "orchestra"},
+                                              {"name": "St. Florianer Sängerknaben", "role": "choir"},
+                                              {"name": "Gunar Letzbor", "role": "conductor"},
+                                              {"name": "Siegfried Ertelthalner", "role": "treble"},
+                                              {"name": "Michael Moucka", "role": "alto"},
+                                              {"name": "Martin Sturm", "role": "alto"},
+                                              {"name": "Franz Farnberger", "role": "chorus master"}]},
+        "the choir was credited twice (with and without 'St.'); Farnberger directs the St. Florian boys"),
+    "886bfd3d-d283-4bfa-9eff-d2a56a0094e9": ({"performers": [{"name": "Rundfunkchor Berlin", "role": "choir"},
+                                              {"name": "Robin Gritton", "role": "conductor"},
+                                              {"name": "Sigurd Brauns", "role": "organ"},
+                                              {"name": "Katharina Maechler", "role": "cello"},
+                                              {"name": "Laszlo Tamas", "role": "violone"}]},
+        "the Rundfunkchor Berlin is a choir; MusicBrainz credits it as the orchestra"),
+    "ee29e967-4239-491f-a3f4-7f1043ab9e30": ({"performers": [{"name": "Bach‐Collegium Stuttgart", "role": "orchestra"},
+                                              {"name": "Gächinger Kantorei Stuttgart", "role": "choir"},
+                                              {"name": "Helmuth Rilling", "role": "conductor"},
+                                              {"name": "Christiane Oelze", "role": "soprano"},
+                                              {"name": "Birgit Remmert", "role": "alto"},
+                                              {"name": "Thomas Quasthoff", "role": "bass"}]},
+        "Rilling's A Book of Chorale-Settings: the soloists' voices and the choir are left out of the artist credit"),
+    "00ff15f1-3b91-46d4-80b0-bc7731638e33": ({"performers": [{"name": "Gächinger Kantorei Stuttgart", "role": "choir"},
+                                              {"name": "Helmuth Rilling", "role": "conductor"},
+                                              {"name": "Gerhard Gnann", "role": "organ"}]},
+        "Gnann is the organist of Rilling's A Book of Chorale-Settings (as in run 34)"),
+    "284ca2f4-3adf-445f-a7dc-08416e475ebd": ({"movements": [f"1083:{i}" for i in range(14)], "years": [2015], "released": None,
+                                              "notes": "BCJ's Alles mit Gott BWV 1127 (2005, Carolyn Sampson) is on Cantatas vol. 30 "
+                                                       "(BIS-SACD-1471), not on this disc; MusicBrainz joins the two by performer. "
+                                                       "It has its own hand-made file, bach-collegium-japan-2005-9."},
+        "BIS-2181 Secular Cantatas vol. 6 (Trauerode) holds BWV 198, 53 and 1083, recorded in February 2015; not 1127 (checker)"),
+    "d9a57821-f2a5-4fa5-9b2f-37b330bb4748": ({"movements": [f"1083:{i}" for i in range(14)]},
+        "the Amen of the same performance is a separate undated row on the release (excluded above): the motet is complete"),
+    "4aab51bb-88f8-4ab2-9561-ce42e0857f64": ({"performance_practice": "historical"},
+        "The Bach Sinfonia (Daniel Abraham, Washington) is a period-instrument orchestra"),
+    "ec227700-5d4a-49e4-92e9-fa857169497b": ({"performers": [{"name": "Le Banquet Céleste", "role": "ensemble"},
+                                              {"name": "Damien Guillon", "role": "countertenor"},
+                                              {"name": "Céline Scheen", "role": "soprano"}]},
+        "Guillon directs from the alto part (countertenor)"),
+    "0f302fbd-718e-4abb-ba3c-1acf2a240522": ({"performers": [{"name": "St Salvator’s Chapel Choir", "role": "choir"},
+                                              {"name": "Ars Eloquentiae", "role": "orchestra"},
+                                              {"name": "Fitzwilliam String Quartet", "role": "string quartet"},
+                                              {"name": "Tom Wilkinson", "role": "conductor"}]},
+        "the Fitzwilliam String Quartet is a quartet, not an orchestra"),
+}
+
+# Run 36: snapshots collected in a mode that does not fit their works. The later additions (BWV 1081-1083, 1088,
+# 1089, 1122-1127) are all vocal (a Credo intonation, a Magnificat movement, the Pergolesi motet, an arioso, chorales
+# and an aria), but the plan gave the collection the "open" mode of the canons, whose rules file every choir as an
+# arrangement. They are read with the vocal rules.
+MODE_BY_SNAPSHOT = {"additions": "vocal"}
 SONG_MODE: list[bool] = [False]  # set in main()
 # Run 35 (checker): a modern orchestra with a singer plays an orchestration of a song too; Rilling's Bach-Collegium is
 # credited from the album on his Schemelli discs and plays the continuo, as the period groups do.
@@ -3492,7 +3601,8 @@ def main(snapshot: str) -> int:
         print(f"BWV {', '.join(drop)} left out (SKIP_WORKS_BY_SNAPSHOT): {n0 - len(rows)} rows playing only them skipped")
     native |= set(NATIVE_EXTRA_BY_SNAPSHOT.get(Path(snapshot).stem.removeprefix("musicbrainz-"), ([], ""))[0])
     # Importer mode (docs/catalogue-plan.md): older snapshots have none; "ensemble" was then the native list.
-    mode = data.get("mode") or ("ensemble" if "ensemble" in native else "classic")
+    mode = MODE_BY_SNAPSHOT.get(Path(snapshot).stem.removeprefix("musicbrainz-")) or data.get("mode") \
+        or ("ensemble" if "ensemble" in native else "classic")
     lead = data["native"] + [i for i in NATIVE_EXTRA_BY_SNAPSHOT.get(Path(snapshot).stem.removeprefix("musicbrainz-"),
                                                                    ([], ""))[0] if i not in data["native"]] \
         if mode == "chamber" else None
@@ -3649,6 +3759,9 @@ def main(snapshot: str) -> int:
         target = next((by_mbid[m] for m in perf["recIds"] if m in by_mbid and m not in shared), None) or next(
             (p for m in perf["recIds"] if m in shared for p in mbid_files.get(m, [])
              if {w["bwv"] for w in existing[p]["works"]} & set(bwvs)), None)
+        # Run 36: years set by an override hold for matching hand-made files too (BCJ's 2015 Tilge, Höchster must not
+        # take the hand-made file of their 2005 Alles mit Gott).
+        perf_years = overrides[key][0].get("years", perf["years"]) if key in overrides else perf["years"]
         if target is None:
             for path, r in existing.items():
                 if path in used_paths or r.get("musicbrainz") or norm(r["performers"][0]["name"]) != main_name:
@@ -3657,9 +3770,9 @@ def main(snapshot: str) -> int:
                     continue
                 ys = (r.get("recorded") or {}).get("years") or []
                 rel = r.get("released")
-                if ys and perf["years"] and set(ys) & set(perf["years"]):
+                if ys and perf_years and set(ys) & set(perf_years):
                     target = path
-                elif not ys and rel and perf["years"] and abs(min(perf["years"]) - rel) <= 1:
+                elif not ys and rel and perf_years and abs(min(perf_years) - rel) <= 1:
                     target = path
                 elif not ys and not rel and per_performer[main_name] == 1:
                     target = path

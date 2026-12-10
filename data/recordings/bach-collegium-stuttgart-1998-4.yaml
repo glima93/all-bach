@@ -1,0 +1,41 @@
+id: bach-collegium-stuttgart-1998-4
+performers:
+- name: Bach‐Collegium Stuttgart
+  role: orchestra
+- name: Gächinger Kantorei Stuttgart
+  role: choir
+- name: Helmuth Rilling
+  role: conductor
+- name: Christiane Oelze
+  role: soprano
+- name: Birgit Remmert
+  role: alto
+- name: Thomas Quasthoff
+  role: bass
+instrument: voices-and-instruments
+performance_practice: unknown
+arrangement: false
+recorded:
+  years: [1998, 1999]
+  place: Stadthalle Sindelfingen
+released: 1999
+original_label: null
+works:
+- {bwv: '1081', complete: true}
+- {bwv: '1083', complete: true}
+- {bwv: '1088', complete: true}
+- {bwv: '1089', complete: true}
+- {bwv: '1123', complete: true}
+- {bwv: '1126', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/1e2c0d7a-a7da-4107-8c4d-4b6d7c4bcc1b
+  title: 'A Book of Chorale‐Settings: Passion'
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 8bc4fbd0-f05f-4408-834b-e9540afb3b7f
+  recordings: [ee29e967-4239-491f-a3f4-7f1043ab9e30]

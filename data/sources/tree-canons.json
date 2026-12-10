@@ -1,0 +1,274 @@
+{
+ "collection": "canons",
+ "collector": 8,
+ "taken": "2026-12-09",
+ "recordings": 147,
+ "performances": 23,
+ "works": [
+  {
+   "bwv": "1072",
+   "id": "31d8dd5e-590d-47b1-829c-3fda506d3bc5",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "31d8dd5e-590d-47b1-829c-3fda506d3bc5",
+     "title": "Canon Trias Harmonica a 8, BWV 1072"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Canon Trias Harmonica a 8, BWV 1072",
+   "key": null,
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "31d8dd5e-590d-47b1-829c-3fda506d3bc5",
+     "title": "Canon Trias Harmonica a 8, BWV 1072"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1073",
+   "id": "8cd720b4-2eb8-4383-a6ba-a6219b5a7b78",
+   "also": [],
+   "skipped": {
+    "30f79ecb-fca6-43de-9fc0-6a85deddb9f8": "arrangement of Canon a 4 perpetuus, BWV 1073"
+   },
+   "candidates": [
+    {
+     "id": "8cd720b4-2eb8-4383-a6ba-a6219b5a7b78",
+     "title": "Canon a 4 perpetuus, BWV 1073"
+    },
+    {
+     "id": "30f79ecb-fca6-43de-9fc0-6a85deddb9f8",
+     "title": "Canon a 4 perpetuus, BWV 1073"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Canon a 4 perpetuus, BWV 1073",
+   "key": "A minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "8cd720b4-2eb8-4383-a6ba-a6219b5a7b78",
+     "title": "Canon a 4 perpetuus, BWV 1073"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1074",
+   "id": "5308c4a0-dda0-47af-8504-5df2c4647d97",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "5308c4a0-dda0-47af-8504-5df2c4647d97",
+     "title": "Canon a 4, BWV 1074"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Canon a 4, BWV 1074",
+   "key": "A minor",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "5308c4a0-dda0-47af-8504-5df2c4647d97",
+     "title": "Canon a 4, BWV 1074"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1075",
+   "id": "bb22aa38-3bd3-4b4d-818c-20ed38d3aae1",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "bb22aa38-3bd3-4b4d-818c-20ed38d3aae1",
+     "title": "Canon a 2 perpetuus, BWV 1075"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Canon a 2 perpetuus, BWV 1075",
+   "key": "D major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "bb22aa38-3bd3-4b4d-818c-20ed38d3aae1",
+     "title": "Canon a 2 perpetuus, BWV 1075"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1076",
+   "id": "d0f92709-e5c3-40ce-896d-838222c4b18b",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "d0f92709-e5c3-40ce-896d-838222c4b18b",
+     "title": "Canon triplex a 6, BWV 1076"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Canon triplex a 6, BWV 1076",
+   "key": "D major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "d0f92709-e5c3-40ce-896d-838222c4b18b",
+     "title": "Canon triplex a 6, BWV 1076"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1077",
+   "id": "4bc0b9d2-3ef1-4fd3-980c-00614736ed71",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "4bc0b9d2-3ef1-4fd3-980c-00614736ed71",
+     "title": "Canone doppio sopr' il soggetto, BWV 1077"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Canone doppio sopr' il soggetto, BWV 1077",
+   "key": "G major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "4bc0b9d2-3ef1-4fd3-980c-00614736ed71",
+     "title": "Canone doppio sopr' il soggetto, BWV 1077"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1078",
+   "id": "2a0727cf-c6f0-431e-8fcf-7f3029677cfb",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "2a0727cf-c6f0-431e-8fcf-7f3029677cfb",
+     "title": "Canon super Fa Mi, a 7, post Tempus Musicum, BWV 1078"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Canon super Fa Mi, a 7, post Tempus Musicum, BWV 1078",
+   "key": "F major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "2a0727cf-c6f0-431e-8fcf-7f3029677cfb",
+     "title": "Canon super Fa Mi, a 7, post Tempus Musicum, BWV 1078"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1086",
+   "id": "af92c131-dcc2-4301-bd6a-f8fccbff87fd",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "af92c131-dcc2-4301-bd6a-f8fccbff87fd",
+     "title": "Canon Concordia discors a 2, BWV 1086"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Canon Concordia discors a 2, BWV 1086",
+   "key": "D major",
+   "has_parts": false,
+   "movements": [
+    {
+     "id": "af92c131-dcc2-4301-bd6a-f8fccbff87fd",
+     "title": "Canon Concordia discors a 2, BWV 1086"
+    }
+   ],
+   "sections": []
+  },
+  {
+   "bwv": "1087",
+   "id": "494b0a49-a6b6-4b8c-8547-97a7797bdfa0",
+   "also": [],
+   "skipped": {},
+   "candidates": [
+    {
+     "id": "494b0a49-a6b6-4b8c-8547-97a7797bdfa0",
+     "title": "Quatorze Canons, BWV 1087"
+    }
+   ],
+   "ambiguous": false,
+   "title": "Quatorze Canons, BWV 1087",
+   "key": null,
+   "has_parts": true,
+   "movements": [
+    {
+     "id": "28e6f626-06f6-453a-a216-73916362fba4",
+     "title": "Quatorze Canons, BWV 1087: I. Canon simplex"
+    },
+    {
+     "id": "a15fa47d-8b9f-462d-8d82-29a5ac219da4",
+     "title": "Quatorze Canons, BWV 1087: II. All' rovescio"
+    },
+    {
+     "id": "d2e6e920-8bfa-4313-a637-4b6d14277fe0",
+     "title": "Quatorze Canons, BWV 1087: III. Beede vorigen Canones zugleich, motu recto e contrario"
+    },
+    {
+     "id": "073a716f-ebba-4753-ab8b-eb0fe3034bfb",
+     "title": "Quatorze Canons, BWV 1087: IV. Motu contrario e recto"
+    },
+    {
+     "id": "6eb7c4a2-ae8f-4b89-afaa-cc6f342c559e",
+     "title": "Quatorze Canons, BWV 1087: V. Canon duplex à 4"
+    },
+    {
+     "id": "32d07731-b6eb-4b74-8ad2-c8dc05d2bd40",
+     "title": "Quatorze Canons, BWV 1087: VI. Canon simplex über besagtes Fundament à 3"
+    },
+    {
+     "id": "f04333c0-3749-4a6b-a798-1a1cefe672e0",
+     "title": "Quatorze Canons, BWV 1087: VII. Canon simplex über besagtes Fundament à 3"
+    },
+    {
+     "id": "da5f574a-21f4-4881-bd54-6429e930ebd3",
+     "title": "Quatorze Canons, BWV 1087: VIII. Canon simplex à 3, il soggetto in Alto"
+    },
+    {
+     "id": "519da0ba-36e8-4667-b630-9b793a7f6852",
+     "title": "Quatorze Canons, BWV 1087: IX. Canon in unisono post semifusamà 3"
+    },
+    {
+     "id": "916cea43-1bc6-4ed2-80d3-1d2363cc5b06",
+     "title": "Quatorze Canons, BWV 1087: X. Alio modo, per syncopationes et per ligaturas à 2"
+    },
+    {
+     "id": "fa96ea97-d8de-4c40-8051-2162f8a7788d",
+     "title": "Quatorze Canons, BWV 1087: XI. Canon duplex übers Fundament à 5"
+    },
+    {
+     "id": "b301eb8b-b46e-4015-bae7-5e961a0c33d5",
+     "title": "Quatorze Canons, BWV 1087: XII. Canon duplex über besagte Fundamental-Noten à 5"
+    },
+    {
+     "id": "476ae4d4-8a5b-4340-9572-ce4fb642e42c",
+     "title": "Quatorze Canons, BWV 1087: XIII. Canon triplex à 6"
+    },
+    {
+     "id": "3c84775e-6047-47ca-8282-bafd513291b3",
+     "title": "Quatorze Canons, BWV 1087: XIV. Canon à 4 per Augmentationem et Diminutionem"
+    }
+   ],
+   "sections": []
+  }
+ ]
+}

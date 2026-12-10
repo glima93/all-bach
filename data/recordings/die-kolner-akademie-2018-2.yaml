@@ -1,0 +1,33 @@
+id: die-kolner-akademie-2018-2
+performers:
+- name: Die Kölner Akademie
+  role: orchestra
+- name: Michael Alexander Willens
+  role: conductor
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [2018]
+  place: Deutschlandfunk Kammermusiksaal
+released: 2018
+original_label: null
+works:
+- {bwv: '1089', complete: true}
+- {bwv: '1122', complete: true}
+- {bwv: '1123', complete: true}
+- {bwv: '1124', complete: true}
+- {bwv: '1125', complete: true}
+- {bwv: '1126', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/fbd74201-1331-43f6-91dc-2f788fab4946
+  title: BACH 333 4-Part Chorales vol. 2
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: dabfaee3-92db-4448-ab99-ed6a68348557
+  recordings: [9b4126e2-0ccb-49c8-befa-2fe3d2722775]

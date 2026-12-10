@@ -1,0 +1,33 @@
+id: american-bach-soloists-1991-2
+performers:
+- name: American Bach Soloists
+  role: orchestra
+- name: Jeffrey Thomas
+  role: conductor
+- name: Judith Malafronte
+  role: alto
+- name: Benita Valente
+  role: soprano
+instrument: voices-and-instruments
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1991]
+  place: null
+released: 2007
+original_label: null
+works:
+- {bwv: '1083', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/118f9b3b-5716-4a9f-ab73-5281789bc3bd
+  title: Transcriptions of Italian Music
+status: draft
+help_wanted:
+- Recording place
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: 'Linked to the whole work in MusicBrainz on a compilation: probably a selection of movements.'
+musicbrainz:
+  artist: cfc35bbe-7855-4674-a8f9-9d5e2cb31ff9
+  recordings: [bc847932-96ed-4261-b818-91cf971a04f5]
