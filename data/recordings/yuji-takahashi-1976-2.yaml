@@ -1,0 +1,27 @@
+id: yuji-takahashi-1976-2
+performers:
+- name: Yuji Takahashi
+  role: synthesizer
+instrument: other
+performance_practice: unknown
+arrangement: true
+arranger: null
+recorded:
+  years: [1976]
+  place: サンパール荒川
+released: 2006
+original_label: null
+works:
+- {bwv: '1087', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/2ac90bfb-2b91-4543-8fc4-8ef570b498cd
+  title: The Goldberg Variations BWV988 / 14 Canons BWV1087
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: Played on synthesizer.
+musicbrainz:
+  artist: c72aeaf8-31b1-49a2-8b93-f47fec9d3309
+  recordings: [69cf6ccd-3b5a-4342-b7cc-89ad6f129e22]

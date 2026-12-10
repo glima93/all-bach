@@ -1,0 +1,42 @@
+id: musica-antiqua-koln-1984-2
+performers:
+- name: Musica Antiqua Köln
+  role: orchestra
+- name: Reinhard Goebel
+  role: conductor
+- name: Hajo Bäß
+  role: violin
+- name: Jan Reichow
+  role: violin
+- name: Mary Utiger
+  role: violin
+instrument: ensemble
+performance_practice: historical
+arrangement: false
+recorded:
+  years: [1984]
+  place: Friedrich-Ebert-Halle
+released: 1984
+original_label: null
+works:
+- {bwv: '1072', complete: true}
+- {bwv: '1073', complete: true}
+- {bwv: '1074', complete: true}
+- {bwv: '1075', complete: true}
+- {bwv: '1076', complete: true}
+- {bwv: '1077', complete: true}
+- {bwv: '1078', complete: true}
+- {bwv: '1086', complete: true}
+- {bwv: '1087', complete: true}
+links:
+- platform: musicbrainz
+  kind: release
+  url: https://musicbrainz.org/release/c017e05e-225b-419a-aaa2-c9316e9fb1ef
+  title: Die Kunst der Fuge
+status: draft
+help_wanted:
+- Streaming links (Spotify, Apple Music, YouTube …)
+notes: null
+musicbrainz:
+  artist: 16f26d89-eabf-46fd-9786-4b66bb9a2302
+  recordings: [8b38c333-22e0-40c9-b939-a64b6015f639]
