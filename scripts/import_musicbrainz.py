@@ -1783,15 +1783,19 @@ NO_JOIN_BY_SNAPSHOT["canons"] = {
         "harpsichord canons are different recordings that only share the box (checker)",
 }
 OVERRIDE_BY_SNAPSHOT["canons"] = {
-    "b3805a4a-16c3-4f8c-996a-ed46e268fd58": ({"performance_practice": "historical"},
+    "b3805a4a-16c3-4f8c-996a-ed46e268fd58": ({"performance_practice": "historical",
+                                              "place": "Pfarrkirche Mariä Krönung, Oberried (the canons, 28 Sep 1999); Zentralsaal, Bamberg (BWV 1078, May 1999)"},
         "von der Goltz, Behringer and the other players are the Freiburger Barockorchester's period players (as their Musical "
-        "Offering file, gottfried-von-der-goltz-1999)"),
+        "Offering file, gottfried-von-der-goltz-1999). Hänssler CD 92.133 gives two sessions (bach-cantatas.com), which is why "
+        "the Musical Offering file names the Zentralsaal"),
     "a3e312e9-793c-4e66-8e43-582e1b8ff74f": ({"performers": [{"name": "Marlboro Festival Orchestra", "role": "orchestra"},
                                               {"name": "Rudolf Serkin", "role": "piano"}],
                                               "performance_practice": "modern",
-                                              "notes": "Marlboro Festival, 1976, arranged by Rudolf Serkin (bach-cantatas.com). MusicBrainz "
-                                                       "credits Pau Casals as conductor, which cannot be right: he died in 1973 and the canons "
-                                                       "were found in 1974. Who conducted is not known here."},
+                                              "notes": "Marlboro Festival, 1976, arranged by Rudolf Serkin, with Marlboro players (Isidore Cohen, "
+                                                       "Felix Galimir, Irene Serkin and others; bach-cantatas.com). Issued by Sony on Bach: "
+                                                       "Orchestral Suites Nos. 2 & 3 with Casals's suites, which is why MusicBrainz credits Pau "
+                                                       "Casals as conductor; he died in 1973 and the canons were found in 1974. No conductor is "
+                                                       "named for the canons."},
         "the checker found the 1976 Marlboro recording of BWV 1087 (Sony; Wolff's notes); only the Casals credit is wrong"),
     "c026dca0-df8c-459b-9106-c46360ef19b9": ({"movements": ["1087:11", "1087:5", "1087:9", "1087:10", "1087:13"],
                                               "performance_practice": "modern"},
@@ -1848,7 +1852,7 @@ OVERRIDE_BY_SNAPSHOT["additions"] = {
     "284ca2f4-3adf-445f-a7dc-08416e475ebd": ({"movements": [f"1083:{i}" for i in range(14)], "years": [2015], "released": None,
                                               "notes": "BCJ's Alles mit Gott BWV 1127 (2005, Carolyn Sampson) is on Cantatas vol. 30 "
                                                        "(BIS-SACD-1471), not on this disc; MusicBrainz joins the two by performer. "
-                                                       "It still needs a file of its own."},
+                                                       "It has its own hand-made file, bach-collegium-japan-2005-9."},
         "BIS-2181 Secular Cantatas vol. 6 (Trauerode) holds BWV 198, 53 and 1083, recorded in February 2015; not 1127 (checker)"),
     "d9a57821-f2a5-4fa5-9b2f-37b330bb4748": ({"movements": [f"1083:{i}" for i in range(14)]},
         "the Amen of the same performance is a separate undated row on the release (excluded above): the motet is complete"),
@@ -3755,6 +3759,9 @@ def main(snapshot: str) -> int:
         target = next((by_mbid[m] for m in perf["recIds"] if m in by_mbid and m not in shared), None) or next(
             (p for m in perf["recIds"] if m in shared for p in mbid_files.get(m, [])
              if {w["bwv"] for w in existing[p]["works"]} & set(bwvs)), None)
+        # Run 36: years set by an override hold for matching hand-made files too (BCJ's 2015 Tilge, Höchster must not
+        # take the hand-made file of their 2005 Alles mit Gott).
+        perf_years = overrides[key][0].get("years", perf["years"]) if key in overrides else perf["years"]
         if target is None:
             for path, r in existing.items():
                 if path in used_paths or r.get("musicbrainz") or norm(r["performers"][0]["name"]) != main_name:
@@ -3763,9 +3770,9 @@ def main(snapshot: str) -> int:
                     continue
                 ys = (r.get("recorded") or {}).get("years") or []
                 rel = r.get("released")
-                if ys and perf["years"] and set(ys) & set(perf["years"]):
+                if ys and perf_years and set(ys) & set(perf_years):
                     target = path
-                elif not ys and rel and perf["years"] and abs(min(perf["years"]) - rel) <= 1:
+                elif not ys and rel and perf_years and abs(min(perf_years) - rel) <= 1:
                     target = path
                 elif not ys and not rel and per_performer[main_name] == 1:
                     target = path

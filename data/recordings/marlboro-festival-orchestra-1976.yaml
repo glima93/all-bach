@@ -23,9 +23,10 @@ status: draft
 help_wanted:
 - Recording place
 - Streaming links (Spotify, Apple Music, YouTube …)
-notes: 'Marlboro Festival, 1976, arranged by Rudolf Serkin (bach-cantatas.com). MusicBrainz credits Pau Casals as
-  conductor, which cannot be right: he died in 1973 and the canons were found in 1974. Who conducted is not known
-  here.'
+notes: 'Marlboro Festival, 1976, arranged by Rudolf Serkin, with Marlboro players (Isidore Cohen, Felix Galimir,
+  Irene Serkin and others; bach-cantatas.com). Issued by Sony on Bach: Orchestral Suites Nos. 2 & 3 with Casals''s
+  suites, which is why MusicBrainz credits Pau Casals as conductor; he died in 1973 and the canons were found in
+  1974. No conductor is named for the canons.'
 musicbrainz:
   artist: bc73b0bb-1e45-457f-8f81-a518beb9b74c
   recordings: [a3e312e9-793c-4e66-8e43-582e1b8ff74f]
