@@ -122,24 +122,53 @@ nav.top a[aria-current="page"] { color: var(--ink); text-decoration: underline; 
 .chapter > li { display: flex; height: var(--h); align-items: flex-end; }
 .chapter-label { width: 16px; margin-right: 8px; }
 .chapter-label span { writing-mode: vertical-rl; rotate: 180deg; font: 500 0.6875rem/1 var(--f-body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
-.spine { display: flex; flex-direction: column; align-items: center; width: var(--w, 64px); height: var(--h); padding: 16px 4px;
-  background: var(--cloth); color: #f2ead7; text-decoration: none; border-radius: 1px; view-transition-name: var(--vt); }
-.spine .lab { font: 500 0.6875rem/1.35 var(--f-mono); text-align: center; letter-spacing: 0.02em; opacity: 0.8; }
-.spine .ti { flex: 1; min-height: 0; margin-block: 16px; overflow: hidden; writing-mode: vertical-rl;
-  font-family: var(--f-display); font-size: 1rem; line-height: 1.15; letter-spacing: 0.01em; }
-.spine .ft { font: 500 0.6875rem/1.35 var(--f-mono); text-align: center; opacity: 0.8; }
-.spine .ft span { display: block; font-family: var(--f-body); }
+/* the volumes: cloth-bound, with gilt-ruled bands and a label; their heights vary in 8px steps under the board above */
+.spine {
+  position: relative; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; justify-items: center; gap: 8px;
+  width: var(--w, 64px); height: var(--bh, var(--h)); padding: 14px 4px 12px;
+  color: var(--gilt); text-decoration: none; border-radius: 3px 3px 1px 1px;
+  background-color: var(--cloth);
+  background-image:
+    linear-gradient(90deg, rgba(0,0,0,0.38), rgba(255,255,255,0.12) 14%, rgba(255,255,255,0) 40%, rgba(0,0,0,0.06) 76%, rgba(0,0,0,0.4)),
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.035) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(0,0,0,0.05) 0 1px, transparent 1px 3px);
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.25), 4px 0 8px -4px rgba(0,0,0,0.45);
+  view-transition-name: var(--vt);
+}
+/* raised bands across the spine, gilt-ruled; how many depends on the binding */
+.spine::before { content: ""; position: absolute; left: 0; right: 0; top: 8px; bottom: 8px; pointer-events: none;
+  background:
+    linear-gradient(var(--gilt-soft), var(--gilt-soft)) 0 0 / 100% 1px no-repeat,
+    linear-gradient(var(--gilt-soft), var(--gilt-soft)) 0 5px / 100% 1px no-repeat,
+    linear-gradient(var(--gilt-soft), var(--gilt-soft)) 0 100% / 100% 1px no-repeat,
+    linear-gradient(var(--gilt-soft), var(--gilt-soft)) 0 calc(100% - 5px) / 100% 1px no-repeat; }
+.spine.b2::before { background:
+    linear-gradient(rgba(0,0,0,0.25), rgba(255,255,255,0.12) 40%, rgba(0,0,0,0.3)) 0 0 / 100% 7px no-repeat,
+    linear-gradient(rgba(0,0,0,0.25), rgba(255,255,255,0.12) 40%, rgba(0,0,0,0.3)) 0 22% / 100% 7px no-repeat,
+    linear-gradient(rgba(0,0,0,0.25), rgba(255,255,255,0.12) 40%, rgba(0,0,0,0.3)) 0 78% / 100% 7px no-repeat,
+    linear-gradient(rgba(0,0,0,0.25), rgba(255,255,255,0.12) 40%, rgba(0,0,0,0.3)) 0 100% / 100% 7px no-repeat; }
+.spine.b3::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 100%; height: 34%; pointer-events: none; border-radius: 3px 3px 0 0;
+  background: color-mix(in srgb, var(--cloth), black 35%); box-shadow: inset 0 -1px 0 var(--gilt-soft); z-index: 0; }
+.spine > * { position: relative; z-index: 1; }
+.spine .lab { font: 500 0.6875rem/1.25 var(--f-mono); text-align: center; padding: 4px 4px; margin-top: 6px; background: rgba(0,0,0,0.25); border: 1px solid var(--gilt-soft); border-radius: 1px; }
+.spine.b2 .lab { background: #7a2a20; border-color: #c9a24e; color: #f3dc9c; }
+.spine .lab i { display: block; font-style: normal; opacity: 0.6; line-height: 0.6; }
+.spine .ti { writing-mode: vertical-rl; font-family: var(--f-display); font-size: 1rem; line-height: 1.12; text-align: center; align-self: center; max-height: 100%; overflow: hidden; letter-spacing: 0.01em; text-shadow: 0 1px 0 rgba(0,0,0,0.35); }
+.spine .ti.long { font-size: 0.875rem; line-height: 1.1; }
+.spine .ft { font: 500 0.6875rem/1.15 var(--f-mono); text-align: center; margin-bottom: 6px; }
+.spine .ft span { display: block; font-family: var(--f-body); opacity: 0.75; }
 .spine:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
 @media (prefers-reduced-motion: no-preference) {
-  .spine { transition: transform 0.2s cubic-bezier(.3,.7,.2,1); }
-  .spine:hover, .spine:focus-visible { transform: translateY(-8px); }
+  .spine { transition: transform 0.22s cubic-bezier(.3,.7,.2,1), box-shadow 0.22s; }
+  .spine:hover, .spine:focus-visible { transform: translateY(-8px); box-shadow: 0 0 0 1px rgba(0,0,0,0.25), 6px 8px 14px -6px rgba(0,0,0,0.5); }
 }
 .shelf-note { margin: 40px 0 0; color: var(--muted); font-size: 0.95rem; max-width: 62ch; }
 @media (max-width: 640px) {
-  .case { --h: 200px; --gap: 40px; column-gap: 24px; }
+  .case { --gap: 40px; column-gap: 24px; }
   .chapter { column-gap: 6px; }
-  .spine { width: calc(var(--w, 64px) * 0.8); padding: 12px 2px; }
-  .spine .ti { font-size: 0.875rem; margin-block: 12px; }
+  .spine { width: calc(var(--w, 64px) * 0.8); padding: 12px 2px 10px; }
+  .spine .ti { font-size: 0.875rem; }
+  .spine .ti.long { font-size: 0.75rem; }
   .spine .lab, .spine .ft { font-size: 0.625rem; }
   .chapter-label span { letter-spacing: 0.08em; font-size: 0.625rem; }
 }
@@ -371,12 +400,18 @@ const num = n => n.toLocaleString("en-GB");
 
 // Spine widths on the 8px module, by how many works a volume holds.
 const spineW = n => n <= 2 ? 48 : n <= 8 ? 56 : n <= 24 ? 64 : n <= 60 ? 72 : 80;
+// and heights in 8px steps up to the full 240, a short run that repeats, so neighbours differ without looking random
+const SPINE_H = [240, 224, 232, 216, 240, 232, 224, 216];
 function renderSpine(g) {
-  const lab = g.works.length > 1 ? `${esc(g.first)}<br>${esc(g.last)}` : esc(g.first);
-  return `<li><a class="spine" href="#col-${g.slug}" style="--cloth:${g.cloth};--w:${spineW(g.works.length)}px;--vt:vol-${g.slug}"
+  // the spine carries the short title; the full one is on the cover and in the label read aloud
+  const ti = g.name.replace(/^The /, "").replace(/\s*\(.*\)$/, "");
+  const long = ti.length > 28;
+  const w = Math.max(spineW(g.works.length), ti.length > 40 ? 72 : long ? 64 : 0);
+  const lab = g.works.length > 1 ? `${esc(g.first)}<i>–</i>${esc(g.last)}` : esc(g.first);
+  return `<li><a class="spine b${g.i % 4}" href="#col-${g.slug}" style="--cloth:${g.cloth};--w:${w}px;--bh:${SPINE_H[g.i % SPINE_H.length]}px;--vt:vol-${g.slug}"
       aria-label="${esc(g.name)}, BWV ${esc(g.first)}${g.works.length > 1 ? " to " + esc(g.last) : ""}, ${g.n} recordings">
     <span class="lab" aria-hidden="true">${lab}</span>
-    <span class="ti" aria-hidden="true">${esc(g.name.replace(/^The /, ""))}</span>
+    <span class="ti${long ? " long" : ""}" aria-hidden="true">${esc(ti)}</span>
     <span class="ft" aria-hidden="true">${num(g.n)}<span>rec.</span></span>
   </a></li>`;
 }
