@@ -107,161 +107,70 @@ nav.top a[aria-current="page"] { color: var(--ink); text-decoration: underline; 
   .hit .wk, .hit .listen { grid-column: 2; }
 }
 
-/* the bookcase: a walnut case, one shelf per chapter of the catalogue, a lamp on the cornice, and a
-   cabinet below for the chapters still to come */
-.shelf-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; margin-bottom: 22px; }
+/* the bookcase: one continuous run of shelves, the volumes standing on thin boards. Everything sits on an
+   8px module: spines 240 tall (30 modules), boards 2px, 48 between boards (6), 8 between volumes (1), 40
+   between chapters (5). The boards are drawn by the case itself, so they run unbroken across the full width. */
+.shelf-head { display: grid; gap: 8px; max-width: 40rem; margin-bottom: 40px; }
 .shelf-head h2 { font-family: var(--f-display); font-size: var(--s2); }
 .shelf-head p { margin: 0; color: var(--muted); font-size: 0.95rem; }
-.case {
-  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='120'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.004 0.1' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.16  0 0 0 0 0.09  0 0 0 0 0.03  0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='500' height='120' filter='url(%23g)'/%3E%3C/svg%3E");
-  --grain-v: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='500'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.1 0.004' numOctaves='3' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.16  0 0 0 0 0.09  0 0 0 0 0.03  0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='120' height='500' filter='url(%23g)'/%3E%3C/svg%3E");
-  position: relative; padding: 0 clamp(12px, 3vw, 26px); border-radius: 6px 6px 3px 3px;
-  background: var(--grain-v), linear-gradient(90deg, var(--wood-dark), var(--wood) 6%, var(--wood-light) 50%, var(--wood) 94%, var(--wood-dark));
-  box-shadow: 0 30px 40px -28px rgba(30, 18, 8, 0.75), inset 0 0 0 1px rgba(0,0,0,0.25);
-}
-/* the cornice: three mouldings and a brass plate */
-.cornice { position: relative; margin-inline: calc(-1 * clamp(12px, 3vw, 26px) - 10px); padding: 0 10px; }
-.cornice .m1 { height: 14px; border-radius: 4px 4px 0 0; background: var(--grain), linear-gradient(var(--wood-light), var(--wood)); box-shadow: inset 0 1px 0 rgba(255,255,255,0.18); }
-.cornice .m2 { height: 10px; margin-inline: 6px; background: linear-gradient(var(--wood-dark), var(--wood) 40%, var(--wood-dark)); }
-.cornice .m3 { display: grid; place-items: center; min-height: 52px; margin-inline: 12px; padding: 8px 0;
-  background: var(--grain), linear-gradient(var(--wood), var(--wood-dark)); box-shadow: inset 0 -2px 0 rgba(0,0,0,0.25); }
-.plate { font: 500 0.78rem/1 var(--f-mono); letter-spacing: 0.18em; text-transform: uppercase; color: #3a2a10; padding: 7px 14px 6px;
-  border-radius: 2px; background: linear-gradient(160deg, #f3dc9c, #c9a24e 45%, #e8cd85 60%, #a8823a); box-shadow: 0 1px 2px rgba(0,0,0,0.5), inset 0 0 0 1px rgba(255,255,255,0.35); }
-.plate::before, .plate::after { content: "•"; margin-inline: 8px; opacity: 0.55; }
-/* the picture lamp: a brass hood under the cornice; switch it off and on */
-.lamp { position: absolute; left: 50%; bottom: -14px; translate: -50% 0; width: 120px; height: 16px; padding: 0; border: 0; cursor: pointer; z-index: 3;
-  border-radius: 2px 2px 40px 40px / 2px 2px 14px 14px; background: linear-gradient(#e8cd85, #9c7631); box-shadow: 0 2px 3px rgba(0,0,0,0.45); }
-.lamp::before { content: ""; position: absolute; left: 50%; top: -12px; translate: -50% 0; width: 6px; height: 12px; background: #9c7631; }
-.lamp:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
-.glow { position: absolute; inset: 66px 0 auto; height: 360px; pointer-events: none; z-index: 2; transition: opacity 0.6s;
-  background: radial-gradient(ellipse 46% 100% at 50% 0%, rgba(255, 214, 140, var(--glow)), rgba(255, 214, 140, 0) 70%); mix-blend-mode: screen; }
-.case.lamp-off .glow { opacity: 0; }
-/* a bay: the dark back panel the books stand against */
-.bay { position: relative; padding: 18px 0 0; background: var(--grain), linear-gradient(var(--back), var(--back-deep));
-  box-shadow: inset 10px 0 14px -8px rgba(0,0,0,0.6), inset -10px 0 14px -8px rgba(0,0,0,0.6), inset 0 16px 18px -10px rgba(0,0,0,0.7); }
-.row + .row { margin-top: 0; }
-.row { position: relative; }
-.row-scroll { overflow-x: auto; overflow-y: hidden; padding: 26px 18px 0; scrollbar-width: thin; scrollbar-color: var(--wood-light) transparent; }
-.row-scroll:focus-visible { outline: 2px solid var(--focus); outline-offset: -4px; }
-.books { list-style: none; margin: 0; padding: 0; display: flex; align-items: flex-end; gap: 4px; min-width: max-content; min-height: 400px; }
-.books li { display: flex; align-items: flex-end; }
-/* the shelf board, its front edge catching the light, and a brass card holder naming the chapter */
-.board { position: relative; height: 26px; margin-inline: -1px; z-index: 1;
-  background: var(--grain), linear-gradient(var(--wood-light), var(--wood) 30%, var(--wood-dark));
-  box-shadow: 0 -5px 0 -1px rgba(0,0,0,0.35), 0 10px 14px -6px rgba(0,0,0,0.65), inset 0 1px 0 rgba(255,255,255,0.22); }
-.board .holder { position: absolute; left: 50%; top: 4px; translate: -50% 0; display: flex; align-items: center; gap: 8px; padding: 3px 4px;
-  border-radius: 2px; background: linear-gradient(160deg, #e9cf88, #a8823a 55%, #d8b866); box-shadow: 0 1px 2px rgba(0,0,0,0.55); }
-.holder::before, .holder::after { content: ""; width: 4px; height: 4px; border-radius: 50%; background: #6d521f; box-shadow: inset 0 1px 0 rgba(255,255,255,0.4); }
-.holder span { font: 500 0.7rem/1 var(--f-body); letter-spacing: 0.08em; text-transform: uppercase; color: #2a2116; background: #f6efdc; padding: 3px 9px; white-space: nowrap; box-shadow: inset 0 1px 2px rgba(0,0,0,0.25); }
-
-/* the volumes */
+.case { --h: 240px; --gap: 48px; --board: 2px;
+  display: flex; flex-wrap: wrap; align-items: flex-start; column-gap: 40px; row-gap: var(--gap);
+  margin: 0; padding: 0 0 var(--board);
+  background: repeating-linear-gradient(to bottom,
+    transparent 0 var(--h), var(--ink) var(--h) calc(var(--h) + var(--board)), transparent calc(var(--h) + var(--board)) calc(var(--h) + var(--gap))); }
+.chapter { display: flex; flex-wrap: wrap; align-items: flex-end; column-gap: 8px; row-gap: var(--gap); max-width: 100%; margin: 0; padding: 0; list-style: none; }
+.chapter > li { display: flex; height: var(--h); align-items: flex-end; }
+.chapter-label { width: 16px; margin-right: 8px; }
+.chapter-label span { writing-mode: vertical-rl; rotate: 180deg; font: 500 0.6875rem/1 var(--f-body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+/* the volumes: cloth-bound, with gilt-ruled bands and a label; their heights vary in 8px steps under the board above */
 .spine {
-  position: relative; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; justify-items: center; gap: 10px;
-  width: var(--w, 84px); height: var(--h, 380px); padding: 18px 8px 16px;
+  position: relative; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; justify-items: center; gap: 8px;
+  width: var(--w, 64px); height: var(--bh, var(--h)); padding: 14px 4px 12px;
   color: var(--gilt); text-decoration: none; border-radius: 3px 3px 1px 1px;
   background-color: var(--cloth);
   background-image:
     linear-gradient(90deg, rgba(0,0,0,0.38), rgba(255,255,255,0.12) 14%, rgba(255,255,255,0) 40%, rgba(0,0,0,0.06) 76%, rgba(0,0,0,0.4)),
     repeating-linear-gradient(0deg, rgba(255,255,255,0.035) 0 1px, transparent 1px 3px),
     repeating-linear-gradient(90deg, rgba(0,0,0,0.05) 0 1px, transparent 1px 3px);
-  box-shadow: 0 0 0 1px rgba(0,0,0,0.25), 6px 0 10px -4px rgba(0,0,0,0.55);
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.25), 4px 0 8px -4px rgba(0,0,0,0.45);
   view-transition-name: var(--vt);
 }
 /* raised bands across the spine, gilt-ruled; how many depends on the binding */
-.spine::before { content: ""; position: absolute; left: 0; right: 0; top: 10px; bottom: 10px; pointer-events: none;
+.spine::before { content: ""; position: absolute; left: 0; right: 0; top: 8px; bottom: 8px; pointer-events: none;
   background:
     linear-gradient(var(--gilt-soft), var(--gilt-soft)) 0 0 / 100% 1px no-repeat,
-    linear-gradient(var(--gilt-soft), var(--gilt-soft)) 0 6px / 100% 1px no-repeat,
+    linear-gradient(var(--gilt-soft), var(--gilt-soft)) 0 5px / 100% 1px no-repeat,
     linear-gradient(var(--gilt-soft), var(--gilt-soft)) 0 100% / 100% 1px no-repeat,
-    linear-gradient(var(--gilt-soft), var(--gilt-soft)) 0 calc(100% - 6px) / 100% 1px no-repeat; }
+    linear-gradient(var(--gilt-soft), var(--gilt-soft)) 0 calc(100% - 5px) / 100% 1px no-repeat; }
 .spine.b2::before { background:
-    linear-gradient(rgba(0,0,0,0.25), rgba(255,255,255,0.12) 40%, rgba(0,0,0,0.3)) 0 0 / 100% 9px no-repeat,
-    linear-gradient(rgba(0,0,0,0.25), rgba(255,255,255,0.12) 40%, rgba(0,0,0,0.3)) 0 22% / 100% 9px no-repeat,
-    linear-gradient(rgba(0,0,0,0.25), rgba(255,255,255,0.12) 40%, rgba(0,0,0,0.3)) 0 78% / 100% 9px no-repeat,
-    linear-gradient(rgba(0,0,0,0.25), rgba(255,255,255,0.12) 40%, rgba(0,0,0,0.3)) 0 100% / 100% 9px no-repeat; }
+    linear-gradient(rgba(0,0,0,0.25), rgba(255,255,255,0.12) 40%, rgba(0,0,0,0.3)) 0 0 / 100% 7px no-repeat,
+    linear-gradient(rgba(0,0,0,0.25), rgba(255,255,255,0.12) 40%, rgba(0,0,0,0.3)) 0 22% / 100% 7px no-repeat,
+    linear-gradient(rgba(0,0,0,0.25), rgba(255,255,255,0.12) 40%, rgba(0,0,0,0.3)) 0 78% / 100% 7px no-repeat,
+    linear-gradient(rgba(0,0,0,0.25), rgba(255,255,255,0.12) 40%, rgba(0,0,0,0.3)) 0 100% / 100% 7px no-repeat; }
 .spine.b3::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 100%; height: 34%; pointer-events: none; border-radius: 3px 3px 0 0;
   background: color-mix(in srgb, var(--cloth), black 35%); box-shadow: inset 0 -1px 0 var(--gilt-soft); z-index: 0; }
 .spine > * { position: relative; z-index: 1; }
-.spine .lab { font: 500 0.78rem/1.25 var(--f-mono); text-align: center; padding: 5px 6px; margin-top: 8px; background: rgba(0,0,0,0.25); border: 1px solid var(--gilt-soft); border-radius: 1px; min-width: 3.4em; }
+.spine .lab { font: 500 0.6875rem/1.25 var(--f-mono); text-align: center; padding: 4px 4px; margin-top: 6px; background: rgba(0,0,0,0.25); border: 1px solid var(--gilt-soft); border-radius: 1px; }
 .spine.b2 .lab { background: #7a2a20; border-color: #c9a24e; color: #f3dc9c; }
 .spine .lab i { display: block; font-style: normal; opacity: 0.6; line-height: 0.6; }
-.spine .ti { writing-mode: vertical-rl; font-family: var(--f-display); font-size: 1.22rem; line-height: 1.12; text-align: center; align-self: center; max-height: 100%; overflow: hidden; letter-spacing: 0.01em; text-shadow: 0 1px 0 rgba(0,0,0,0.35); }
-.spine .ft { font: 500 0.74rem/1.15 var(--f-mono); text-align: center; margin-bottom: 8px; }
+.spine .ti { writing-mode: vertical-rl; font-family: var(--f-display); font-size: 1rem; line-height: 1.12; text-align: center; align-self: center; max-height: 100%; overflow: hidden; letter-spacing: 0.01em; text-shadow: 0 1px 0 rgba(0,0,0,0.35); }
+.spine .ti.long { font-size: 0.875rem; line-height: 1.1; }
+.spine .ft { font: 500 0.6875rem/1.15 var(--f-mono); text-align: center; margin-bottom: 6px; }
 .spine .ft span { display: block; font-family: var(--f-body); opacity: 0.75; }
 .spine:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
 @media (prefers-reduced-motion: no-preference) {
   .spine { transition: transform 0.22s cubic-bezier(.3,.7,.2,1), box-shadow 0.22s; }
-  .spine:hover, .spine:focus-visible { transform: translateY(-16px); box-shadow: 0 0 0 1px rgba(0,0,0,0.25), 8px 10px 16px -6px rgba(0,0,0,0.6); }
+  .spine:hover, .spine:focus-visible { transform: translateY(-8px); box-shadow: 0 0 0 1px rgba(0,0,0,0.25), 6px 8px 14px -6px rgba(0,0,0,0.5); }
 }
-/* volumes still to come: the outline they will fill, in the dust */
-.dust { position: relative; width: 30px; height: var(--h, 340px); border-radius: 2px 2px 0 0; display: grid; place-items: center;
-  border: 1px dashed rgba(240, 220, 180, 0.22); border-bottom: 0;
-  background: linear-gradient(rgba(240, 220, 180, 0.07), rgba(240, 220, 180, 0.02)); }
-.dust span { writing-mode: vertical-rl; font: 400 0.7rem/1 var(--f-body); letter-spacing: 0.06em; color: rgba(240, 225, 195, 0.42); white-space: nowrap; overflow: hidden; max-height: calc(100% - 20px); }
-.dust:hover { border-color: rgba(240, 220, 180, 0.45); }
-.dust:hover span { color: rgba(240, 225, 195, 0.8); }
-/* things that live on shelves */
-.deco { color: var(--brass); padding-inline: 14px 6px; }
-.deco svg { display: block; overflow: visible; }
-.stack { display: grid; justify-items: start; padding-inline: 10px 18px; }
-.stack i { display: block; height: var(--t); width: var(--l); margin-left: var(--o); border-radius: 2px 4px 4px 2px; background-color: var(--c);
-  background-image: linear-gradient(rgba(255,255,255,0.16), rgba(0,0,0,0) 40%, rgba(0,0,0,0.3)),
-    linear-gradient(90deg, transparent 10%, var(--gilt-soft) 10% calc(10% + 1px), transparent 0 88%, var(--gilt-soft) 88% calc(88% + 1px), transparent 0);
-  box-shadow: inset -5px 0 0 #efe4c8, inset -6px 0 0 rgba(0,0,0,0.25), 0 1px 0 rgba(0,0,0,0.4); }
-.bookend { width: 14px; height: 120px; margin-inline: 2px 10px; border-radius: 1px 6px 0 0; background: linear-gradient(90deg, #6d521f, #e0c47c 40%, #9c7631); box-shadow: 4px 0 6px -2px rgba(0,0,0,0.5); }
-@media (prefers-reduced-motion: no-preference) {
-  .deco .pendulum { transform-origin: 30px 92px; animation: tick 1.2s ease-in-out infinite alternate; animation-play-state: paused; }
-  .row:hover .deco .pendulum { animation-play-state: running; }
-  .deco .flame { transform-origin: 20px 30px; animation: flicker 2.4s ease-in-out infinite; }
-}
-@keyframes tick { from { transform: rotate(-18deg); } to { transform: rotate(18deg); } }
-@keyframes flicker { 0%, 100% { transform: scale(1, 1); } 30% { transform: scale(0.92, 1.08) skewX(2deg); } 60% { transform: scale(1.04, 0.95) skewX(-2deg); } }
-
-/* the cabinet: two doors over the chapters that are not on the shelves yet */
-.cabinet { position: relative; padding: 20px 0 0; }
-.cab-inside { height: 250px; overflow: auto; padding: 22px 24px; color: #efe2bf;
-  background: var(--grain), linear-gradient(var(--back), var(--back-deep)); box-shadow: inset 0 12px 18px -8px rgba(0,0,0,0.75); }
-.close-doors { float: right; font: 500 0.8rem/1 var(--f-body); color: var(--gilt); background: transparent; border: 1px solid var(--gilt-soft); border-radius: 999px; padding: 7px 12px; cursor: pointer; }
-.cab-inside h3 { font-family: var(--f-display); font-size: 1.2rem; color: var(--gilt); }
-.cab-inside > p { margin: 4px 0 14px; font-size: 0.9rem; opacity: 0.8; }
-.cab-inside dl { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 14px 24px; margin: 0; }
-.cab-inside dt { font: 500 0.72rem/1.2 var(--f-body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--gilt); }
-.cab-inside dd { margin: 4px 0 0; font-size: 0.86rem; line-height: 1.45; opacity: 0.85; }
-.cab-inside a { color: var(--gilt); }
-.doors { position: absolute; inset: 20px 0 0; display: grid; grid-template-columns: 1fr 1fr; perspective: 1400px; pointer-events: none; }
-.door { position: relative; pointer-events: auto; border: 0; padding: 0; cursor: pointer; transform-style: preserve-3d;
-  background: var(--grain-v), linear-gradient(90deg, var(--wood-dark), var(--wood) 10%, var(--wood-light) 50%, var(--wood) 90%, var(--wood-dark));
-  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.35); color: inherit; font: inherit; }
-.door::before { content: ""; position: absolute; inset: 16px; border-radius: 2px;
-  background: var(--grain-v), linear-gradient(var(--wood), var(--wood-dark));
-  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08), inset 3px 3px 6px rgba(0,0,0,0.5), 0 0 0 4px rgba(0,0,0,0.12), 0 0 0 5px rgba(255,255,255,0.08); }
-.door .knob { position: absolute; top: 50%; width: 14px; height: 14px; border-radius: 50%; translate: 0 -50%;
-  background: radial-gradient(circle at 35% 35%, #fbeab8, #c9a24e 45%, #6d521f); box-shadow: 0 2px 3px rgba(0,0,0,0.55); }
-.door.l { transform-origin: 0 50%; border-right: 1px solid rgba(0,0,0,0.5); }
-.door.r { transform-origin: 100% 50%; }
-.door.l .knob { right: 14px; }
-.door.r .knob { left: 14px; }
-.door .tag { position: absolute; left: 50%; top: 50%; translate: -50% -50%; z-index: 1; width: min(78%, 200px); text-align: center;
-  padding: 8px 10px; border-radius: 2px; background: #f6efdc; color: #2a2116; font-size: 0.78rem; line-height: 1.35;
-  box-shadow: 0 0 0 3px #b8913f, 0 2px 4px 3px rgba(0,0,0,0.4); }
-.door .tag b { display: block; font-family: var(--f-display); font-weight: 400; font-size: 1.05rem; }
-.cabinet.open .door.l { transform: rotateY(-104deg); }
-.cabinet.open .door.r { transform: rotateY(104deg); }
-.cabinet.open .doors { pointer-events: none; }
-@media (prefers-reduced-motion: no-preference) { .door { transition: transform 0.9s cubic-bezier(.3,.7,.2,1); } }
-.plinth { height: 30px; margin-inline: calc(-1 * clamp(12px, 3vw, 26px) - 6px); border-radius: 0 0 3px 3px;
-  background: var(--grain), linear-gradient(var(--wood-light), var(--wood) 25%, var(--wood-dark)); box-shadow: inset 0 2px 0 rgba(0,0,0,0.35); }
-.shelf-note { margin: 28px 0 0; color: var(--muted); font-size: 0.95rem; max-width: 62ch; }
+.shelf-note { margin: 40px 0 0; color: var(--muted); font-size: 0.95rem; max-width: 62ch; }
 @media (max-width: 640px) {
-  .case { margin-inline: -8px; }
-  .row-scroll { padding: 22px 10px 0; }
-  .books { min-height: 330px; gap: 3px; }
-  .spine { width: calc(var(--w, 84px) * 0.82); height: calc(var(--h, 380px) * 0.82); padding: 14px 6px 12px; }
-  .spine .ti { font-size: 1.05rem; }
-  .spine .lab { font-size: 0.7rem; padding: 4px; min-width: 0; }
-  .dust { height: calc(var(--h, 340px) * 0.82); width: 24px; }
-  .lamp { width: 90px; }
-  .shelf-note { margin-top: 20px; }
+  .case { --gap: 40px; column-gap: 24px; }
+  .chapter { column-gap: 6px; }
+  .spine { width: calc(var(--w, 64px) * 0.8); padding: 12px 2px 10px; }
+  .spine .ti { font-size: 0.875rem; }
+  .spine .ti.long { font-size: 0.75rem; }
+  .spine .lab, .spine .ft { font-size: 0.625rem; }
+  .chapter-label span { letter-spacing: 0.08em; font-size: 0.625rem; }
 }
 
 /* an opened volume: its cover, then the works inside flowing past */
@@ -446,7 +355,7 @@ const PLATFORM = { "spotify": "Spotify", "apple-music": "Apple Music", "youtube"
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const slug = bwv => bwv.toLowerCase().replace(/anh\.\s?/, "anh-").replace(/\s+/g, "-");
 const app = document.getElementById("app");
-const state = { kind: "all", sort: "year", q: "", gq: "", glimit: 50, flow: {}, recAt: {}, recView: "flow", bwv: "", lamp: true, cabinet: false };
+const state = { kind: "all", sort: "year", q: "", gq: "", glimit: 50, flow: {}, recAt: {}, recView: "flow", bwv: "" };
 
 // Recordings live in site/data/<volume>.json, fetched when a work page first needs them; search uses
 // site/data/search.json, fetched on the first query. The page itself only carries works and counts.
@@ -476,7 +385,6 @@ function yearLabel(r) {
 
 // Bookcloth colours, one per collection in catalogue order; new collections take the next one.
 const CLOTH = ["#2b4767", "#2e5143", "#6d2b2b", "#77612f", "#4b3651", "#3a4a58", "#5d3b22", "#2f4f55"];
-const SPINE_H = [380, 356, 392, 344, 372, 362, 388, 350];
 let COLLECTIONS = null;
 // One volume per collection, in BWV order: {name, slug, chapter, n recordings, since, works, …}.
 function collections() {
@@ -490,57 +398,26 @@ function collections() {
 const collectionOf = w => collections().find(g => g.name === w.collection);
 const num = n => n.toLocaleString("en-GB");
 
+// Spine widths on the 8px module, by how many works a volume holds.
+const spineW = n => n <= 2 ? 48 : n <= 8 ? 56 : n <= 24 ? 64 : n <= 60 ? 72 : 80;
+// and heights in 8px steps up to the full 240, a short run that repeats, so neighbours differ without looking random
+const SPINE_H = [240, 224, 232, 216, 240, 232, 224, 216];
 function renderSpine(g) {
+  // the spine carries the short title; the full one is on the cover and in the label read aloud
+  const ti = g.name.replace(/^The /, "").replace(/\s*\(.*\)$/, "");
+  const long = ti.length > 28;
+  const w = Math.max(spineW(g.works.length), ti.length > 40 ? 72 : long ? 64 : 0);
   const lab = g.works.length > 1 ? `${esc(g.first)}<i>–</i>${esc(g.last)}` : esc(g.first);
-  return `<li><a class="spine b${g.i % 4}" href="#col-${g.slug}" style="--cloth:${g.cloth};--w:${Math.min(76 + g.works.length * 2, 128)}px;--h:${SPINE_H[g.i % SPINE_H.length]}px;--vt:vol-${g.slug}"
+  return `<li><a class="spine b${g.i % 4}" href="#col-${g.slug}" style="--cloth:${g.cloth};--w:${w}px;--bh:${SPINE_H[g.i % SPINE_H.length]}px;--vt:vol-${g.slug}"
       aria-label="${esc(g.name)}, BWV ${esc(g.first)}${g.works.length > 1 ? " to " + esc(g.last) : ""}, ${g.n} recordings">
     <span class="lab" aria-hidden="true">${lab}</span>
-    <span class="ti" aria-hidden="true">${esc(g.name.replace(/^The /, ""))}</span>
+    <span class="ti${long ? " long" : ""}" aria-hidden="true">${esc(ti)}</span>
     <span class="ft" aria-hidden="true">${num(g.n)}<span>rec.</span></span>
   </a></li>`;
 }
 
-// Planned volumes not yet on the shelf leave an outline in the dust where they will go.
-function renderDust(c, k) {
-  const h = 300 + (k * 37) % 70;
-  return `<li><a class="dust" href="#contribute" style="--h:${h}px" title="${esc(c.title)}: still to come (run ${c.run})"
-      aria-label="${esc(c.title)}, BWV ${esc(c.bwv.join(", "))}: still to come"><span aria-hidden="true">${esc(c.title)}</span></a></li>`;
-}
-
-// Things that live on shelves, drawn small and in brass. One per shelf, in turn.
-const DECO = [
-  // a metronome; its pendulum swings while you browse the shelf
-  `<svg width="60" height="118" viewBox="0 0 60 118" aria-hidden="true"><path d="M18 4h24l16 110H2z" fill="#5a3a22" stroke="#2d1c0f"/><path d="M22 14h16l9 74H13z" fill="#e9dfc6"/>
-   <g fill="#5a3a22">${[0,1,2,3,4,5,6].map(i => `<rect x="${27 - i * 0.2}" y="${20 + i * 9}" width="${6 + i * 0.4}" height="1.4"/>`).join("")}</g>
-   <g class="pendulum"><rect x="29" y="16" width="2" height="76" fill="#c9a24e"/><rect x="25" y="34" width="10" height="8" rx="1" fill="#e0c47c" stroke="#6d521f" stroke-width=".6"/></g>
-   <rect x="2" y="104" width="56" height="10" fill="#4a2f1a"/></svg>`,
-  // a candlestick
-  `<svg width="40" height="120" viewBox="0 0 40 120" aria-hidden="true"><ellipse cx="20" cy="24" rx="9" ry="5" fill="rgba(255,200,110,.18)"/>
-   <path class="flame" d="M20 8c4 6 5 10 0 18-5-8-4-12 0-18z" fill="#ffd27a"/><path d="M20 14c2 4 2 7 0 11-2-4-2-7 0-11z" fill="#fff4cf"/>
-   <rect x="15" y="28" width="10" height="44" rx="1" fill="#f3ead2"/><rect x="11" y="72" width="18" height="5" rx="2" fill="#c9a24e"/>
-   <path d="M17 77h6l3 30h-12z" fill="#b8913f"/><ellipse cx="20" cy="110" rx="15" ry="5" fill="#9c7631"/><ellipse cx="20" cy="108" rx="15" ry="4" fill="#e0c47c"/></svg>`,
-  // an inkwell and quill
-  `<svg width="70" height="120" viewBox="0 0 70 120" aria-hidden="true"><path d="M30 4c18 10 30 40 6 92-2-30-6-62-6-92z" fill="#efe6d2"/><path d="M30 4c3 30 6 60 6 92" stroke="#a89878" fill="none"/>
-   <path d="M14 92h34l4 22H10z" fill="#1d2430" stroke="#0a0e14"/><rect x="22" y="84" width="18" height="9" rx="2" fill="#c9a24e"/><rect x="10" y="112" width="42" height="4" fill="#0a0e14"/></svg>`,
-  // a fern in a clay pot
-  `<svg width="76" height="120" viewBox="0 0 76 120" aria-hidden="true"><g fill="none" stroke="#5e8a4b" stroke-width="2.4" stroke-linecap="round">
-   <path d="M38 82C34 60 22 44 8 38"/><path d="M38 82C40 56 50 36 66 26"/><path d="M38 82C38 58 36 34 40 10"/><path d="M38 82C30 70 18 66 4 66"/><path d="M38 82C46 70 58 64 72 62"/></g>
-   <g fill="#7aa363">${[[16,42],[24,47],[50,36],[58,30],[39,24],[38,40],[14,64],[60,63],[30,55],[46,52]].map(([x,y]) => `<ellipse cx="${x}" cy="${y}" rx="5" ry="2.4" transform="rotate(${(x*7)%60-30} ${x} ${y})"/>`).join("")}</g>
-   <path d="M20 82h36l-5 34H25z" fill="#b5653a"/><rect x="17" y="80" width="42" height="8" rx="1.5" fill="#c97a4b"/></svg>`,
-];
-
-// A few books lying flat at the end of a shelf: [thickness, length, offset, cloth].
-const STACK = [[[22, 150, 6, "#5d3b22"], [30, 170, 0, "#2f4f55"], [18, 140, 12, "#6d2b2b"]],
-               [[26, 160, 4, "#4b3651"], [20, 176, 0, "#77612f"], [34, 150, 8, "#2b4767"], [16, 130, 14, "#2e5143"]],
-               [[28, 166, 0, "#6d2b2b"], [22, 148, 10, "#3a4a58"]]]
-  .map(st => st.map(([t, l, o, c]) => `<i style="--t:${t}px;--l:${l}px;--o:${o}px;--c:${c}"></i>`).join(""));
-
 function renderCatalogue() {
   const groups = collections();
-  const shelved = new Set(DATA.chapters);
-  const toCome = DATA.to_come || [];
-  const cabinet = (DATA.all_chapters || []).filter(ch => !shelved.has(ch) && toCome.some(c => c.chapter === ch));
-  const inCab = toCome.filter(c => cabinet.includes(c.chapter));
   return `
   <section class="lede">
     <h1>Every recording of Bach, filed by BWV number</h1>
@@ -565,50 +442,15 @@ function renderCatalogue() {
   <section id="catalogue-index" aria-labelledby="shelf-h">
     <div class="shelf-head">
       <h2 id="shelf-h">The bookcase</h2>
-      <p>One volume per collection, one shelf per part of the catalogue. Take one down to leaf through the works inside.</p>
+      <p>One volume per collection, shelved by part of the catalogue. Take one down to leaf through the works inside.</p>
     </div>
-    <div class="case${state.lamp ? "" : " lamp-off"}">
-      <div class="cornice">
-        <div class="m1"></div><div class="m2"></div>
-        <div class="m3"><span class="plate">Joh. Seb. Bach · BWV 1–1128</span></div>
-        <button class="lamp" type="button" id="lamp" aria-pressed="${state.lamp}" aria-label="Lamp over the bookcase" title="Switch the lamp ${state.lamp ? "off" : "on"}"></button>
-      </div>
-      <div class="glow" aria-hidden="true"></div>
-      <div class="bay">
-      ${DATA.chapters.map((ch, ci) => {
-        const dust = toCome.filter(c => c.chapter === ch);
-        return `
-        <div class="row">
-          <div class="row-scroll" tabindex="0" aria-label="${esc(ch)} shelf">
-            <ul class="books">
-              ${groups.filter(g => g.chapter === ch).map(renderSpine).join("")}
-              <li aria-hidden="true"><span class="bookend"></span></li>
-              ${dust.map(renderDust).join("")}
-              <li class="deco" aria-hidden="true">${DECO[ci % DECO.length]}</li>
-              ${dust.length < 7 ? `<li class="stack" aria-hidden="true">${STACK[ci % STACK.length]}</li>` : ""}
-            </ul>
-          </div>
-          <div class="board"><span class="holder"><span>${esc(ch)}</span></span></div>
-        </div>`; }).join("")}
-      </div>
-      ${cabinet.length ? `
-      <div class="cabinet${state.cabinet ? " open" : ""}" id="cabinet">
-        <div class="cab-inside" id="cab-inside" ${state.cabinet ? "" : "inert"}>
-          <button class="close-doors" type="button" data-cabinet>Close the doors</button>
-          <h3>Still in the cabinet</h3>
-          <p>${cabinet.length} more parts of the catalogue, ${inCab.length} volumes, come out one a night.</p>
-          <dl>${cabinet.map(ch => `<div><dt>${esc(ch)}</dt><dd>${toCome.filter(c => c.chapter === ch).map(c => esc(c.title)).join(" · ")}</dd></div>`).join("")}</dl>
-        </div>
-        <div class="doors">
-          <button class="door l" type="button" data-cabinet aria-expanded="${!!state.cabinet}" aria-controls="cab-inside"><span class="knob"></span>
-            <span class="tag"><b>${cabinet.length} chapters</b>still to come</span></button>
-          <button class="door r" type="button" data-cabinet tabindex="-1" aria-hidden="true"><span class="knob"></span>
-            <span class="tag"><b>${inCab.length} volumes</b>open the doors</span></button>
-        </div>
-      </div>` : ""}
-      <div class="plinth"></div>
+    <div class="case">
+      ${DATA.chapters.map(ch => `<ul class="chapter" aria-label="${esc(ch)}">
+        <li class="chapter-label" aria-hidden="true"><span>${esc(ch)}</span></li>
+        ${groups.filter(g => g.chapter === ch).map(renderSpine).join("")}
+      </ul>`).join("")}
     </div>
-    <p class="shelf-note">The bookcase holds ${groups.length} volume${groups.length === 1 ? "" : "s"} so far; the outlines on the shelves and the cabinet below hold the rest of the catalogue, from BWV 1 to 1128, which is being added volume by volume. Anyone can add a recording that is missing. <a href="#contribute">How to contribute</a></p>
+    <p class="shelf-note">${groups.length} volumes hold the whole catalogue, from BWV 1 to 1128. Most entries are drafts imported from MusicBrainz, so if a recording is missing or a fact is wrong, anyone can add or fix it. <a href="#contribute">How to contribute</a></p>
   </section>`;
 }
 
@@ -1112,20 +954,6 @@ app.addEventListener("click", e => {
     return;
   }
   if (e.target.closest("#gq-more")) { state.glimit = Infinity; updateSearch(); return; }
-  if (e.target.closest("#lamp")) {
-    state.lamp = !state.lamp;
-    const l = e.target.closest("#lamp");
-    l.setAttribute("aria-pressed", state.lamp); l.title = `Switch the lamp ${state.lamp ? "off" : "on"}`;
-    document.querySelector(".case").classList.toggle("lamp-off", !state.lamp);
-    return;
-  }
-  if (e.target.closest("[data-cabinet]")) {
-    state.cabinet = !state.cabinet;
-    document.getElementById("cabinet").classList.toggle("open", state.cabinet);
-    document.querySelector(".door.l").setAttribute("aria-expanded", state.cabinet);
-    document.getElementById("cab-inside").inert = !state.cabinet;
-    return;
-  }
   const v = e.target.closest("[data-view]");
   if (v) { state.recView = v.dataset.view; route(); document.querySelector(`[data-view="${state.recView}"]`)?.focus(); return; }
   const b = e.target.closest("[data-kind]");
